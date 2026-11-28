@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-28T16:00:23.242Z",
+  "updatedAt": "2026-11-28T17:00:28.570Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "The ability to ask a smaller question is useful when the larger one has become too hard to enter.",
-    "fingerprint": "c0234509615323dde0bb4d3620ad33c62acd438c21baa40104d6da2d8e218e0a",
+    "text": "If you have changed since making a promise to yourself, it is reasonable to look at that promise again.",
+    "fingerprint": "39bb81ae16d7333e3cafa124411b47a203e332151738cfeb91401717682712d7",
     "source": "ai",
-    "slot": 498856,
-    "at": "2026-11-28T16:00:23.242Z"
+    "slot": 498857,
+    "at": "2026-11-28T17:00:28.570Z"
   },
   "pending": [
-    {
-      "text": "If you have changed since making a promise to yourself, it is reasonable to look at that promise again.",
-      "fingerprint": "39bb81ae16d7333e3cafa124411b47a203e332151738cfeb91401717682712d7",
-      "source": "ai"
-    },
     {
       "text": "Sometimes progress is recognizing that the question you inherited is not the question you want to spend your time on.",
       "fingerprint": "273205ae8d350e4c0fc85abd05aeadda46bf3fb6c80af090dec0b2e1bda072d8",
@@ -2055,6 +2050,13 @@
       "source": "ai",
       "slot": 498856,
       "at": "2026-11-28T16:00:23.242Z"
+    },
+    {
+      "text": "If you have changed since making a promise to yourself, it is reasonable to look at that promise again.",
+      "fingerprint": "39bb81ae16d7333e3cafa124411b47a203e332151738cfeb91401717682712d7",
+      "source": "ai",
+      "slot": 498857,
+      "at": "2026-11-28T17:00:28.570Z"
     }
   ],
   "used": [
@@ -3169,6 +3171,10 @@
     {
       "fingerprint": "c0234509615323dde0bb4d3620ad33c62acd438c21baa40104d6da2d8e218e0a",
       "at": "2026-11-28T16:00:23.242Z"
+    },
+    {
+      "fingerprint": "39bb81ae16d7333e3cafa124411b47a203e332151738cfeb91401717682712d7",
+      "at": "2026-11-28T17:00:28.570Z"
     }
   ]
 }
