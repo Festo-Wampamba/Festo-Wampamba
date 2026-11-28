@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-28T19:00:25.877Z",
+  "updatedAt": "2026-11-28T20:00:21.390Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A difficult task can be shared in pieces without anyone needing to pretend it is easy.",
-    "fingerprint": "f57ea629f3abc94de255b45680028180d39afca03f59931158ae63ba26340a68",
+    "text": "A patient correction can preserve both the quality of the work and another person's willingness to keep learning.",
+    "fingerprint": "6f975222bce6d99f0a174aa615b5deecb3100f5e2a3accb411006f1e77911482",
     "source": "ai",
-    "slot": 498859,
-    "at": "2026-11-28T19:00:25.877Z"
+    "slot": 498860,
+    "at": "2026-11-28T20:00:21.390Z"
   },
   "pending": [
-    {
-      "text": "A patient correction can preserve both the quality of the work and another person's willingness to keep learning.",
-      "fingerprint": "6f975222bce6d99f0a174aa615b5deecb3100f5e2a3accb411006f1e77911482",
-      "source": "ai"
-    },
     {
       "text": "Before adding a new tool, ask whether a clearer habit would solve the problem better.",
       "fingerprint": "c61d9ae2c4d6e630cd8e910bd90eb6ccc4382d4e9db905cd87fbd4903fe568a5",
@@ -1279,13 +1274,6 @@
   ],
   "recent": [
     {
-      "text": "Notice which parts of the work make you more attentive to the people who will use it.",
-      "fingerprint": "d8dbfbe1f3b14d4e3568e405170dcaee359ec2656ec5cc8cb014601ceca607c4",
-      "source": "ai",
-      "slot": 498691,
-      "at": "2026-11-21T19:16:34.322Z"
-    },
-    {
       "text": "You can admire a finished project and still allow your own work to look like a project in progress.",
       "fingerprint": "8812fb282930b760047d054a319445ae6d4cc56a5f70f6a96f58f737c001a508",
       "source": "ai",
@@ -2061,6 +2049,13 @@
       "source": "ai",
       "slot": 498859,
       "at": "2026-11-28T19:00:25.877Z"
+    },
+    {
+      "text": "A patient correction can preserve both the quality of the work and another person's willingness to keep learning.",
+      "fingerprint": "6f975222bce6d99f0a174aa615b5deecb3100f5e2a3accb411006f1e77911482",
+      "source": "ai",
+      "slot": 498860,
+      "at": "2026-11-28T20:00:21.390Z"
     }
   ],
   "used": [
@@ -3187,6 +3182,10 @@
     {
       "fingerprint": "f57ea629f3abc94de255b45680028180d39afca03f59931158ae63ba26340a68",
       "at": "2026-11-28T19:00:25.877Z"
+    },
+    {
+      "fingerprint": "6f975222bce6d99f0a174aa615b5deecb3100f5e2a3accb411006f1e77911482",
+      "at": "2026-11-28T20:00:21.390Z"
     }
   ]
 }
