@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-28T17:00:28.570Z",
+  "updatedAt": "2026-11-28T18:00:27.987Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "If you have changed since making a promise to yourself, it is reasonable to look at that promise again.",
-    "fingerprint": "39bb81ae16d7333e3cafa124411b47a203e332151738cfeb91401717682712d7",
+    "text": "Sometimes progress is recognizing that the question you inherited is not the question you want to spend your time on.",
+    "fingerprint": "273205ae8d350e4c0fc85abd05aeadda46bf3fb6c80af090dec0b2e1bda072d8",
     "source": "ai",
-    "slot": 498857,
-    "at": "2026-11-28T17:00:28.570Z"
+    "slot": 498858,
+    "at": "2026-11-28T18:00:27.987Z"
   },
   "pending": [
-    {
-      "text": "Sometimes progress is recognizing that the question you inherited is not the question you want to spend your time on.",
-      "fingerprint": "273205ae8d350e4c0fc85abd05aeadda46bf3fb6c80af090dec0b2e1bda072d8",
-      "source": "ai"
-    },
     {
       "text": "A difficult task can be shared in pieces without anyone needing to pretend it is easy.",
       "fingerprint": "f57ea629f3abc94de255b45680028180d39afca03f59931158ae63ba26340a68",
@@ -2057,6 +2052,13 @@
       "source": "ai",
       "slot": 498857,
       "at": "2026-11-28T17:00:28.570Z"
+    },
+    {
+      "text": "Sometimes progress is recognizing that the question you inherited is not the question you want to spend your time on.",
+      "fingerprint": "273205ae8d350e4c0fc85abd05aeadda46bf3fb6c80af090dec0b2e1bda072d8",
+      "source": "ai",
+      "slot": 498858,
+      "at": "2026-11-28T18:00:27.987Z"
     }
   ],
   "used": [
@@ -3175,6 +3177,10 @@
     {
       "fingerprint": "39bb81ae16d7333e3cafa124411b47a203e332151738cfeb91401717682712d7",
       "at": "2026-11-28T17:00:28.570Z"
+    },
+    {
+      "fingerprint": "273205ae8d350e4c0fc85abd05aeadda46bf3fb6c80af090dec0b2e1bda072d8",
+      "at": "2026-11-28T18:00:27.987Z"
     }
   ]
 }
