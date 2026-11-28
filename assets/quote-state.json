@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-28T13:00:28.499Z",
+  "updatedAt": "2026-11-28T14:00:26.141Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "There is room to be proud of learning something that other people happened to learn earlier.",
-    "fingerprint": "c88c422384639e7a430f3a5ecb95b8c9f0ed403e0ea547df775fc1713b30e9dc",
+    "text": "You can build trust in a shared task by making your next action visible and your uncertainty speakable.",
+    "fingerprint": "9bc3b82b499af62473611905dbeb2fb823059ba1280d105c1d712eb061648468",
     "source": "ai",
-    "slot": 498853,
-    "at": "2026-11-28T13:00:28.499Z"
+    "slot": 498854,
+    "at": "2026-11-28T14:00:26.141Z"
   },
   "pending": [
-    {
-      "text": "You can build trust in a shared task by making your next action visible and your uncertainty speakable.",
-      "fingerprint": "9bc3b82b499af62473611905dbeb2fb823059ba1280d105c1d712eb061648468",
-      "source": "ai"
-    },
     {
       "text": "An unexpected result is worth examining before you label the whole effort a bad use of time.",
       "fingerprint": "eddbdf588f130152284388a0b45d40f0380d946512c67b85c30503812e053d00",
@@ -2056,6 +2051,13 @@
       "source": "ai",
       "slot": 498853,
       "at": "2026-11-28T13:00:28.499Z"
+    },
+    {
+      "text": "You can build trust in a shared task by making your next action visible and your uncertainty speakable.",
+      "fingerprint": "9bc3b82b499af62473611905dbeb2fb823059ba1280d105c1d712eb061648468",
+      "source": "ai",
+      "slot": 498854,
+      "at": "2026-11-28T14:00:26.141Z"
     }
   ],
   "used": [
@@ -3158,6 +3160,10 @@
     {
       "fingerprint": "c88c422384639e7a430f3a5ecb95b8c9f0ed403e0ea547df775fc1713b30e9dc",
       "at": "2026-11-28T13:00:28.499Z"
+    },
+    {
+      "fingerprint": "9bc3b82b499af62473611905dbeb2fb823059ba1280d105c1d712eb061648468",
+      "at": "2026-11-28T14:00:26.141Z"
     }
   ]
 }
