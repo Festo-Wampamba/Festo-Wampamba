@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-28T20:00:21.390Z",
+  "updatedAt": "2026-11-28T21:00:27.124Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A patient correction can preserve both the quality of the work and another person's willingness to keep learning.",
-    "fingerprint": "6f975222bce6d99f0a174aa615b5deecb3100f5e2a3accb411006f1e77911482",
+    "text": "Before adding a new tool, ask whether a clearer habit would solve the problem better.",
+    "fingerprint": "c61d9ae2c4d6e630cd8e910bd90eb6ccc4382d4e9db905cd87fbd4903fe568a5",
     "source": "ai",
-    "slot": 498860,
-    "at": "2026-11-28T20:00:21.390Z"
+    "slot": 498861,
+    "at": "2026-11-28T21:00:27.124Z"
   },
   "pending": [
-    {
-      "text": "Before adding a new tool, ask whether a clearer habit would solve the problem better.",
-      "fingerprint": "c61d9ae2c4d6e630cd8e910bd90eb6ccc4382d4e9db905cd87fbd4903fe568a5",
-      "source": "ai"
-    },
     {
       "text": "Notice which tasks drain you without creating value and question whether they still belong.",
       "fingerprint": "753e40ad96041456637631d30c69f7d53c70c97398804acc83ed4dd7c690226b",
@@ -1274,13 +1269,6 @@
   ],
   "recent": [
     {
-      "text": "You can admire a finished project and still allow your own work to look like a project in progress.",
-      "fingerprint": "8812fb282930b760047d054a319445ae6d4cc56a5f70f6a96f58f737c001a508",
-      "source": "ai",
-      "slot": 498693,
-      "at": "2026-11-21T21:00:00.000Z"
-    },
-    {
       "text": "When you notice envy, you can ask what it reveals about an interest you have not given much room.",
       "fingerprint": "e219c4994db8045100646e5c6751b4a76a4c81e3f728b1be3fecf5a2d5049e02",
       "source": "ai",
@@ -2056,6 +2044,13 @@
       "source": "ai",
       "slot": 498860,
       "at": "2026-11-28T20:00:21.390Z"
+    },
+    {
+      "text": "Before adding a new tool, ask whether a clearer habit would solve the problem better.",
+      "fingerprint": "c61d9ae2c4d6e630cd8e910bd90eb6ccc4382d4e9db905cd87fbd4903fe568a5",
+      "source": "ai",
+      "slot": 498861,
+      "at": "2026-11-28T21:00:27.124Z"
     }
   ],
   "used": [
@@ -3186,6 +3181,10 @@
     {
       "fingerprint": "6f975222bce6d99f0a174aa615b5deecb3100f5e2a3accb411006f1e77911482",
       "at": "2026-11-28T20:00:21.390Z"
+    },
+    {
+      "fingerprint": "c61d9ae2c4d6e630cd8e910bd90eb6ccc4382d4e9db905cd87fbd4903fe568a5",
+      "at": "2026-11-28T21:00:27.124Z"
     }
   ]
 }
