@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-28T15:00:24.984Z",
+  "updatedAt": "2026-11-28T16:00:23.242Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "An unexpected result is worth examining before you label the whole effort a bad use of time.",
-    "fingerprint": "eddbdf588f130152284388a0b45d40f0380d946512c67b85c30503812e053d00",
+    "text": "The ability to ask a smaller question is useful when the larger one has become too hard to enter.",
+    "fingerprint": "c0234509615323dde0bb4d3620ad33c62acd438c21baa40104d6da2d8e218e0a",
     "source": "ai",
-    "slot": 498855,
-    "at": "2026-11-28T15:00:24.984Z"
+    "slot": 498856,
+    "at": "2026-11-28T16:00:23.242Z"
   },
   "pending": [
-    {
-      "text": "The ability to ask a smaller question is useful when the larger one has become too hard to enter.",
-      "fingerprint": "c0234509615323dde0bb4d3620ad33c62acd438c21baa40104d6da2d8e218e0a",
-      "source": "ai"
-    },
     {
       "text": "If you have changed since making a promise to yourself, it is reasonable to look at that promise again.",
       "fingerprint": "39bb81ae16d7333e3cafa124411b47a203e332151738cfeb91401717682712d7",
@@ -2053,6 +2048,13 @@
       "source": "ai",
       "slot": 498855,
       "at": "2026-11-28T15:00:24.984Z"
+    },
+    {
+      "text": "The ability to ask a smaller question is useful when the larger one has become too hard to enter.",
+      "fingerprint": "c0234509615323dde0bb4d3620ad33c62acd438c21baa40104d6da2d8e218e0a",
+      "source": "ai",
+      "slot": 498856,
+      "at": "2026-11-28T16:00:23.242Z"
     }
   ],
   "used": [
@@ -3163,6 +3165,10 @@
     {
       "fingerprint": "eddbdf588f130152284388a0b45d40f0380d946512c67b85c30503812e053d00",
       "at": "2026-11-28T15:00:24.984Z"
+    },
+    {
+      "fingerprint": "c0234509615323dde0bb4d3620ad33c62acd438c21baa40104d6da2d8e218e0a",
+      "at": "2026-11-28T16:00:23.242Z"
     }
   ]
 }
