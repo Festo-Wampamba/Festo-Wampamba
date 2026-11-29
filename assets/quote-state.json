@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T12:00:22.204Z",
+  "updatedAt": "2026-11-29T13:00:27.605Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A setback shrinks to manageable size once you list the next two things still in your control.",
-    "fingerprint": "f09a46815ab5c55f93af2a81c59b024b1180f03671b1478390a32bbc55d48ce7",
+    "text": "Honor your curiosity by giving one interesting question room to breathe each week.",
+    "fingerprint": "e198597489b768551a736df679db9e179fa6b881b2eea30649f4f7445da5b08b",
     "source": "ai",
-    "slot": 498876,
-    "at": "2026-11-29T12:00:22.204Z"
+    "slot": 498877,
+    "at": "2026-11-29T13:00:27.605Z"
   },
   "pending": [
-    {
-      "text": "Honor your curiosity by giving one interesting question room to breathe each week.",
-      "fingerprint": "e198597489b768551a736df679db9e179fa6b881b2eea30649f4f7445da5b08b",
-      "source": "ai"
-    },
     {
       "text": "Good judgment grows from noticing small consequences before they become big ones.",
       "fingerprint": "06550d0493edc605ec5440e11d61e88cf3924a59c4b8a7ab16b88c2708a72ffd",
@@ -2046,6 +2041,13 @@
       "source": "ai",
       "slot": 498876,
       "at": "2026-11-29T12:00:22.204Z"
+    },
+    {
+      "text": "Honor your curiosity by giving one interesting question room to breathe each week.",
+      "fingerprint": "e198597489b768551a736df679db9e179fa6b881b2eea30649f4f7445da5b08b",
+      "source": "ai",
+      "slot": 498877,
+      "at": "2026-11-29T13:00:27.605Z"
     }
   ],
   "used": [
@@ -3240,6 +3242,10 @@
     {
       "fingerprint": "f09a46815ab5c55f93af2a81c59b024b1180f03671b1478390a32bbc55d48ce7",
       "at": "2026-11-29T12:00:22.204Z"
+    },
+    {
+      "fingerprint": "e198597489b768551a736df679db9e179fa6b881b2eea30649f4f7445da5b08b",
+      "at": "2026-11-29T13:00:27.605Z"
     }
   ]
 }
