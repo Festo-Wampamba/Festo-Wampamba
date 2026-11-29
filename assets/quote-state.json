@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T16:00:33.083Z",
+  "updatedAt": "2026-11-29T17:00:22.668Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Your attention is finite, so spend it on problems that still matter after the noise fades.",
-    "fingerprint": "a4c90ec7ce863ade097d66295670fee39ca7f59de0ac01eef402e33eac73f4a3",
+    "text": "End the workday with one clear starting point written down so tomorrow opens with momentum.",
+    "fingerprint": "db28df889cdaf7d9a84e8a35e87b6d97c66f83ebcab98a398b920ab6ca180462",
     "source": "ai",
-    "slot": 498880,
-    "at": "2026-11-29T16:00:33.083Z"
+    "slot": 498881,
+    "at": "2026-11-29T17:00:22.668Z"
   },
   "pending": [
-    {
-      "text": "End the workday with one clear starting point written down so tomorrow opens with momentum.",
-      "fingerprint": "db28df889cdaf7d9a84e8a35e87b6d97c66f83ebcab98a398b920ab6ca180462",
-      "source": "ai"
-    },
     {
       "text": "Progress becomes easier to trust when you measure it by habits rather than moods.",
       "fingerprint": "16be4a53f2524921cb7df8503c7b9b50a0ed5d3f9af940d62e107afe2a7b5321",
@@ -2047,6 +2042,13 @@
       "source": "ai",
       "slot": 498880,
       "at": "2026-11-29T16:00:33.083Z"
+    },
+    {
+      "text": "End the workday with one clear starting point written down so tomorrow opens with momentum.",
+      "fingerprint": "db28df889cdaf7d9a84e8a35e87b6d97c66f83ebcab98a398b920ab6ca180462",
+      "source": "ai",
+      "slot": 498881,
+      "at": "2026-11-29T17:00:22.668Z"
     }
   ],
   "used": [
@@ -3257,6 +3259,10 @@
     {
       "fingerprint": "a4c90ec7ce863ade097d66295670fee39ca7f59de0ac01eef402e33eac73f4a3",
       "at": "2026-11-29T16:00:33.083Z"
+    },
+    {
+      "fingerprint": "db28df889cdaf7d9a84e8a35e87b6d97c66f83ebcab98a398b920ab6ca180462",
+      "at": "2026-11-29T17:00:22.668Z"
     }
   ]
 }
