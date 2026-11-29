@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T20:00:27.898Z",
+  "updatedAt": "2026-11-29T21:00:35.074Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "When everything feels urgent, step back and ask what actually matters a week from now.",
-    "fingerprint": "33a26d32d0521125ba64910af91818d4d10a4b37ee76d1437d42a84d69969e3c",
+    "text": "Replacing one vague goal with one specific appointment changes the odds immediately.",
+    "fingerprint": "bd2f7b892733b3463b6ed095fe9bc6c757a4ed48faf04bcfba061107b2f6da4e",
     "source": "ai",
-    "slot": 498884,
-    "at": "2026-11-29T20:00:27.898Z"
+    "slot": 498885,
+    "at": "2026-11-29T21:00:35.074Z"
   },
   "pending": [
-    {
-      "text": "Replacing one vague goal with one specific appointment changes the odds immediately.",
-      "fingerprint": "bd2f7b892733b3463b6ed095fe9bc6c757a4ed48faf04bcfba061107b2f6da4e",
-      "source": "ai"
-    },
     {
       "text": "A sharp problem statement often gets you halfway to a clean solution.",
       "fingerprint": "c93f4b0ada136901976c18def56a12f91bdb5f270b17de9ae8efe0045d92b2b4",
@@ -1154,13 +1149,6 @@
   ],
   "recent": [
     {
-      "text": "Being new to a task can make you attentive to details that an experienced person no longer sees.",
-      "fingerprint": "8f6abd9b1b31bd1a9b18e237eb2f7dd9dfac696aac1568e1411f613838eab555",
-      "source": "ai",
-      "slot": 498717,
-      "at": "2026-11-22T21:00:00.000Z"
-    },
-    {
       "text": "You can remember who helped you learn without assuming you must now have every answer for someone else.",
       "fingerprint": "fec1bf9908f517163aead03fd77fcfb1da5b8c30aa9d01fe5c24431fde17ee7f",
       "source": "ai",
@@ -2048,6 +2036,13 @@
       "source": "ai",
       "slot": 498884,
       "at": "2026-11-29T20:00:27.898Z"
+    },
+    {
+      "text": "Replacing one vague goal with one specific appointment changes the odds immediately.",
+      "fingerprint": "bd2f7b892733b3463b6ed095fe9bc6c757a4ed48faf04bcfba061107b2f6da4e",
+      "source": "ai",
+      "slot": 498885,
+      "at": "2026-11-29T21:00:35.074Z"
     }
   ],
   "used": [
@@ -3274,6 +3269,10 @@
     {
       "fingerprint": "33a26d32d0521125ba64910af91818d4d10a4b37ee76d1437d42a84d69969e3c",
       "at": "2026-11-29T20:00:27.898Z"
+    },
+    {
+      "fingerprint": "bd2f7b892733b3463b6ed095fe9bc6c757a4ed48faf04bcfba061107b2f6da4e",
+      "at": "2026-11-29T21:00:35.074Z"
     }
   ]
 }
