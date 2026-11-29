@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T07:00:24.537Z",
+  "updatedAt": "2026-11-29T08:00:22.115Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A well-placed thank-you strengthens the community around your work more than you realize.",
-    "fingerprint": "a347aa23dcaf8899c4a0446182a87522126e47709091b0bc8d9e5bfd4a22321e",
+    "text": "Remember that asking for clarity early is a sign of professionalism, not weakness.",
+    "fingerprint": "98942a70792e123437078eecbf5d53bfd8ec8d55a7d9f894d81db35a1981484c",
     "source": "ai",
-    "slot": 498871,
-    "at": "2026-11-29T07:00:24.537Z"
+    "slot": 498872,
+    "at": "2026-11-29T08:00:22.115Z"
   },
   "pending": [
-    {
-      "text": "Remember that asking for clarity early is a sign of professionalism, not weakness.",
-      "fingerprint": "98942a70792e123437078eecbf5d53bfd8ec8d55a7d9f894d81db35a1981484c",
-      "source": "ai"
-    },
     {
       "text": "Build small safety nets into your routines so one surprise does not derail the whole week.",
       "fingerprint": "3a20979eb1191b30e68d2c9104a2773655b36cf886e9d447f34e2754f4eab4a2",
@@ -2050,6 +2045,13 @@
       "source": "ai",
       "slot": 498871,
       "at": "2026-11-29T07:00:24.537Z"
+    },
+    {
+      "text": "Remember that asking for clarity early is a sign of professionalism, not weakness.",
+      "fingerprint": "98942a70792e123437078eecbf5d53bfd8ec8d55a7d9f894d81db35a1981484c",
+      "source": "ai",
+      "slot": 498872,
+      "at": "2026-11-29T08:00:22.115Z"
     }
   ],
   "used": [
@@ -3224,6 +3226,10 @@
     {
       "fingerprint": "a347aa23dcaf8899c4a0446182a87522126e47709091b0bc8d9e5bfd4a22321e",
       "at": "2026-11-29T07:00:24.537Z"
+    },
+    {
+      "fingerprint": "98942a70792e123437078eecbf5d53bfd8ec8d55a7d9f894d81db35a1981484c",
+      "at": "2026-11-29T08:00:22.115Z"
     }
   ]
 }
