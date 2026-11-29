@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T05:00:33.745Z",
+  "updatedAt": "2026-11-29T06:00:28.025Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Trust grows quickly when your actions match your calendar and your updates stay honest.",
-    "fingerprint": "ceadc29dbcea272d7673224075841143badeb6f0e118e460fd1b42b7d0700802",
+    "text": "Even five minutes of tidying your tools makes returning to the desk tomorrow more inviting.",
+    "fingerprint": "64ba0812154636096bbab842d54e8bf6111c64c81d82aaec5b160a26a2863a3c",
     "source": "ai",
-    "slot": 498869,
-    "at": "2026-11-29T05:00:33.745Z"
+    "slot": 498870,
+    "at": "2026-11-29T06:00:28.025Z"
   },
   "pending": [
-    {
-      "text": "Even five minutes of tidying your tools makes returning to the desk tomorrow more inviting.",
-      "fingerprint": "64ba0812154636096bbab842d54e8bf6111c64c81d82aaec5b160a26a2863a3c",
-      "source": "ai"
-    },
     {
       "text": "A well-placed thank-you strengthens the community around your work more than you realize.",
       "fingerprint": "a347aa23dcaf8899c4a0446182a87522126e47709091b0bc8d9e5bfd4a22321e",
@@ -1229,13 +1224,6 @@
   ],
   "recent": [
     {
-      "text": "Work can have value before it is polished enough to display. The early version is where you discover what it needs.",
-      "fingerprint": "abaef283e1232d7c6a73c5e15e7d245ba9d6270d020abb3a627d0585a1aab412",
-      "source": "ai",
-      "slot": 498702,
-      "at": "2026-11-22T06:00:00.000Z"
-    },
-    {
       "text": "The things you choose to maintain can express your values as clearly as the things you choose to start.",
       "fingerprint": "1a9f59d7b4a98015302642b14bae83ecbb4c8aaeaf542279ed7c75cb05afd9a6",
       "source": "ai",
@@ -2053,6 +2041,13 @@
       "source": "ai",
       "slot": 498869,
       "at": "2026-11-29T05:00:33.745Z"
+    },
+    {
+      "text": "Even five minutes of tidying your tools makes returning to the desk tomorrow more inviting.",
+      "fingerprint": "64ba0812154636096bbab842d54e8bf6111c64c81d82aaec5b160a26a2863a3c",
+      "source": "ai",
+      "slot": 498870,
+      "at": "2026-11-29T06:00:28.025Z"
     }
   ],
   "used": [
@@ -3219,6 +3214,10 @@
     {
       "fingerprint": "ceadc29dbcea272d7673224075841143badeb6f0e118e460fd1b42b7d0700802",
       "at": "2026-11-29T05:00:33.745Z"
+    },
+    {
+      "fingerprint": "64ba0812154636096bbab842d54e8bf6111c64c81d82aaec5b160a26a2863a3c",
+      "at": "2026-11-29T06:00:28.025Z"
     }
   ]
 }
