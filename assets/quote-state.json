@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T02:00:26.463Z",
+  "updatedAt": "2026-11-29T03:00:26.180Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Check what actually worked last month before inventing a brand-new system from scratch.",
-    "fingerprint": "4534827ecead31e1bf07f06fa304a1a7036b409fbec2d7e6ac715f42ae30aea1",
+    "text": "The willingness to revise your first idea is a sign of strength, not indecision.",
+    "fingerprint": "121219789fc129ca9f8e51acd5795add338e6ed17218dd242f46191c697470ce",
     "source": "ai",
-    "slot": 498866,
-    "at": "2026-11-29T02:00:26.463Z"
+    "slot": 498867,
+    "at": "2026-11-29T03:00:26.180Z"
   },
   "pending": [
-    {
-      "text": "The willingness to revise your first idea is a sign of strength, not indecision.",
-      "fingerprint": "121219789fc129ca9f8e51acd5795add338e6ed17218dd242f46191c697470ce",
-      "source": "ai"
-    },
     {
       "text": "Keep experimenting with gentler ways to stay disciplined; harshness rarely lasts.",
       "fingerprint": "071d19353582e3bbae4bc7acced325952ce999b026bf8041163d3342d91b6d68",
@@ -1244,13 +1239,6 @@
   ],
   "recent": [
     {
-      "text": "When you enter a new group, listening carefully is already a way of taking part.",
-      "fingerprint": "9f0dffe7f27604678320ff4fdf69dc4d775de028bdb3be9852012065a401f4ca",
-      "source": "ai",
-      "slot": 498699,
-      "at": "2026-11-22T03:00:00.000Z"
-    },
-    {
       "text": "Work can have value before it is polished enough to display. The early version is where you discover what it needs.",
       "fingerprint": "abaef283e1232d7c6a73c5e15e7d245ba9d6270d020abb3a627d0585a1aab412",
       "source": "ai",
@@ -2054,6 +2042,13 @@
       "source": "ai",
       "slot": 498866,
       "at": "2026-11-29T02:00:26.463Z"
+    },
+    {
+      "text": "The willingness to revise your first idea is a sign of strength, not indecision.",
+      "fingerprint": "121219789fc129ca9f8e51acd5795add338e6ed17218dd242f46191c697470ce",
+      "source": "ai",
+      "slot": 498867,
+      "at": "2026-11-29T03:00:26.180Z"
     }
   ],
   "used": [
@@ -3208,6 +3203,10 @@
     {
       "fingerprint": "4534827ecead31e1bf07f06fa304a1a7036b409fbec2d7e6ac715f42ae30aea1",
       "at": "2026-11-29T02:00:26.463Z"
+    },
+    {
+      "fingerprint": "121219789fc129ca9f8e51acd5795add338e6ed17218dd242f46191c697470ce",
+      "at": "2026-11-29T03:00:26.180Z"
     }
   ]
 }
