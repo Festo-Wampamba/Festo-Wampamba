@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-28T23:00:29.239Z",
+  "updatedAt": "2026-11-29T00:00:28.775Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Give new habits enough repetition to feel ordinary before judging whether they work.",
-    "fingerprint": "c0e329b93f617ac5af62b0d1ea2f89d895a1a49a84318a82202fc9a903e256a4",
+    "text": "Stay loyal to the craft of learning and you will never run out of meaningful ways to grow.",
+    "fingerprint": "a04552d84be4dd3f9398f7e6ada5b949587b785c5f214acef16c5cc8bf967624",
     "source": "ai",
-    "slot": 498863,
-    "at": "2026-11-28T23:00:29.239Z"
+    "slot": 498864,
+    "at": "2026-11-29T00:00:28.775Z"
   },
   "pending": [
-    {
-      "text": "Stay loyal to the craft of learning and you will never run out of meaningful ways to grow.",
-      "fingerprint": "a04552d84be4dd3f9398f7e6ada5b949587b785c5f214acef16c5cc8bf967624",
-      "source": "ai"
-    },
     {
       "text": "You are building both the project in front of you and the habits you will carry to the next one.",
       "fingerprint": "9bdbb1920404612e2140cf6ab950d0599d8bf09259b479516abb517383615d2b",
@@ -2055,6 +2050,13 @@
       "source": "ai",
       "slot": 498863,
       "at": "2026-11-28T23:00:29.239Z"
+    },
+    {
+      "text": "Stay loyal to the craft of learning and you will never run out of meaningful ways to grow.",
+      "fingerprint": "a04552d84be4dd3f9398f7e6ada5b949587b785c5f214acef16c5cc8bf967624",
+      "source": "ai",
+      "slot": 498864,
+      "at": "2026-11-29T00:00:28.775Z"
     }
   ],
   "used": [
@@ -3197,6 +3199,10 @@
     {
       "fingerprint": "c0e329b93f617ac5af62b0d1ea2f89d895a1a49a84318a82202fc9a903e256a4",
       "at": "2026-11-28T23:00:29.239Z"
+    },
+    {
+      "fingerprint": "a04552d84be4dd3f9398f7e6ada5b949587b785c5f214acef16c5cc8bf967624",
+      "at": "2026-11-29T00:00:28.775Z"
     }
   ]
 }
