@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T13:00:27.605Z",
+  "updatedAt": "2026-11-29T14:00:22.802Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Honor your curiosity by giving one interesting question room to breathe each week.",
-    "fingerprint": "e198597489b768551a736df679db9e179fa6b881b2eea30649f4f7445da5b08b",
+    "text": "Good judgment grows from noticing small consequences before they become big ones.",
+    "fingerprint": "06550d0493edc605ec5440e11d61e88cf3924a59c4b8a7ab16b88c2708a72ffd",
     "source": "ai",
-    "slot": 498877,
-    "at": "2026-11-29T13:00:27.605Z"
+    "slot": 498878,
+    "at": "2026-11-29T14:00:22.802Z"
   },
   "pending": [
-    {
-      "text": "Good judgment grows from noticing small consequences before they become big ones.",
-      "fingerprint": "06550d0493edc605ec5440e11d61e88cf3924a59c4b8a7ab16b88c2708a72ffd",
-      "source": "ai"
-    },
     {
       "text": "Listening closely to a beginner's confusion often highlights a design flaw experts stopped seeing.",
       "fingerprint": "fdf963219219d926d02a06e50ed719b9ed748bf630811240705fa6b086358797",
@@ -2048,6 +2043,13 @@
       "source": "ai",
       "slot": 498877,
       "at": "2026-11-29T13:00:27.605Z"
+    },
+    {
+      "text": "Good judgment grows from noticing small consequences before they become big ones.",
+      "fingerprint": "06550d0493edc605ec5440e11d61e88cf3924a59c4b8a7ab16b88c2708a72ffd",
+      "source": "ai",
+      "slot": 498878,
+      "at": "2026-11-29T14:00:22.802Z"
     }
   ],
   "used": [
@@ -3246,6 +3248,10 @@
     {
       "fingerprint": "e198597489b768551a736df679db9e179fa6b881b2eea30649f4f7445da5b08b",
       "at": "2026-11-29T13:00:27.605Z"
+    },
+    {
+      "fingerprint": "06550d0493edc605ec5440e11d61e88cf3924a59c4b8a7ab16b88c2708a72ffd",
+      "at": "2026-11-29T14:00:22.802Z"
     }
   ]
 }
