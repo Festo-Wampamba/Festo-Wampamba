@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T17:00:22.668Z",
+  "updatedAt": "2026-11-29T18:00:26.159Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "End the workday with one clear starting point written down so tomorrow opens with momentum.",
-    "fingerprint": "db28df889cdaf7d9a84e8a35e87b6d97c66f83ebcab98a398b920ab6ca180462",
+    "text": "Progress becomes easier to trust when you measure it by habits rather than moods.",
+    "fingerprint": "16be4a53f2524921cb7df8503c7b9b50a0ed5d3f9af940d62e107afe2a7b5321",
     "source": "ai",
-    "slot": 498881,
-    "at": "2026-11-29T17:00:22.668Z"
+    "slot": 498882,
+    "at": "2026-11-29T18:00:26.159Z"
   },
   "pending": [
-    {
-      "text": "Progress becomes easier to trust when you measure it by habits rather than moods.",
-      "fingerprint": "16be4a53f2524921cb7df8503c7b9b50a0ed5d3f9af940d62e107afe2a7b5321",
-      "source": "ai"
-    },
     {
       "text": "When a task feels huge, name the first five-minute step and ignore the rest until it is done.",
       "fingerprint": "1024bb295a5b8ef855e02faa1c5eee6489bf78683823c350e53aacf992077180",
@@ -2049,6 +2044,13 @@
       "source": "ai",
       "slot": 498881,
       "at": "2026-11-29T17:00:22.668Z"
+    },
+    {
+      "text": "Progress becomes easier to trust when you measure it by habits rather than moods.",
+      "fingerprint": "16be4a53f2524921cb7df8503c7b9b50a0ed5d3f9af940d62e107afe2a7b5321",
+      "source": "ai",
+      "slot": 498882,
+      "at": "2026-11-29T18:00:26.159Z"
     }
   ],
   "used": [
@@ -3263,6 +3265,10 @@
     {
       "fingerprint": "db28df889cdaf7d9a84e8a35e87b6d97c66f83ebcab98a398b920ab6ca180462",
       "at": "2026-11-29T17:00:22.668Z"
+    },
+    {
+      "fingerprint": "16be4a53f2524921cb7df8503c7b9b50a0ed5d3f9af940d62e107afe2a7b5321",
+      "at": "2026-11-29T18:00:26.159Z"
     }
   ]
 }
