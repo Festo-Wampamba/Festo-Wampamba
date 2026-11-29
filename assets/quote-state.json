@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T21:00:35.074Z",
+  "updatedAt": "2026-11-29T22:00:26.983Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Replacing one vague goal with one specific appointment changes the odds immediately.",
-    "fingerprint": "bd2f7b892733b3463b6ed095fe9bc6c757a4ed48faf04bcfba061107b2f6da4e",
+    "text": "A sharp problem statement often gets you halfway to a clean solution.",
+    "fingerprint": "c93f4b0ada136901976c18def56a12f91bdb5f270b17de9ae8efe0045d92b2b4",
     "source": "ai",
-    "slot": 498885,
-    "at": "2026-11-29T21:00:35.074Z"
+    "slot": 498886,
+    "at": "2026-11-29T22:00:26.983Z"
   },
   "pending": [
-    {
-      "text": "A sharp problem statement often gets you halfway to a clean solution.",
-      "fingerprint": "c93f4b0ada136901976c18def56a12f91bdb5f270b17de9ae8efe0045d92b2b4",
-      "source": "ai"
-    },
     {
       "text": "Do not confuse a slow stretch with a dead end; roots grow long before branches appear.",
       "fingerprint": "428f30c6277dc7a060253892582b7609aad00f94675e08f3d8ba63004b9c8d5b",
@@ -2043,6 +2038,13 @@
       "source": "ai",
       "slot": 498885,
       "at": "2026-11-29T21:00:35.074Z"
+    },
+    {
+      "text": "A sharp problem statement often gets you halfway to a clean solution.",
+      "fingerprint": "c93f4b0ada136901976c18def56a12f91bdb5f270b17de9ae8efe0045d92b2b4",
+      "source": "ai",
+      "slot": 498886,
+      "at": "2026-11-29T22:00:26.983Z"
     }
   ],
   "used": [
@@ -3273,6 +3275,10 @@
     {
       "fingerprint": "bd2f7b892733b3463b6ed095fe9bc6c757a4ed48faf04bcfba061107b2f6da4e",
       "at": "2026-11-29T21:00:35.074Z"
+    },
+    {
+      "fingerprint": "c93f4b0ada136901976c18def56a12f91bdb5f270b17de9ae8efe0045d92b2b4",
+      "at": "2026-11-29T22:00:26.983Z"
     }
   ]
 }
