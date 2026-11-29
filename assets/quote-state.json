@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T11:00:27.512Z",
+  "updatedAt": "2026-11-29T12:00:22.204Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Progress becomes durable when you pair clear vision with gentle, repeatable daily execution.",
-    "fingerprint": "ad07e5614f2bae4fa3078b4895211b2e1330b77a642035ea40ca92d223edb053",
+    "text": "A setback shrinks to manageable size once you list the next two things still in your control.",
+    "fingerprint": "f09a46815ab5c55f93af2a81c59b024b1180f03671b1478390a32bbc55d48ce7",
     "source": "ai",
-    "slot": 498875,
-    "at": "2026-11-29T11:00:27.512Z"
+    "slot": 498876,
+    "at": "2026-11-29T12:00:22.204Z"
   },
   "pending": [
-    {
-      "text": "A setback shrinks to manageable size once you list the next two things still in your control.",
-      "fingerprint": "f09a46815ab5c55f93af2a81c59b024b1180f03671b1478390a32bbc55d48ce7",
-      "source": "ai"
-    },
     {
       "text": "Honor your curiosity by giving one interesting question room to breathe each week.",
       "fingerprint": "e198597489b768551a736df679db9e179fa6b881b2eea30649f4f7445da5b08b",
@@ -1199,20 +1194,6 @@
   ],
   "recent": [
     {
-      "text": "The things you choose to maintain can express your values as clearly as the things you choose to start.",
-      "fingerprint": "1a9f59d7b4a98015302642b14bae83ecbb4c8aaeaf542279ed7c75cb05afd9a6",
-      "source": "ai",
-      "slot": 498707,
-      "at": "2026-11-22T11:26:02.909Z"
-    },
-    {
-      "text": "Before making a task larger, ask whether the smaller version would serve the person it is meant to help.",
-      "fingerprint": "96cac0127b871d8fe585177078b702908b495421568721b2d436f45fc13cdef6",
-      "source": "ai",
-      "slot": 498708,
-      "at": "2026-11-22T12:00:00.000Z"
-    },
-    {
       "text": "You can make your expectations clearer without making your voice harsher.",
       "fingerprint": "25cf5f2583abfdad1be936881a9e8ebe71e17b1e99f67acca4080dd232e65718",
       "source": "ai",
@@ -2058,6 +2039,13 @@
       "source": "ai",
       "slot": 498875,
       "at": "2026-11-29T11:00:27.512Z"
+    },
+    {
+      "text": "A setback shrinks to manageable size once you list the next two things still in your control.",
+      "fingerprint": "f09a46815ab5c55f93af2a81c59b024b1180f03671b1478390a32bbc55d48ce7",
+      "source": "ai",
+      "slot": 498876,
+      "at": "2026-11-29T12:00:22.204Z"
     }
   ],
   "used": [
@@ -3248,6 +3236,10 @@
     {
       "fingerprint": "ad07e5614f2bae4fa3078b4895211b2e1330b77a642035ea40ca92d223edb053",
       "at": "2026-11-29T11:00:27.512Z"
+    },
+    {
+      "fingerprint": "f09a46815ab5c55f93af2a81c59b024b1180f03671b1478390a32bbc55d48ce7",
+      "at": "2026-11-29T12:00:22.204Z"
     }
   ]
 }
