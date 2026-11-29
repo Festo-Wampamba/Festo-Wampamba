@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T06:00:28.025Z",
+  "updatedAt": "2026-11-29T07:00:24.537Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Even five minutes of tidying your tools makes returning to the desk tomorrow more inviting.",
-    "fingerprint": "64ba0812154636096bbab842d54e8bf6111c64c81d82aaec5b160a26a2863a3c",
+    "text": "A well-placed thank-you strengthens the community around your work more than you realize.",
+    "fingerprint": "a347aa23dcaf8899c4a0446182a87522126e47709091b0bc8d9e5bfd4a22321e",
     "source": "ai",
-    "slot": 498870,
-    "at": "2026-11-29T06:00:28.025Z"
+    "slot": 498871,
+    "at": "2026-11-29T07:00:24.537Z"
   },
   "pending": [
-    {
-      "text": "A well-placed thank-you strengthens the community around your work more than you realize.",
-      "fingerprint": "a347aa23dcaf8899c4a0446182a87522126e47709091b0bc8d9e5bfd4a22321e",
-      "source": "ai"
-    },
     {
       "text": "Remember that asking for clarity early is a sign of professionalism, not weakness.",
       "fingerprint": "98942a70792e123437078eecbf5d53bfd8ec8d55a7d9f894d81db35a1981484c",
@@ -2048,6 +2043,13 @@
       "source": "ai",
       "slot": 498870,
       "at": "2026-11-29T06:00:28.025Z"
+    },
+    {
+      "text": "A well-placed thank-you strengthens the community around your work more than you realize.",
+      "fingerprint": "a347aa23dcaf8899c4a0446182a87522126e47709091b0bc8d9e5bfd4a22321e",
+      "source": "ai",
+      "slot": 498871,
+      "at": "2026-11-29T07:00:24.537Z"
     }
   ],
   "used": [
@@ -3218,6 +3220,10 @@
     {
       "fingerprint": "64ba0812154636096bbab842d54e8bf6111c64c81d82aaec5b160a26a2863a3c",
       "at": "2026-11-29T06:00:28.025Z"
+    },
+    {
+      "fingerprint": "a347aa23dcaf8899c4a0446182a87522126e47709091b0bc8d9e5bfd4a22321e",
+      "at": "2026-11-29T07:00:24.537Z"
     }
   ]
 }
