@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T08:00:22.115Z",
+  "updatedAt": "2026-11-29T09:00:24.167Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Remember that asking for clarity early is a sign of professionalism, not weakness.",
-    "fingerprint": "98942a70792e123437078eecbf5d53bfd8ec8d55a7d9f894d81db35a1981484c",
+    "text": "Build small safety nets into your routines so one surprise does not derail the whole week.",
+    "fingerprint": "3a20979eb1191b30e68d2c9104a2773655b36cf886e9d447f34e2754f4eab4a2",
     "source": "ai",
-    "slot": 498872,
-    "at": "2026-11-29T08:00:22.115Z"
+    "slot": 498873,
+    "at": "2026-11-29T09:00:24.167Z"
   },
   "pending": [
-    {
-      "text": "Build small safety nets into your routines so one surprise does not derail the whole week.",
-      "fingerprint": "3a20979eb1191b30e68d2c9104a2773655b36cf886e9d447f34e2754f4eab4a2",
-      "source": "ai"
-    },
     {
       "text": "Good boundaries protect both your focus today and your curiosity next month.",
       "fingerprint": "ff3e4daa5b5a69e952327c52d477300f889901700ef17305da68e37864331e0b",
@@ -2052,6 +2047,13 @@
       "source": "ai",
       "slot": 498872,
       "at": "2026-11-29T08:00:22.115Z"
+    },
+    {
+      "text": "Build small safety nets into your routines so one surprise does not derail the whole week.",
+      "fingerprint": "3a20979eb1191b30e68d2c9104a2773655b36cf886e9d447f34e2754f4eab4a2",
+      "source": "ai",
+      "slot": 498873,
+      "at": "2026-11-29T09:00:24.167Z"
     }
   ],
   "used": [
@@ -3230,6 +3232,10 @@
     {
       "fingerprint": "98942a70792e123437078eecbf5d53bfd8ec8d55a7d9f894d81db35a1981484c",
       "at": "2026-11-29T08:00:22.115Z"
+    },
+    {
+      "fingerprint": "3a20979eb1191b30e68d2c9104a2773655b36cf886e9d447f34e2754f4eab4a2",
+      "at": "2026-11-29T09:00:24.167Z"
     }
   ]
 }
