@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T19:00:22.388Z",
+  "updatedAt": "2026-11-29T20:00:27.898Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "When a task feels huge, name the first five-minute step and ignore the rest until it is done.",
-    "fingerprint": "1024bb295a5b8ef855e02faa1c5eee6489bf78683823c350e53aacf992077180",
+    "text": "When everything feels urgent, step back and ask what actually matters a week from now.",
+    "fingerprint": "33a26d32d0521125ba64910af91818d4d10a4b37ee76d1437d42a84d69969e3c",
     "source": "ai",
-    "slot": 498883,
-    "at": "2026-11-29T19:00:22.388Z"
+    "slot": 498884,
+    "at": "2026-11-29T20:00:27.898Z"
   },
   "pending": [
-    {
-      "text": "When everything feels urgent, step back and ask what actually matters a week from now.",
-      "fingerprint": "33a26d32d0521125ba64910af91818d4d10a4b37ee76d1437d42a84d69969e3c",
-      "source": "ai"
-    },
     {
       "text": "Replacing one vague goal with one specific appointment changes the odds immediately.",
       "fingerprint": "bd2f7b892733b3463b6ed095fe9bc6c757a4ed48faf04bcfba061107b2f6da4e",
@@ -1159,13 +1154,6 @@
   ],
   "recent": [
     {
-      "text": "Write down something you would like to understand by evening. A day of learning can have a small, clear shape.",
-      "fingerprint": "1a3089f8b4db16f226ffab59ba982801819f13fae2799b90e457f5a8d20f101e",
-      "source": "ai",
-      "slot": 498715,
-      "at": "2026-11-22T19:41:11.695Z"
-    },
-    {
       "text": "Being new to a task can make you attentive to details that an experienced person no longer sees.",
       "fingerprint": "8f6abd9b1b31bd1a9b18e237eb2f7dd9dfac696aac1568e1411f613838eab555",
       "source": "ai",
@@ -2053,6 +2041,13 @@
       "source": "ai",
       "slot": 498883,
       "at": "2026-11-29T19:00:22.388Z"
+    },
+    {
+      "text": "When everything feels urgent, step back and ask what actually matters a week from now.",
+      "fingerprint": "33a26d32d0521125ba64910af91818d4d10a4b37ee76d1437d42a84d69969e3c",
+      "source": "ai",
+      "slot": 498884,
+      "at": "2026-11-29T20:00:27.898Z"
     }
   ],
   "used": [
@@ -3275,6 +3270,10 @@
     {
       "fingerprint": "1024bb295a5b8ef855e02faa1c5eee6489bf78683823c350e53aacf992077180",
       "at": "2026-11-29T19:00:22.388Z"
+    },
+    {
+      "fingerprint": "33a26d32d0521125ba64910af91818d4d10a4b37ee76d1437d42a84d69969e3c",
+      "at": "2026-11-29T20:00:27.898Z"
     }
   ]
 }
