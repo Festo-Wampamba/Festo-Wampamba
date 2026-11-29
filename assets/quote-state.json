@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T14:00:22.802Z",
+  "updatedAt": "2026-11-29T15:00:27.267Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Good judgment grows from noticing small consequences before they become big ones.",
-    "fingerprint": "06550d0493edc605ec5440e11d61e88cf3924a59c4b8a7ab16b88c2708a72ffd",
+    "text": "Listening closely to a beginner's confusion often highlights a design flaw experts stopped seeing.",
+    "fingerprint": "fdf963219219d926d02a06e50ed719b9ed748bf630811240705fa6b086358797",
     "source": "ai",
-    "slot": 498878,
-    "at": "2026-11-29T14:00:22.802Z"
+    "slot": 498879,
+    "at": "2026-11-29T15:00:27.267Z"
   },
   "pending": [
-    {
-      "text": "Listening closely to a beginner's confusion often highlights a design flaw experts stopped seeing.",
-      "fingerprint": "fdf963219219d926d02a06e50ed719b9ed748bf630811240705fa6b086358797",
-      "source": "ai"
-    },
     {
       "text": "Your attention is finite, so spend it on problems that still matter after the noise fades.",
       "fingerprint": "a4c90ec7ce863ade097d66295670fee39ca7f59de0ac01eef402e33eac73f4a3",
@@ -1184,13 +1179,6 @@
   ],
   "recent": [
     {
-      "text": "You can make your expectations clearer without making your voice harsher.",
-      "fingerprint": "25cf5f2583abfdad1be936881a9e8ebe71e17b1e99f67acca4080dd232e65718",
-      "source": "ai",
-      "slot": 498711,
-      "at": "2026-11-22T15:00:00.000Z"
-    },
-    {
       "text": "Write down something you would like to understand by evening. A day of learning can have a small, clear shape.",
       "fingerprint": "1a3089f8b4db16f226ffab59ba982801819f13fae2799b90e457f5a8d20f101e",
       "source": "ai",
@@ -2050,6 +2038,13 @@
       "source": "ai",
       "slot": 498878,
       "at": "2026-11-29T14:00:22.802Z"
+    },
+    {
+      "text": "Listening closely to a beginner's confusion often highlights a design flaw experts stopped seeing.",
+      "fingerprint": "fdf963219219d926d02a06e50ed719b9ed748bf630811240705fa6b086358797",
+      "source": "ai",
+      "slot": 498879,
+      "at": "2026-11-29T15:00:27.267Z"
     }
   ],
   "used": [
@@ -3252,6 +3247,10 @@
     {
       "fingerprint": "06550d0493edc605ec5440e11d61e88cf3924a59c4b8a7ab16b88c2708a72ffd",
       "at": "2026-11-29T14:00:22.802Z"
+    },
+    {
+      "fingerprint": "fdf963219219d926d02a06e50ed719b9ed748bf630811240705fa6b086358797",
+      "at": "2026-11-29T15:00:27.267Z"
     }
   ]
 }
