@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T01:00:22.323Z",
+  "updatedAt": "2026-11-29T02:00:26.463Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "You are building both the project in front of you and the habits you will carry to the next one.",
-    "fingerprint": "9bdbb1920404612e2140cf6ab950d0599d8bf09259b479516abb517383615d2b",
+    "text": "Check what actually worked last month before inventing a brand-new system from scratch.",
+    "fingerprint": "4534827ecead31e1bf07f06fa304a1a7036b409fbec2d7e6ac715f42ae30aea1",
     "source": "ai",
-    "slot": 498865,
-    "at": "2026-11-29T01:00:22.323Z"
+    "slot": 498866,
+    "at": "2026-11-29T02:00:26.463Z"
   },
   "pending": [
-    {
-      "text": "Check what actually worked last month before inventing a brand-new system from scratch.",
-      "fingerprint": "4534827ecead31e1bf07f06fa304a1a7036b409fbec2d7e6ac715f42ae30aea1",
-      "source": "ai"
-    },
     {
       "text": "The willingness to revise your first idea is a sign of strength, not indecision.",
       "fingerprint": "121219789fc129ca9f8e51acd5795add338e6ed17218dd242f46191c697470ce",
@@ -1249,13 +1244,6 @@
   ],
   "recent": [
     {
-      "text": "When you notice envy, you can ask what it reveals about an interest you have not given much room.",
-      "fingerprint": "e219c4994db8045100646e5c6751b4a76a4c81e3f728b1be3fecf5a2d5049e02",
-      "source": "ai",
-      "slot": 498697,
-      "at": "2026-11-22T01:20:02.052Z"
-    },
-    {
       "text": "When you enter a new group, listening carefully is already a way of taking part.",
       "fingerprint": "9f0dffe7f27604678320ff4fdf69dc4d775de028bdb3be9852012065a401f4ca",
       "source": "ai",
@@ -2059,6 +2047,13 @@
       "source": "ai",
       "slot": 498865,
       "at": "2026-11-29T01:00:22.323Z"
+    },
+    {
+      "text": "Check what actually worked last month before inventing a brand-new system from scratch.",
+      "fingerprint": "4534827ecead31e1bf07f06fa304a1a7036b409fbec2d7e6ac715f42ae30aea1",
+      "source": "ai",
+      "slot": 498866,
+      "at": "2026-11-29T02:00:26.463Z"
     }
   ],
   "used": [
@@ -3209,6 +3204,10 @@
     {
       "fingerprint": "9bdbb1920404612e2140cf6ab950d0599d8bf09259b479516abb517383615d2b",
       "at": "2026-11-29T01:00:22.323Z"
+    },
+    {
+      "fingerprint": "4534827ecead31e1bf07f06fa304a1a7036b409fbec2d7e6ac715f42ae30aea1",
+      "at": "2026-11-29T02:00:26.463Z"
     }
   ]
 }
