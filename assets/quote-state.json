@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T15:00:27.267Z",
+  "updatedAt": "2026-11-29T16:00:33.083Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Listening closely to a beginner's confusion often highlights a design flaw experts stopped seeing.",
-    "fingerprint": "fdf963219219d926d02a06e50ed719b9ed748bf630811240705fa6b086358797",
+    "text": "Your attention is finite, so spend it on problems that still matter after the noise fades.",
+    "fingerprint": "a4c90ec7ce863ade097d66295670fee39ca7f59de0ac01eef402e33eac73f4a3",
     "source": "ai",
-    "slot": 498879,
-    "at": "2026-11-29T15:00:27.267Z"
+    "slot": 498880,
+    "at": "2026-11-29T16:00:33.083Z"
   },
   "pending": [
-    {
-      "text": "Your attention is finite, so spend it on problems that still matter after the noise fades.",
-      "fingerprint": "a4c90ec7ce863ade097d66295670fee39ca7f59de0ac01eef402e33eac73f4a3",
-      "source": "ai"
-    },
     {
       "text": "End the workday with one clear starting point written down so tomorrow opens with momentum.",
       "fingerprint": "db28df889cdaf7d9a84e8a35e87b6d97c66f83ebcab98a398b920ab6ca180462",
@@ -2045,6 +2040,13 @@
       "source": "ai",
       "slot": 498879,
       "at": "2026-11-29T15:00:27.267Z"
+    },
+    {
+      "text": "Your attention is finite, so spend it on problems that still matter after the noise fades.",
+      "fingerprint": "a4c90ec7ce863ade097d66295670fee39ca7f59de0ac01eef402e33eac73f4a3",
+      "source": "ai",
+      "slot": 498880,
+      "at": "2026-11-29T16:00:33.083Z"
     }
   ],
   "used": [
@@ -3251,6 +3253,10 @@
     {
       "fingerprint": "fdf963219219d926d02a06e50ed719b9ed748bf630811240705fa6b086358797",
       "at": "2026-11-29T15:00:27.267Z"
+    },
+    {
+      "fingerprint": "a4c90ec7ce863ade097d66295670fee39ca7f59de0ac01eef402e33eac73f4a3",
+      "at": "2026-11-29T16:00:33.083Z"
     }
   ]
 }
