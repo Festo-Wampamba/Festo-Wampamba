@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T03:00:26.180Z",
+  "updatedAt": "2026-11-29T04:00:28.856Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "The willingness to revise your first idea is a sign of strength, not indecision.",
-    "fingerprint": "121219789fc129ca9f8e51acd5795add338e6ed17218dd242f46191c697470ce",
+    "text": "Keep experimenting with gentler ways to stay disciplined; harshness rarely lasts.",
+    "fingerprint": "071d19353582e3bbae4bc7acced325952ce999b026bf8041163d3342d91b6d68",
     "source": "ai",
-    "slot": 498867,
-    "at": "2026-11-29T03:00:26.180Z"
+    "slot": 498868,
+    "at": "2026-11-29T04:00:28.856Z"
   },
   "pending": [
-    {
-      "text": "Keep experimenting with gentler ways to stay disciplined; harshness rarely lasts.",
-      "fingerprint": "071d19353582e3bbae4bc7acced325952ce999b026bf8041163d3342d91b6d68",
-      "source": "ai"
-    },
     {
       "text": "Trust grows quickly when your actions match your calendar and your updates stay honest.",
       "fingerprint": "ceadc29dbcea272d7673224075841143badeb6f0e118e460fd1b42b7d0700802",
@@ -2049,6 +2044,13 @@
       "source": "ai",
       "slot": 498867,
       "at": "2026-11-29T03:00:26.180Z"
+    },
+    {
+      "text": "Keep experimenting with gentler ways to stay disciplined; harshness rarely lasts.",
+      "fingerprint": "071d19353582e3bbae4bc7acced325952ce999b026bf8041163d3342d91b6d68",
+      "source": "ai",
+      "slot": 498868,
+      "at": "2026-11-29T04:00:28.856Z"
     }
   ],
   "used": [
@@ -3207,6 +3209,10 @@
     {
       "fingerprint": "121219789fc129ca9f8e51acd5795add338e6ed17218dd242f46191c697470ce",
       "at": "2026-11-29T03:00:26.180Z"
+    },
+    {
+      "fingerprint": "071d19353582e3bbae4bc7acced325952ce999b026bf8041163d3342d91b6d68",
+      "at": "2026-11-29T04:00:28.856Z"
     }
   ]
 }
