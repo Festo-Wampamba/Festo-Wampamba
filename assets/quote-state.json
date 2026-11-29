@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-29T09:00:24.167Z",
+  "updatedAt": "2026-11-29T10:00:32.403Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Build small safety nets into your routines so one surprise does not derail the whole week.",
-    "fingerprint": "3a20979eb1191b30e68d2c9104a2773655b36cf886e9d447f34e2754f4eab4a2",
+    "text": "Good boundaries protect both your focus today and your curiosity next month.",
+    "fingerprint": "ff3e4daa5b5a69e952327c52d477300f889901700ef17305da68e37864331e0b",
     "source": "ai",
-    "slot": 498873,
-    "at": "2026-11-29T09:00:24.167Z"
+    "slot": 498874,
+    "at": "2026-11-29T10:00:32.403Z"
   },
   "pending": [
-    {
-      "text": "Good boundaries protect both your focus today and your curiosity next month.",
-      "fingerprint": "ff3e4daa5b5a69e952327c52d477300f889901700ef17305da68e37864331e0b",
-      "source": "ai"
-    },
     {
       "text": "Progress becomes durable when you pair clear vision with gentle, repeatable daily execution.",
       "fingerprint": "ad07e5614f2bae4fa3078b4895211b2e1330b77a642035ea40ca92d223edb053",
@@ -2054,6 +2049,13 @@
       "source": "ai",
       "slot": 498873,
       "at": "2026-11-29T09:00:24.167Z"
+    },
+    {
+      "text": "Good boundaries protect both your focus today and your curiosity next month.",
+      "fingerprint": "ff3e4daa5b5a69e952327c52d477300f889901700ef17305da68e37864331e0b",
+      "source": "ai",
+      "slot": 498874,
+      "at": "2026-11-29T10:00:32.403Z"
     }
   ],
   "used": [
@@ -3236,6 +3238,10 @@
     {
       "fingerprint": "3a20979eb1191b30e68d2c9104a2773655b36cf886e9d447f34e2754f4eab4a2",
       "at": "2026-11-29T09:00:24.167Z"
+    },
+    {
+      "fingerprint": "ff3e4daa5b5a69e952327c52d477300f889901700ef17305da68e37864331e0b",
+      "at": "2026-11-29T10:00:32.403Z"
     }
   ]
 }
