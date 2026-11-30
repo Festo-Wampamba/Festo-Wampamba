@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-30T20:00:34.483Z",
+  "updatedAt": "2026-11-30T21:00:30.202Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "When doubt gets loud, check your actual track record instead of believing the loudest fear.",
-    "fingerprint": "25404fdcbb0bc75ad27e2087f2fd2bf9d3bd7219ac62e69012bf486ea8e321cf",
+    "text": "The best time to tidy a foundation is right after you notice the first small crack.",
+    "fingerprint": "b0980b336d9cf31c97f4949d405c0c7a0d001853df351e81cf6b1993d3e833d7",
     "source": "ai",
-    "slot": 498908,
-    "at": "2026-11-30T20:00:34.483Z"
+    "slot": 498909,
+    "at": "2026-11-30T21:00:30.202Z"
   },
   "pending": [
-    {
-      "text": "The best time to tidy a foundation is right after you notice the first small crack.",
-      "fingerprint": "b0980b336d9cf31c97f4949d405c0c7a0d001853df351e81cf6b1993d3e833d7",
-      "source": "ai"
-    },
     {
       "text": "When energy is low, pick a maintenance task that makes tomorrow noticeably smoother.",
       "fingerprint": "aea44962ff733971fc1ffddce0aa0c3120118396a509397a76949dc0c7f3dda2",
@@ -1034,13 +1029,6 @@
   ],
   "recent": [
     {
-      "text": "Leave yourself a record of the decision, not just the result. The reason may be what helps you later.",
-      "fingerprint": "0f432870ab5ba6a13d6feefb7ffbc10709a0cbd21ffbf3aed6465a6a68313e0c",
-      "source": "ai",
-      "slot": 498741,
-      "at": "2026-11-23T21:00:00.000Z"
-    },
-    {
       "text": "An empty space on the calendar need not be a mistake waiting for another commitment.",
       "fingerprint": "b2b4970229027db98547a492d842fcdf557b912e359c0ed224225dc601bb2d16",
       "source": "ai",
@@ -2040,6 +2028,13 @@
       "source": "ai",
       "slot": 498908,
       "at": "2026-11-30T20:00:34.483Z"
+    },
+    {
+      "text": "The best time to tidy a foundation is right after you notice the first small crack.",
+      "fingerprint": "b0980b336d9cf31c97f4949d405c0c7a0d001853df351e81cf6b1993d3e833d7",
+      "source": "ai",
+      "slot": 498909,
+      "at": "2026-11-30T21:00:30.202Z"
     }
   ],
   "used": [
@@ -3362,6 +3357,10 @@
     {
       "fingerprint": "25404fdcbb0bc75ad27e2087f2fd2bf9d3bd7219ac62e69012bf486ea8e321cf",
       "at": "2026-11-30T20:00:34.483Z"
+    },
+    {
+      "fingerprint": "b0980b336d9cf31c97f4949d405c0c7a0d001853df351e81cf6b1993d3e833d7",
+      "at": "2026-11-30T21:00:30.202Z"
     }
   ]
 }
