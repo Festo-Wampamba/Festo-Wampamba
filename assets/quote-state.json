@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-30T08:00:32.938Z",
+  "updatedAt": "2026-11-30T09:00:26.777Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Quiet practice builds the composure that urgent deadlines always test.",
-    "fingerprint": "27db46160a98b1bff9458fa89d1d7f76e74656a0820eaad992fa68c3f875fe30",
+    "text": "Celebrate steady maintenance as much as bold launches; both keep important work healthy.",
+    "fingerprint": "cc12fbf830077348aa7942f4a9f711f469f02f76a2f209bd27fafe44c4680ae9",
     "source": "ai",
-    "slot": 498896,
-    "at": "2026-11-30T08:00:32.938Z"
+    "slot": 498897,
+    "at": "2026-11-30T09:00:26.777Z"
   },
   "pending": [
-    {
-      "text": "Celebrate steady maintenance as much as bold launches; both keep important work healthy.",
-      "fingerprint": "cc12fbf830077348aa7942f4a9f711f469f02f76a2f209bd27fafe44c4680ae9",
-      "source": "ai"
-    },
     {
       "text": "Reliability is rarely glamorous in the moment, yet everyone notices when it is missing.",
       "fingerprint": "3b5789acfd5cc49d7120de1a48d6873725d008091abf58da90be980f2fce1632",
@@ -1094,13 +1089,6 @@
   ],
   "recent": [
     {
-      "text": "A familiar place, a simple tool, and a little uninterrupted time may be enough for today's practice.",
-      "fingerprint": "a6d1389cb189c562fafbd4ff0cb1d2efce3e8914b2655237245249209016b4f4",
-      "source": "ai",
-      "slot": 498729,
-      "at": "2026-11-23T09:00:00.000Z"
-    },
-    {
       "text": "Even a brief meeting can be worthwhile when people leave knowing what they agreed to do.",
       "fingerprint": "e3b6fc755a9f81a06128b70dc4c244e9c027415542b96097085166e4babff78e",
       "source": "ai",
@@ -2044,6 +2032,13 @@
       "source": "ai",
       "slot": 498896,
       "at": "2026-11-30T08:00:32.938Z"
+    },
+    {
+      "text": "Celebrate steady maintenance as much as bold launches; both keep important work healthy.",
+      "fingerprint": "cc12fbf830077348aa7942f4a9f711f469f02f76a2f209bd27fafe44c4680ae9",
+      "source": "ai",
+      "slot": 498897,
+      "at": "2026-11-30T09:00:26.777Z"
     }
   ],
   "used": [
@@ -3318,6 +3313,10 @@
     {
       "fingerprint": "27db46160a98b1bff9458fa89d1d7f76e74656a0820eaad992fa68c3f875fe30",
       "at": "2026-11-30T08:00:32.938Z"
+    },
+    {
+      "fingerprint": "cc12fbf830077348aa7942f4a9f711f469f02f76a2f209bd27fafe44c4680ae9",
+      "at": "2026-11-30T09:00:26.777Z"
     }
   ]
 }
