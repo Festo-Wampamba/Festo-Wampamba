@@ -1,146 +1,135 @@
 {
   "schemaVersion": 2,
   "username": "Festo-Wampamba",
-  "updatedAt": "2026-11-29T03:23:05.882Z",
+  "updatedAt": "2026-11-30T03:50:47.405Z",
   "period": {
-    "from": "2025-11-30T00:00:00.000Z",
-    "to": "2026-11-29T03:23:05.882Z"
+    "from": "2025-12-01T00:00:00.000Z",
+    "to": "2026-11-30T03:50:47.405Z"
   },
   "public": {
-    "repositories": 30,
+    "repositories": 29,
     "stars": 4,
     "followers": 18
   },
   "activity": {
-    "contributions": 4709,
-    "commits": 4261,
-    "pullRequests": 418,
+    "contributions": 4755,
+    "commits": 4304,
+    "pullRequests": 421,
     "issues": 13,
     "reviews": 0,
-    "activeDays": 309
+    "activeDays": 310
   },
   "streak": {
-    "current": 72,
+    "current": 73,
     "longest": 121,
-    "through": "2026-11-29"
+    "through": "2026-11-30"
   },
   "languages": [
     {
-      "name": "TypeScript",
-      "bytes": 6337866,
-      "color": "#3178c6",
-      "share": 0.37551102098972056
-    },
-    {
       "name": "JavaScript",
-      "bytes": 4507286,
+      "bytes": 4358430,
       "color": "#f1e05a",
-      "share": 0.2670513336433231
+      "share": 0.35737030594948094
     },
     {
       "name": "HTML",
-      "bytes": 2222164,
+      "bytes": 2222177,
       "color": "#e34c26",
-      "share": 0.1316605735190049
+      "share": 0.1822078304260708
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 2019968,
+      "color": "#3178c6",
+      "share": 0.16562766458751457
     },
     {
       "name": "Python",
       "bytes": 1900573,
       "color": "#3572A5",
-      "share": 0.11260668933289157
+      "share": 0.155837848603585
     },
     {
       "name": "CSS",
-      "bytes": 919563,
+      "bytes": 783392,
       "color": "#663399",
-      "share": 0.05448301384004812
+      "share": 0.06423437768149902
     },
     {
       "name": "C",
       "bytes": 302707,
       "color": "#555555",
-      "share": 0.01793502965047468
+      "share": 0.024820518673708086
     },
     {
       "name": "PHP",
       "bytes": 252116,
       "color": "#4F5D95",
-      "share": 0.01493757308340763
+      "share": 0.020672299900367643
     },
     {
       "name": "Rust",
-      "bytes": 213218,
+      "bytes": 222759,
       "color": "#dea584",
-      "share": 0.01263291285637567
+      "share": 0.018265167040195766
     },
     {
       "name": "Shell",
       "bytes": 106189,
       "color": "#89e051",
-      "share": 0.006291571927818833
-    },
-    {
-      "name": "PLpgSQL",
-      "bytes": 84495,
-      "color": "#336790",
-      "share": 0.005006228234949499
+      "share": 0.00870698747449642
     },
     {
       "name": "Batchfile",
       "bytes": 12503,
       "color": "#C1F12E",
-      "share": 0.0007407878764610164
-    },
-    {
-      "name": "Dockerfile",
-      "bytes": 6281,
-      "color": "#384d54",
-      "share": 0.0003721417781373786
+      "share": 0.0010251858892505697
     },
     {
       "name": "Puppet",
       "bytes": 6179,
       "color": "#302B6D",
-      "share": 0.0003660983994763353
+      "share": 0.0005066482931839775
     },
     {
       "name": "PowerShell",
       "bytes": 3130,
       "color": "#012456",
-      "share": 0.00018544877655946425
+      "share": 0.00025664495187989147
+    },
+    {
+      "name": "Dockerfile",
+      "bytes": 2008,
+      "color": "#384d54",
+      "share": 0.00016464634612614124
     },
     {
       "name": "DIGITAL Command Language",
       "bytes": 1927,
       "color": "#8794a5",
-      "share": 0.00011417245764539539
+      "share": 0.00015800473555033576
     },
     {
       "name": "Ruby",
       "bytes": 1063,
       "color": "#701516",
-      "share": 0.00006298148545773498
+      "share": 0.00008716088940841043
     },
     {
       "name": "Brainfuck",
       "bytes": 528,
       "color": "#2F2530",
-      "share": 0.00003128337189245914
+      "share": 0.00004329346153117658
     },
     {
       "name": "Assembly",
       "bytes": 188,
       "color": "#6E4C13",
-      "share": 0.000011138776355648332
+      "share": 0.000015415096151252268
     }
   ],
-  "totalLanguageBytes": 16877976,
+  "totalLanguageBytes": 12195837,
   "recentWeeks": [
-    {
-      "from": "2026-08-31",
-      "to": "2026-09-06",
-      "count": 84
-    },
     {
       "from": "2026-09-07",
       "to": "2026-09-13",
@@ -194,19 +183,20 @@
     {
       "from": "2026-11-16",
       "to": "2026-11-22",
-      "count": 99
+      "count": 100
     },
     {
       "from": "2026-11-23",
       "to": "2026-11-29",
-      "count": 89
+      "count": 130
+    },
+    {
+      "from": "2026-11-30",
+      "to": "2026-11-30",
+      "count": 4
     }
   ],
   "recentDays": [
-    {
-      "date": "2026-11-02",
-      "contributionCount": 11
-    },
     {
       "date": "2026-11-03",
       "contributionCount": 11
@@ -269,7 +259,7 @@
     },
     {
       "date": "2026-11-18",
-      "contributionCount": 23
+      "contributionCount": 24
     },
     {
       "date": "2026-11-19",
@@ -309,33 +299,37 @@
     },
     {
       "date": "2026-11-28",
-      "contributionCount": 26
+      "contributionCount": 28
     },
     {
       "date": "2026-11-29",
+      "contributionCount": 43
+    },
+    {
+      "date": "2026-11-30",
       "contributionCount": 4
     }
   ],
   "account": {
     "createdAt": "2023-01-22T20:12:52Z",
-    "pullRequests": 428,
+    "pullRequests": 431,
     "issues": 17,
     "contributedTo": 9
   },
   "history": {
     "from": "2023-01-22",
-    "to": "2026-11-29",
-    "contributions": 4876,
-    "current": 72,
+    "to": "2026-11-30",
+    "contributions": 4922,
+    "current": 73,
     "currentFrom": "2026-09-19",
-    "currentTo": "2026-11-29",
+    "currentTo": "2026-11-30",
     "longest": 121,
     "longestFrom": "2026-04-28",
     "longestTo": "2026-08-26"
   },
   "grade": {
     "level": "B+",
-    "percentile": 47.44146241018912,
+    "percentile": 47.438750185613785,
     "achievedA": false
   }
 }
