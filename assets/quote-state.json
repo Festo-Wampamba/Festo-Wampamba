@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-30T06:00:27.852Z",
+  "updatedAt": "2026-11-30T07:00:24.069Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Every difficult skill is mostly a collection of simple moves practiced until they link smoothly.",
-    "fingerprint": "c7462347f45601de5f5f062b7faac51e4f184bbe9a5289c250a2294955d232a3",
+    "text": "When you hit a plateau, revisit the basics with fresh eyes; small gaps often hide there.",
+    "fingerprint": "88648d16328fb47f4ff500f8604cce0b97517ce6486463bf918558202ce6298e",
     "source": "ai",
-    "slot": 498894,
-    "at": "2026-11-30T06:00:27.852Z"
+    "slot": 498895,
+    "at": "2026-11-30T07:00:24.069Z"
   },
   "pending": [
-    {
-      "text": "When you hit a plateau, revisit the basics with fresh eyes; small gaps often hide there.",
-      "fingerprint": "88648d16328fb47f4ff500f8604cce0b97517ce6486463bf918558202ce6298e",
-      "source": "ai"
-    },
     {
       "text": "Quiet practice builds the composure that urgent deadlines always test.",
       "fingerprint": "27db46160a98b1bff9458fa89d1d7f76e74656a0820eaad992fa68c3f875fe30",
@@ -1104,13 +1099,6 @@
   ],
   "recent": [
     {
-      "text": "You are not required to turn a private interest into a public identity before giving it your time.",
-      "fingerprint": "89c4b06a6ad54f408b7a91d0a25f95fadce9d7ff25c663c7dc43cdd4f734528f",
-      "source": "ai",
-      "slot": 498726,
-      "at": "2026-11-23T06:07:23.814Z"
-    },
-    {
       "text": "A familiar place, a simple tool, and a little uninterrupted time may be enough for today's practice.",
       "fingerprint": "a6d1389cb189c562fafbd4ff0cb1d2efce3e8914b2655237245249209016b4f4",
       "source": "ai",
@@ -2047,6 +2035,13 @@
       "source": "ai",
       "slot": 498894,
       "at": "2026-11-30T06:00:27.852Z"
+    },
+    {
+      "text": "When you hit a plateau, revisit the basics with fresh eyes; small gaps often hide there.",
+      "fingerprint": "88648d16328fb47f4ff500f8604cce0b97517ce6486463bf918558202ce6298e",
+      "source": "ai",
+      "slot": 498895,
+      "at": "2026-11-30T07:00:24.069Z"
     }
   ],
   "used": [
@@ -3313,6 +3308,10 @@
     {
       "fingerprint": "c7462347f45601de5f5f062b7faac51e4f184bbe9a5289c250a2294955d232a3",
       "at": "2026-11-30T06:00:27.852Z"
+    },
+    {
+      "fingerprint": "88648d16328fb47f4ff500f8604cce0b97517ce6486463bf918558202ce6298e",
+      "at": "2026-11-30T07:00:24.069Z"
     }
   ]
 }
