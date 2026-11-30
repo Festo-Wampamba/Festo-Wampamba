@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-30T02:00:28.716Z",
+  "updatedAt": "2026-11-30T03:00:25.517Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Consistent curiosity turns an ordinary career into a lifelong workshop of discovery.",
-    "fingerprint": "b148f737d7a5f22a1a91a6f62952276b8437dc7cec363a507a0f28fd8b2a39b3",
+    "text": "Every thoughtful question you ask invites better thinking from the whole room.",
+    "fingerprint": "a214f9b048c6072f2d774d6e24768363da8812e6a4d002f78f334a2a320165a6",
     "source": "ai",
-    "slot": 498890,
-    "at": "2026-11-30T02:00:28.716Z"
+    "slot": 498891,
+    "at": "2026-11-30T03:00:25.517Z"
   },
   "pending": [
-    {
-      "text": "Every thoughtful question you ask invites better thinking from the whole room.",
-      "fingerprint": "a214f9b048c6072f2d774d6e24768363da8812e6a4d002f78f334a2a320165a6",
-      "source": "ai"
-    },
     {
       "text": "Consistency looks boring up close and remarkable from a year away.",
       "fingerprint": "d1d09708c032e94a0845fa1fda95acf37438c3241ef768d86a2e3541eb876557",
@@ -1124,13 +1119,6 @@
   ],
   "recent": [
     {
-      "text": "Sometimes the kindest part of working together is making the handoff clear.",
-      "fingerprint": "bd3eb20fb888a90b49ec3301e3e9ffcca0f4e865691b0e1b5d8ef9905b9a20e6",
-      "source": "ai",
-      "slot": 498723,
-      "at": "2026-11-23T03:00:00.000Z"
-    },
-    {
       "text": "You are not required to turn a private interest into a public identity before giving it your time.",
       "fingerprint": "89c4b06a6ad54f408b7a91d0a25f95fadce9d7ff25c663c7dc43cdd4f734528f",
       "source": "ai",
@@ -2046,6 +2034,13 @@
       "source": "ai",
       "slot": 498890,
       "at": "2026-11-30T02:00:28.716Z"
+    },
+    {
+      "text": "Every thoughtful question you ask invites better thinking from the whole room.",
+      "fingerprint": "a214f9b048c6072f2d774d6e24768363da8812e6a4d002f78f334a2a320165a6",
+      "source": "ai",
+      "slot": 498891,
+      "at": "2026-11-30T03:00:25.517Z"
     }
   ],
   "used": [
@@ -3296,6 +3291,10 @@
     {
       "fingerprint": "b148f737d7a5f22a1a91a6f62952276b8437dc7cec363a507a0f28fd8b2a39b3",
       "at": "2026-11-30T02:00:28.716Z"
+    },
+    {
+      "fingerprint": "a214f9b048c6072f2d774d6e24768363da8812e6a4d002f78f334a2a320165a6",
+      "at": "2026-11-30T03:00:25.517Z"
     }
   ]
 }
