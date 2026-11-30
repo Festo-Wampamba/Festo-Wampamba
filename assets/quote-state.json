@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-30T21:00:30.202Z",
+  "updatedAt": "2026-11-30T22:00:29.644Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "The best time to tidy a foundation is right after you notice the first small crack.",
-    "fingerprint": "b0980b336d9cf31c97f4949d405c0c7a0d001853df351e81cf6b1993d3e833d7",
+    "text": "When energy is low, pick a maintenance task that makes tomorrow noticeably smoother.",
+    "fingerprint": "aea44962ff733971fc1ffddce0aa0c3120118396a509397a76949dc0c7f3dda2",
     "source": "ai",
-    "slot": 498909,
-    "at": "2026-11-30T21:00:30.202Z"
+    "slot": 498910,
+    "at": "2026-11-30T22:00:29.644Z"
   },
   "pending": [
-    {
-      "text": "When energy is low, pick a maintenance task that makes tomorrow noticeably smoother.",
-      "fingerprint": "aea44962ff733971fc1ffddce0aa0c3120118396a509397a76949dc0c7f3dda2",
-      "source": "ai"
-    },
     {
       "text": "Patience with the learning curve is what turns a beginner into a dependable builder.",
       "fingerprint": "9a62d363ac609ca39e423b7a5104fa3e073ed839eaddfb00cb9468f94b95e5d9",
@@ -2035,6 +2030,13 @@
       "source": "ai",
       "slot": 498909,
       "at": "2026-11-30T21:00:30.202Z"
+    },
+    {
+      "text": "When energy is low, pick a maintenance task that makes tomorrow noticeably smoother.",
+      "fingerprint": "aea44962ff733971fc1ffddce0aa0c3120118396a509397a76949dc0c7f3dda2",
+      "source": "ai",
+      "slot": 498910,
+      "at": "2026-11-30T22:00:29.644Z"
     }
   ],
   "used": [
@@ -3361,6 +3363,10 @@
     {
       "fingerprint": "b0980b336d9cf31c97f4949d405c0c7a0d001853df351e81cf6b1993d3e833d7",
       "at": "2026-11-30T21:00:30.202Z"
+    },
+    {
+      "fingerprint": "aea44962ff733971fc1ffddce0aa0c3120118396a509397a76949dc0c7f3dda2",
+      "at": "2026-11-30T22:00:29.644Z"
     }
   ]
 }
