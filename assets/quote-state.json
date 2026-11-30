@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-11-30T17:00:37.016Z",
+  "updatedAt": "2026-11-30T18:00:28.436Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A reliable backup plan turns bold experiments into calculated learning instead of reckless bets.",
-    "fingerprint": "5fb2f212c01e30607733f01a020cec72dd02f2587a80a9acc96d296240058573",
+    "text": "You do not need a dramatic burst of motivation to complete a well-scoped task.",
+    "fingerprint": "8ca345ecee3369b6b2042e17f08d8b4452d97f5edddfdf1ef71c1a6b96ce2809",
     "source": "ai",
-    "slot": 498905,
-    "at": "2026-11-30T17:00:37.016Z"
+    "slot": 498906,
+    "at": "2026-11-30T18:00:28.436Z"
   },
   "pending": [
-    {
-      "text": "You do not need a dramatic burst of motivation to complete a well-scoped task.",
-      "fingerprint": "8ca345ecee3369b6b2042e17f08d8b4452d97f5edddfdf1ef71c1a6b96ce2809",
-      "source": "ai"
-    },
     {
       "text": "Learning the fundamentals slowly pays rent on every project that follows.",
       "fingerprint": "f75f6a638012b7d056663ea84e744216e5a993d231d2cf4887cabce9cd444e7f",
@@ -1049,13 +1044,6 @@
   ],
   "recent": [
     {
-      "text": "A slow conversation can leave room for an idea that would disappear in a quick exchange of conclusions.",
-      "fingerprint": "780972fb360130a4dcd242f3db66145a065cb98889b63031f2c7b84a2f3e9396",
-      "source": "ai",
-      "slot": 498738,
-      "at": "2026-11-23T18:00:00.000Z"
-    },
-    {
       "text": "Leave yourself a record of the decision, not just the result. The reason may be what helps you later.",
       "fingerprint": "0f432870ab5ba6a13d6feefb7ffbc10709a0cbd21ffbf3aed6465a6a68313e0c",
       "source": "ai",
@@ -2041,6 +2029,13 @@
       "source": "ai",
       "slot": 498905,
       "at": "2026-11-30T17:00:37.016Z"
+    },
+    {
+      "text": "You do not need a dramatic burst of motivation to complete a well-scoped task.",
+      "fingerprint": "8ca345ecee3369b6b2042e17f08d8b4452d97f5edddfdf1ef71c1a6b96ce2809",
+      "source": "ai",
+      "slot": 498906,
+      "at": "2026-11-30T18:00:28.436Z"
     }
   ],
   "used": [
@@ -3351,6 +3346,10 @@
     {
       "fingerprint": "5fb2f212c01e30607733f01a020cec72dd02f2587a80a9acc96d296240058573",
       "at": "2026-11-30T17:00:37.016Z"
+    },
+    {
+      "fingerprint": "8ca345ecee3369b6b2042e17f08d8b4452d97f5edddfdf1ef71c1a6b96ce2809",
+      "at": "2026-11-30T18:00:28.436Z"
     }
   ]
 }
