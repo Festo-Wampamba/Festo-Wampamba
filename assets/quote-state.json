@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T02:00:26.830Z",
+  "updatedAt": "2026-12-01T03:00:26.314Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Learning to pause between impulse and response gives you back control of your day.",
-    "fingerprint": "103ffcc20db683772d9409bfbcdf6cab299ab1cb19f2e6e3cdf74257ff79eee4",
+    "text": "Every skill compounds faster when you pair study with hands-on experiments.",
+    "fingerprint": "e3b53508e91f32fa916f4a35fa690c16de6f220f8f7198161e87ba926fad8417",
     "source": "ai",
-    "slot": 498914,
-    "at": "2026-12-01T02:00:26.830Z"
+    "slot": 498915,
+    "at": "2026-12-01T03:00:26.314Z"
   },
   "pending": [
-    {
-      "text": "Every skill compounds faster when you pair study with hands-on experiments.",
-      "fingerprint": "e3b53508e91f32fa916f4a35fa690c16de6f220f8f7198161e87ba926fad8417",
-      "source": "ai"
-    },
     {
       "text": "Verify the basics first; many complex mysteries turn out to have surprisingly ordinary causes.",
       "fingerprint": "3cb2d78370093d2630ef5430d9290b10af42453bb07c905c671a8a37fafd2d2b",
@@ -1003,20 +998,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "An empty space on the calendar need not be a mistake waiting for another commitment.",
-      "fingerprint": "b2b4970229027db98547a492d842fcdf557b912e359c0ed224225dc601bb2d16",
-      "source": "ai",
-      "slot": 498746,
-      "at": "2026-11-24T02:12:56.741Z"
-    },
-    {
-      "text": "You can let yesterday remain unfinished for a moment while deciding what deserves your attention this morning.",
-      "fingerprint": "a527fa44fc513d662328fd20e3d7fb93e91a6671a9fe56014e6761a8d39cf874",
-      "source": "ai",
-      "slot": 498747,
-      "at": "2026-11-24T03:00:00.000Z"
-    },
     {
       "text": "Let your examples become simpler when your explanation becomes harder to follow.",
       "fingerprint": "28118c9783caaddab754f0aa853fff758ebcfd74525861717e4bddcc1ce8e34e",
@@ -2045,6 +2026,13 @@
       "source": "ai",
       "slot": 498914,
       "at": "2026-12-01T02:00:26.830Z"
+    },
+    {
+      "text": "Every skill compounds faster when you pair study with hands-on experiments.",
+      "fingerprint": "e3b53508e91f32fa916f4a35fa690c16de6f220f8f7198161e87ba926fad8417",
+      "source": "ai",
+      "slot": 498915,
+      "at": "2026-12-01T03:00:26.314Z"
     }
   ],
   "used": [
@@ -3391,6 +3379,10 @@
     {
       "fingerprint": "103ffcc20db683772d9409bfbcdf6cab299ab1cb19f2e6e3cdf74257ff79eee4",
       "at": "2026-12-01T02:00:26.830Z"
+    },
+    {
+      "fingerprint": "e3b53508e91f32fa916f4a35fa690c16de6f220f8f7198161e87ba926fad8417",
+      "at": "2026-12-01T03:00:26.314Z"
     }
   ]
 }
