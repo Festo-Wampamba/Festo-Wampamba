@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T18:00:32.198Z",
+  "updatedAt": "2026-12-01T19:00:24.041Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "The simplest way to build momentum is to keep one modest promise before noon.",
-    "fingerprint": "a3eff00b62c7abe2b7669f20ee96ce8547288b8231b2af0eab07dac0a9a724c6",
+    "text": "Keep a short list of wins so rough weeks do not rewrite the story of your effort.",
+    "fingerprint": "4c7303f98f9c4ea4e27abc52e6f932b7b97109c24efb006cc3c1850d479ea211",
     "source": "ai",
-    "slot": 498930,
-    "at": "2026-12-01T18:00:32.198Z"
+    "slot": 498931,
+    "at": "2026-12-01T19:00:24.041Z"
   },
   "pending": [
-    {
-      "text": "Keep a short list of wins so rough weeks do not rewrite the story of your effort.",
-      "fingerprint": "4c7303f98f9c4ea4e27abc52e6f932b7b97109c24efb006cc3c1850d479ea211",
-      "source": "ai"
-    },
     {
       "text": "Make room for laughter and ease alongside ambition so the journey stays worth walking.",
       "fingerprint": "099617139e4f4d149e2736fd67a4249c6ba8f80741b6b08b1c96d82fdb4359b7",
@@ -2028,6 +2023,13 @@
       "source": "ai",
       "slot": 498930,
       "at": "2026-12-01T18:00:32.198Z"
+    },
+    {
+      "text": "Keep a short list of wins so rough weeks do not rewrite the story of your effort.",
+      "fingerprint": "4c7303f98f9c4ea4e27abc52e6f932b7b97109c24efb006cc3c1850d479ea211",
+      "source": "ai",
+      "slot": 498931,
+      "at": "2026-12-01T19:00:24.041Z"
     }
   ],
   "used": [
@@ -3438,6 +3440,10 @@
     {
       "fingerprint": "a3eff00b62c7abe2b7669f20ee96ce8547288b8231b2af0eab07dac0a9a724c6",
       "at": "2026-12-01T18:00:32.198Z"
+    },
+    {
+      "fingerprint": "4c7303f98f9c4ea4e27abc52e6f932b7b97109c24efb006cc3c1850d479ea211",
+      "at": "2026-12-01T19:00:24.041Z"
     }
   ]
 }
