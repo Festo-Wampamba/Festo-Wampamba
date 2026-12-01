@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T07:00:26.833Z",
+  "updatedAt": "2026-12-01T08:00:30.827Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Build bridges between what you learn and what you share so knowledge stays alive.",
-    "fingerprint": "8fed65394a5e7d7ca47c4be9b5eccf3d3ca5ab6d5bbbfff2af96a3b464d2ed6b",
+    "text": "Let your work speak through clarity and usefulness rather than volume.",
+    "fingerprint": "6e6b299374109a3b6faaffe38523da96b588686b5ad9c2db9162473bfe97fb1c",
     "source": "ai",
-    "slot": 498919,
-    "at": "2026-12-01T07:00:26.833Z"
+    "slot": 498920,
+    "at": "2026-12-01T08:00:30.827Z"
   },
   "pending": [
-    {
-      "text": "Let your work speak through clarity and usefulness rather than volume.",
-      "fingerprint": "6e6b299374109a3b6faaffe38523da96b588686b5ad9c2db9162473bfe97fb1c",
-      "source": "ai"
-    },
     {
       "text": "Close the extra tabs in your mind by writing the next concrete action onto paper.",
       "fingerprint": "ffb85f720f772dd97c885f872f104a630680041f9e6ca60a737dd016f2e7e940",
@@ -2034,6 +2029,13 @@
       "source": "ai",
       "slot": 498919,
       "at": "2026-12-01T07:00:26.833Z"
+    },
+    {
+      "text": "Let your work speak through clarity and usefulness rather than volume.",
+      "fingerprint": "6e6b299374109a3b6faaffe38523da96b588686b5ad9c2db9162473bfe97fb1c",
+      "source": "ai",
+      "slot": 498920,
+      "at": "2026-12-01T08:00:30.827Z"
     }
   ],
   "used": [
@@ -3400,6 +3402,10 @@
     {
       "fingerprint": "8fed65394a5e7d7ca47c4be9b5eccf3d3ca5ab6d5bbbfff2af96a3b464d2ed6b",
       "at": "2026-12-01T07:00:26.833Z"
+    },
+    {
+      "fingerprint": "6e6b299374109a3b6faaffe38523da96b588686b5ad9c2db9162473bfe97fb1c",
+      "at": "2026-12-01T08:00:30.827Z"
     }
   ]
 }
