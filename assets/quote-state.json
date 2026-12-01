@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T08:00:30.827Z",
+  "updatedAt": "2026-12-01T09:00:37.786Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Let your work speak through clarity and usefulness rather than volume.",
-    "fingerprint": "6e6b299374109a3b6faaffe38523da96b588686b5ad9c2db9162473bfe97fb1c",
+    "text": "Close the extra tabs in your mind by writing the next concrete action onto paper.",
+    "fingerprint": "ffb85f720f772dd97c885f872f104a630680041f9e6ca60a737dd016f2e7e940",
     "source": "ai",
-    "slot": 498920,
-    "at": "2026-12-01T08:00:30.827Z"
+    "slot": 498921,
+    "at": "2026-12-01T09:00:37.786Z"
   },
   "pending": [
-    {
-      "text": "Close the extra tabs in your mind by writing the next concrete action onto paper.",
-      "fingerprint": "ffb85f720f772dd97c885f872f104a630680041f9e6ca60a737dd016f2e7e940",
-      "source": "ai"
-    },
     {
       "text": "Let each completed project teach you one thing to keep and one thing to leave behind.",
       "fingerprint": "2e23a75972fb015e51b41081f67cf86baa4169e5e730993b7956ab3475253094",
@@ -973,13 +968,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Some days a worthwhile contribution is making the confusing part easier for another person to approach.",
-      "fingerprint": "2f97e730e52b384b695a31d94699e332406c6064ac0bcb01448f4140882dd8da",
-      "source": "ai",
-      "slot": 498753,
-      "at": "2026-11-24T09:00:00.000Z"
-    },
     {
       "text": "A goal that once excited you can be examined with honesty, rather than carried forever out of habit.",
       "fingerprint": "eed87b3a81c9670621155daeab1d3074f47fb3b59464174215441101983b69ef",
@@ -2036,6 +2024,13 @@
       "source": "ai",
       "slot": 498920,
       "at": "2026-12-01T08:00:30.827Z"
+    },
+    {
+      "text": "Close the extra tabs in your mind by writing the next concrete action onto paper.",
+      "fingerprint": "ffb85f720f772dd97c885f872f104a630680041f9e6ca60a737dd016f2e7e940",
+      "source": "ai",
+      "slot": 498921,
+      "at": "2026-12-01T09:00:37.786Z"
     }
   ],
   "used": [
@@ -3406,6 +3401,10 @@
     {
       "fingerprint": "6e6b299374109a3b6faaffe38523da96b588686b5ad9c2db9162473bfe97fb1c",
       "at": "2026-12-01T08:00:30.827Z"
+    },
+    {
+      "fingerprint": "ffb85f720f772dd97c885f872f104a630680041f9e6ca60a737dd016f2e7e940",
+      "at": "2026-12-01T09:00:37.786Z"
     }
   ]
 }
