@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T06:00:26.376Z",
+  "updatedAt": "2026-12-01T07:00:26.833Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Good preparation turns unexpected pressure into something you can navigate with grace.",
-    "fingerprint": "9b334eb710c6c931a408ccc2825bafa55546a647a6a12bdf52f0b55a76fe8174",
+    "text": "Build bridges between what you learn and what you share so knowledge stays alive.",
+    "fingerprint": "8fed65394a5e7d7ca47c4be9b5eccf3d3ca5ab6d5bbbfff2af96a3b464d2ed6b",
     "source": "ai",
-    "slot": 498918,
-    "at": "2026-12-01T06:00:26.376Z"
+    "slot": 498919,
+    "at": "2026-12-01T07:00:26.833Z"
   },
   "pending": [
-    {
-      "text": "Build bridges between what you learn and what you share so knowledge stays alive.",
-      "fingerprint": "8fed65394a5e7d7ca47c4be9b5eccf3d3ca5ab6d5bbbfff2af96a3b464d2ed6b",
-      "source": "ai"
-    },
     {
       "text": "Let your work speak through clarity and usefulness rather than volume.",
       "fingerprint": "6e6b299374109a3b6faaffe38523da96b588686b5ad9c2db9162473bfe97fb1c",
@@ -2032,6 +2027,13 @@
       "source": "ai",
       "slot": 498918,
       "at": "2026-12-01T06:00:26.376Z"
+    },
+    {
+      "text": "Build bridges between what you learn and what you share so knowledge stays alive.",
+      "fingerprint": "8fed65394a5e7d7ca47c4be9b5eccf3d3ca5ab6d5bbbfff2af96a3b464d2ed6b",
+      "source": "ai",
+      "slot": 498919,
+      "at": "2026-12-01T07:00:26.833Z"
     }
   ],
   "used": [
@@ -3394,6 +3396,10 @@
     {
       "fingerprint": "9b334eb710c6c931a408ccc2825bafa55546a647a6a12bdf52f0b55a76fe8174",
       "at": "2026-12-01T06:00:26.376Z"
+    },
+    {
+      "fingerprint": "8fed65394a5e7d7ca47c4be9b5eccf3d3ca5ab6d5bbbfff2af96a3b464d2ed6b",
+      "at": "2026-12-01T07:00:26.833Z"
     }
   ]
 }
