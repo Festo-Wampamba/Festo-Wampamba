@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T14:00:29.770Z",
+  "updatedAt": "2026-12-01T15:00:29.028Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Check whether you are tired before deciding that a problem is impossible.",
-    "fingerprint": "ed529b41b80b00d50b5ca699b8a127245881018c0daedda887e66d456b5eff8e",
+    "text": "When a plan stalls, ask what friction can be removed before asking yourself to push harder.",
+    "fingerprint": "7f31dfb7e9079ea9fba31cf306c29e4df73377daa713feba69c0409b5a7be729",
     "source": "ai",
-    "slot": 498926,
-    "at": "2026-12-01T14:00:29.770Z"
+    "slot": 498927,
+    "at": "2026-12-01T15:00:29.028Z"
   },
   "pending": [
-    {
-      "text": "When a plan stalls, ask what friction can be removed before asking yourself to push harder.",
-      "fingerprint": "7f31dfb7e9079ea9fba31cf306c29e4df73377daa713feba69c0409b5a7be729",
-      "source": "ai"
-    },
     {
       "text": "An ordinary habit practiced faithfully quietly builds the margin for extraordinary seasons.",
       "fingerprint": "00da7ce48208a7251b9bb68d8c0da3e031b26abe87fe3701bef383bab2b22192",
@@ -943,13 +938,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "There is a difference between leaving a task for later and deciding when you will look at it again.",
-      "fingerprint": "1e04b90ef815306c290d67bb2cc63ad0cae1bc992afdccd8b8d5a2c96ab2e049",
-      "source": "ai",
-      "slot": 498759,
-      "at": "2026-11-24T15:00:00.000Z"
-    },
     {
       "text": "A promising idea deserves questions that help it grow, not only praise that leaves it unchanged.",
       "fingerprint": "e37db986ec0a68faf33f2214497220d59235baca24daf603ca521688bfad5598",
@@ -2034,6 +2022,13 @@
       "source": "ai",
       "slot": 498926,
       "at": "2026-12-01T14:00:29.770Z"
+    },
+    {
+      "text": "When a plan stalls, ask what friction can be removed before asking yourself to push harder.",
+      "fingerprint": "7f31dfb7e9079ea9fba31cf306c29e4df73377daa713feba69c0409b5a7be729",
+      "source": "ai",
+      "slot": 498927,
+      "at": "2026-12-01T15:00:29.028Z"
     }
   ],
   "used": [
@@ -3428,6 +3423,10 @@
     {
       "fingerprint": "ed529b41b80b00d50b5ca699b8a127245881018c0daedda887e66d456b5eff8e",
       "at": "2026-12-01T14:00:29.770Z"
+    },
+    {
+      "fingerprint": "7f31dfb7e9079ea9fba31cf306c29e4df73377daa713feba69c0409b5a7be729",
+      "at": "2026-12-01T15:00:29.028Z"
     }
   ]
 }
