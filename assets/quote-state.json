@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T13:00:29.187Z",
+  "updatedAt": "2026-12-01T14:00:29.770Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "When a routine breaks, restart on the very next opportunity instead of waiting for Monday.",
-    "fingerprint": "449eb47108081bf267a92c0b77a3e0ffcb5885056dd0282eb60a3dfe625d4a0f",
+    "text": "Check whether you are tired before deciding that a problem is impossible.",
+    "fingerprint": "ed529b41b80b00d50b5ca699b8a127245881018c0daedda887e66d456b5eff8e",
     "source": "ai",
-    "slot": 498925,
-    "at": "2026-12-01T13:00:29.187Z"
+    "slot": 498926,
+    "at": "2026-12-01T14:00:29.770Z"
   },
   "pending": [
-    {
-      "text": "Check whether you are tired before deciding that a problem is impossible.",
-      "fingerprint": "ed529b41b80b00d50b5ca699b8a127245881018c0daedda887e66d456b5eff8e",
-      "source": "ai"
-    },
     {
       "text": "When a plan stalls, ask what friction can be removed before asking yourself to push harder.",
       "fingerprint": "7f31dfb7e9079ea9fba31cf306c29e4df73377daa713feba69c0409b5a7be729",
@@ -948,13 +943,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A goal that once excited you can be examined with honesty, rather than carried forever out of habit.",
-      "fingerprint": "eed87b3a81c9670621155daeab1d3074f47fb3b59464174215441101983b69ef",
-      "source": "ai",
-      "slot": 498757,
-      "at": "2026-11-24T13:43:56.572Z"
-    },
     {
       "text": "There is a difference between leaving a task for later and deciding when you will look at it again.",
       "fingerprint": "1e04b90ef815306c290d67bb2cc63ad0cae1bc992afdccd8b8d5a2c96ab2e049",
@@ -2039,6 +2027,13 @@
       "source": "ai",
       "slot": 498925,
       "at": "2026-12-01T13:00:29.187Z"
+    },
+    {
+      "text": "Check whether you are tired before deciding that a problem is impossible.",
+      "fingerprint": "ed529b41b80b00d50b5ca699b8a127245881018c0daedda887e66d456b5eff8e",
+      "source": "ai",
+      "slot": 498926,
+      "at": "2026-12-01T14:00:29.770Z"
     }
   ],
   "used": [
@@ -3429,6 +3424,10 @@
     {
       "fingerprint": "449eb47108081bf267a92c0b77a3e0ffcb5885056dd0282eb60a3dfe625d4a0f",
       "at": "2026-12-01T13:00:29.187Z"
+    },
+    {
+      "fingerprint": "ed529b41b80b00d50b5ca699b8a127245881018c0daedda887e66d456b5eff8e",
+      "at": "2026-12-01T14:00:29.770Z"
     }
   ]
 }
