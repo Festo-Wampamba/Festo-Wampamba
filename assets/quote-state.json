@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T22:00:35.037Z",
+  "updatedAt": "2026-12-01T23:00:22.826Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Ask whether a shortcut saves real time or merely moves the cost onto next week.",
-    "fingerprint": "3a29a2929495f114e67134c6b4ecce8d01db1c9a17da0df0237b0a879f23fb2c",
+    "text": "You do not have to feel fearless to take the next responsible action.",
+    "fingerprint": "f4993f6afbeec29398e0c82a69a80e5718201adc9b85971dbfc24ecd0b42d806",
     "source": "ai",
-    "slot": 498934,
-    "at": "2026-12-01T22:00:35.037Z"
+    "slot": 498935,
+    "at": "2026-12-01T23:00:22.826Z"
   },
   "pending": [
-    {
-      "text": "You do not have to feel fearless to take the next responsible action.",
-      "fingerprint": "f4993f6afbeec29398e0c82a69a80e5718201adc9b85971dbfc24ecd0b42d806",
-      "source": "ai"
-    },
     {
       "text": "Step into unfamiliar challenges knowing you have already survived every hard season before this one.",
       "fingerprint": "8be19fc43fe61cf8ba06f0bf2f0849ca7414ca71210f1c1afe9be5984ccffd12",
@@ -2036,6 +2031,13 @@
       "source": "ai",
       "slot": 498934,
       "at": "2026-12-01T22:00:35.037Z"
+    },
+    {
+      "text": "You do not have to feel fearless to take the next responsible action.",
+      "fingerprint": "f4993f6afbeec29398e0c82a69a80e5718201adc9b85971dbfc24ecd0b42d806",
+      "source": "ai",
+      "slot": 498935,
+      "at": "2026-12-01T23:00:22.826Z"
     }
   ],
   "used": [
@@ -3462,6 +3464,10 @@
     {
       "fingerprint": "3a29a2929495f114e67134c6b4ecce8d01db1c9a17da0df0237b0a879f23fb2c",
       "at": "2026-12-01T22:00:35.037Z"
+    },
+    {
+      "fingerprint": "f4993f6afbeec29398e0c82a69a80e5718201adc9b85971dbfc24ecd0b42d806",
+      "at": "2026-12-01T23:00:22.826Z"
     }
   ]
 }
