@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T15:00:29.028Z",
+  "updatedAt": "2026-12-01T16:00:26.875Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "When a plan stalls, ask what friction can be removed before asking yourself to push harder.",
-    "fingerprint": "7f31dfb7e9079ea9fba31cf306c29e4df73377daa713feba69c0409b5a7be729",
+    "text": "An ordinary habit practiced faithfully quietly builds the margin for extraordinary seasons.",
+    "fingerprint": "00da7ce48208a7251b9bb68d8c0da3e031b26abe87fe3701bef383bab2b22192",
     "source": "ai",
-    "slot": 498927,
-    "at": "2026-12-01T15:00:29.028Z"
+    "slot": 498928,
+    "at": "2026-12-01T16:00:26.875Z"
   },
   "pending": [
-    {
-      "text": "An ordinary habit practiced faithfully quietly builds the margin for extraordinary seasons.",
-      "fingerprint": "00da7ce48208a7251b9bb68d8c0da3e031b26abe87fe3701bef383bab2b22192",
-      "source": "ai"
-    },
     {
       "text": "Teach yourself to enjoy the craft of revising; most strong work is shaped in the second pass.",
       "fingerprint": "89c86f373ea6a42643cd0ac15f0379dca0791f02e2b7a49b48a65c7470ea03e9",
@@ -2029,6 +2024,13 @@
       "source": "ai",
       "slot": 498927,
       "at": "2026-12-01T15:00:29.028Z"
+    },
+    {
+      "text": "An ordinary habit practiced faithfully quietly builds the margin for extraordinary seasons.",
+      "fingerprint": "00da7ce48208a7251b9bb68d8c0da3e031b26abe87fe3701bef383bab2b22192",
+      "source": "ai",
+      "slot": 498928,
+      "at": "2026-12-01T16:00:26.875Z"
     }
   ],
   "used": [
@@ -3427,6 +3429,10 @@
     {
       "fingerprint": "7f31dfb7e9079ea9fba31cf306c29e4df73377daa713feba69c0409b5a7be729",
       "at": "2026-12-01T15:00:29.028Z"
+    },
+    {
+      "fingerprint": "00da7ce48208a7251b9bb68d8c0da3e031b26abe87fe3701bef383bab2b22192",
+      "at": "2026-12-01T16:00:26.875Z"
     }
   ]
 }
