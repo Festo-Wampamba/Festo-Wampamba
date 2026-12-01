@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T09:00:37.786Z",
+  "updatedAt": "2026-12-01T10:00:25.772Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Close the extra tabs in your mind by writing the next concrete action onto paper.",
-    "fingerprint": "ffb85f720f772dd97c885f872f104a630680041f9e6ca60a737dd016f2e7e940",
+    "text": "Let each completed project teach you one thing to keep and one thing to leave behind.",
+    "fingerprint": "2e23a75972fb015e51b41081f67cf86baa4169e5e730993b7956ab3475253094",
     "source": "ai",
-    "slot": 498921,
-    "at": "2026-12-01T09:00:37.786Z"
+    "slot": 498922,
+    "at": "2026-12-01T10:00:25.772Z"
   },
   "pending": [
-    {
-      "text": "Let each completed project teach you one thing to keep and one thing to leave behind.",
-      "fingerprint": "2e23a75972fb015e51b41081f67cf86baa4169e5e730993b7956ab3475253094",
-      "source": "ai"
-    },
     {
       "text": "A dependable system handles bad days gracefully so your goals do not depend on constant perfection.",
       "fingerprint": "f4074f2db7a40821784e2dffa013134a8eb1630163b85a251bbca50511b9af16",
@@ -2031,6 +2026,13 @@
       "source": "ai",
       "slot": 498921,
       "at": "2026-12-01T09:00:37.786Z"
+    },
+    {
+      "text": "Let each completed project teach you one thing to keep and one thing to leave behind.",
+      "fingerprint": "2e23a75972fb015e51b41081f67cf86baa4169e5e730993b7956ab3475253094",
+      "source": "ai",
+      "slot": 498922,
+      "at": "2026-12-01T10:00:25.772Z"
     }
   ],
   "used": [
@@ -3405,6 +3407,10 @@
     {
       "fingerprint": "ffb85f720f772dd97c885f872f104a630680041f9e6ca60a737dd016f2e7e940",
       "at": "2026-12-01T09:00:37.786Z"
+    },
+    {
+      "fingerprint": "2e23a75972fb015e51b41081f67cf86baa4169e5e730993b7956ab3475253094",
+      "at": "2026-12-01T10:00:25.772Z"
     }
   ]
 }
