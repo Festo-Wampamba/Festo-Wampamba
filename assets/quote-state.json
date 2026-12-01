@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T00:00:27.124Z",
+  "updatedAt": "2026-12-01T01:00:28.670Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Make the right habit easy to start and the distracting habit slightly harder to reach.",
-    "fingerprint": "c03cca8cf678ecde6a43b0cbf301250f89e9d2c48126fedf3808ca7a676909b8",
+    "text": "Clean interfaces and clear habits share the same secret: remove everything that creates needless friction.",
+    "fingerprint": "cccef487e18302ed53862b342be3701980fdc00c089637e9373df7a2e4b5058d",
     "source": "ai",
-    "slot": 498912,
-    "at": "2026-12-01T00:00:27.124Z"
+    "slot": 498913,
+    "at": "2026-12-01T01:00:28.670Z"
   },
   "pending": [
-    {
-      "text": "Clean interfaces and clear habits share the same secret: remove everything that creates needless friction.",
-      "fingerprint": "cccef487e18302ed53862b342be3701980fdc00c089637e9373df7a2e4b5058d",
-      "source": "ai"
-    },
     {
       "text": "Learning to pause between impulse and response gives you back control of your day.",
       "fingerprint": "103ffcc20db683772d9409bfbcdf6cab299ab1cb19f2e6e3cdf74257ff79eee4",
@@ -2041,6 +2036,13 @@
       "source": "ai",
       "slot": 498912,
       "at": "2026-12-01T00:00:27.124Z"
+    },
+    {
+      "text": "Clean interfaces and clear habits share the same secret: remove everything that creates needless friction.",
+      "fingerprint": "cccef487e18302ed53862b342be3701980fdc00c089637e9373df7a2e4b5058d",
+      "source": "ai",
+      "slot": 498913,
+      "at": "2026-12-01T01:00:28.670Z"
     }
   ],
   "used": [
@@ -3379,6 +3381,10 @@
     {
       "fingerprint": "c03cca8cf678ecde6a43b0cbf301250f89e9d2c48126fedf3808ca7a676909b8",
       "at": "2026-12-01T00:00:27.124Z"
+    },
+    {
+      "fingerprint": "cccef487e18302ed53862b342be3701980fdc00c089637e9373df7a2e4b5058d",
+      "at": "2026-12-01T01:00:28.670Z"
     }
   ]
 }
