@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T04:00:25.146Z",
+  "updatedAt": "2026-12-01T05:00:31.067Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Verify the basics first; many complex mysteries turn out to have surprisingly ordinary causes.",
-    "fingerprint": "3cb2d78370093d2630ef5430d9290b10af42453bb07c905c671a8a37fafd2d2b",
+    "text": "You can respect someone else's pace while still staying faithful to your own route.",
+    "fingerprint": "0703a80f8b337c76090d2a7ab05c5075830d8aaebba5ae988db6693270031c9c",
     "source": "ai",
-    "slot": 498916,
-    "at": "2026-12-01T04:00:25.146Z"
+    "slot": 498917,
+    "at": "2026-12-01T05:00:31.067Z"
   },
   "pending": [
-    {
-      "text": "You can respect someone else's pace while still staying faithful to your own route.",
-      "fingerprint": "0703a80f8b337c76090d2a7ab05c5075830d8aaebba5ae988db6693270031c9c",
-      "source": "ai"
-    },
     {
       "text": "Good preparation turns unexpected pressure into something you can navigate with grace.",
       "fingerprint": "9b334eb710c6c931a408ccc2825bafa55546a647a6a12bdf52f0b55a76fe8174",
@@ -2035,6 +2030,13 @@
       "source": "ai",
       "slot": 498916,
       "at": "2026-12-01T04:00:25.146Z"
+    },
+    {
+      "text": "You can respect someone else's pace while still staying faithful to your own route.",
+      "fingerprint": "0703a80f8b337c76090d2a7ab05c5075830d8aaebba5ae988db6693270031c9c",
+      "source": "ai",
+      "slot": 498917,
+      "at": "2026-12-01T05:00:31.067Z"
     }
   ],
   "used": [
@@ -3389,6 +3391,10 @@
     {
       "fingerprint": "3cb2d78370093d2630ef5430d9290b10af42453bb07c905c671a8a37fafd2d2b",
       "at": "2026-12-01T04:00:25.146Z"
+    },
+    {
+      "fingerprint": "0703a80f8b337c76090d2a7ab05c5075830d8aaebba5ae988db6693270031c9c",
+      "at": "2026-12-01T05:00:31.067Z"
     }
   ]
 }
