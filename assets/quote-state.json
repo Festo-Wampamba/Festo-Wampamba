@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T03:00:26.314Z",
+  "updatedAt": "2026-12-01T04:00:25.146Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Every skill compounds faster when you pair study with hands-on experiments.",
-    "fingerprint": "e3b53508e91f32fa916f4a35fa690c16de6f220f8f7198161e87ba926fad8417",
+    "text": "Verify the basics first; many complex mysteries turn out to have surprisingly ordinary causes.",
+    "fingerprint": "3cb2d78370093d2630ef5430d9290b10af42453bb07c905c671a8a37fafd2d2b",
     "source": "ai",
-    "slot": 498915,
-    "at": "2026-12-01T03:00:26.314Z"
+    "slot": 498916,
+    "at": "2026-12-01T04:00:25.146Z"
   },
   "pending": [
-    {
-      "text": "Verify the basics first; many complex mysteries turn out to have surprisingly ordinary causes.",
-      "fingerprint": "3cb2d78370093d2630ef5430d9290b10af42453bb07c905c671a8a37fafd2d2b",
-      "source": "ai"
-    },
     {
       "text": "You can respect someone else's pace while still staying faithful to your own route.",
       "fingerprint": "0703a80f8b337c76090d2a7ab05c5075830d8aaebba5ae988db6693270031c9c",
@@ -2033,6 +2028,13 @@
       "source": "ai",
       "slot": 498915,
       "at": "2026-12-01T03:00:26.314Z"
+    },
+    {
+      "text": "Verify the basics first; many complex mysteries turn out to have surprisingly ordinary causes.",
+      "fingerprint": "3cb2d78370093d2630ef5430d9290b10af42453bb07c905c671a8a37fafd2d2b",
+      "source": "ai",
+      "slot": 498916,
+      "at": "2026-12-01T04:00:25.146Z"
     }
   ],
   "used": [
@@ -3383,6 +3385,10 @@
     {
       "fingerprint": "e3b53508e91f32fa916f4a35fa690c16de6f220f8f7198161e87ba926fad8417",
       "at": "2026-12-01T03:00:26.314Z"
+    },
+    {
+      "fingerprint": "3cb2d78370093d2630ef5430d9290b10af42453bb07c905c671a8a37fafd2d2b",
+      "at": "2026-12-01T04:00:25.146Z"
     }
   ]
 }
