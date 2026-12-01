@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T20:00:30.535Z",
+  "updatedAt": "2026-12-01T21:00:24.163Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Make room for laughter and ease alongside ambition so the journey stays worth walking.",
-    "fingerprint": "099617139e4f4d149e2736fd67a4249c6ba8f80741b6b08b1c96d82fdb4359b7",
+    "text": "Notice the difference between motion that feels busy and traction that changes the outcome.",
+    "fingerprint": "e8a89bf7723ad056d991151d90a2e557b7dd3c1c73f426b6b3e6389070271e63",
     "source": "ai",
-    "slot": 498932,
-    "at": "2026-12-01T20:00:30.535Z"
+    "slot": 498933,
+    "at": "2026-12-01T21:00:24.163Z"
   },
   "pending": [
-    {
-      "text": "Notice the difference between motion that feels busy and traction that changes the outcome.",
-      "fingerprint": "e8a89bf7723ad056d991151d90a2e557b7dd3c1c73f426b6b3e6389070271e63",
-      "source": "ai"
-    },
     {
       "text": "Ask whether a shortcut saves real time or merely moves the cost onto next week.",
       "fingerprint": "3a29a2929495f114e67134c6b4ecce8d01db1c9a17da0df0237b0a879f23fb2c",
@@ -2032,6 +2027,13 @@
       "source": "ai",
       "slot": 498932,
       "at": "2026-12-01T20:00:30.535Z"
+    },
+    {
+      "text": "Notice the difference between motion that feels busy and traction that changes the outcome.",
+      "fingerprint": "e8a89bf7723ad056d991151d90a2e557b7dd3c1c73f426b6b3e6389070271e63",
+      "source": "ai",
+      "slot": 498933,
+      "at": "2026-12-01T21:00:24.163Z"
     }
   ],
   "used": [
@@ -3450,6 +3452,10 @@
     {
       "fingerprint": "099617139e4f4d149e2736fd67a4249c6ba8f80741b6b08b1c96d82fdb4359b7",
       "at": "2026-12-01T20:00:30.535Z"
+    },
+    {
+      "fingerprint": "e8a89bf7723ad056d991151d90a2e557b7dd3c1c73f426b6b3e6389070271e63",
+      "at": "2026-12-01T21:00:24.163Z"
     }
   ]
 }
