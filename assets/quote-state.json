@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T16:00:26.875Z",
+  "updatedAt": "2026-12-01T17:00:24.767Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "An ordinary habit practiced faithfully quietly builds the margin for extraordinary seasons.",
-    "fingerprint": "00da7ce48208a7251b9bb68d8c0da3e031b26abe87fe3701bef383bab2b22192",
+    "text": "Teach yourself to enjoy the craft of revising; most strong work is shaped in the second pass.",
+    "fingerprint": "89c86f373ea6a42643cd0ac15f0379dca0791f02e2b7a49b48a65c7470ea03e9",
     "source": "ai",
-    "slot": 498928,
-    "at": "2026-12-01T16:00:26.875Z"
+    "slot": 498929,
+    "at": "2026-12-01T17:00:24.767Z"
   },
   "pending": [
-    {
-      "text": "Teach yourself to enjoy the craft of revising; most strong work is shaped in the second pass.",
-      "fingerprint": "89c86f373ea6a42643cd0ac15f0379dca0791f02e2b7a49b48a65c7470ea03e9",
-      "source": "ai"
-    },
     {
       "text": "The simplest way to build momentum is to keep one modest promise before noon.",
       "fingerprint": "a3eff00b62c7abe2b7669f20ee96ce8547288b8231b2af0eab07dac0a9a724c6",
@@ -2031,6 +2026,13 @@
       "source": "ai",
       "slot": 498928,
       "at": "2026-12-01T16:00:26.875Z"
+    },
+    {
+      "text": "Teach yourself to enjoy the craft of revising; most strong work is shaped in the second pass.",
+      "fingerprint": "89c86f373ea6a42643cd0ac15f0379dca0791f02e2b7a49b48a65c7470ea03e9",
+      "source": "ai",
+      "slot": 498929,
+      "at": "2026-12-01T17:00:24.767Z"
     }
   ],
   "used": [
@@ -3433,6 +3435,10 @@
     {
       "fingerprint": "00da7ce48208a7251b9bb68d8c0da3e031b26abe87fe3701bef383bab2b22192",
       "at": "2026-12-01T16:00:26.875Z"
+    },
+    {
+      "fingerprint": "89c86f373ea6a42643cd0ac15f0379dca0791f02e2b7a49b48a65c7470ea03e9",
+      "at": "2026-12-01T17:00:24.767Z"
     }
   ]
 }
