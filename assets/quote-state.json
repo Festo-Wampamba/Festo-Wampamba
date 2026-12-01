@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T17:00:24.767Z",
+  "updatedAt": "2026-12-01T18:00:32.198Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Teach yourself to enjoy the craft of revising; most strong work is shaped in the second pass.",
-    "fingerprint": "89c86f373ea6a42643cd0ac15f0379dca0791f02e2b7a49b48a65c7470ea03e9",
+    "text": "The simplest way to build momentum is to keep one modest promise before noon.",
+    "fingerprint": "a3eff00b62c7abe2b7669f20ee96ce8547288b8231b2af0eab07dac0a9a724c6",
     "source": "ai",
-    "slot": 498929,
-    "at": "2026-12-01T17:00:24.767Z"
+    "slot": 498930,
+    "at": "2026-12-01T18:00:32.198Z"
   },
   "pending": [
-    {
-      "text": "The simplest way to build momentum is to keep one modest promise before noon.",
-      "fingerprint": "a3eff00b62c7abe2b7669f20ee96ce8547288b8231b2af0eab07dac0a9a724c6",
-      "source": "ai"
-    },
     {
       "text": "Keep a short list of wins so rough weeks do not rewrite the story of your effort.",
       "fingerprint": "4c7303f98f9c4ea4e27abc52e6f932b7b97109c24efb006cc3c1850d479ea211",
@@ -928,13 +923,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A promising idea deserves questions that help it grow, not only praise that leaves it unchanged.",
-      "fingerprint": "e37db986ec0a68faf33f2214497220d59235baca24daf603ca521688bfad5598",
-      "source": "ai",
-      "slot": 498762,
-      "at": "2026-11-24T18:00:00.000Z"
-    },
     {
       "text": "You can appreciate advice without accepting every part of it as an instruction for your own life.",
       "fingerprint": "ea7af4df383f7c8acb07b07d9eedcd872afb1cee7ff989c0778fa2988ac31544",
@@ -2033,6 +2021,13 @@
       "source": "ai",
       "slot": 498929,
       "at": "2026-12-01T17:00:24.767Z"
+    },
+    {
+      "text": "The simplest way to build momentum is to keep one modest promise before noon.",
+      "fingerprint": "a3eff00b62c7abe2b7669f20ee96ce8547288b8231b2af0eab07dac0a9a724c6",
+      "source": "ai",
+      "slot": 498930,
+      "at": "2026-12-01T18:00:32.198Z"
     }
   ],
   "used": [
@@ -3439,6 +3434,10 @@
     {
       "fingerprint": "89c86f373ea6a42643cd0ac15f0379dca0791f02e2b7a49b48a65c7470ea03e9",
       "at": "2026-12-01T17:00:24.767Z"
+    },
+    {
+      "fingerprint": "a3eff00b62c7abe2b7669f20ee96ce8547288b8231b2af0eab07dac0a9a724c6",
+      "at": "2026-12-01T18:00:32.198Z"
     }
   ]
 }
