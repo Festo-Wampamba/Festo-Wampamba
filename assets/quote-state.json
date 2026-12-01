@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-01T10:00:25.772Z",
+  "updatedAt": "2026-12-01T11:00:32.265Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Let each completed project teach you one thing to keep and one thing to leave behind.",
-    "fingerprint": "2e23a75972fb015e51b41081f67cf86baa4169e5e730993b7956ab3475253094",
+    "text": "A dependable system handles bad days gracefully so your goals do not depend on constant perfection.",
+    "fingerprint": "f4074f2db7a40821784e2dffa013134a8eb1630163b85a251bbca50511b9af16",
     "source": "ai",
-    "slot": 498922,
-    "at": "2026-12-01T10:00:25.772Z"
+    "slot": 498923,
+    "at": "2026-12-01T11:00:32.265Z"
   },
   "pending": [
-    {
-      "text": "A dependable system handles bad days gracefully so your goals do not depend on constant perfection.",
-      "fingerprint": "f4074f2db7a40821784e2dffa013134a8eb1630163b85a251bbca50511b9af16",
-      "source": "ai"
-    },
     {
       "text": "Keep your promises small enough that keeping them becomes your reputation.",
       "fingerprint": "3cd6d27b92b1740e62b84f42e48fc1eb6c53c2f6d0b8d619333def8ce49a3572",
@@ -2033,6 +2028,13 @@
       "source": "ai",
       "slot": 498922,
       "at": "2026-12-01T10:00:25.772Z"
+    },
+    {
+      "text": "A dependable system handles bad days gracefully so your goals do not depend on constant perfection.",
+      "fingerprint": "f4074f2db7a40821784e2dffa013134a8eb1630163b85a251bbca50511b9af16",
+      "source": "ai",
+      "slot": 498923,
+      "at": "2026-12-01T11:00:32.265Z"
     }
   ],
   "used": [
@@ -3411,6 +3413,10 @@
     {
       "fingerprint": "2e23a75972fb015e51b41081f67cf86baa4169e5e730993b7956ab3475253094",
       "at": "2026-12-01T10:00:25.772Z"
+    },
+    {
+      "fingerprint": "f4074f2db7a40821784e2dffa013134a8eb1630163b85a251bbca50511b9af16",
+      "at": "2026-12-01T11:00:32.265Z"
     }
   ]
 }
