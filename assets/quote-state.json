@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-02T11:00:31.669Z",
+  "updatedAt": "2026-12-02T12:00:28.997Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Good sleep is not a detour from productivity; it is part of the infrastructure behind it.",
-    "fingerprint": "82a914abff27e5dd90d344aee94b402b1cddef4479779bc5c4146bff10ee5151",
+    "text": "Routine maintenance is quiet insurance against the emergencies nobody wants on a Friday evening.",
+    "fingerprint": "ef4123dc94c7f25b9d2d7ee79d33894f01869201e9b9b03757daa1a12eaba529",
     "source": "ai",
-    "slot": 498947,
-    "at": "2026-12-02T11:00:31.669Z"
+    "slot": 498948,
+    "at": "2026-12-02T12:00:28.997Z"
   },
   "pending": [
-    {
-      "text": "Routine maintenance is quiet insurance against the emergencies nobody wants on a Friday evening.",
-      "fingerprint": "ef4123dc94c7f25b9d2d7ee79d33894f01869201e9b9b03757daa1a12eaba529",
-      "source": "ai"
-    },
     {
       "text": "Measure your week by what moved forward, not by how many notifications you answered.",
       "fingerprint": "afddde186e9c9dadf6d49caf71f25c66fc862491496d7167584e6a0f59941037",
@@ -838,13 +833,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "There is value in recognizing when a task needs company, when it needs quiet, and when it needs a clearer limit.",
-      "fingerprint": "8d36a55984c1154f51c4a53c9cb46890d671a4835768e3c21764baaf5d043776",
-      "source": "ai",
-      "slot": 498780,
-      "at": "2026-11-25T12:57:02.103Z"
-    },
     {
       "text": "You can notice a gap in your knowledge without filling the silence with a guess.",
       "fingerprint": "e7766f5451b1699ab25e5474215220ad0fd21c42e78331c134ac6ab335ea861a",
@@ -2013,6 +2001,13 @@
       "source": "ai",
       "slot": 498947,
       "at": "2026-12-02T11:00:31.669Z"
+    },
+    {
+      "text": "Routine maintenance is quiet insurance against the emergencies nobody wants on a Friday evening.",
+      "fingerprint": "ef4123dc94c7f25b9d2d7ee79d33894f01869201e9b9b03757daa1a12eaba529",
+      "source": "ai",
+      "slot": 498948,
+      "at": "2026-12-02T12:00:28.997Z"
     }
   ],
   "used": [
@@ -3491,6 +3486,10 @@
     {
       "fingerprint": "82a914abff27e5dd90d344aee94b402b1cddef4479779bc5c4146bff10ee5151",
       "at": "2026-12-02T11:00:31.669Z"
+    },
+    {
+      "fingerprint": "ef4123dc94c7f25b9d2d7ee79d33894f01869201e9b9b03757daa1a12eaba529",
+      "at": "2026-12-02T12:00:28.997Z"
     }
   ]
 }
