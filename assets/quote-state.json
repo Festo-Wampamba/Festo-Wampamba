@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-02T20:00:36.430Z",
+  "updatedAt": "2026-12-02T21:00:29.079Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Keep your learning grounded in real problems so every concept has somewhere practical to land.",
-    "fingerprint": "057a42dc6ca6b2f61c1abd2a74a6adb0fe730bdb42b7ce5456230f8b0e8e45fb",
+    "text": "Patience is not waiting passively; it is working steadily without demanding premature results.",
+    "fingerprint": "774083d3d823e952e38dac56fec8c4e3e64d40a51d5185ed8d17b685c68f8a64",
     "source": "ai",
-    "slot": 498956,
-    "at": "2026-12-02T20:00:36.430Z"
+    "slot": 498957,
+    "at": "2026-12-02T21:00:29.079Z"
   },
   "pending": [
-    {
-      "text": "Patience is not waiting passively; it is working steadily without demanding premature results.",
-      "fingerprint": "774083d3d823e952e38dac56fec8c4e3e64d40a51d5185ed8d17b685c68f8a64",
-      "source": "ai"
-    },
     {
       "text": "Stay generous with credit when things go right and calm with ownership when they slip.",
       "fingerprint": "0d111371d01846023de7be85da06c393f9b2db25320b5d4c40ce37cd1d561b52",
@@ -793,13 +788,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "The effort to repair a misunderstanding can matter as much as the confidence of the first explanation.",
-      "fingerprint": "68268deba363d041409d2dc47a85fe0bfe8e743e65b96ed33d0c33c6d3ece7b4",
-      "source": "ai",
-      "slot": 498789,
-      "at": "2026-11-25T21:00:00.000Z"
-    },
     {
       "text": "Good preparation includes leaving a way for someone to tell you that the plan is not working for them.",
       "fingerprint": "0707a4e820a740db22a27f27e43bf886603916e8991a32669dbd94091f9103a3",
@@ -1968,6 +1956,13 @@
       "source": "ai",
       "slot": 498956,
       "at": "2026-12-02T20:00:36.430Z"
+    },
+    {
+      "text": "Patience is not waiting passively; it is working steadily without demanding premature results.",
+      "fingerprint": "774083d3d823e952e38dac56fec8c4e3e64d40a51d5185ed8d17b685c68f8a64",
+      "source": "ai",
+      "slot": 498957,
+      "at": "2026-12-02T21:00:29.079Z"
     }
   ],
   "used": [
@@ -3482,6 +3477,10 @@
     {
       "fingerprint": "057a42dc6ca6b2f61c1abd2a74a6adb0fe730bdb42b7ce5456230f8b0e8e45fb",
       "at": "2026-12-02T20:00:36.430Z"
+    },
+    {
+      "fingerprint": "774083d3d823e952e38dac56fec8c4e3e64d40a51d5185ed8d17b685c68f8a64",
+      "at": "2026-12-02T21:00:29.079Z"
     }
   ]
 }
