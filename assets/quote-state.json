@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-02T19:00:37.394Z",
+  "updatedAt": "2026-12-02T20:00:36.430Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Most breakthroughs are ordinary improvements that someone refused to abandon early.",
-    "fingerprint": "524dc6fb468c850bc4a14182fa19cd7b244dcd1c805353d331731ddecb59ed86",
+    "text": "Keep your learning grounded in real problems so every concept has somewhere practical to land.",
+    "fingerprint": "057a42dc6ca6b2f61c1abd2a74a6adb0fe730bdb42b7ce5456230f8b0e8e45fb",
     "source": "ai",
-    "slot": 498955,
-    "at": "2026-12-02T19:00:37.394Z"
+    "slot": 498956,
+    "at": "2026-12-02T20:00:36.430Z"
   },
   "pending": [
-    {
-      "text": "Keep your learning grounded in real problems so every concept has somewhere practical to land.",
-      "fingerprint": "057a42dc6ca6b2f61c1abd2a74a6adb0fe730bdb42b7ce5456230f8b0e8e45fb",
-      "source": "ai"
-    },
     {
       "text": "Patience is not waiting passively; it is working steadily without demanding premature results.",
       "fingerprint": "774083d3d823e952e38dac56fec8c4e3e64d40a51d5185ed8d17b685c68f8a64",
@@ -798,13 +793,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "An attempt that reveals the wrong question gives you a chance to ask a more useful one.",
-      "fingerprint": "b047cde3c5c7fcba4418e1c30010c993b88ada48fb7c578af82adc7cceb210ae",
-      "source": "ai",
-      "slot": 498788,
-      "at": "2026-11-25T20:30:41.871Z"
-    },
     {
       "text": "The effort to repair a misunderstanding can matter as much as the confidence of the first explanation.",
       "fingerprint": "68268deba363d041409d2dc47a85fe0bfe8e743e65b96ed33d0c33c6d3ece7b4",
@@ -1973,6 +1961,13 @@
       "source": "ai",
       "slot": 498955,
       "at": "2026-12-02T19:00:37.394Z"
+    },
+    {
+      "text": "Keep your learning grounded in real problems so every concept has somewhere practical to land.",
+      "fingerprint": "057a42dc6ca6b2f61c1abd2a74a6adb0fe730bdb42b7ce5456230f8b0e8e45fb",
+      "source": "ai",
+      "slot": 498956,
+      "at": "2026-12-02T20:00:36.430Z"
     }
   ],
   "used": [
@@ -3483,6 +3478,10 @@
     {
       "fingerprint": "524dc6fb468c850bc4a14182fa19cd7b244dcd1c805353d331731ddecb59ed86",
       "at": "2026-12-02T19:00:37.394Z"
+    },
+    {
+      "fingerprint": "057a42dc6ca6b2f61c1abd2a74a6adb0fe730bdb42b7ce5456230f8b0e8e45fb",
+      "at": "2026-12-02T20:00:36.430Z"
     }
   ]
 }
