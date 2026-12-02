@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-02T15:00:33.586Z",
+  "updatedAt": "2026-12-02T16:00:26.171Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A clean checklist turns a noisy morning into work you can actually finish.",
-    "fingerprint": "e8cc98d22ebedbe46bebc01a6de46b7aee8b7e29cde8d11116c6a445ddaf311b",
+    "text": "Steady character shows up in how carefully you treat small details when no one is watching.",
+    "fingerprint": "eeda0f81f8ca0f3f84df4f485c26bd43af81911420279a3aac42036d4167f6e4",
     "source": "ai",
-    "slot": 498951,
-    "at": "2026-12-02T15:00:33.586Z"
+    "slot": 498952,
+    "at": "2026-12-02T16:00:26.171Z"
   },
   "pending": [
-    {
-      "text": "Steady character shows up in how carefully you treat small details when no one is watching.",
-      "fingerprint": "eeda0f81f8ca0f3f84df4f485c26bd43af81911420279a3aac42036d4167f6e4",
-      "source": "ai"
-    },
     {
       "text": "Your notes, scripts, and habits are quiet collaborators for every future project you take on.",
       "fingerprint": "1a9f020b838248c89fe1bf292fbda8b07f89f3793d338b76c4647334581e741e",
@@ -818,13 +813,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A small act of repair can be meaningful even when it does not undo the whole difficulty.",
-      "fingerprint": "b1c4ba09d533f7ce38599fbf56d69977475a09316cb6cd9d0ac3ae7f6b39d1de",
-      "source": "ai",
-      "slot": 498784,
-      "at": "2026-11-25T16:00:00.000Z"
-    },
     {
       "text": "Let enjoyment have a place in your plans that does not depend on finishing the entire list first.",
       "fingerprint": "84f44ea3df0d536b7904cad6f0e55e308923c10f745da2e08fbccfe0ee1919e0",
@@ -1993,6 +1981,13 @@
       "source": "ai",
       "slot": 498951,
       "at": "2026-12-02T15:00:33.586Z"
+    },
+    {
+      "text": "Steady character shows up in how carefully you treat small details when no one is watching.",
+      "fingerprint": "eeda0f81f8ca0f3f84df4f485c26bd43af81911420279a3aac42036d4167f6e4",
+      "source": "ai",
+      "slot": 498952,
+      "at": "2026-12-02T16:00:26.171Z"
     }
   ],
   "used": [
@@ -3487,6 +3482,10 @@
     {
       "fingerprint": "e8cc98d22ebedbe46bebc01a6de46b7aee8b7e29cde8d11116c6a445ddaf311b",
       "at": "2026-12-02T15:00:33.586Z"
+    },
+    {
+      "fingerprint": "eeda0f81f8ca0f3f84df4f485c26bd43af81911420279a3aac42036d4167f6e4",
+      "at": "2026-12-02T16:00:26.171Z"
     }
   ]
 }
