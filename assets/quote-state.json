@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-02T02:00:32.103Z",
+  "updatedAt": "2026-12-02T03:00:32.252Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Honest estimates build stronger partnerships than optimistic timelines that everyone quietly doubts.",
-    "fingerprint": "42545c31f8add127f120e772c5e255b68adf562ce7fb97f48a6d9cd18ca1b7e3",
+    "text": "Read the error message all the way through; half of clarity is slowing down enough to look.",
+    "fingerprint": "e5e872f1abb7d2c29cbd73db35cee8e932e935801afd2b03d14d747e1ba1a036",
     "source": "ai",
-    "slot": 498938,
-    "at": "2026-12-02T02:00:32.103Z"
+    "slot": 498939,
+    "at": "2026-12-02T03:00:32.252Z"
   },
   "pending": [
-    {
-      "text": "Read the error message all the way through; half of clarity is slowing down enough to look.",
-      "fingerprint": "e5e872f1abb7d2c29cbd73db35cee8e932e935801afd2b03d14d747e1ba1a036",
-      "source": "ai"
-    },
     {
       "text": "Look for the assumption hiding underneath a stubborn disagreement before arguing louder.",
       "fingerprint": "216a573924c9602e2bd8d3abca3bf42cdae289bf443de981e328703bfb72931b",
@@ -883,13 +878,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A generous teacher leaves room for the learner to discover something in a different way.",
-      "fingerprint": "f536fdffbaa7abd5258895ea51375fe5374ef09cfb76d8f9b33d6339cfa878cd",
-      "source": "ai",
-      "slot": 498771,
-      "at": "2026-11-25T03:00:00.000Z"
-    },
     {
       "text": "You can take a concern seriously while waiting for enough information to decide what it asks of you.",
       "fingerprint": "7152a827edd86dca7b9b6cf1edae902d5841a4f495f05f7c1a50dfc73dcb759a",
@@ -2030,6 +2018,13 @@
       "source": "ai",
       "slot": 498938,
       "at": "2026-12-02T02:00:32.103Z"
+    },
+    {
+      "text": "Read the error message all the way through; half of clarity is slowing down enough to look.",
+      "fingerprint": "e5e872f1abb7d2c29cbd73db35cee8e932e935801afd2b03d14d747e1ba1a036",
+      "source": "ai",
+      "slot": 498939,
+      "at": "2026-12-02T03:00:32.252Z"
     }
   ],
   "used": [
@@ -3472,6 +3467,10 @@
     {
       "fingerprint": "42545c31f8add127f120e772c5e255b68adf562ce7fb97f48a6d9cd18ca1b7e3",
       "at": "2026-12-02T02:00:32.103Z"
+    },
+    {
+      "fingerprint": "e5e872f1abb7d2c29cbd73db35cee8e932e935801afd2b03d14d747e1ba1a036",
+      "at": "2026-12-02T03:00:32.252Z"
     }
   ]
 }
