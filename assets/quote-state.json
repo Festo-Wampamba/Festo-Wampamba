@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-02T13:00:31.002Z",
+  "updatedAt": "2026-12-02T14:00:27.702Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Measure your week by what moved forward, not by how many notifications you answered.",
-    "fingerprint": "afddde186e9c9dadf6d49caf71f25c66fc862491496d7167584e6a0f59941037",
+    "text": "Protect your curiosity from cynicism; cynicism feels clever while curiosity actually builds things.",
+    "fingerprint": "114705e28efa2cb88d6bc3bad2d63b6e89ce7838691a712a4c29fbd464f1cd90",
     "source": "ai",
-    "slot": 498949,
-    "at": "2026-12-02T13:00:31.002Z"
+    "slot": 498950,
+    "at": "2026-12-02T14:00:27.702Z"
   },
   "pending": [
-    {
-      "text": "Protect your curiosity from cynicism; cynicism feels clever while curiosity actually builds things.",
-      "fingerprint": "114705e28efa2cb88d6bc3bad2d63b6e89ce7838691a712a4c29fbd464f1cd90",
-      "source": "ai"
-    },
     {
       "text": "A clean checklist turns a noisy morning into work you can actually finish.",
       "fingerprint": "e8cc98d22ebedbe46bebc01a6de46b7aee8b7e29cde8d11116c6a445ddaf311b",
@@ -828,13 +823,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You can step away from an activity you love without needing to explain the pause as a loss of purpose.",
-      "fingerprint": "a2980e79055ea1c4b3b77fea8dbdfd6aa8d7449526a4662cf1f9bdb55608e877",
-      "source": "ai",
-      "slot": 498782,
-      "at": "2026-11-25T14:00:00.000Z"
-    },
     {
       "text": "Your attention is allowed to settle on one thing without proving that everything else is unimportant.",
       "fingerprint": "67d6e1a5a1eda851aa11c1d956e3239ba5724a52a3ed1f98687f86c67e5bdd78",
@@ -2003,6 +1991,13 @@
       "source": "ai",
       "slot": 498949,
       "at": "2026-12-02T13:00:31.002Z"
+    },
+    {
+      "text": "Protect your curiosity from cynicism; cynicism feels clever while curiosity actually builds things.",
+      "fingerprint": "114705e28efa2cb88d6bc3bad2d63b6e89ce7838691a712a4c29fbd464f1cd90",
+      "source": "ai",
+      "slot": 498950,
+      "at": "2026-12-02T14:00:27.702Z"
     }
   ],
   "used": [
@@ -3489,6 +3484,10 @@
     {
       "fingerprint": "afddde186e9c9dadf6d49caf71f25c66fc862491496d7167584e6a0f59941037",
       "at": "2026-12-02T13:00:31.002Z"
+    },
+    {
+      "fingerprint": "114705e28efa2cb88d6bc3bad2d63b6e89ce7838691a712a4c29fbd464f1cd90",
+      "at": "2026-12-02T14:00:27.702Z"
     }
   ]
 }
