@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-02T17:00:28.665Z",
+  "updatedAt": "2026-12-02T18:00:31.100Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Your notes, scripts, and habits are quiet collaborators for every future project you take on.",
-    "fingerprint": "1a9f020b838248c89fe1bf292fbda8b07f89f3793d338b76c4647334581e741e",
+    "text": "Generosity with knowledge rarely shrinks your edge; it usually deepens your mastery.",
+    "fingerprint": "e1b078542ca7db1d7dd35c2ce5f397a7bb49a8f1e37b77237b29f1a3a0b944c0",
     "source": "ai",
-    "slot": 498953,
-    "at": "2026-12-02T17:00:28.665Z"
+    "slot": 498954,
+    "at": "2026-12-02T18:00:31.100Z"
   },
   "pending": [
-    {
-      "text": "Generosity with knowledge rarely shrinks your edge; it usually deepens your mastery.",
-      "fingerprint": "e1b078542ca7db1d7dd35c2ce5f397a7bb49a8f1e37b77237b29f1a3a0b944c0",
-      "source": "ai"
-    },
     {
       "text": "Most breakthroughs are ordinary improvements that someone refused to abandon early.",
       "fingerprint": "524dc6fb468c850bc4a14182fa19cd7b244dcd1c805353d331731ddecb59ed86",
@@ -808,13 +803,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You may find a clearer direction by describing the kind of workday you want, not only the result you want to announce.",
-      "fingerprint": "7655eab43aa8d0335f0ac120fcd005fa05385a57687fcf98a73041a53b13f2ce",
-      "source": "ai",
-      "slot": 498786,
-      "at": "2026-11-25T18:00:00.000Z"
-    },
     {
       "text": "The next conversation may be easier to enter if you bring a question instead of a finished defense.",
       "fingerprint": "d595c56da92e8723c8a0888919c3c9d6efcf11e23af8271e14dba29758a8a2b1",
@@ -1983,6 +1971,13 @@
       "source": "ai",
       "slot": 498953,
       "at": "2026-12-02T17:00:28.665Z"
+    },
+    {
+      "text": "Generosity with knowledge rarely shrinks your edge; it usually deepens your mastery.",
+      "fingerprint": "e1b078542ca7db1d7dd35c2ce5f397a7bb49a8f1e37b77237b29f1a3a0b944c0",
+      "source": "ai",
+      "slot": 498954,
+      "at": "2026-12-02T18:00:31.100Z"
     }
   ],
   "used": [
@@ -3485,6 +3480,10 @@
     {
       "fingerprint": "1a9f020b838248c89fe1bf292fbda8b07f89f3793d338b76c4647334581e741e",
       "at": "2026-12-02T17:00:28.665Z"
+    },
+    {
+      "fingerprint": "e1b078542ca7db1d7dd35c2ce5f397a7bb49a8f1e37b77237b29f1a3a0b944c0",
+      "at": "2026-12-02T18:00:31.100Z"
     }
   ]
 }
