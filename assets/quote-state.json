@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-02T08:00:25.697Z",
+  "updatedAt": "2026-12-02T09:00:27.687Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Pause before saying yes so every commitment you take on receives the care it deserves.",
-    "fingerprint": "27838961b10ecb11fbc7c4c7888e85a36cf69cf99b34e82f3bb0923e3229ea22",
+    "text": "Gratitude for how far you have come steadies your footing for how far you want to go.",
+    "fingerprint": "f3c35b0334755a52f4a294dcc2c001369ee5424679d1a6e6963efd4bc50b11f0",
     "source": "ai",
-    "slot": 498944,
-    "at": "2026-12-02T08:00:25.697Z"
+    "slot": 498945,
+    "at": "2026-12-02T09:00:27.687Z"
   },
   "pending": [
-    {
-      "text": "Gratitude for how far you have come steadies your footing for how far you want to go.",
-      "fingerprint": "f3c35b0334755a52f4a294dcc2c001369ee5424679d1a6e6963efd4bc50b11f0",
-      "source": "ai"
-    },
     {
       "text": "When pressure rises, return to the fundamentals you have already practiced until they feel steady.",
       "fingerprint": "9b1f0d4e4a98ae88d60649db244175db30f1ab7bdc54a387652f4a7fa559d2a3",
@@ -853,13 +848,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "There is room to celebrate a shared result without sorting everyone into a ranking of who mattered most.",
-      "fingerprint": "ec32ce23245cd32ca131fe4e9de0bf485ef00775eae406fc2cdc8aba85a5e70e",
-      "source": "ai",
-      "slot": 498777,
-      "at": "2026-11-25T09:00:00.000Z"
-    },
     {
       "text": "If you keep guessing at the same problem, name the missing fact that would make the next attempt more informed.",
       "fingerprint": "38cbb13093e32602133c9ba11e84ac6d0e0f9149b46d1525fd669df3fb473de6",
@@ -2028,6 +2016,13 @@
       "source": "ai",
       "slot": 498944,
       "at": "2026-12-02T08:00:25.697Z"
+    },
+    {
+      "text": "Gratitude for how far you have come steadies your footing for how far you want to go.",
+      "fingerprint": "f3c35b0334755a52f4a294dcc2c001369ee5424679d1a6e6963efd4bc50b11f0",
+      "source": "ai",
+      "slot": 498945,
+      "at": "2026-12-02T09:00:27.687Z"
     }
   ],
   "used": [
@@ -3494,6 +3489,10 @@
     {
       "fingerprint": "27838961b10ecb11fbc7c4c7888e85a36cf69cf99b34e82f3bb0923e3229ea22",
       "at": "2026-12-02T08:00:25.697Z"
+    },
+    {
+      "fingerprint": "f3c35b0334755a52f4a294dcc2c001369ee5424679d1a6e6963efd4bc50b11f0",
+      "at": "2026-12-02T09:00:27.687Z"
     }
   ]
 }
