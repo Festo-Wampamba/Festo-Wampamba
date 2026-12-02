@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-02T07:00:35.478Z",
+  "updatedAt": "2026-12-02T08:00:25.697Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Asking a plain question early beats defending a complicated assumption later.",
-    "fingerprint": "7017c6d2804946b3cf41f8a58cc3ea90af4bf1aec33a96a5022d3db7da2a6e7a",
+    "text": "Pause before saying yes so every commitment you take on receives the care it deserves.",
+    "fingerprint": "27838961b10ecb11fbc7c4c7888e85a36cf69cf99b34e82f3bb0923e3229ea22",
     "source": "ai",
-    "slot": 498943,
-    "at": "2026-12-02T07:00:35.478Z"
+    "slot": 498944,
+    "at": "2026-12-02T08:00:25.697Z"
   },
   "pending": [
-    {
-      "text": "Pause before saying yes so every commitment you take on receives the care it deserves.",
-      "fingerprint": "27838961b10ecb11fbc7c4c7888e85a36cf69cf99b34e82f3bb0923e3229ea22",
-      "source": "ai"
-    },
     {
       "text": "Gratitude for how far you have come steadies your footing for how far you want to go.",
       "fingerprint": "f3c35b0334755a52f4a294dcc2c001369ee5424679d1a6e6963efd4bc50b11f0",
@@ -858,13 +853,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You can take a concern seriously while waiting for enough information to decide what it asks of you.",
-      "fingerprint": "7152a827edd86dca7b9b6cf1edae902d5841a4f495f05f7c1a50dfc73dcb759a",
-      "source": "ai",
-      "slot": 498776,
-      "at": "2026-11-25T08:35:11.032Z"
-    },
     {
       "text": "There is room to celebrate a shared result without sorting everyone into a ranking of who mattered most.",
       "fingerprint": "ec32ce23245cd32ca131fe4e9de0bf485ef00775eae406fc2cdc8aba85a5e70e",
@@ -2033,6 +2021,13 @@
       "source": "ai",
       "slot": 498943,
       "at": "2026-12-02T07:00:35.478Z"
+    },
+    {
+      "text": "Pause before saying yes so every commitment you take on receives the care it deserves.",
+      "fingerprint": "27838961b10ecb11fbc7c4c7888e85a36cf69cf99b34e82f3bb0923e3229ea22",
+      "source": "ai",
+      "slot": 498944,
+      "at": "2026-12-02T08:00:25.697Z"
     }
   ],
   "used": [
@@ -3495,6 +3490,10 @@
     {
       "fingerprint": "7017c6d2804946b3cf41f8a58cc3ea90af4bf1aec33a96a5022d3db7da2a6e7a",
       "at": "2026-12-02T07:00:35.478Z"
+    },
+    {
+      "fingerprint": "27838961b10ecb11fbc7c4c7888e85a36cf69cf99b34e82f3bb0923e3229ea22",
+      "at": "2026-12-02T08:00:25.697Z"
     }
   ]
 }
