@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-02T04:00:25.872Z",
+  "updatedAt": "2026-12-02T05:00:30.319Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Look for the assumption hiding underneath a stubborn disagreement before arguing louder.",
-    "fingerprint": "216a573924c9602e2bd8d3abca3bf42cdae289bf443de981e328703bfb72931b",
+    "text": "Documenting why a choice was made protects future decisions from repeating old mistakes.",
+    "fingerprint": "ce2ec76e508c667efd0c59991004ca6749022cb76848c86ca81906bd56d58d49",
     "source": "ai",
-    "slot": 498940,
-    "at": "2026-12-02T04:00:25.872Z"
+    "slot": 498941,
+    "at": "2026-12-02T05:00:30.319Z"
   },
   "pending": [
-    {
-      "text": "Documenting why a choice was made protects future decisions from repeating old mistakes.",
-      "fingerprint": "ce2ec76e508c667efd0c59991004ca6749022cb76848c86ca81906bd56d58d49",
-      "source": "ai"
-    },
     {
       "text": "Kindness and high standards belong in the same room; neither requires sacrificing the other.",
       "fingerprint": "cb3b322415f22392b7501ec69999a961296d9671ca12f95a3c3d59b81fd09dd3",
@@ -2027,6 +2022,13 @@
       "source": "ai",
       "slot": 498940,
       "at": "2026-12-02T04:00:25.872Z"
+    },
+    {
+      "text": "Documenting why a choice was made protects future decisions from repeating old mistakes.",
+      "fingerprint": "ce2ec76e508c667efd0c59991004ca6749022cb76848c86ca81906bd56d58d49",
+      "source": "ai",
+      "slot": 498941,
+      "at": "2026-12-02T05:00:30.319Z"
     }
   ],
   "used": [
@@ -3477,6 +3479,10 @@
     {
       "fingerprint": "216a573924c9602e2bd8d3abca3bf42cdae289bf443de981e328703bfb72931b",
       "at": "2026-12-02T04:00:25.872Z"
+    },
+    {
+      "fingerprint": "ce2ec76e508c667efd0c59991004ca6749022cb76848c86ca81906bd56d58d49",
+      "at": "2026-12-02T05:00:30.319Z"
     }
   ]
 }
