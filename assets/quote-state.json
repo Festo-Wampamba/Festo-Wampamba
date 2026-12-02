@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-02T18:00:31.100Z",
+  "updatedAt": "2026-12-02T19:00:37.394Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Generosity with knowledge rarely shrinks your edge; it usually deepens your mastery.",
-    "fingerprint": "e1b078542ca7db1d7dd35c2ce5f397a7bb49a8f1e37b77237b29f1a3a0b944c0",
+    "text": "Most breakthroughs are ordinary improvements that someone refused to abandon early.",
+    "fingerprint": "524dc6fb468c850bc4a14182fa19cd7b244dcd1c805353d331731ddecb59ed86",
     "source": "ai",
-    "slot": 498954,
-    "at": "2026-12-02T18:00:31.100Z"
+    "slot": 498955,
+    "at": "2026-12-02T19:00:37.394Z"
   },
   "pending": [
-    {
-      "text": "Most breakthroughs are ordinary improvements that someone refused to abandon early.",
-      "fingerprint": "524dc6fb468c850bc4a14182fa19cd7b244dcd1c805353d331731ddecb59ed86",
-      "source": "ai"
-    },
     {
       "text": "Keep your learning grounded in real problems so every concept has somewhere practical to land.",
       "fingerprint": "057a42dc6ca6b2f61c1abd2a74a6adb0fe730bdb42b7ce5456230f8b0e8e45fb",
@@ -803,13 +798,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "The next conversation may be easier to enter if you bring a question instead of a finished defense.",
-      "fingerprint": "d595c56da92e8723c8a0888919c3c9d6efcf11e23af8271e14dba29758a8a2b1",
-      "source": "ai",
-      "slot": 498787,
-      "at": "2026-11-25T19:00:00.000Z"
-    },
     {
       "text": "An attempt that reveals the wrong question gives you a chance to ask a more useful one.",
       "fingerprint": "b047cde3c5c7fcba4418e1c30010c993b88ada48fb7c578af82adc7cceb210ae",
@@ -1978,6 +1966,13 @@
       "source": "ai",
       "slot": 498954,
       "at": "2026-12-02T18:00:31.100Z"
+    },
+    {
+      "text": "Most breakthroughs are ordinary improvements that someone refused to abandon early.",
+      "fingerprint": "524dc6fb468c850bc4a14182fa19cd7b244dcd1c805353d331731ddecb59ed86",
+      "source": "ai",
+      "slot": 498955,
+      "at": "2026-12-02T19:00:37.394Z"
     }
   ],
   "used": [
@@ -3484,6 +3479,10 @@
     {
       "fingerprint": "e1b078542ca7db1d7dd35c2ce5f397a7bb49a8f1e37b77237b29f1a3a0b944c0",
       "at": "2026-12-02T18:00:31.100Z"
+    },
+    {
+      "fingerprint": "524dc6fb468c850bc4a14182fa19cd7b244dcd1c805353d331731ddecb59ed86",
+      "at": "2026-12-02T19:00:37.394Z"
     }
   ]
 }
