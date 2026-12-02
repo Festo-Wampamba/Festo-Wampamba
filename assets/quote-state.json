@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-02T01:00:30.059Z",
+  "updatedAt": "2026-12-02T02:00:32.103Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Steady breathing and a blank sheet of paper are underrated debugging tools.",
-    "fingerprint": "f75d8e3466fe6f130a70ae89170f074fdc175fec1bcd3aa8f868d72cd3f6af34",
+    "text": "Honest estimates build stronger partnerships than optimistic timelines that everyone quietly doubts.",
+    "fingerprint": "42545c31f8add127f120e772c5e255b68adf562ce7fb97f48a6d9cd18ca1b7e3",
     "source": "ai",
-    "slot": 498937,
-    "at": "2026-12-02T01:00:30.059Z"
+    "slot": 498938,
+    "at": "2026-12-02T02:00:32.103Z"
   },
   "pending": [
-    {
-      "text": "Honest estimates build stronger partnerships than optimistic timelines that everyone quietly doubts.",
-      "fingerprint": "42545c31f8add127f120e772c5e255b68adf562ce7fb97f48a6d9cd18ca1b7e3",
-      "source": "ai"
-    },
     {
       "text": "Read the error message all the way through; half of clarity is slowing down enough to look.",
       "fingerprint": "e5e872f1abb7d2c29cbd73db35cee8e932e935801afd2b03d14d747e1ba1a036",
@@ -2028,6 +2023,13 @@
       "source": "ai",
       "slot": 498937,
       "at": "2026-12-02T01:00:30.059Z"
+    },
+    {
+      "text": "Honest estimates build stronger partnerships than optimistic timelines that everyone quietly doubts.",
+      "fingerprint": "42545c31f8add127f120e772c5e255b68adf562ce7fb97f48a6d9cd18ca1b7e3",
+      "source": "ai",
+      "slot": 498938,
+      "at": "2026-12-02T02:00:32.103Z"
     }
   ],
   "used": [
@@ -3466,6 +3468,10 @@
     {
       "fingerprint": "f75d8e3466fe6f130a70ae89170f074fdc175fec1bcd3aa8f868d72cd3f6af34",
       "at": "2026-12-02T01:00:30.059Z"
+    },
+    {
+      "fingerprint": "42545c31f8add127f120e772c5e255b68adf562ce7fb97f48a6d9cd18ca1b7e3",
+      "at": "2026-12-02T02:00:32.103Z"
     }
   ]
 }
