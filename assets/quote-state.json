@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-02T22:00:33.340Z",
+  "updatedAt": "2026-12-02T23:00:23.698Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Stay generous with credit when things go right and calm with ownership when they slip.",
-    "fingerprint": "0d111371d01846023de7be85da06c393f9b2db25320b5d4c40ce37cd1d561b52",
+    "text": "You can pause a project to gather better information without calling it failure.",
+    "fingerprint": "58829f79e42bdaa7cbbe93759edb91064b5bb9c1a71ddd992ce7682df5a056d7",
     "source": "ai",
-    "slot": 498958,
-    "at": "2026-12-02T22:00:33.340Z"
+    "slot": 498959,
+    "at": "2026-12-02T23:00:23.698Z"
   },
   "pending": [
-    {
-      "text": "You can pause a project to gather better information without calling it failure.",
-      "fingerprint": "58829f79e42bdaa7cbbe93759edb91064b5bb9c1a71ddd992ce7682df5a056d7",
-      "source": "ai"
-    },
     {
       "text": "Strong teams grow faster when admitting uncertainty feels safer than faking answers.",
       "fingerprint": "9f4f9434bd42296a7bdb51580e33a80fc67dd63cf86e290a56cf3e8888828c64",
@@ -783,13 +778,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When the instructions are unclear, asking what a useful result would look like is part of beginning well.",
-      "fingerprint": "1411b24cc999fac3c1855ef2ad600aa0b185ae7c440b54af95849c75508ffad7",
-      "source": "ai",
-      "slot": 498791,
-      "at": "2026-11-25T23:00:00.000Z"
-    },
     {
       "text": "After a busy stretch, take an honest look at what you want to keep doing and what you took on only to get through.",
       "fingerprint": "b659045eb30ff39b8d4a75f08c5d622f376fe52f7e0c996c2a6ed4ee23911a12",
@@ -1958,6 +1946,13 @@
       "source": "ai",
       "slot": 498958,
       "at": "2026-12-02T22:00:33.340Z"
+    },
+    {
+      "text": "You can pause a project to gather better information without calling it failure.",
+      "fingerprint": "58829f79e42bdaa7cbbe93759edb91064b5bb9c1a71ddd992ce7682df5a056d7",
+      "source": "ai",
+      "slot": 498959,
+      "at": "2026-12-02T23:00:23.698Z"
     }
   ],
   "used": [
@@ -3480,6 +3475,10 @@
     {
       "fingerprint": "0d111371d01846023de7be85da06c393f9b2db25320b5d4c40ce37cd1d561b52",
       "at": "2026-12-02T22:00:33.340Z"
+    },
+    {
+      "fingerprint": "58829f79e42bdaa7cbbe93759edb91064b5bb9c1a71ddd992ce7682df5a056d7",
+      "at": "2026-12-02T23:00:23.698Z"
     }
   ]
 }
