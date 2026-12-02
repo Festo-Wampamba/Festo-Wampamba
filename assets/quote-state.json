@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-02T12:00:28.997Z",
+  "updatedAt": "2026-12-02T13:00:31.002Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Routine maintenance is quiet insurance against the emergencies nobody wants on a Friday evening.",
-    "fingerprint": "ef4123dc94c7f25b9d2d7ee79d33894f01869201e9b9b03757daa1a12eaba529",
+    "text": "Measure your week by what moved forward, not by how many notifications you answered.",
+    "fingerprint": "afddde186e9c9dadf6d49caf71f25c66fc862491496d7167584e6a0f59941037",
     "source": "ai",
-    "slot": 498948,
-    "at": "2026-12-02T12:00:28.997Z"
+    "slot": 498949,
+    "at": "2026-12-02T13:00:31.002Z"
   },
   "pending": [
-    {
-      "text": "Measure your week by what moved forward, not by how many notifications you answered.",
-      "fingerprint": "afddde186e9c9dadf6d49caf71f25c66fc862491496d7167584e6a0f59941037",
-      "source": "ai"
-    },
     {
       "text": "Protect your curiosity from cynicism; cynicism feels clever while curiosity actually builds things.",
       "fingerprint": "114705e28efa2cb88d6bc3bad2d63b6e89ce7838691a712a4c29fbd464f1cd90",
@@ -833,13 +828,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You can notice a gap in your knowledge without filling the silence with a guess.",
-      "fingerprint": "e7766f5451b1699ab25e5474215220ad0fd21c42e78331c134ac6ab335ea861a",
-      "source": "ai",
-      "slot": 498781,
-      "at": "2026-11-25T13:00:00.000Z"
-    },
     {
       "text": "You can step away from an activity you love without needing to explain the pause as a loss of purpose.",
       "fingerprint": "a2980e79055ea1c4b3b77fea8dbdfd6aa8d7449526a4662cf1f9bdb55608e877",
@@ -2008,6 +1996,13 @@
       "source": "ai",
       "slot": 498948,
       "at": "2026-12-02T12:00:28.997Z"
+    },
+    {
+      "text": "Measure your week by what moved forward, not by how many notifications you answered.",
+      "fingerprint": "afddde186e9c9dadf6d49caf71f25c66fc862491496d7167584e6a0f59941037",
+      "source": "ai",
+      "slot": 498949,
+      "at": "2026-12-02T13:00:31.002Z"
     }
   ],
   "used": [
@@ -3490,6 +3485,10 @@
     {
       "fingerprint": "ef4123dc94c7f25b9d2d7ee79d33894f01869201e9b9b03757daa1a12eaba529",
       "at": "2026-12-02T12:00:28.997Z"
+    },
+    {
+      "fingerprint": "afddde186e9c9dadf6d49caf71f25c66fc862491496d7167584e6a0f59941037",
+      "at": "2026-12-02T13:00:31.002Z"
     }
   ]
 }
