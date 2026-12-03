@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-03T19:00:35.018Z",
+  "updatedAt": "2026-12-03T20:00:25.436Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Keep your feedback specific to the work so people can improve without feeling diminished.",
-    "fingerprint": "1547b93bad07a6ad18f80171d5fa92720cfa7362f83c47931ccbe5f269132378",
+    "text": "Your best work often emerges right after you strip away the parts that were only there to impress.",
+    "fingerprint": "c216a3070dd53beab829ee8d7d822351dac6abd660d2ac0e792827e05c17b945",
     "source": "ai",
-    "slot": 498979,
-    "at": "2026-12-03T19:00:35.018Z"
+    "slot": 498980,
+    "at": "2026-12-03T20:00:25.436Z"
   },
   "pending": [
-    {
-      "text": "Your best work often emerges right after you strip away the parts that were only there to impress.",
-      "fingerprint": "c216a3070dd53beab829ee8d7d822351dac6abd660d2ac0e792827e05c17b945",
-      "source": "ai"
-    },
     {
       "text": "You are allowed to rest even when the to-do list still has items waiting.",
       "fingerprint": "9309ea6d4567cb893cc3e4044fecb528a75494c6c2ea745965eefe6ae841ad78",
@@ -678,13 +673,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Some days curiosity begins with wondering why an ordinary thing has always been done that way.",
-      "fingerprint": "e5f99e86548a5503faa1f18e009e4267509645ff9e029ab3f67cdd41b41e55ba",
-      "source": "ai",
-      "slot": 498812,
-      "at": "2026-11-26T20:00:00.000Z"
-    },
     {
       "text": "Let the next attempt be curious about the details, rather than occupied with defending the last attempt.",
       "fingerprint": "bbf27ef52fa0c20a295e85a9dcaac77bd95afa8ecbeb96c62f6a03e71e8b39e6",
@@ -1853,6 +1841,13 @@
       "source": "ai",
       "slot": 498979,
       "at": "2026-12-03T19:00:35.018Z"
+    },
+    {
+      "text": "Your best work often emerges right after you strip away the parts that were only there to impress.",
+      "fingerprint": "c216a3070dd53beab829ee8d7d822351dac6abd660d2ac0e792827e05c17b945",
+      "source": "ai",
+      "slot": 498980,
+      "at": "2026-12-03T20:00:25.436Z"
     }
   ],
   "used": [
@@ -3459,6 +3454,10 @@
     {
       "fingerprint": "1547b93bad07a6ad18f80171d5fa92720cfa7362f83c47931ccbe5f269132378",
       "at": "2026-12-03T19:00:35.018Z"
+    },
+    {
+      "fingerprint": "c216a3070dd53beab829ee8d7d822351dac6abd660d2ac0e792827e05c17b945",
+      "at": "2026-12-03T20:00:25.436Z"
     }
   ]
 }
