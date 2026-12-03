@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-03T01:00:26.500Z",
+  "updatedAt": "2026-12-03T02:00:31.049Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Stay anchored to what is true right now rather than rehearsing worst-case stories.",
-    "fingerprint": "60a31ab4616df1c8923c04cbe62fcc1bb1eb2c36ecd40c44016e061d3e791455",
+    "text": "Take time to understand why a rule exists before deciding whether it still serves the goal.",
+    "fingerprint": "7f39f4b7772122a0b84f8fb5768e931562dd0a7051f861ffca46a00cb10a0ebc",
     "source": "ai",
-    "slot": 498961,
-    "at": "2026-12-03T01:00:26.500Z"
+    "slot": 498962,
+    "at": "2026-12-03T02:00:31.049Z"
   },
   "pending": [
-    {
-      "text": "Take time to understand why a rule exists before deciding whether it still serves the goal.",
-      "fingerprint": "7f39f4b7772122a0b84f8fb5768e931562dd0a7051f861ffca46a00cb10a0ebc",
-      "source": "ai"
-    },
     {
       "text": "When you feel stuck, change the scale of the step rather than abandoning the destination.",
       "fingerprint": "0ee898bd96127811b6dd3a10994d39e218b5b50f3d9c614d85a3f9463b73b234",
@@ -768,13 +763,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A plan deserves room to meet the actual person who has to carry it out.",
-      "fingerprint": "6f055eacafbac0f3c76943aab1388e95924395c3818292a256054b0918e702d3",
-      "source": "ai",
-      "slot": 498794,
-      "at": "2026-11-26T02:00:00.000Z"
-    },
     {
       "text": "Getting a little further into a difficult subject is worth noticing, even if the subject remains difficult.",
       "fingerprint": "f23c44f0e7896471efd4943536adb432ed522ec62b759181a5a62701b3a0b696",
@@ -1943,6 +1931,13 @@
       "source": "ai",
       "slot": 498961,
       "at": "2026-12-03T01:00:26.500Z"
+    },
+    {
+      "text": "Take time to understand why a rule exists before deciding whether it still serves the goal.",
+      "fingerprint": "7f39f4b7772122a0b84f8fb5768e931562dd0a7051f861ffca46a00cb10a0ebc",
+      "source": "ai",
+      "slot": 498962,
+      "at": "2026-12-03T02:00:31.049Z"
     }
   ],
   "used": [
@@ -3477,6 +3472,10 @@
     {
       "fingerprint": "60a31ab4616df1c8923c04cbe62fcc1bb1eb2c36ecd40c44016e061d3e791455",
       "at": "2026-12-03T01:00:26.500Z"
+    },
+    {
+      "fingerprint": "7f39f4b7772122a0b84f8fb5768e931562dd0a7051f861ffca46a00cb10a0ebc",
+      "at": "2026-12-03T02:00:31.049Z"
     }
   ]
 }
