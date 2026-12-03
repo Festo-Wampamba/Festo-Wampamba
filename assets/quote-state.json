@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-03T07:00:30.099Z",
+  "updatedAt": "2026-12-03T08:00:29.768Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Give difficult conversations the calm attention they deserve instead of rushing past them.",
-    "fingerprint": "8e3f7f6b552b38ca803892fc0b59f5aae2dfeed5d206be6bd413c6bc61e1d33a",
+    "text": "You learn more from shipping something modest than from polishing an idea nobody ever sees.",
+    "fingerprint": "9def5f155d99bc743746fa9a1e14194a4dcac122ae4195bc259a66964580ff56",
     "source": "ai",
-    "slot": 498967,
-    "at": "2026-12-03T07:00:30.099Z"
+    "slot": 498968,
+    "at": "2026-12-03T08:00:29.768Z"
   },
   "pending": [
-    {
-      "text": "You learn more from shipping something modest than from polishing an idea nobody ever sees.",
-      "fingerprint": "9def5f155d99bc743746fa9a1e14194a4dcac122ae4195bc259a66964580ff56",
-      "source": "ai"
-    },
     {
       "text": "Step away from perfectionism long enough to let real-world feedback sharpen your work.",
       "fingerprint": "9243c65bd66ce870a48da80ecb66ce22466067758b1632935dca020602c54b62",
@@ -738,13 +733,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You can care deeply about an outcome while speaking gently about the person who is still working toward it.",
-      "fingerprint": "21e74f17a3ed3c4efede1756ed5eb50ce1345d1e25de450e4ca06957f448d745",
-      "source": "ai",
-      "slot": 498800,
-      "at": "2026-11-26T08:00:00.000Z"
-    },
     {
       "text": "A thoughtful change can begin with removing one obstacle from a routine you already value.",
       "fingerprint": "315f393a34f13fca5d5c49bc64de80a5fffc1d0485147a5beaca944bb2c36a29",
@@ -1913,6 +1901,13 @@
       "source": "ai",
       "slot": 498967,
       "at": "2026-12-03T07:00:30.099Z"
+    },
+    {
+      "text": "You learn more from shipping something modest than from polishing an idea nobody ever sees.",
+      "fingerprint": "9def5f155d99bc743746fa9a1e14194a4dcac122ae4195bc259a66964580ff56",
+      "source": "ai",
+      "slot": 498968,
+      "at": "2026-12-03T08:00:29.768Z"
     }
   ],
   "used": [
@@ -3471,6 +3466,10 @@
     {
       "fingerprint": "8e3f7f6b552b38ca803892fc0b59f5aae2dfeed5d206be6bd413c6bc61e1d33a",
       "at": "2026-12-03T07:00:30.099Z"
+    },
+    {
+      "fingerprint": "9def5f155d99bc743746fa9a1e14194a4dcac122ae4195bc259a66964580ff56",
+      "at": "2026-12-03T08:00:29.768Z"
     }
   ]
 }
