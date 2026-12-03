@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-03T08:00:29.768Z",
+  "updatedAt": "2026-12-03T09:00:29.485Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "You learn more from shipping something modest than from polishing an idea nobody ever sees.",
-    "fingerprint": "9def5f155d99bc743746fa9a1e14194a4dcac122ae4195bc259a66964580ff56",
+    "text": "Step away from perfectionism long enough to let real-world feedback sharpen your work.",
+    "fingerprint": "9243c65bd66ce870a48da80ecb66ce22466067758b1632935dca020602c54b62",
     "source": "ai",
-    "slot": 498968,
-    "at": "2026-12-03T08:00:29.768Z"
+    "slot": 498969,
+    "at": "2026-12-03T09:00:29.485Z"
   },
   "pending": [
-    {
-      "text": "Step away from perfectionism long enough to let real-world feedback sharpen your work.",
-      "fingerprint": "9243c65bd66ce870a48da80ecb66ce22466067758b1632935dca020602c54b62",
-      "source": "ai"
-    },
     {
       "text": "Protect at least one quiet block each day for work that actually requires deep thought.",
       "fingerprint": "7e3af0c6b9f160c0f14454bde292632b95b85faef7dedfdd75d99c63f25419a1",
@@ -733,13 +728,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A thoughtful change can begin with removing one obstacle from a routine you already value.",
-      "fingerprint": "315f393a34f13fca5d5c49bc64de80a5fffc1d0485147a5beaca944bb2c36a29",
-      "source": "ai",
-      "slot": 498801,
-      "at": "2026-11-26T09:00:00.000Z"
-    },
     {
       "text": "Notice the moments when your work makes room for someone else to contribute an idea.",
       "fingerprint": "a2605a677548cd6a0d22aac37a3a1b86e12ea9f44f02e455792c69205085e66a",
@@ -1908,6 +1896,13 @@
       "source": "ai",
       "slot": 498968,
       "at": "2026-12-03T08:00:29.768Z"
+    },
+    {
+      "text": "Step away from perfectionism long enough to let real-world feedback sharpen your work.",
+      "fingerprint": "9243c65bd66ce870a48da80ecb66ce22466067758b1632935dca020602c54b62",
+      "source": "ai",
+      "slot": 498969,
+      "at": "2026-12-03T09:00:29.485Z"
     }
   ],
   "used": [
@@ -3470,6 +3465,10 @@
     {
       "fingerprint": "9def5f155d99bc743746fa9a1e14194a4dcac122ae4195bc259a66964580ff56",
       "at": "2026-12-03T08:00:29.768Z"
+    },
+    {
+      "fingerprint": "9243c65bd66ce870a48da80ecb66ce22466067758b1632935dca020602c54b62",
+      "at": "2026-12-03T09:00:29.485Z"
     }
   ]
 }
