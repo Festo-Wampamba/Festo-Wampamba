@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-03T16:00:36.037Z",
+  "updatedAt": "2026-12-03T17:00:25.637Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Keep one notebook or file where half-formed ideas can wait without cluttering today's focus.",
-    "fingerprint": "4b7c210411601007820bcffb155ec42579ff2daa3b7663ac8191e1a437bcb12e",
+    "text": "Leaving a system easier to understand than you found it is one of the best habits in craft.",
+    "fingerprint": "725238efd87311ec4b9f3d4202e077961b863302c3e092aef046de2123a298ed",
     "source": "ai",
-    "slot": 498976,
-    "at": "2026-12-03T16:00:36.037Z"
+    "slot": 498977,
+    "at": "2026-12-03T17:00:25.637Z"
   },
   "pending": [
-    {
-      "text": "Leaving a system easier to understand than you found it is one of the best habits in craft.",
-      "fingerprint": "725238efd87311ec4b9f3d4202e077961b863302c3e092aef046de2123a298ed",
-      "source": "ai"
-    },
     {
       "text": "Give your full presence to one conversation at a time; people can feel the difference immediately.",
       "fingerprint": "602e91c5deed074c11ae10e4153589a45464f646f9f29689648ab310429e7235",
@@ -693,13 +688,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Look for the assumption hidden in the phrase that is how it has to be.",
-      "fingerprint": "d76669db63dbb4db971104a270c6d03af12a6490a9285aec25a5974d4b699351",
-      "source": "ai",
-      "slot": 498809,
-      "at": "2026-11-26T17:00:00.000Z"
-    },
     {
       "text": "You can leave space in a conversation for a thought that is still taking shape.",
       "fingerprint": "358c98fe94fbabf52244f829f1e15e6ef430df77358c768fbf39e9c9155e4214",
@@ -1868,6 +1856,13 @@
       "source": "ai",
       "slot": 498976,
       "at": "2026-12-03T16:00:36.037Z"
+    },
+    {
+      "text": "Leaving a system easier to understand than you found it is one of the best habits in craft.",
+      "fingerprint": "725238efd87311ec4b9f3d4202e077961b863302c3e092aef046de2123a298ed",
+      "source": "ai",
+      "slot": 498977,
+      "at": "2026-12-03T17:00:25.637Z"
     }
   ],
   "used": [
@@ -3462,6 +3457,10 @@
     {
       "fingerprint": "4b7c210411601007820bcffb155ec42579ff2daa3b7663ac8191e1a437bcb12e",
       "at": "2026-12-03T16:00:36.037Z"
+    },
+    {
+      "fingerprint": "725238efd87311ec4b9f3d4202e077961b863302c3e092aef046de2123a298ed",
+      "at": "2026-12-03T17:00:25.637Z"
     }
   ]
 }
