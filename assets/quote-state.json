@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-03T15:00:30.749Z",
+  "updatedAt": "2026-12-03T16:00:36.037Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Keep your learning public enough to stay accountable and private enough to stay honest.",
-    "fingerprint": "a2d9fec7dc39bede36de4a7339448466089be750c50bc1e049647c475ab516ac",
+    "text": "Keep one notebook or file where half-formed ideas can wait without cluttering today's focus.",
+    "fingerprint": "4b7c210411601007820bcffb155ec42579ff2daa3b7663ac8191e1a437bcb12e",
     "source": "ai",
-    "slot": 498975,
-    "at": "2026-12-03T15:00:30.749Z"
+    "slot": 498976,
+    "at": "2026-12-03T16:00:36.037Z"
   },
   "pending": [
-    {
-      "text": "Keep one notebook or file where half-formed ideas can wait without cluttering today's focus.",
-      "fingerprint": "4b7c210411601007820bcffb155ec42579ff2daa3b7663ac8191e1a437bcb12e",
-      "source": "ai"
-    },
     {
       "text": "Leaving a system easier to understand than you found it is one of the best habits in craft.",
       "fingerprint": "725238efd87311ec4b9f3d4202e077961b863302c3e092aef046de2123a298ed",
@@ -698,13 +693,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You can do useful work at the edge of your knowledge while staying clear about where that edge lies.",
-      "fingerprint": "e667db4d42d9e80076e80eb1418b487be4a23f9c0595947b2a8222b3ed393542",
-      "source": "ai",
-      "slot": 498808,
-      "at": "2026-11-26T16:00:00.000Z"
-    },
     {
       "text": "Look for the assumption hidden in the phrase that is how it has to be.",
       "fingerprint": "d76669db63dbb4db971104a270c6d03af12a6490a9285aec25a5974d4b699351",
@@ -1873,6 +1861,13 @@
       "source": "ai",
       "slot": 498975,
       "at": "2026-12-03T15:00:30.749Z"
+    },
+    {
+      "text": "Keep one notebook or file where half-formed ideas can wait without cluttering today's focus.",
+      "fingerprint": "4b7c210411601007820bcffb155ec42579ff2daa3b7663ac8191e1a437bcb12e",
+      "source": "ai",
+      "slot": 498976,
+      "at": "2026-12-03T16:00:36.037Z"
     }
   ],
   "used": [
@@ -3463,6 +3458,10 @@
     {
       "fingerprint": "a2d9fec7dc39bede36de4a7339448466089be750c50bc1e049647c475ab516ac",
       "at": "2026-12-03T15:00:30.749Z"
+    },
+    {
+      "fingerprint": "4b7c210411601007820bcffb155ec42579ff2daa3b7663ac8191e1a437bcb12e",
+      "at": "2026-12-03T16:00:36.037Z"
     }
   ]
 }
