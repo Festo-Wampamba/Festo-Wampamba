@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-03T00:00:24.910Z",
+  "updatedAt": "2026-12-03T01:00:26.500Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Strong teams grow faster when admitting uncertainty feels safer than faking answers.",
-    "fingerprint": "9f4f9434bd42296a7bdb51580e33a80fc67dd63cf86e290a56cf3e8888828c64",
+    "text": "Stay anchored to what is true right now rather than rehearsing worst-case stories.",
+    "fingerprint": "60a31ab4616df1c8923c04cbe62fcc1bb1eb2c36ecd40c44016e061d3e791455",
     "source": "ai",
-    "slot": 498960,
-    "at": "2026-12-03T00:00:24.910Z"
+    "slot": 498961,
+    "at": "2026-12-03T01:00:26.500Z"
   },
   "pending": [
-    {
-      "text": "Stay anchored to what is true right now rather than rehearsing worst-case stories.",
-      "fingerprint": "60a31ab4616df1c8923c04cbe62fcc1bb1eb2c36ecd40c44016e061d3e791455",
-      "source": "ai"
-    },
     {
       "text": "Take time to understand why a rule exists before deciding whether it still serves the goal.",
       "fingerprint": "7f39f4b7772122a0b84f8fb5768e931562dd0a7051f861ffca46a00cb10a0ebc",
@@ -773,13 +768,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Keep a little room for being surprised by what you enjoy learning.",
-      "fingerprint": "27619b9c28f0fb8182a1d1d7aaa7941369a9720553ea4568eac8c16eb1519ff1",
-      "source": "ai",
-      "slot": 498793,
-      "at": "2026-11-26T01:00:00.000Z"
-    },
     {
       "text": "A plan deserves room to meet the actual person who has to carry it out.",
       "fingerprint": "6f055eacafbac0f3c76943aab1388e95924395c3818292a256054b0918e702d3",
@@ -1948,6 +1936,13 @@
       "source": "ai",
       "slot": 498960,
       "at": "2026-12-03T00:00:24.910Z"
+    },
+    {
+      "text": "Stay anchored to what is true right now rather than rehearsing worst-case stories.",
+      "fingerprint": "60a31ab4616df1c8923c04cbe62fcc1bb1eb2c36ecd40c44016e061d3e791455",
+      "source": "ai",
+      "slot": 498961,
+      "at": "2026-12-03T01:00:26.500Z"
     }
   ],
   "used": [
@@ -3478,6 +3473,10 @@
     {
       "fingerprint": "9f4f9434bd42296a7bdb51580e33a80fc67dd63cf86e290a56cf3e8888828c64",
       "at": "2026-12-03T00:00:24.910Z"
+    },
+    {
+      "fingerprint": "60a31ab4616df1c8923c04cbe62fcc1bb1eb2c36ecd40c44016e061d3e791455",
+      "at": "2026-12-03T01:00:26.500Z"
     }
   ]
 }
