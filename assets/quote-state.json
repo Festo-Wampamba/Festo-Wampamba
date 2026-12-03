@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-03T21:00:25.940Z",
+  "updatedAt": "2026-12-03T22:00:25.447Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "You are allowed to rest even when the to-do list still has items waiting.",
-    "fingerprint": "9309ea6d4567cb893cc3e4044fecb528a75494c6c2ea745965eefe6ae841ad78",
+    "text": "You do not have to finish everything by sundown to have made meaningful headway.",
+    "fingerprint": "805122f974da0b695c8f2efc8b4607d0329d01bfc6e7cd84f349d6894527824b",
     "source": "ai",
-    "slot": 498981,
-    "at": "2026-12-03T21:00:25.940Z"
+    "slot": 498982,
+    "at": "2026-12-03T22:00:25.447Z"
   },
   "pending": [
-    {
-      "text": "You do not have to finish everything by sundown to have made meaningful headway.",
-      "fingerprint": "805122f974da0b695c8f2efc8b4607d0329d01bfc6e7cd84f349d6894527824b",
-      "source": "ai"
-    },
     {
       "text": "Let your routines serve your life rather than turning your life into a performance of routines.",
       "fingerprint": "f1a4c93caf3930761fe4fb69652cc5b6c5152408cd95806aa0d40c9c7ca915f3",
@@ -668,13 +663,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You can take pride in work that makes a common task feel a little less frustrating.",
-      "fingerprint": "3448352209730fad80180aa03aea4025b4c14a0d1e285dda247a82d9510cccda",
-      "source": "ai",
-      "slot": 498814,
-      "at": "2026-11-26T22:00:23.648Z"
-    },
     {
       "text": "An unfinished page does not need an excuse. It may simply need another honest visit.",
       "fingerprint": "a2f928fd067d95db524cf56597c49833e1cc945a2fccc3e486440a8a8e8f5fdc",
@@ -1843,6 +1831,13 @@
       "source": "ai",
       "slot": 498981,
       "at": "2026-12-03T21:00:25.940Z"
+    },
+    {
+      "text": "You do not have to finish everything by sundown to have made meaningful headway.",
+      "fingerprint": "805122f974da0b695c8f2efc8b4607d0329d01bfc6e7cd84f349d6894527824b",
+      "source": "ai",
+      "slot": 498982,
+      "at": "2026-12-03T22:00:25.447Z"
     }
   ],
   "used": [
@@ -3457,6 +3452,10 @@
     {
       "fingerprint": "9309ea6d4567cb893cc3e4044fecb528a75494c6c2ea745965eefe6ae841ad78",
       "at": "2026-12-03T21:00:25.940Z"
+    },
+    {
+      "fingerprint": "805122f974da0b695c8f2efc8b4607d0329d01bfc6e7cd84f349d6894527824b",
+      "at": "2026-12-03T22:00:25.447Z"
     }
   ]
 }
