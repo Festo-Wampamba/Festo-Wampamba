@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-03T11:00:25.817Z",
+  "updatedAt": "2026-12-03T12:00:30.430Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A thoughtful constraint can spark better creativity than unlimited options ever do.",
-    "fingerprint": "96cf3fb8beb8596bb3e645d1d9f78c80cff36382f19b502ba33920874c52695d",
+    "text": "Keep returning to the craft with beginner's curiosity even as your experience deepens.",
+    "fingerprint": "78cdb415f79c22b070e718879103973f8fd18904d51078055cd65f900134886f",
     "source": "ai",
-    "slot": 498971,
-    "at": "2026-12-03T11:00:25.817Z"
+    "slot": 498972,
+    "at": "2026-12-03T12:00:30.430Z"
   },
   "pending": [
-    {
-      "text": "Keep returning to the craft with beginner's curiosity even as your experience deepens.",
-      "fingerprint": "78cdb415f79c22b070e718879103973f8fd18904d51078055cd65f900134886f",
-      "source": "ai"
-    },
     {
       "text": "A thoughtful pause before replying often saves an entire afternoon of rework.",
       "fingerprint": "8c019ded4dfb605e3288df4717cc286a49c755708ad9c3831ec49eae56023b78",
@@ -718,13 +713,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When a task becomes familiar, look for a chance to do it with more care rather than simply more speed.",
-      "fingerprint": "4f7b243f8a3cc82c71186aaa81d2dcd74c56f5cb20264943755a6695b8d35bc7",
-      "source": "ai",
-      "slot": 498804,
-      "at": "2026-11-26T12:00:00.000Z"
-    },
     {
       "text": "There may be something worth keeping in an approach that did not work as a whole.",
       "fingerprint": "bd732a07567393b238926ba90a71a4798714dc2f427068fb378387081a7a1ef9",
@@ -1893,6 +1881,13 @@
       "source": "ai",
       "slot": 498971,
       "at": "2026-12-03T11:00:25.817Z"
+    },
+    {
+      "text": "Keep returning to the craft with beginner's curiosity even as your experience deepens.",
+      "fingerprint": "78cdb415f79c22b070e718879103973f8fd18904d51078055cd65f900134886f",
+      "source": "ai",
+      "slot": 498972,
+      "at": "2026-12-03T12:00:30.430Z"
     }
   ],
   "used": [
@@ -3467,6 +3462,10 @@
     {
       "fingerprint": "96cf3fb8beb8596bb3e645d1d9f78c80cff36382f19b502ba33920874c52695d",
       "at": "2026-12-03T11:00:25.817Z"
+    },
+    {
+      "fingerprint": "78cdb415f79c22b070e718879103973f8fd18904d51078055cd65f900134886f",
+      "at": "2026-12-03T12:00:30.430Z"
     }
   ]
 }
