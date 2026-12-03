@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-03T17:00:25.637Z",
+  "updatedAt": "2026-12-03T18:00:37.828Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Leaving a system easier to understand than you found it is one of the best habits in craft.",
-    "fingerprint": "725238efd87311ec4b9f3d4202e077961b863302c3e092aef046de2123a298ed",
+    "text": "Give your full presence to one conversation at a time; people can feel the difference immediately.",
+    "fingerprint": "602e91c5deed074c11ae10e4153589a45464f646f9f29689648ab310429e7235",
     "source": "ai",
-    "slot": 498977,
-    "at": "2026-12-03T17:00:25.637Z"
+    "slot": 498978,
+    "at": "2026-12-03T18:00:37.828Z"
   },
   "pending": [
-    {
-      "text": "Give your full presence to one conversation at a time; people can feel the difference immediately.",
-      "fingerprint": "602e91c5deed074c11ae10e4153589a45464f646f9f29689648ab310429e7235",
-      "source": "ai"
-    },
     {
       "text": "Keep your feedback specific to the work so people can improve without feeling diminished.",
       "fingerprint": "1547b93bad07a6ad18f80171d5fa92720cfa7362f83c47931ccbe5f269132378",
@@ -688,13 +683,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You can leave space in a conversation for a thought that is still taking shape.",
-      "fingerprint": "358c98fe94fbabf52244f829f1e15e6ef430df77358c768fbf39e9c9155e4214",
-      "source": "ai",
-      "slot": 498810,
-      "at": "2026-11-26T18:00:00.000Z"
-    },
     {
       "text": "An ordinary act of follow-through can make someone else's part of the work less uncertain.",
       "fingerprint": "60ffedc9d460f0cd2182bf1d143c75f0c63d53d079db95018305bc08db763a23",
@@ -1863,6 +1851,13 @@
       "source": "ai",
       "slot": 498977,
       "at": "2026-12-03T17:00:25.637Z"
+    },
+    {
+      "text": "Give your full presence to one conversation at a time; people can feel the difference immediately.",
+      "fingerprint": "602e91c5deed074c11ae10e4153589a45464f646f9f29689648ab310429e7235",
+      "source": "ai",
+      "slot": 498978,
+      "at": "2026-12-03T18:00:37.828Z"
     }
   ],
   "used": [
@@ -3461,6 +3456,10 @@
     {
       "fingerprint": "725238efd87311ec4b9f3d4202e077961b863302c3e092aef046de2123a298ed",
       "at": "2026-12-03T17:00:25.637Z"
+    },
+    {
+      "fingerprint": "602e91c5deed074c11ae10e4153589a45464f646f9f29689648ab310429e7235",
+      "at": "2026-12-03T18:00:37.828Z"
     }
   ]
 }
