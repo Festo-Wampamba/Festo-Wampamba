@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-03T18:00:37.828Z",
+  "updatedAt": "2026-12-03T19:00:35.018Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Give your full presence to one conversation at a time; people can feel the difference immediately.",
-    "fingerprint": "602e91c5deed074c11ae10e4153589a45464f646f9f29689648ab310429e7235",
+    "text": "Keep your feedback specific to the work so people can improve without feeling diminished.",
+    "fingerprint": "1547b93bad07a6ad18f80171d5fa92720cfa7362f83c47931ccbe5f269132378",
     "source": "ai",
-    "slot": 498978,
-    "at": "2026-12-03T18:00:37.828Z"
+    "slot": 498979,
+    "at": "2026-12-03T19:00:35.018Z"
   },
   "pending": [
-    {
-      "text": "Keep your feedback specific to the work so people can improve without feeling diminished.",
-      "fingerprint": "1547b93bad07a6ad18f80171d5fa92720cfa7362f83c47931ccbe5f269132378",
-      "source": "ai"
-    },
     {
       "text": "Your best work often emerges right after you strip away the parts that were only there to impress.",
       "fingerprint": "c216a3070dd53beab829ee8d7d822351dac6abd660d2ac0e792827e05c17b945",
@@ -683,13 +678,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "An ordinary act of follow-through can make someone else's part of the work less uncertain.",
-      "fingerprint": "60ffedc9d460f0cd2182bf1d143c75f0c63d53d079db95018305bc08db763a23",
-      "source": "ai",
-      "slot": 498811,
-      "at": "2026-11-26T19:00:00.000Z"
-    },
     {
       "text": "Some days curiosity begins with wondering why an ordinary thing has always been done that way.",
       "fingerprint": "e5f99e86548a5503faa1f18e009e4267509645ff9e029ab3f67cdd41b41e55ba",
@@ -1858,6 +1846,13 @@
       "source": "ai",
       "slot": 498978,
       "at": "2026-12-03T18:00:37.828Z"
+    },
+    {
+      "text": "Keep your feedback specific to the work so people can improve without feeling diminished.",
+      "fingerprint": "1547b93bad07a6ad18f80171d5fa92720cfa7362f83c47931ccbe5f269132378",
+      "source": "ai",
+      "slot": 498979,
+      "at": "2026-12-03T19:00:35.018Z"
     }
   ],
   "used": [
@@ -3460,6 +3455,10 @@
     {
       "fingerprint": "602e91c5deed074c11ae10e4153589a45464f646f9f29689648ab310429e7235",
       "at": "2026-12-03T18:00:37.828Z"
+    },
+    {
+      "fingerprint": "1547b93bad07a6ad18f80171d5fa92720cfa7362f83c47931ccbe5f269132378",
+      "at": "2026-12-03T19:00:35.018Z"
     }
   ]
 }
