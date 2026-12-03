@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-03T13:00:28.401Z",
+  "updatedAt": "2026-12-03T14:00:34.832Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A thoughtful pause before replying often saves an entire afternoon of rework.",
-    "fingerprint": "8c019ded4dfb605e3288df4717cc286a49c755708ad9c3831ec49eae56023b78",
+    "text": "Teach a concept in plain language and you will immediately discover where your grasp is thin.",
+    "fingerprint": "6c409ff1b7fa08aa5ba81857482cd759c29fbc80aa1f587648b87eb6331c69a7",
     "source": "ai",
-    "slot": 498973,
-    "at": "2026-12-03T13:00:28.401Z"
+    "slot": 498974,
+    "at": "2026-12-03T14:00:34.832Z"
   },
   "pending": [
-    {
-      "text": "Teach a concept in plain language and you will immediately discover where your grasp is thin.",
-      "fingerprint": "6c409ff1b7fa08aa5ba81857482cd759c29fbc80aa1f587648b87eb6331c69a7",
-      "source": "ai"
-    },
     {
       "text": "Keep your learning public enough to stay accountable and private enough to stay honest.",
       "fingerprint": "a2d9fec7dc39bede36de4a7339448466089be750c50bc1e049647c475ab516ac",
@@ -708,13 +703,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Let the people who care about you know what kind of encouragement would actually be helpful.",
-      "fingerprint": "8a52ea6745ad9c1195a8299503e92a8dbefac2ef293bcf021079f56efd5923de",
-      "source": "ai",
-      "slot": 498806,
-      "at": "2026-11-26T14:00:00.850Z"
-    },
     {
       "text": "Notice the difference between a deadline the work requires and a hurry you have learned to carry.",
       "fingerprint": "836d0cd402f6a7852295169eea46e22239a95c9095b9c1ef2733dbcaa9817514",
@@ -1883,6 +1871,13 @@
       "source": "ai",
       "slot": 498973,
       "at": "2026-12-03T13:00:28.401Z"
+    },
+    {
+      "text": "Teach a concept in plain language and you will immediately discover where your grasp is thin.",
+      "fingerprint": "6c409ff1b7fa08aa5ba81857482cd759c29fbc80aa1f587648b87eb6331c69a7",
+      "source": "ai",
+      "slot": 498974,
+      "at": "2026-12-03T14:00:34.832Z"
     }
   ],
   "used": [
@@ -3465,6 +3460,10 @@
     {
       "fingerprint": "8c019ded4dfb605e3288df4717cc286a49c755708ad9c3831ec49eae56023b78",
       "at": "2026-12-03T13:00:28.401Z"
+    },
+    {
+      "fingerprint": "6c409ff1b7fa08aa5ba81857482cd759c29fbc80aa1f587648b87eb6331c69a7",
+      "at": "2026-12-03T14:00:34.832Z"
     }
   ]
 }
