@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-03T06:00:27.266Z",
+  "updatedAt": "2026-12-03T07:00:30.099Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Leave room in your week for unhurried thinking; that is where your clearest choices begin.",
-    "fingerprint": "bcef7daf06006ea36e16ba7d0f04f5a6b48c726f0029132656374237bfa67c9f",
+    "text": "Give difficult conversations the calm attention they deserve instead of rushing past them.",
+    "fingerprint": "8e3f7f6b552b38ca803892fc0b59f5aae2dfeed5d206be6bd413c6bc61e1d33a",
     "source": "ai",
-    "slot": 498966,
-    "at": "2026-12-03T06:00:27.266Z"
+    "slot": 498967,
+    "at": "2026-12-03T07:00:30.099Z"
   },
   "pending": [
-    {
-      "text": "Give difficult conversations the calm attention they deserve instead of rushing past them.",
-      "fingerprint": "8e3f7f6b552b38ca803892fc0b59f5aae2dfeed5d206be6bd413c6bc61e1d33a",
-      "source": "ai"
-    },
     {
       "text": "You learn more from shipping something modest than from polishing an idea nobody ever sees.",
       "fingerprint": "9def5f155d99bc743746fa9a1e14194a4dcac122ae4195bc259a66964580ff56",
@@ -743,13 +738,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "There may be a useful skill inside the task you find tedious. Look for what the repetition is asking you to notice.",
-      "fingerprint": "4b0703f46f532a514e06a7183f408de217ed7a4255020a2b8b30b919db0f934f",
-      "source": "ai",
-      "slot": 498799,
-      "at": "2026-11-26T07:00:00.000Z"
-    },
     {
       "text": "You can care deeply about an outcome while speaking gently about the person who is still working toward it.",
       "fingerprint": "21e74f17a3ed3c4efede1756ed5eb50ce1345d1e25de450e4ca06957f448d745",
@@ -1918,6 +1906,13 @@
       "source": "ai",
       "slot": 498966,
       "at": "2026-12-03T06:00:27.266Z"
+    },
+    {
+      "text": "Give difficult conversations the calm attention they deserve instead of rushing past them.",
+      "fingerprint": "8e3f7f6b552b38ca803892fc0b59f5aae2dfeed5d206be6bd413c6bc61e1d33a",
+      "source": "ai",
+      "slot": 498967,
+      "at": "2026-12-03T07:00:30.099Z"
     }
   ],
   "used": [
@@ -3472,6 +3467,10 @@
     {
       "fingerprint": "bcef7daf06006ea36e16ba7d0f04f5a6b48c726f0029132656374237bfa67c9f",
       "at": "2026-12-03T06:00:27.266Z"
+    },
+    {
+      "fingerprint": "8e3f7f6b552b38ca803892fc0b59f5aae2dfeed5d206be6bd413c6bc61e1d33a",
+      "at": "2026-12-03T07:00:30.099Z"
     }
   ]
 }
