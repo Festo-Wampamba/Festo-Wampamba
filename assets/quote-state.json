@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-03T04:00:25.546Z",
+  "updatedAt": "2026-12-03T05:00:26.117Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Treat your calendar like a budget; every yes quietly spends hours from somewhere else.",
-    "fingerprint": "4530a61fcdac3d81ea33584ae1fd819cbf3eb157180396e990ab299b1a5ddb27",
+    "text": "Make space for hobbies that expect nothing from you except enjoyment and presence.",
+    "fingerprint": "c4277f7c3e6137157a29f1bb844565a26a275c95f3100ec8606e3a78a915588c",
     "source": "ai",
-    "slot": 498964,
-    "at": "2026-12-03T04:00:25.546Z"
+    "slot": 498965,
+    "at": "2026-12-03T05:00:26.117Z"
   },
   "pending": [
-    {
-      "text": "Make space for hobbies that expect nothing from you except enjoyment and presence.",
-      "fingerprint": "c4277f7c3e6137157a29f1bb844565a26a275c95f3100ec8606e3a78a915588c",
-      "source": "ai"
-    },
     {
       "text": "Leave room in your week for unhurried thinking; that is where your clearest choices begin.",
       "fingerprint": "bcef7daf06006ea36e16ba7d0f04f5a6b48c726f0029132656374237bfa67c9f",
@@ -753,13 +748,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "An answer can be useful for today without becoming an opinion you must defend forever.",
-      "fingerprint": "7656de58aa20c4f745447098fa9956f1cd03f4c2f084e85f284676007b9d3167",
-      "source": "ai",
-      "slot": 498797,
-      "at": "2026-11-26T05:00:00.000Z"
-    },
     {
       "text": "The part of the task you now do calmly may once have required most of your concentration.",
       "fingerprint": "3543d3a5ddf212ff67557af99cbe070f5eec94b0875d77bb8b5dc14cf27484a8",
@@ -1928,6 +1916,13 @@
       "source": "ai",
       "slot": 498964,
       "at": "2026-12-03T04:00:25.546Z"
+    },
+    {
+      "text": "Make space for hobbies that expect nothing from you except enjoyment and presence.",
+      "fingerprint": "c4277f7c3e6137157a29f1bb844565a26a275c95f3100ec8606e3a78a915588c",
+      "source": "ai",
+      "slot": 498965,
+      "at": "2026-12-03T05:00:26.117Z"
     }
   ],
   "used": [
@@ -3474,6 +3469,10 @@
     {
       "fingerprint": "4530a61fcdac3d81ea33584ae1fd819cbf3eb157180396e990ab299b1a5ddb27",
       "at": "2026-12-03T04:00:25.546Z"
+    },
+    {
+      "fingerprint": "c4277f7c3e6137157a29f1bb844565a26a275c95f3100ec8606e3a78a915588c",
+      "at": "2026-12-03T05:00:26.117Z"
     }
   ]
 }
