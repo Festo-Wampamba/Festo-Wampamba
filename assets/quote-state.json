@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-03T09:00:29.485Z",
+  "updatedAt": "2026-12-03T10:00:24.261Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Step away from perfectionism long enough to let real-world feedback sharpen your work.",
-    "fingerprint": "9243c65bd66ce870a48da80ecb66ce22466067758b1632935dca020602c54b62",
+    "text": "Protect at least one quiet block each day for work that actually requires deep thought.",
+    "fingerprint": "7e3af0c6b9f160c0f14454bde292632b95b85faef7dedfdd75d99c63f25419a1",
     "source": "ai",
-    "slot": 498969,
-    "at": "2026-12-03T09:00:29.485Z"
+    "slot": 498970,
+    "at": "2026-12-03T10:00:24.261Z"
   },
   "pending": [
-    {
-      "text": "Protect at least one quiet block each day for work that actually requires deep thought.",
-      "fingerprint": "7e3af0c6b9f160c0f14454bde292632b95b85faef7dedfdd75d99c63f25419a1",
-      "source": "ai"
-    },
     {
       "text": "A thoughtful constraint can spark better creativity than unlimited options ever do.",
       "fingerprint": "96cf3fb8beb8596bb3e645d1d9f78c80cff36382f19b502ba33920874c52695d",
@@ -728,13 +723,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Notice the moments when your work makes room for someone else to contribute an idea.",
-      "fingerprint": "a2605a677548cd6a0d22aac37a3a1b86e12ea9f44f02e455792c69205085e66a",
-      "source": "ai",
-      "slot": 498802,
-      "at": "2026-11-26T10:00:00.000Z"
-    },
     {
       "text": "The wish to do careful work does not require turning every small error into a long private argument.",
       "fingerprint": "0da98b5b1d7f6396796031591c54708884a03f6095a2fb9428fd75fcf945cf74",
@@ -1903,6 +1891,13 @@
       "source": "ai",
       "slot": 498969,
       "at": "2026-12-03T09:00:29.485Z"
+    },
+    {
+      "text": "Protect at least one quiet block each day for work that actually requires deep thought.",
+      "fingerprint": "7e3af0c6b9f160c0f14454bde292632b95b85faef7dedfdd75d99c63f25419a1",
+      "source": "ai",
+      "slot": 498970,
+      "at": "2026-12-03T10:00:24.261Z"
     }
   ],
   "used": [
@@ -3469,6 +3464,10 @@
     {
       "fingerprint": "9243c65bd66ce870a48da80ecb66ce22466067758b1632935dca020602c54b62",
       "at": "2026-12-03T09:00:29.485Z"
+    },
+    {
+      "fingerprint": "7e3af0c6b9f160c0f14454bde292632b95b85faef7dedfdd75d99c63f25419a1",
+      "at": "2026-12-03T10:00:24.261Z"
     }
   ]
 }
