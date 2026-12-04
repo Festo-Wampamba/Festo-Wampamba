@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-04T06:00:27.621Z",
+  "updatedAt": "2026-12-04T07:00:23.904Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Checking the logs before changing the code is a mindset that applies well beyond software.",
-    "fingerprint": "fa68fd18dcdd265f45ef61437816b811dce133ac31d865f3555e1598f2a87f01",
+    "text": "Speak plainly about risks early while there is still plenty of room to steer around them.",
+    "fingerprint": "ca3d6e9dea9b11925fd99fe6c1210bc80b933c6559fd003af6e5c44e04853544",
     "source": "ai",
-    "slot": 498990,
-    "at": "2026-12-04T06:00:27.621Z"
+    "slot": 498991,
+    "at": "2026-12-04T07:00:23.904Z"
   },
   "pending": [
-    {
-      "text": "Speak plainly about risks early while there is still plenty of room to steer around them.",
-      "fingerprint": "ca3d6e9dea9b11925fd99fe6c1210bc80b933c6559fd003af6e5c44e04853544",
-      "source": "ai"
-    },
     {
       "text": "An afternoon spent simplifying a messy process saves hours every month afterward.",
       "fingerprint": "22666d518c790d015dcd6b88f5a5ae816b9033e5983b54a3a8226bd3412e9ed1",
@@ -623,13 +618,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You can offer a useful observation without being responsible for solving the entire situation.",
-      "fingerprint": "bef4158943ae07c9ece55897dc7d13d19d5a3758a5f3cb02873c6a98beffd5a4",
-      "source": "ai",
-      "slot": 498823,
-      "at": "2026-11-27T07:00:36.593Z"
-    },
     {
       "text": "You can welcome a challenge and still ask for clear instructions, fair time, and a place to start.",
       "fingerprint": "726066fa3a23bebf778109eb5d7fbcbd6a6dd0b8cadcd102a34e97f9aeeef253",
@@ -1798,6 +1786,13 @@
       "source": "ai",
       "slot": 498990,
       "at": "2026-12-04T06:00:27.621Z"
+    },
+    {
+      "text": "Speak plainly about risks early while there is still plenty of room to steer around them.",
+      "fingerprint": "ca3d6e9dea9b11925fd99fe6c1210bc80b933c6559fd003af6e5c44e04853544",
+      "source": "ai",
+      "slot": 498991,
+      "at": "2026-12-04T07:00:23.904Z"
     }
   ],
   "used": [
@@ -3448,6 +3443,10 @@
     {
       "fingerprint": "fa68fd18dcdd265f45ef61437816b811dce133ac31d865f3555e1598f2a87f01",
       "at": "2026-12-04T06:00:27.621Z"
+    },
+    {
+      "fingerprint": "ca3d6e9dea9b11925fd99fe6c1210bc80b933c6559fd003af6e5c44e04853544",
+      "at": "2026-12-04T07:00:23.904Z"
     }
   ]
 }
