@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-04T19:00:29.913Z",
+  "updatedAt": "2026-12-04T20:00:26.308Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "If a plan only works on your best day, simplify it until it works on an average day.",
-    "fingerprint": "84b02532103eeb56b71618d640f5d33f44ac5e48b9184e43e5b5013faa1442ed",
+    "text": "Progress accelerates when you stop hiding rough work from people who want to help you improve.",
+    "fingerprint": "27bf17ede590112db5ddfe654ad9d9bf8ad047924d198cf669247fe344bd8cd5",
     "source": "ai",
-    "slot": 499003,
-    "at": "2026-12-04T19:00:29.913Z"
+    "slot": 499004,
+    "at": "2026-12-04T20:00:26.308Z"
   },
   "pending": [
-    {
-      "text": "Progress accelerates when you stop hiding rough work from people who want to help you improve.",
-      "fingerprint": "27bf17ede590112db5ddfe654ad9d9bf8ad047924d198cf669247fe344bd8cd5",
-      "source": "ai"
-    },
     {
       "text": "The craft you care about deserves patience when progress feels invisible.",
       "fingerprint": "228b5d28e3c03e979ef3ebfdd2d2c0ac3fd4166057d365348cab6966f9c4fa45",
@@ -558,13 +553,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Notice what you do with more ease now, and give some credit to the practice that became hard to see.",
-      "fingerprint": "f373627b3223e160e8c1a6019a9b63ad4cabc688dd717494258026505a027c13",
-      "source": "ai",
-      "slot": 498836,
-      "at": "2026-11-27T20:00:23.543Z"
-    },
     {
       "text": "The days that teach you patience may leave few finished things, but they can still change how you approach the work.",
       "fingerprint": "035ce4c079b92ad2c79bcd89e1c539a3b1947a55cd4583b8d99d416832e2c5d0",
@@ -1733,6 +1721,13 @@
       "source": "ai",
       "slot": 499003,
       "at": "2026-12-04T19:00:29.913Z"
+    },
+    {
+      "text": "Progress accelerates when you stop hiding rough work from people who want to help you improve.",
+      "fingerprint": "27bf17ede590112db5ddfe654ad9d9bf8ad047924d198cf669247fe344bd8cd5",
+      "source": "ai",
+      "slot": 499004,
+      "at": "2026-12-04T20:00:26.308Z"
     }
   ],
   "used": [
@@ -3435,6 +3430,10 @@
     {
       "fingerprint": "84b02532103eeb56b71618d640f5d33f44ac5e48b9184e43e5b5013faa1442ed",
       "at": "2026-12-04T19:00:29.913Z"
+    },
+    {
+      "fingerprint": "27bf17ede590112db5ddfe654ad9d9bf8ad047924d198cf669247fe344bd8cd5",
+      "at": "2026-12-04T20:00:26.308Z"
     }
   ]
 }
