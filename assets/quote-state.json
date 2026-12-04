@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-04T02:00:26.751Z",
+  "updatedAt": "2026-12-04T03:00:25.622Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "The most useful mentors are often the ones who ask one clear question and let you think.",
-    "fingerprint": "fd8fc047c6524a3a2400bb7b73e5f1d0f2ee13639637977a9fbad85050bcad08",
+    "text": "Let your standards motivate careful work instead of paralyzing you before you begin.",
+    "fingerprint": "73af36e3d08ad8f940af3f5b3d405152ca4a1936ac7cb2608f43d06634382557",
     "source": "ai",
-    "slot": 498986,
-    "at": "2026-12-04T02:00:26.751Z"
+    "slot": 498987,
+    "at": "2026-12-04T03:00:25.622Z"
   },
   "pending": [
-    {
-      "text": "Let your standards motivate careful work instead of paralyzing you before you begin.",
-      "fingerprint": "73af36e3d08ad8f940af3f5b3d405152ca4a1936ac7cb2608f43d06634382557",
-      "source": "ai"
-    },
     {
       "text": "Let the next small step be honest, manageable, and aimed at something that genuinely matters.",
       "fingerprint": "57ae0ae52f7295825def631401620fd7a4540c6873a78d254367989c52c75f71",
@@ -643,13 +638,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A plan made together can be stronger for including the needs that people were hesitant to mention.",
-      "fingerprint": "2de0db65a5cd53d0a406a63371ab399f56aeefd025f1dace3e2380259462067e",
-      "source": "ai",
-      "slot": 498819,
-      "at": "2026-11-27T03:00:30.822Z"
-    },
     {
       "text": "A practice session can have one purpose: to become more familiar with something that currently feels strange.",
       "fingerprint": "332538d0f6c2b9dba8337f7b7c6be1422d1cc36b7a1cca3ff928bdd7a971b176",
@@ -1818,6 +1806,13 @@
       "source": "ai",
       "slot": 498986,
       "at": "2026-12-04T02:00:26.751Z"
+    },
+    {
+      "text": "Let your standards motivate careful work instead of paralyzing you before you begin.",
+      "fingerprint": "73af36e3d08ad8f940af3f5b3d405152ca4a1936ac7cb2608f43d06634382557",
+      "source": "ai",
+      "slot": 498987,
+      "at": "2026-12-04T03:00:25.622Z"
     }
   ],
   "used": [
@@ -3452,6 +3447,10 @@
     {
       "fingerprint": "fd8fc047c6524a3a2400bb7b73e5f1d0f2ee13639637977a9fbad85050bcad08",
       "at": "2026-12-04T02:00:26.751Z"
+    },
+    {
+      "fingerprint": "73af36e3d08ad8f940af3f5b3d405152ca4a1936ac7cb2608f43d06634382557",
+      "at": "2026-12-04T03:00:25.622Z"
     }
   ]
 }
