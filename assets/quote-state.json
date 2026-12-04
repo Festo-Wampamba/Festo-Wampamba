@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-04T08:00:26.882Z",
+  "updatedAt": "2026-12-04T09:00:24.163Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "An afternoon spent simplifying a messy process saves hours every month afterward.",
-    "fingerprint": "22666d518c790d015dcd6b88f5a5ae816b9033e5983b54a3a8226bd3412e9ed1",
+    "text": "Treat every finished milestone as a moment to breathe before sprinting toward the next one.",
+    "fingerprint": "dcdb15e0debca17daea25928ad44aae812be74739b8d5f16ae2f54735c3c58ce",
     "source": "ai",
-    "slot": 498992,
-    "at": "2026-12-04T08:00:26.882Z"
+    "slot": 498993,
+    "at": "2026-12-04T09:00:24.163Z"
   },
   "pending": [
-    {
-      "text": "Treat every finished milestone as a moment to breathe before sprinting toward the next one.",
-      "fingerprint": "dcdb15e0debca17daea25928ad44aae812be74739b8d5f16ae2f54735c3c58ce",
-      "source": "ai"
-    },
     {
       "text": "Learning to ask better follow-up questions unlocks depth faster than trying to memorize everything.",
       "fingerprint": "d6416f2f634dcc2fc207710015b54d482b12b36ee5e5daa1af3f0c56744e70bf",
@@ -613,13 +608,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Consider keeping a record of what surprised you, not only a record of what you completed.",
-      "fingerprint": "9ae8072ef3553ed8a8fd9a955a700c4dfeab93259e1925137e88abfe35b4631b",
-      "source": "ai",
-      "slot": 498825,
-      "at": "2026-11-27T09:00:25.194Z"
-    },
     {
       "text": "A person who learns differently from you may help you notice another route into the same subject.",
       "fingerprint": "47a7f32f687075384f86c8435eb6afd4f293d9ca810b0ea1d750c42055ff2d9d",
@@ -1788,6 +1776,13 @@
       "source": "ai",
       "slot": 498992,
       "at": "2026-12-04T08:00:26.882Z"
+    },
+    {
+      "text": "Treat every finished milestone as a moment to breathe before sprinting toward the next one.",
+      "fingerprint": "dcdb15e0debca17daea25928ad44aae812be74739b8d5f16ae2f54735c3c58ce",
+      "source": "ai",
+      "slot": 498993,
+      "at": "2026-12-04T09:00:24.163Z"
     }
   ],
   "used": [
@@ -3446,6 +3441,10 @@
     {
       "fingerprint": "22666d518c790d015dcd6b88f5a5ae816b9033e5983b54a3a8226bd3412e9ed1",
       "at": "2026-12-04T08:00:26.882Z"
+    },
+    {
+      "fingerprint": "dcdb15e0debca17daea25928ad44aae812be74739b8d5f16ae2f54735c3c58ce",
+      "at": "2026-12-04T09:00:24.163Z"
     }
   ]
 }
