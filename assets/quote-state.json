@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-04T04:00:30.123Z",
+  "updatedAt": "2026-12-04T05:00:27.179Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Let the next small step be honest, manageable, and aimed at something that genuinely matters.",
-    "fingerprint": "57ae0ae52f7295825def631401620fd7a4540c6873a78d254367989c52c75f71",
+    "text": "Protect time to think long-term so daily emergencies do not quietly decide your direction.",
+    "fingerprint": "a463bfb8bffe04d6376d40f0579a024e0fea197015956f6f6ffd42b3390d1c32",
     "source": "ai",
-    "slot": 498988,
-    "at": "2026-12-04T04:00:30.123Z"
+    "slot": 498989,
+    "at": "2026-12-04T05:00:27.179Z"
   },
   "pending": [
-    {
-      "text": "Protect time to think long-term so daily emergencies do not quietly decide your direction.",
-      "fingerprint": "a463bfb8bffe04d6376d40f0579a024e0fea197015956f6f6ffd42b3390d1c32",
-      "source": "ai"
-    },
     {
       "text": "Checking the logs before changing the code is a mindset that applies well beyond software.",
       "fingerprint": "fa68fd18dcdd265f45ef61437816b811dce133ac31d865f3555e1598f2a87f01",
@@ -633,13 +628,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Rest can be an ordinary part of the week rather than a special event you must justify.",
-      "fingerprint": "619ef82e6bd904ce91e162751d3cfc5998e1c1f3600b99da35fc139f9939223b",
-      "source": "ai",
-      "slot": 498821,
-      "at": "2026-11-27T05:00:27.166Z"
-    },
     {
       "text": "You may need to learn the setting as well as the skill. Give yourself room to understand how people work together.",
       "fingerprint": "e4f27fec6d1163d2aa3d7bba71ee0f66058b9f30876e2ab8f15e6ff5546506f5",
@@ -1808,6 +1796,13 @@
       "source": "ai",
       "slot": 498988,
       "at": "2026-12-04T04:00:30.123Z"
+    },
+    {
+      "text": "Protect time to think long-term so daily emergencies do not quietly decide your direction.",
+      "fingerprint": "a463bfb8bffe04d6376d40f0579a024e0fea197015956f6f6ffd42b3390d1c32",
+      "source": "ai",
+      "slot": 498989,
+      "at": "2026-12-04T05:00:27.179Z"
     }
   ],
   "used": [
@@ -3450,6 +3445,10 @@
     {
       "fingerprint": "57ae0ae52f7295825def631401620fd7a4540c6873a78d254367989c52c75f71",
       "at": "2026-12-04T04:00:30.123Z"
+    },
+    {
+      "fingerprint": "a463bfb8bffe04d6376d40f0579a024e0fea197015956f6f6ffd42b3390d1c32",
+      "at": "2026-12-04T05:00:27.179Z"
     }
   ]
 }
