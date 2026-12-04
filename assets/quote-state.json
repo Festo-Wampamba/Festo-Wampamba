@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-04T14:00:26.068Z",
+  "updatedAt": "2026-12-04T15:00:30.493Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Slowing down for ten seconds to check the direction prevents running fast down the wrong road.",
-    "fingerprint": "f2cb8d924c6994231fd3da4af6dc89d882e971328274824cab788602f6e874d3",
+    "text": "Clear expectations prevent far more conflict than heroic last-minute rescues ever solve.",
+    "fingerprint": "596e6619a89b04e1e60cc3b13ad17a49cf9efd399e88bc42079d1174ede10c7d",
     "source": "ai",
-    "slot": 498998,
-    "at": "2026-12-04T14:00:26.068Z"
+    "slot": 498999,
+    "at": "2026-12-04T15:00:30.493Z"
   },
   "pending": [
-    {
-      "text": "Clear expectations prevent far more conflict than heroic last-minute rescues ever solve.",
-      "fingerprint": "596e6619a89b04e1e60cc3b13ad17a49cf9efd399e88bc42079d1174ede10c7d",
-      "source": "ai"
-    },
     {
       "text": "Choose one priority to finish cleanly before letting three new ideas compete for attention.",
       "fingerprint": "78f92c7d2cd8422005e4825bd86ae0ee0b8b4269d83733b212012d34b1a9cfd9",
@@ -583,13 +578,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A small piece of work done with attention can be a satisfying place to stop for the day.",
-      "fingerprint": "2a258b48cceda35265d4c02e523734d6e77de4e7f026dc45447846ba625d6e06",
-      "source": "ai",
-      "slot": 498831,
-      "at": "2026-11-27T15:00:29.005Z"
-    },
     {
       "text": "An idea becomes easier to discuss when you give it an example someone else can examine.",
       "fingerprint": "671e93b797ed6f37cd4cdf8556f76419a3790a041a6738258fa40a2e32ebe075",
@@ -1758,6 +1746,13 @@
       "source": "ai",
       "slot": 498998,
       "at": "2026-12-04T14:00:26.068Z"
+    },
+    {
+      "text": "Clear expectations prevent far more conflict than heroic last-minute rescues ever solve.",
+      "fingerprint": "596e6619a89b04e1e60cc3b13ad17a49cf9efd399e88bc42079d1174ede10c7d",
+      "source": "ai",
+      "slot": 498999,
+      "at": "2026-12-04T15:00:30.493Z"
     }
   ],
   "used": [
@@ -3440,6 +3435,10 @@
     {
       "fingerprint": "f2cb8d924c6994231fd3da4af6dc89d882e971328274824cab788602f6e874d3",
       "at": "2026-12-04T14:00:26.068Z"
+    },
+    {
+      "fingerprint": "596e6619a89b04e1e60cc3b13ad17a49cf9efd399e88bc42079d1174ede10c7d",
+      "at": "2026-12-04T15:00:30.493Z"
     }
   ]
 }
