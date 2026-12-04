@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-04T17:00:26.942Z",
+  "updatedAt": "2026-12-04T18:00:33.170Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Before optimizing a step, pause to check whether that step needs to exist at all.",
-    "fingerprint": "48393da65dd67082a0f705cb7c0a77e0e01567b18117e89804cf047c35dbbf93",
+    "text": "Keep building evidence that you can learn hard things one patient session at a time.",
+    "fingerprint": "9d97b122951ba93416087e3125b4b50d09b3d51ee7a862c09323dc1a053a678b",
     "source": "ai",
-    "slot": 499001,
-    "at": "2026-12-04T17:00:26.942Z"
+    "slot": 499002,
+    "at": "2026-12-04T18:00:33.170Z"
   },
   "pending": [
-    {
-      "text": "Keep building evidence that you can learn hard things one patient session at a time.",
-      "fingerprint": "9d97b122951ba93416087e3125b4b50d09b3d51ee7a862c09323dc1a053a678b",
-      "source": "ai"
-    },
     {
       "text": "If a plan only works on your best day, simplify it until it works on an average day.",
       "fingerprint": "84b02532103eeb56b71618d640f5d33f44ac5e48b9184e43e5b5013faa1442ed",
@@ -568,13 +563,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Leaving a tool ready for its next use is one modest way to support the work you care about.",
-      "fingerprint": "a4a3b6071ab0e7870344d6dc1296c08b5f918a833f0542e40c723077a582eb13",
-      "source": "ai",
-      "slot": 498834,
-      "at": "2026-11-27T18:00:29.800Z"
-    },
     {
       "text": "A day can be full of care even when very little on the task list gets crossed out.",
       "fingerprint": "823c05bc0581c807f3f1d500a6ee5b6d366e2f15882604a664c9f4f02e3e749e",
@@ -1743,6 +1731,13 @@
       "source": "ai",
       "slot": 499001,
       "at": "2026-12-04T17:00:26.942Z"
+    },
+    {
+      "text": "Keep building evidence that you can learn hard things one patient session at a time.",
+      "fingerprint": "9d97b122951ba93416087e3125b4b50d09b3d51ee7a862c09323dc1a053a678b",
+      "source": "ai",
+      "slot": 499002,
+      "at": "2026-12-04T18:00:33.170Z"
     }
   ],
   "used": [
@@ -3437,6 +3432,10 @@
     {
       "fingerprint": "48393da65dd67082a0f705cb7c0a77e0e01567b18117e89804cf047c35dbbf93",
       "at": "2026-12-04T17:00:26.942Z"
+    },
+    {
+      "fingerprint": "9d97b122951ba93416087e3125b4b50d09b3d51ee7a862c09323dc1a053a678b",
+      "at": "2026-12-04T18:00:33.170Z"
     }
   ]
 }
