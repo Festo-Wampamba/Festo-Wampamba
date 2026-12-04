@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-04T21:00:26.252Z",
+  "updatedAt": "2026-12-04T22:00:27.323Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "The craft you care about deserves patience when progress feels invisible.",
-    "fingerprint": "228b5d28e3c03e979ef3ebfdd2d2c0ac3fd4166057d365348cab6966f9c4fa45",
+    "text": "A curious mindset ages far better than the need to always look like the smartest person present.",
+    "fingerprint": "d0066849ab92f6fed3387917ad5774405ca89f5a78567f72ef1f9e4a2ce10346",
     "source": "ai",
-    "slot": 499005,
-    "at": "2026-12-04T21:00:26.252Z"
+    "slot": 499006,
+    "at": "2026-12-04T22:00:27.323Z"
   },
   "pending": [
-    {
-      "text": "A curious mindset ages far better than the need to always look like the smartest person present.",
-      "fingerprint": "d0066849ab92f6fed3387917ad5774405ca89f5a78567f72ef1f9e4a2ce10346",
-      "source": "ai"
-    },
     {
       "text": "If a commitment no longer fits your season, renegotiate it honestly instead of quietly fading.",
       "fingerprint": "aafd9b6b008cfb06df4c28298c75e4c30023e36c8dab3201ea456b7f3ad9ba2e",
@@ -548,13 +543,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "The simple version of a task can reveal what matters before you spend time adding more.",
-      "fingerprint": "cce73ca24529b5c71f715b3f28d5aa84493d7b6572d55c758d0bee24ad00cbb6",
-      "source": "ai",
-      "slot": 498838,
-      "at": "2026-11-27T22:00:23.225Z"
-    },
     {
       "text": "Your interest in a topic does not need to survive an audience test before it deserves a notebook page.",
       "fingerprint": "f003506e01f72f7ef9d757622eb14efbef731d01a9c7f5addde40bdd1eb69492",
@@ -1723,6 +1711,13 @@
       "source": "ai",
       "slot": 499005,
       "at": "2026-12-04T21:00:26.252Z"
+    },
+    {
+      "text": "A curious mindset ages far better than the need to always look like the smartest person present.",
+      "fingerprint": "d0066849ab92f6fed3387917ad5774405ca89f5a78567f72ef1f9e4a2ce10346",
+      "source": "ai",
+      "slot": 499006,
+      "at": "2026-12-04T22:00:27.323Z"
     }
   ],
   "used": [
@@ -3433,6 +3428,10 @@
     {
       "fingerprint": "228b5d28e3c03e979ef3ebfdd2d2c0ac3fd4166057d365348cab6966f9c4fa45",
       "at": "2026-12-04T21:00:26.252Z"
+    },
+    {
+      "fingerprint": "d0066849ab92f6fed3387917ad5774405ca89f5a78567f72ef1f9e4a2ce10346",
+      "at": "2026-12-04T22:00:27.323Z"
     }
   ]
 }
