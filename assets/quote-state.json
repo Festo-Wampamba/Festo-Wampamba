@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-04T05:00:27.179Z",
+  "updatedAt": "2026-12-04T06:00:27.621Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Protect time to think long-term so daily emergencies do not quietly decide your direction.",
-    "fingerprint": "a463bfb8bffe04d6376d40f0579a024e0fea197015956f6f6ffd42b3390d1c32",
+    "text": "Checking the logs before changing the code is a mindset that applies well beyond software.",
+    "fingerprint": "fa68fd18dcdd265f45ef61437816b811dce133ac31d865f3555e1598f2a87f01",
     "source": "ai",
-    "slot": 498989,
-    "at": "2026-12-04T05:00:27.179Z"
+    "slot": 498990,
+    "at": "2026-12-04T06:00:27.621Z"
   },
   "pending": [
-    {
-      "text": "Checking the logs before changing the code is a mindset that applies well beyond software.",
-      "fingerprint": "fa68fd18dcdd265f45ef61437816b811dce133ac31d865f3555e1598f2a87f01",
-      "source": "ai"
-    },
     {
       "text": "Speak plainly about risks early while there is still plenty of room to steer around them.",
       "fingerprint": "ca3d6e9dea9b11925fd99fe6c1210bc80b933c6559fd003af6e5c44e04853544",
@@ -628,13 +623,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You may need to learn the setting as well as the skill. Give yourself room to understand how people work together.",
-      "fingerprint": "e4f27fec6d1163d2aa3d7bba71ee0f66058b9f30876e2ab8f15e6ff5546506f5",
-      "source": "ai",
-      "slot": 498822,
-      "at": "2026-11-27T06:00:27.301Z"
-    },
     {
       "text": "You can offer a useful observation without being responsible for solving the entire situation.",
       "fingerprint": "bef4158943ae07c9ece55897dc7d13d19d5a3758a5f3cb02873c6a98beffd5a4",
@@ -1803,6 +1791,13 @@
       "source": "ai",
       "slot": 498989,
       "at": "2026-12-04T05:00:27.179Z"
+    },
+    {
+      "text": "Checking the logs before changing the code is a mindset that applies well beyond software.",
+      "fingerprint": "fa68fd18dcdd265f45ef61437816b811dce133ac31d865f3555e1598f2a87f01",
+      "source": "ai",
+      "slot": 498990,
+      "at": "2026-12-04T06:00:27.621Z"
     }
   ],
   "used": [
@@ -3449,6 +3444,10 @@
     {
       "fingerprint": "a463bfb8bffe04d6376d40f0579a024e0fea197015956f6f6ffd42b3390d1c32",
       "at": "2026-12-04T05:00:27.179Z"
+    },
+    {
+      "fingerprint": "fa68fd18dcdd265f45ef61437816b811dce133ac31d865f3555e1598f2a87f01",
+      "at": "2026-12-04T06:00:27.621Z"
     }
   ]
 }
