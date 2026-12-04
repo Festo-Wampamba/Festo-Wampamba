@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-04T01:01:09.350Z",
+  "updatedAt": "2026-12-04T02:00:26.751Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Let a slow start still count as a start instead of writing off the entire day.",
-    "fingerprint": "ecddcf3ab564b836ba64e2b391fb1123eb442b9362d250731c9408cd9407c115",
+    "text": "The most useful mentors are often the ones who ask one clear question and let you think.",
+    "fingerprint": "fd8fc047c6524a3a2400bb7b73e5f1d0f2ee13639637977a9fbad85050bcad08",
     "source": "ai",
-    "slot": 498985,
-    "at": "2026-12-04T01:01:09.350Z"
+    "slot": 498986,
+    "at": "2026-12-04T02:00:26.751Z"
   },
   "pending": [
-    {
-      "text": "The most useful mentors are often the ones who ask one clear question and let you think.",
-      "fingerprint": "fd8fc047c6524a3a2400bb7b73e5f1d0f2ee13639637977a9fbad85050bcad08",
-      "source": "ai"
-    },
     {
       "text": "Let your standards motivate careful work instead of paralyzing you before you begin.",
       "fingerprint": "73af36e3d08ad8f940af3f5b3d405152ca4a1936ac7cb2608f43d06634382557",
@@ -648,13 +643,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Asking to see the process can teach you things that admiring the finished result cannot.",
-      "fingerprint": "51cb7b4da9fe8f4dcb5916fd8d06f4295cf0935b88306adcee6d9ebfe0385f4b",
-      "source": "ai",
-      "slot": 498818,
-      "at": "2026-11-27T02:00:26.564Z"
-    },
     {
       "text": "A plan made together can be stronger for including the needs that people were hesitant to mention.",
       "fingerprint": "2de0db65a5cd53d0a406a63371ab399f56aeefd025f1dace3e2380259462067e",
@@ -1823,6 +1811,13 @@
       "source": "ai",
       "slot": 498985,
       "at": "2026-12-04T01:01:09.350Z"
+    },
+    {
+      "text": "The most useful mentors are often the ones who ask one clear question and let you think.",
+      "fingerprint": "fd8fc047c6524a3a2400bb7b73e5f1d0f2ee13639637977a9fbad85050bcad08",
+      "source": "ai",
+      "slot": 498986,
+      "at": "2026-12-04T02:00:26.751Z"
     }
   ],
   "used": [
@@ -3453,6 +3448,10 @@
     {
       "fingerprint": "ecddcf3ab564b836ba64e2b391fb1123eb442b9362d250731c9408cd9407c115",
       "at": "2026-12-04T01:01:09.350Z"
+    },
+    {
+      "fingerprint": "fd8fc047c6524a3a2400bb7b73e5f1d0f2ee13639637977a9fbad85050bcad08",
+      "at": "2026-12-04T02:00:26.751Z"
     }
   ]
 }
