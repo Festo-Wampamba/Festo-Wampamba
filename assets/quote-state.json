@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-04T07:00:23.904Z",
+  "updatedAt": "2026-12-04T08:00:26.882Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Speak plainly about risks early while there is still plenty of room to steer around them.",
-    "fingerprint": "ca3d6e9dea9b11925fd99fe6c1210bc80b933c6559fd003af6e5c44e04853544",
+    "text": "An afternoon spent simplifying a messy process saves hours every month afterward.",
+    "fingerprint": "22666d518c790d015dcd6b88f5a5ae816b9033e5983b54a3a8226bd3412e9ed1",
     "source": "ai",
-    "slot": 498991,
-    "at": "2026-12-04T07:00:23.904Z"
+    "slot": 498992,
+    "at": "2026-12-04T08:00:26.882Z"
   },
   "pending": [
-    {
-      "text": "An afternoon spent simplifying a messy process saves hours every month afterward.",
-      "fingerprint": "22666d518c790d015dcd6b88f5a5ae816b9033e5983b54a3a8226bd3412e9ed1",
-      "source": "ai"
-    },
     {
       "text": "Treat every finished milestone as a moment to breathe before sprinting toward the next one.",
       "fingerprint": "dcdb15e0debca17daea25928ad44aae812be74739b8d5f16ae2f54735c3c58ce",
@@ -618,13 +613,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You can welcome a challenge and still ask for clear instructions, fair time, and a place to start.",
-      "fingerprint": "726066fa3a23bebf778109eb5d7fbcbd6a6dd0b8cadcd102a34e97f9aeeef253",
-      "source": "ai",
-      "slot": 498824,
-      "at": "2026-11-27T08:00:27.536Z"
-    },
     {
       "text": "Consider keeping a record of what surprised you, not only a record of what you completed.",
       "fingerprint": "9ae8072ef3553ed8a8fd9a955a700c4dfeab93259e1925137e88abfe35b4631b",
@@ -1793,6 +1781,13 @@
       "source": "ai",
       "slot": 498991,
       "at": "2026-12-04T07:00:23.904Z"
+    },
+    {
+      "text": "An afternoon spent simplifying a messy process saves hours every month afterward.",
+      "fingerprint": "22666d518c790d015dcd6b88f5a5ae816b9033e5983b54a3a8226bd3412e9ed1",
+      "source": "ai",
+      "slot": 498992,
+      "at": "2026-12-04T08:00:26.882Z"
     }
   ],
   "used": [
@@ -3447,6 +3442,10 @@
     {
       "fingerprint": "ca3d6e9dea9b11925fd99fe6c1210bc80b933c6559fd003af6e5c44e04853544",
       "at": "2026-12-04T07:00:23.904Z"
+    },
+    {
+      "fingerprint": "22666d518c790d015dcd6b88f5a5ae816b9033e5983b54a3a8226bd3412e9ed1",
+      "at": "2026-12-04T08:00:26.882Z"
     }
   ]
 }
