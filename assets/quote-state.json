@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-05T17:00:21.281Z",
+  "updatedAt": "2026-12-05T18:00:27.387Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A mistake caught early is a gift, not a verdict on your capability.",
-    "fingerprint": "7df8b090284827de7c3e9fd4ad98b8073824b71e2f60ab046854aa7b06d5ebd5",
+    "text": "Let today's effort be enough for today without borrowing tomorrow's worries.",
+    "fingerprint": "5dc0a1eb69e681870a92bed33ccc7cae60d0a3a9b606cc797cbd17450d1228d4",
     "source": "ai",
-    "slot": 499025,
-    "at": "2026-12-05T17:00:21.281Z"
+    "slot": 499026,
+    "at": "2026-12-05T18:00:27.387Z"
   },
   "pending": [
-    {
-      "text": "Let today's effort be enough for today without borrowing tomorrow's worries.",
-      "fingerprint": "5dc0a1eb69e681870a92bed33ccc7cae60d0a3a9b606cc797cbd17450d1228d4",
-      "source": "ai"
-    },
     {
       "text": "A five-minute review at the end of the day makes tomorrow's first decision effortless.",
       "fingerprint": "868ab683458e99c7ddd86da60d30b45d303fc392700ffb85d7c16ead26938069",
@@ -448,13 +443,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Sometimes progress is recognizing that the question you inherited is not the question you want to spend your time on.",
-      "fingerprint": "273205ae8d350e4c0fc85abd05aeadda46bf3fb6c80af090dec0b2e1bda072d8",
-      "source": "ai",
-      "slot": 498858,
-      "at": "2026-11-28T18:00:27.987Z"
-    },
     {
       "text": "A difficult task can be shared in pieces without anyone needing to pretend it is easy.",
       "fingerprint": "f57ea629f3abc94de255b45680028180d39afca03f59931158ae63ba26340a68",
@@ -1623,6 +1611,13 @@
       "source": "ai",
       "slot": 499025,
       "at": "2026-12-05T17:00:21.281Z"
+    },
+    {
+      "text": "Let today's effort be enough for today without borrowing tomorrow's worries.",
+      "fingerprint": "5dc0a1eb69e681870a92bed33ccc7cae60d0a3a9b606cc797cbd17450d1228d4",
+      "source": "ai",
+      "slot": 499026,
+      "at": "2026-12-05T18:00:27.387Z"
     }
   ],
   "used": [
@@ -3413,6 +3408,10 @@
     {
       "fingerprint": "7df8b090284827de7c3e9fd4ad98b8073824b71e2f60ab046854aa7b06d5ebd5",
       "at": "2026-12-05T17:00:21.281Z"
+    },
+    {
+      "fingerprint": "5dc0a1eb69e681870a92bed33ccc7cae60d0a3a9b606cc797cbd17450d1228d4",
+      "at": "2026-12-05T18:00:27.387Z"
     }
   ]
 }
