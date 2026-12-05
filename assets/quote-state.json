@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-05T19:00:25.292Z",
+  "updatedAt": "2026-12-05T20:00:26.010Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A five-minute review at the end of the day makes tomorrow's first decision effortless.",
-    "fingerprint": "868ab683458e99c7ddd86da60d30b45d303fc392700ffb85d7c16ead26938069",
+    "text": "Small improvements repeated across months transform what once felt intimidating into second nature.",
+    "fingerprint": "bc96723041513576985514e4bb707daf0997790a44bec9a9b5a09220429fd4da",
     "source": "ai",
-    "slot": 499027,
-    "at": "2026-12-05T19:00:25.292Z"
+    "slot": 499028,
+    "at": "2026-12-05T20:00:26.010Z"
   },
   "pending": [
-    {
-      "text": "Small improvements repeated across months transform what once felt intimidating into second nature.",
-      "fingerprint": "bc96723041513576985514e4bb707daf0997790a44bec9a9b5a09220429fd4da",
-      "source": "ai"
-    },
     {
       "text": "Keep your curiosity wider than your job title; unexpected ideas often come from neighboring fields.",
       "fingerprint": "dd13004f4a4b3bc495e01f863e196841aac56b9b4e68c7668f0a1652f8d0f7a8",
@@ -438,13 +433,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A patient correction can preserve both the quality of the work and another person's willingness to keep learning.",
-      "fingerprint": "6f975222bce6d99f0a174aa615b5deecb3100f5e2a3accb411006f1e77911482",
-      "source": "ai",
-      "slot": 498860,
-      "at": "2026-11-28T20:00:21.390Z"
-    },
     {
       "text": "Before adding a new tool, ask whether a clearer habit would solve the problem better.",
       "fingerprint": "c61d9ae2c4d6e630cd8e910bd90eb6ccc4382d4e9db905cd87fbd4903fe568a5",
@@ -1613,6 +1601,13 @@
       "source": "ai",
       "slot": 499027,
       "at": "2026-12-05T19:00:25.292Z"
+    },
+    {
+      "text": "Small improvements repeated across months transform what once felt intimidating into second nature.",
+      "fingerprint": "bc96723041513576985514e4bb707daf0997790a44bec9a9b5a09220429fd4da",
+      "source": "ai",
+      "slot": 499028,
+      "at": "2026-12-05T20:00:26.010Z"
     }
   ],
   "used": [
@@ -3411,6 +3406,10 @@
     {
       "fingerprint": "868ab683458e99c7ddd86da60d30b45d303fc392700ffb85d7c16ead26938069",
       "at": "2026-12-05T19:00:25.292Z"
+    },
+    {
+      "fingerprint": "bc96723041513576985514e4bb707daf0997790a44bec9a9b5a09220429fd4da",
+      "at": "2026-12-05T20:00:26.010Z"
     }
   ]
 }
