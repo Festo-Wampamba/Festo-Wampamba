@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-05T06:00:28.069Z",
+  "updatedAt": "2026-12-05T07:00:24.126Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Small acts of preparation compound into mornings that start with clarity instead of scramble.",
-    "fingerprint": "ce1158277bdf45460e51efc748b308741bbe437c90b47a902d450f17c7c796c3",
+    "text": "Even a modest improvement in clarity pays dividends every time someone reads your work.",
+    "fingerprint": "cb5c3f56120d670f674d986dccd3bacc01f46f208cd8f978d79d9e8463041a51",
     "source": "ai",
-    "slot": 499014,
-    "at": "2026-12-05T06:00:28.069Z"
+    "slot": 499015,
+    "at": "2026-12-05T07:00:24.126Z"
   },
   "pending": [
-    {
-      "text": "Even a modest improvement in clarity pays dividends every time someone reads your work.",
-      "fingerprint": "cb5c3f56120d670f674d986dccd3bacc01f46f208cd8f978d79d9e8463041a51",
-      "source": "ai"
-    },
     {
       "text": "Keep your ego light enough that better evidence can change your mind without a battle.",
       "fingerprint": "00b0289ce06d57ea4433778672b093ff113b63adee907924464b535907a626cd",
@@ -503,13 +498,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A limit stated early gives a shared plan more honest material to work with.",
-      "fingerprint": "a668484d6fb7f4551a4e13851c82eb262eb31d04adcd48ae25af4f2d40a83281",
-      "source": "ai",
-      "slot": 498847,
-      "at": "2026-11-28T07:00:19.905Z"
-    },
     {
       "text": "The task may feel different after you remove the requirement to impress anyone with your first attempt.",
       "fingerprint": "f6c10ba60aed1445f247c2d0afc728130a77cc27f0785fa31062d38b9c4d532d",
@@ -1678,6 +1666,13 @@
       "source": "ai",
       "slot": 499014,
       "at": "2026-12-05T06:00:28.069Z"
+    },
+    {
+      "text": "Even a modest improvement in clarity pays dividends every time someone reads your work.",
+      "fingerprint": "cb5c3f56120d670f674d986dccd3bacc01f46f208cd8f978d79d9e8463041a51",
+      "source": "ai",
+      "slot": 499015,
+      "at": "2026-12-05T07:00:24.126Z"
     }
   ],
   "used": [
@@ -3424,6 +3419,10 @@
     {
       "fingerprint": "ce1158277bdf45460e51efc748b308741bbe437c90b47a902d450f17c7c796c3",
       "at": "2026-12-05T06:00:28.069Z"
+    },
+    {
+      "fingerprint": "cb5c3f56120d670f674d986dccd3bacc01f46f208cd8f978d79d9e8463041a51",
+      "at": "2026-12-05T07:00:24.126Z"
     }
   ]
 }
