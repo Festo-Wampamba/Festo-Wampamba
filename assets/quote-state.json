@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-05T10:00:28.073Z",
+  "updatedAt": "2026-12-05T11:00:30.586Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Trade the urge to look busy for the discipline of moving one real bottleneck.",
-    "fingerprint": "e41ccb84da31d535544877e77cf30d7a51cfde3260ffa124ad540e8ab9cbf312",
+    "text": "Write shorter messages when stakes are high so the core point cannot get lost.",
+    "fingerprint": "597dd7fce2acd2542b543bd25f09e68fd2339a4e7716ee39eccc3946dc9d2f4a",
     "source": "ai",
-    "slot": 499018,
-    "at": "2026-12-05T10:00:28.073Z"
+    "slot": 499019,
+    "at": "2026-12-05T11:00:30.586Z"
   },
   "pending": [
-    {
-      "text": "Write shorter messages when stakes are high so the core point cannot get lost.",
-      "fingerprint": "597dd7fce2acd2542b543bd25f09e68fd2339a4e7716ee39eccc3946dc9d2f4a",
-      "source": "ai"
-    },
     {
       "text": "Give yourself permission to iterate publicly on ideas that are still improving.",
       "fingerprint": "4d892443fc1dc658b2ea4b9c715824ec4d37d818471f368bf088b3cb457b1413",
@@ -483,13 +478,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When you review a busy season, include the moments of kindness you would want to bring into the next one.",
-      "fingerprint": "9eedf4a3bafc9af1914810b743ab3cd67430b862f8b7d3eece8854f86d6d9d92",
-      "source": "ai",
-      "slot": 498851,
-      "at": "2026-11-28T11:00:34.488Z"
-    },
     {
       "text": "You can enjoy making something without needing to decide today how far it will go.",
       "fingerprint": "ed1e9fccaf53d4791e12846f24254025b55ba87713c48945bee8ff3cb125d60d",
@@ -1658,6 +1646,13 @@
       "source": "ai",
       "slot": 499018,
       "at": "2026-12-05T10:00:28.073Z"
+    },
+    {
+      "text": "Write shorter messages when stakes are high so the core point cannot get lost.",
+      "fingerprint": "597dd7fce2acd2542b543bd25f09e68fd2339a4e7716ee39eccc3946dc9d2f4a",
+      "source": "ai",
+      "slot": 499019,
+      "at": "2026-12-05T11:00:30.586Z"
     }
   ],
   "used": [
@@ -3420,6 +3415,10 @@
     {
       "fingerprint": "e41ccb84da31d535544877e77cf30d7a51cfde3260ffa124ad540e8ab9cbf312",
       "at": "2026-12-05T10:00:28.073Z"
+    },
+    {
+      "fingerprint": "597dd7fce2acd2542b543bd25f09e68fd2339a4e7716ee39eccc3946dc9d2f4a",
+      "at": "2026-12-05T11:00:30.586Z"
     }
   ]
 }
