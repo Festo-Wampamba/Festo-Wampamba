@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-05T21:00:30.297Z",
+  "updatedAt": "2026-12-05T22:00:24.126Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Keep your curiosity wider than your job title; unexpected ideas often come from neighboring fields.",
-    "fingerprint": "dd13004f4a4b3bc495e01f863e196841aac56b9b4e68c7668f0a1652f8d0f7a8",
+    "text": "Solve the problem sitting in front of you cleanly before architecting for imaginary futures.",
+    "fingerprint": "ff6dc49dc078521dec1765b02f4273d11eba3d05a01a1611004c5f9a5a492e1f",
     "source": "ai",
-    "slot": 499029,
-    "at": "2026-12-05T21:00:30.297Z"
+    "slot": 499030,
+    "at": "2026-12-05T22:00:24.126Z"
   },
   "pending": [
-    {
-      "text": "Solve the problem sitting in front of you cleanly before architecting for imaginary futures.",
-      "fingerprint": "ff6dc49dc078521dec1765b02f4273d11eba3d05a01a1611004c5f9a5a492e1f",
-      "source": "ai"
-    },
     {
       "text": "An imperfect start today gives you real material to shape tomorrow.",
       "fingerprint": "e0fe0c944649db149ad643ecf2075d31a4e93645adf8968c573d214f1027a26c",
@@ -428,13 +423,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Notice which tasks drain you without creating value and question whether they still belong.",
-      "fingerprint": "753e40ad96041456637631d30c69f7d53c70c97398804acc83ed4dd7c690226b",
-      "source": "ai",
-      "slot": 498862,
-      "at": "2026-11-28T22:00:28.941Z"
-    },
     {
       "text": "Give new habits enough repetition to feel ordinary before judging whether they work.",
       "fingerprint": "c0e329b93f617ac5af62b0d1ea2f89d895a1a49a84318a82202fc9a903e256a4",
@@ -1603,6 +1591,13 @@
       "source": "ai",
       "slot": 499029,
       "at": "2026-12-05T21:00:30.297Z"
+    },
+    {
+      "text": "Solve the problem sitting in front of you cleanly before architecting for imaginary futures.",
+      "fingerprint": "ff6dc49dc078521dec1765b02f4273d11eba3d05a01a1611004c5f9a5a492e1f",
+      "source": "ai",
+      "slot": 499030,
+      "at": "2026-12-05T22:00:24.126Z"
     }
   ],
   "used": [
@@ -3409,6 +3404,10 @@
     {
       "fingerprint": "dd13004f4a4b3bc495e01f863e196841aac56b9b4e68c7668f0a1652f8d0f7a8",
       "at": "2026-12-05T21:00:30.297Z"
+    },
+    {
+      "fingerprint": "ff6dc49dc078521dec1765b02f4273d11eba3d05a01a1611004c5f9a5a492e1f",
+      "at": "2026-12-05T22:00:24.126Z"
     }
   ]
 }
