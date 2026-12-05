@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-05T07:00:24.126Z",
+  "updatedAt": "2026-12-05T08:00:26.515Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Even a modest improvement in clarity pays dividends every time someone reads your work.",
-    "fingerprint": "cb5c3f56120d670f674d986dccd3bacc01f46f208cd8f978d79d9e8463041a51",
+    "text": "Keep your ego light enough that better evidence can change your mind without a battle.",
+    "fingerprint": "00b0289ce06d57ea4433778672b093ff113b63adee907924464b535907a626cd",
     "source": "ai",
-    "slot": 499015,
-    "at": "2026-12-05T07:00:24.126Z"
+    "slot": 499016,
+    "at": "2026-12-05T08:00:26.515Z"
   },
   "pending": [
-    {
-      "text": "Keep your ego light enough that better evidence can change your mind without a battle.",
-      "fingerprint": "00b0289ce06d57ea4433778672b093ff113b63adee907924464b535907a626cd",
-      "source": "ai"
-    },
     {
       "text": "A calm tone in a tense moment is a practical form of leadership anyone can practice.",
       "fingerprint": "33b769f7b07db9d5c12de928057f13810040d06c645b0b33889edd9a205b2fa6",
@@ -498,13 +493,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "The task may feel different after you remove the requirement to impress anyone with your first attempt.",
-      "fingerprint": "f6c10ba60aed1445f247c2d0afc728130a77cc27f0785fa31062d38b9c4d532d",
-      "source": "ai",
-      "slot": 498848,
-      "at": "2026-11-28T08:00:11.328Z"
-    },
     {
       "text": "Writing a question down can give you space to think without having to hold every part of it at once.",
       "fingerprint": "1f346b57a6142fdfde0bd351d3b1677638be3554f3755fca51fb3a95b30816b8",
@@ -1673,6 +1661,13 @@
       "source": "ai",
       "slot": 499015,
       "at": "2026-12-05T07:00:24.126Z"
+    },
+    {
+      "text": "Keep your ego light enough that better evidence can change your mind without a battle.",
+      "fingerprint": "00b0289ce06d57ea4433778672b093ff113b63adee907924464b535907a626cd",
+      "source": "ai",
+      "slot": 499016,
+      "at": "2026-12-05T08:00:26.515Z"
     }
   ],
   "used": [
@@ -3423,6 +3418,10 @@
     {
       "fingerprint": "cb5c3f56120d670f674d986dccd3bacc01f46f208cd8f978d79d9e8463041a51",
       "at": "2026-12-05T07:00:24.126Z"
+    },
+    {
+      "fingerprint": "00b0289ce06d57ea4433778672b093ff113b63adee907924464b535907a626cd",
+      "at": "2026-12-05T08:00:26.515Z"
     }
   ]
 }
