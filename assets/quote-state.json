@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-05T13:00:22.816Z",
+  "updatedAt": "2026-12-05T14:00:23.620Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A single honest metric beats a dashboard full of numbers nobody acts on.",
-    "fingerprint": "32da5f5f6afd62def60df538bb24a848fbb2b8b8f611494fe2524cd4570767f2",
+    "text": "Let usefulness guide your polish so you spend energy where people actually feel the difference.",
+    "fingerprint": "9b608ba7e81c3e0c13c65ab31d9bad43f171939c9126351eba3ce35d313af7ac",
     "source": "ai",
-    "slot": 499021,
-    "at": "2026-12-05T13:00:22.816Z"
+    "slot": 499022,
+    "at": "2026-12-05T14:00:23.620Z"
   },
   "pending": [
-    {
-      "text": "Let usefulness guide your polish so you spend energy where people actually feel the difference.",
-      "fingerprint": "9b608ba7e81c3e0c13c65ab31d9bad43f171939c9126351eba3ce35d313af7ac",
-      "source": "ai"
-    },
     {
       "text": "Every calm, deliberate hour you invest today quietly compounds into tomorrow's confidence.",
       "fingerprint": "d6b42cf38a1a796f8d0c24feacbfdc462d9afd867debab2d3413e26441d92745",
@@ -468,13 +463,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You can build trust in a shared task by making your next action visible and your uncertainty speakable.",
-      "fingerprint": "9bc3b82b499af62473611905dbeb2fb823059ba1280d105c1d712eb061648468",
-      "source": "ai",
-      "slot": 498854,
-      "at": "2026-11-28T14:00:26.141Z"
-    },
     {
       "text": "An unexpected result is worth examining before you label the whole effort a bad use of time.",
       "fingerprint": "eddbdf588f130152284388a0b45d40f0380d946512c67b85c30503812e053d00",
@@ -1643,6 +1631,13 @@
       "source": "ai",
       "slot": 499021,
       "at": "2026-12-05T13:00:22.816Z"
+    },
+    {
+      "text": "Let usefulness guide your polish so you spend energy where people actually feel the difference.",
+      "fingerprint": "9b608ba7e81c3e0c13c65ab31d9bad43f171939c9126351eba3ce35d313af7ac",
+      "source": "ai",
+      "slot": 499022,
+      "at": "2026-12-05T14:00:23.620Z"
     }
   ],
   "used": [
@@ -3417,6 +3412,10 @@
     {
       "fingerprint": "32da5f5f6afd62def60df538bb24a848fbb2b8b8f611494fe2524cd4570767f2",
       "at": "2026-12-05T13:00:22.816Z"
+    },
+    {
+      "fingerprint": "9b608ba7e81c3e0c13c65ab31d9bad43f171939c9126351eba3ce35d313af7ac",
+      "at": "2026-12-05T14:00:23.620Z"
     }
   ]
 }
