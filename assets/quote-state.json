@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-05T00:00:28.885Z",
+  "updatedAt": "2026-12-05T01:00:25.947Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Careful verification takes minutes; repairing rushed work can take days.",
-    "fingerprint": "444d6493ccfcf68e35d3c8c08e85d4e9256c7e0eacc01153eb0010e64035f337",
+    "text": "Make it easy for people to understand what you need and when you need it.",
+    "fingerprint": "d93ead6c69c25ce9f14de1fee0ae345a8f5aad0d709a8e98456fc36f2ec38405",
     "source": "ai",
-    "slot": 499008,
-    "at": "2026-12-05T00:00:28.885Z"
+    "slot": 499009,
+    "at": "2026-12-05T01:00:25.947Z"
   },
   "pending": [
-    {
-      "text": "Make it easy for people to understand what you need and when you need it.",
-      "fingerprint": "d93ead6c69c25ce9f14de1fee0ae345a8f5aad0d709a8e98456fc36f2ec38405",
-      "source": "ai"
-    },
     {
       "text": "Humility keeps you teachable long after early talent stops being enough.",
       "fingerprint": "0145a093bf1b4ed32741c1c8c471740916ca578d9df3f9f1752d092e129c530a",
@@ -533,13 +528,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A fresh example from daily life can make an old idea feel available to you in a new way.",
-      "fingerprint": "6b94015ee130339cebd1096f9f58461f4c7c9fbf3ccad3916585459b772d70a7",
-      "source": "ai",
-      "slot": 498841,
-      "at": "2026-11-28T01:00:28.769Z"
-    },
     {
       "text": "The way you welcome a basic question can shape how safe another person feels about learning beside you.",
       "fingerprint": "4fb27099bac46cda9bab65277d36eca474cc5d7acaf72b83f3b928b7e1785a19",
@@ -1708,6 +1696,13 @@
       "source": "ai",
       "slot": 499008,
       "at": "2026-12-05T00:00:28.885Z"
+    },
+    {
+      "text": "Make it easy for people to understand what you need and when you need it.",
+      "fingerprint": "d93ead6c69c25ce9f14de1fee0ae345a8f5aad0d709a8e98456fc36f2ec38405",
+      "source": "ai",
+      "slot": 499009,
+      "at": "2026-12-05T01:00:25.947Z"
     }
   ],
   "used": [
@@ -3430,6 +3425,10 @@
     {
       "fingerprint": "444d6493ccfcf68e35d3c8c08e85d4e9256c7e0eacc01153eb0010e64035f337",
       "at": "2026-12-05T00:00:28.885Z"
+    },
+    {
+      "fingerprint": "d93ead6c69c25ce9f14de1fee0ae345a8f5aad0d709a8e98456fc36f2ec38405",
+      "at": "2026-12-05T01:00:25.947Z"
     }
   ]
 }
