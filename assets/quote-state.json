@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-04T23:00:27.282Z",
+  "updatedAt": "2026-12-05T00:00:28.885Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "If a commitment no longer fits your season, renegotiate it honestly instead of quietly fading.",
-    "fingerprint": "aafd9b6b008cfb06df4c28298c75e4c30023e36c8dab3201ea456b7f3ad9ba2e",
+    "text": "Careful verification takes minutes; repairing rushed work can take days.",
+    "fingerprint": "444d6493ccfcf68e35d3c8c08e85d4e9256c7e0eacc01153eb0010e64035f337",
     "source": "ai",
-    "slot": 499007,
-    "at": "2026-12-04T23:00:27.282Z"
+    "slot": 499008,
+    "at": "2026-12-05T00:00:28.885Z"
   },
   "pending": [
-    {
-      "text": "Careful verification takes minutes; repairing rushed work can take days.",
-      "fingerprint": "444d6493ccfcf68e35d3c8c08e85d4e9256c7e0eacc01153eb0010e64035f337",
-      "source": "ai"
-    },
     {
       "text": "Make it easy for people to understand what you need and when you need it.",
       "fingerprint": "d93ead6c69c25ce9f14de1fee0ae345a8f5aad0d709a8e98456fc36f2ec38405",
@@ -538,13 +533,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Someone else's clear explanation may rest on many confused attempts they no longer show. Allow yourself the same room.",
-      "fingerprint": "323d8d9a04004c4b54e30dc787ca7b61f69673e0e7e44b41da9f6a49ea0f2fe4",
-      "source": "ai",
-      "slot": 498840,
-      "at": "2026-11-28T00:00:24.070Z"
-    },
     {
       "text": "A fresh example from daily life can make an old idea feel available to you in a new way.",
       "fingerprint": "6b94015ee130339cebd1096f9f58461f4c7c9fbf3ccad3916585459b772d70a7",
@@ -1713,6 +1701,13 @@
       "source": "ai",
       "slot": 499007,
       "at": "2026-12-04T23:00:27.282Z"
+    },
+    {
+      "text": "Careful verification takes minutes; repairing rushed work can take days.",
+      "fingerprint": "444d6493ccfcf68e35d3c8c08e85d4e9256c7e0eacc01153eb0010e64035f337",
+      "source": "ai",
+      "slot": 499008,
+      "at": "2026-12-05T00:00:28.885Z"
     }
   ],
   "used": [
@@ -3431,6 +3426,10 @@
     {
       "fingerprint": "aafd9b6b008cfb06df4c28298c75e4c30023e36c8dab3201ea456b7f3ad9ba2e",
       "at": "2026-12-04T23:00:27.282Z"
+    },
+    {
+      "fingerprint": "444d6493ccfcf68e35d3c8c08e85d4e9256c7e0eacc01153eb0010e64035f337",
+      "at": "2026-12-05T00:00:28.885Z"
     }
   ]
 }
