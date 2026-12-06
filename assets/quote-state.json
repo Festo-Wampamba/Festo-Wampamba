@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-06T10:00:34.746Z",
+  "updatedAt": "2026-12-06T11:00:28.621Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A steady twenty minutes every morning quietly outperforms occasional marathons.",
-    "fingerprint": "996795db5628eb301eb752f7ea5926db0e469dbbbced3b02e6c89beab2bf2ea2",
+    "text": "Rest taken before exhaustion costs far less than recovery forced after burnout.",
+    "fingerprint": "c9d845bd204ab5eb4974b6ab95f410f990f76ebeeeba753efbf62f50111aa605",
     "source": "ai",
-    "slot": 499042,
-    "at": "2026-12-06T10:00:34.746Z"
+    "slot": 499043,
+    "at": "2026-12-06T11:00:28.621Z"
   },
   "pending": [
-    {
-      "text": "Rest taken before exhaustion costs far less than recovery forced after burnout.",
-      "fingerprint": "c9d845bd204ab5eb4974b6ab95f410f990f76ebeeeba753efbf62f50111aa605",
-      "source": "ai"
-    },
     {
       "text": "Notice how often starting the first line dissolves half the resistance you imagined.",
       "fingerprint": "9ced463b01054f098a63f046cc8a77f6444ed86c8b222740632e19f5881554c0",
@@ -363,13 +358,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Progress becomes durable when you pair clear vision with gentle, repeatable daily execution.",
-      "fingerprint": "ad07e5614f2bae4fa3078b4895211b2e1330b77a642035ea40ca92d223edb053",
-      "source": "ai",
-      "slot": 498875,
-      "at": "2026-11-29T11:00:27.512Z"
-    },
     {
       "text": "A setback shrinks to manageable size once you list the next two things still in your control.",
       "fingerprint": "f09a46815ab5c55f93af2a81c59b024b1180f03671b1478390a32bbc55d48ce7",
@@ -1538,6 +1526,13 @@
       "source": "ai",
       "slot": 499042,
       "at": "2026-12-06T10:00:34.746Z"
+    },
+    {
+      "text": "Rest taken before exhaustion costs far less than recovery forced after burnout.",
+      "fingerprint": "c9d845bd204ab5eb4974b6ab95f410f990f76ebeeeba753efbf62f50111aa605",
+      "source": "ai",
+      "slot": 499043,
+      "at": "2026-12-06T11:00:28.621Z"
     }
   ],
   "used": [
@@ -3396,6 +3391,10 @@
     {
       "fingerprint": "996795db5628eb301eb752f7ea5926db0e469dbbbced3b02e6c89beab2bf2ea2",
       "at": "2026-12-06T10:00:34.746Z"
+    },
+    {
+      "fingerprint": "c9d845bd204ab5eb4974b6ab95f410f990f76ebeeeba753efbf62f50111aa605",
+      "at": "2026-12-06T11:00:28.621Z"
     }
   ]
 }
