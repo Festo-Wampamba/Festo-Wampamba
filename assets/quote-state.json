@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-06T16:00:27.566Z",
+  "updatedAt": "2026-12-06T17:00:25.990Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A narrow focus for forty minutes achieves more than scattered effort across four hours.",
-    "fingerprint": "20bd79414fe191b41d729854e0756c97a4e49994bc26a74a0cf0b3e4d39ed144",
+    "text": "True focus is less about forcing concentration and more about removing obvious interruptions.",
+    "fingerprint": "52714201c8ca873ff0245b986753c243badf308bcc760c0b62739e987595d45a",
     "source": "ai",
-    "slot": 499048,
-    "at": "2026-12-06T16:00:27.566Z"
+    "slot": 499049,
+    "at": "2026-12-06T17:00:25.990Z"
   },
   "pending": [
-    {
-      "text": "True focus is less about forcing concentration and more about removing obvious interruptions.",
-      "fingerprint": "52714201c8ca873ff0245b986753c243badf308bcc760c0b62739e987595d45a",
-      "source": "ai"
-    },
     {
       "text": "Sharing what you learned today helps someone else skip the fog you just walked through.",
       "fingerprint": "6602d329e9d3aab8d45392c10ce92d8f4c8c2688e50ff831969348da1576e875",
@@ -333,13 +328,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "End the workday with one clear starting point written down so tomorrow opens with momentum.",
-      "fingerprint": "db28df889cdaf7d9a84e8a35e87b6d97c66f83ebcab98a398b920ab6ca180462",
-      "source": "ai",
-      "slot": 498881,
-      "at": "2026-11-29T17:00:22.668Z"
-    },
     {
       "text": "Progress becomes easier to trust when you measure it by habits rather than moods.",
       "fingerprint": "16be4a53f2524921cb7df8503c7b9b50a0ed5d3f9af940d62e107afe2a7b5321",
@@ -1508,6 +1496,13 @@
       "source": "ai",
       "slot": 499048,
       "at": "2026-12-06T16:00:27.566Z"
+    },
+    {
+      "text": "True focus is less about forcing concentration and more about removing obvious interruptions.",
+      "fingerprint": "52714201c8ca873ff0245b986753c243badf308bcc760c0b62739e987595d45a",
+      "source": "ai",
+      "slot": 499049,
+      "at": "2026-12-06T17:00:25.990Z"
     }
   ],
   "used": [
@@ -3390,6 +3385,10 @@
     {
       "fingerprint": "20bd79414fe191b41d729854e0756c97a4e49994bc26a74a0cf0b3e4d39ed144",
       "at": "2026-12-06T16:00:27.566Z"
+    },
+    {
+      "fingerprint": "52714201c8ca873ff0245b986753c243badf308bcc760c0b62739e987595d45a",
+      "at": "2026-12-06T17:00:25.990Z"
     }
   ]
 }
