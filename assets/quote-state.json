@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-06T12:00:26.189Z",
+  "updatedAt": "2026-12-06T13:00:21.289Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Notice how often starting the first line dissolves half the resistance you imagined.",
-    "fingerprint": "9ced463b01054f098a63f046cc8a77f6444ed86c8b222740632e19f5881554c0",
+    "text": "Trust the slow accumulation of thoughtful choices even before the visible results catch up.",
+    "fingerprint": "89d20ceb4df2d74b895e247ee4169a441c92a1cb0fcfe19911422db34332f1b7",
     "source": "ai",
-    "slot": 499044,
-    "at": "2026-12-06T12:00:26.189Z"
+    "slot": 499045,
+    "at": "2026-12-06T13:00:21.289Z"
   },
   "pending": [
-    {
-      "text": "Trust the slow accumulation of thoughtful choices even before the visible results catch up.",
-      "fingerprint": "89d20ceb4df2d74b895e247ee4169a441c92a1cb0fcfe19911422db34332f1b7",
-      "source": "ai"
-    },
     {
       "text": "Courage grows every time you act on your values before the outcome is guaranteed.",
       "fingerprint": "61e4c5e2bac4f199387c2e9c1089ac860a8d77f68f1bd13e1196e2b9d5188930",
@@ -353,13 +348,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Honor your curiosity by giving one interesting question room to breathe each week.",
-      "fingerprint": "e198597489b768551a736df679db9e179fa6b881b2eea30649f4f7445da5b08b",
-      "source": "ai",
-      "slot": 498877,
-      "at": "2026-11-29T13:00:27.605Z"
-    },
     {
       "text": "Good judgment grows from noticing small consequences before they become big ones.",
       "fingerprint": "06550d0493edc605ec5440e11d61e88cf3924a59c4b8a7ab16b88c2708a72ffd",
@@ -1528,6 +1516,13 @@
       "source": "ai",
       "slot": 499044,
       "at": "2026-12-06T12:00:26.189Z"
+    },
+    {
+      "text": "Trust the slow accumulation of thoughtful choices even before the visible results catch up.",
+      "fingerprint": "89d20ceb4df2d74b895e247ee4169a441c92a1cb0fcfe19911422db34332f1b7",
+      "source": "ai",
+      "slot": 499045,
+      "at": "2026-12-06T13:00:21.289Z"
     }
   ],
   "used": [
@@ -3394,6 +3389,10 @@
     {
       "fingerprint": "9ced463b01054f098a63f046cc8a77f6444ed86c8b222740632e19f5881554c0",
       "at": "2026-12-06T12:00:26.189Z"
+    },
+    {
+      "fingerprint": "89d20ceb4df2d74b895e247ee4169a441c92a1cb0fcfe19911422db34332f1b7",
+      "at": "2026-12-06T13:00:21.289Z"
     }
   ]
 }
