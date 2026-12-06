@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-06T14:00:27.707Z",
+  "updatedAt": "2026-12-06T15:00:24.467Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Courage grows every time you act on your values before the outcome is guaranteed.",
-    "fingerprint": "61e4c5e2bac4f199387c2e9c1089ac860a8d77f68f1bd13e1196e2b9d5188930",
+    "text": "A focused hour with no notifications can rescue an entire day that started off track.",
+    "fingerprint": "596d80e8897c771c18e2fd300e81e3c1a21a2955860ea1868dc920e34a894bf2",
     "source": "ai",
-    "slot": 499046,
-    "at": "2026-12-06T14:00:27.707Z"
+    "slot": 499047,
+    "at": "2026-12-06T15:00:24.467Z"
   },
   "pending": [
-    {
-      "text": "A focused hour with no notifications can rescue an entire day that started off track.",
-      "fingerprint": "596d80e8897c771c18e2fd300e81e3c1a21a2955860ea1868dc920e34a894bf2",
-      "source": "ai"
-    },
     {
       "text": "A narrow focus for forty minutes achieves more than scattered effort across four hours.",
       "fingerprint": "20bd79414fe191b41d729854e0756c97a4e49994bc26a74a0cf0b3e4d39ed144",
@@ -343,13 +338,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Listening closely to a beginner's confusion often highlights a design flaw experts stopped seeing.",
-      "fingerprint": "fdf963219219d926d02a06e50ed719b9ed748bf630811240705fa6b086358797",
-      "source": "ai",
-      "slot": 498879,
-      "at": "2026-11-29T15:00:27.267Z"
-    },
     {
       "text": "Your attention is finite, so spend it on problems that still matter after the noise fades.",
       "fingerprint": "a4c90ec7ce863ade097d66295670fee39ca7f59de0ac01eef402e33eac73f4a3",
@@ -1518,6 +1506,13 @@
       "source": "ai",
       "slot": 499046,
       "at": "2026-12-06T14:00:27.707Z"
+    },
+    {
+      "text": "A focused hour with no notifications can rescue an entire day that started off track.",
+      "fingerprint": "596d80e8897c771c18e2fd300e81e3c1a21a2955860ea1868dc920e34a894bf2",
+      "source": "ai",
+      "slot": 499047,
+      "at": "2026-12-06T15:00:24.467Z"
     }
   ],
   "used": [
@@ -3392,6 +3387,10 @@
     {
       "fingerprint": "61e4c5e2bac4f199387c2e9c1089ac860a8d77f68f1bd13e1196e2b9d5188930",
       "at": "2026-12-06T14:00:27.707Z"
+    },
+    {
+      "fingerprint": "596d80e8897c771c18e2fd300e81e3c1a21a2955860ea1868dc920e34a894bf2",
+      "at": "2026-12-06T15:00:24.467Z"
     }
   ]
 }
