@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-05T23:00:20.832Z",
+  "updatedAt": "2026-12-06T00:00:27.390Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "An imperfect start today gives you real material to shape tomorrow.",
-    "fingerprint": "e0fe0c944649db149ad643ecf2075d31a4e93645adf8968c573d214f1027a26c",
+    "text": "When you receive tough feedback, pause long enough to separate the signal from the sting.",
+    "fingerprint": "2915092b065f4ea6bae2edaf6fbdd1ee1e1d3c177dd095ef3738fbd6cc1adb4d",
     "source": "ai",
-    "slot": 499031,
-    "at": "2026-12-05T23:00:20.832Z"
+    "slot": 499032,
+    "at": "2026-12-06T00:00:27.390Z"
   },
   "pending": [
-    {
-      "text": "When you receive tough feedback, pause long enough to separate the signal from the sting.",
-      "fingerprint": "2915092b065f4ea6bae2edaf6fbdd1ee1e1d3c177dd095ef3738fbd6cc1adb4d",
-      "source": "ai"
-    },
     {
       "text": "When motivation dips, return to the smallest version of the routine that keeps the chain alive.",
       "fingerprint": "5dbb721185c8e6b5b59b63075cc02e76c462426a2db716dd7b29a21fe8b3b94a",
@@ -418,13 +413,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Stay loyal to the craft of learning and you will never run out of meaningful ways to grow.",
-      "fingerprint": "a04552d84be4dd3f9398f7e6ada5b949587b785c5f214acef16c5cc8bf967624",
-      "source": "ai",
-      "slot": 498864,
-      "at": "2026-11-29T00:00:28.775Z"
-    },
     {
       "text": "You are building both the project in front of you and the habits you will carry to the next one.",
       "fingerprint": "9bdbb1920404612e2140cf6ab950d0599d8bf09259b479516abb517383615d2b",
@@ -1593,6 +1581,13 @@
       "source": "ai",
       "slot": 499031,
       "at": "2026-12-05T23:00:20.832Z"
+    },
+    {
+      "text": "When you receive tough feedback, pause long enough to separate the signal from the sting.",
+      "fingerprint": "2915092b065f4ea6bae2edaf6fbdd1ee1e1d3c177dd095ef3738fbd6cc1adb4d",
+      "source": "ai",
+      "slot": 499032,
+      "at": "2026-12-06T00:00:27.390Z"
     }
   ],
   "used": [
@@ -3407,6 +3402,10 @@
     {
       "fingerprint": "e0fe0c944649db149ad643ecf2075d31a4e93645adf8968c573d214f1027a26c",
       "at": "2026-12-05T23:00:20.832Z"
+    },
+    {
+      "fingerprint": "2915092b065f4ea6bae2edaf6fbdd1ee1e1d3c177dd095ef3738fbd6cc1adb4d",
+      "at": "2026-12-06T00:00:27.390Z"
     }
   ]
 }
