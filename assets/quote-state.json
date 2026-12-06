@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-06T21:00:22.336Z",
+  "updatedAt": "2026-12-06T22:00:24.135Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Good tools amplify clear thinking, while messy goals only produce faster confusion.",
-    "fingerprint": "ca19405c7732a4b2d3cfcd79444e3105255a5a549b1602aad18594d91ca80fc4",
+    "text": "Take pride in quiet craftsmanship even on the days when nobody sees behind the curtain.",
+    "fingerprint": "78e4bfc9b60cbfa973f8cc38597f2648745d078f3303b11ed9a56261419c37d9",
     "source": "ai",
-    "slot": 499053,
-    "at": "2026-12-06T21:00:22.336Z"
+    "slot": 499054,
+    "at": "2026-12-06T22:00:24.135Z"
   },
   "pending": [
-    {
-      "text": "Take pride in quiet craftsmanship even on the days when nobody sees behind the curtain.",
-      "fingerprint": "78e4bfc9b60cbfa973f8cc38597f2648745d078f3303b11ed9a56261419c37d9",
-      "source": "ai"
-    },
     {
       "text": "Invest time in understanding the people you build for, not only the tools you build with.",
       "fingerprint": "f87924671f2d43271e1224329271cec84f4d6c422b72815165280818a2dbc13c",
@@ -308,13 +303,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A sharp problem statement often gets you halfway to a clean solution.",
-      "fingerprint": "c93f4b0ada136901976c18def56a12f91bdb5f270b17de9ae8efe0045d92b2b4",
-      "source": "ai",
-      "slot": 498886,
-      "at": "2026-11-29T22:00:26.983Z"
-    },
     {
       "text": "Do not confuse a slow stretch with a dead end; roots grow long before branches appear.",
       "fingerprint": "428f30c6277dc7a060253892582b7609aad00f94675e08f3d8ba63004b9c8d5b",
@@ -1483,6 +1471,13 @@
       "source": "ai",
       "slot": 499053,
       "at": "2026-12-06T21:00:22.336Z"
+    },
+    {
+      "text": "Take pride in quiet craftsmanship even on the days when nobody sees behind the curtain.",
+      "fingerprint": "78e4bfc9b60cbfa973f8cc38597f2648745d078f3303b11ed9a56261419c37d9",
+      "source": "ai",
+      "slot": 499054,
+      "at": "2026-12-06T22:00:24.135Z"
     }
   ],
   "used": [
@@ -3385,6 +3380,10 @@
     {
       "fingerprint": "ca19405c7732a4b2d3cfcd79444e3105255a5a549b1602aad18594d91ca80fc4",
       "at": "2026-12-06T21:00:22.336Z"
+    },
+    {
+      "fingerprint": "78e4bfc9b60cbfa973f8cc38597f2648745d078f3303b11ed9a56261419c37d9",
+      "at": "2026-12-06T22:00:24.135Z"
     }
   ]
 }
