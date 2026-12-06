@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-06T20:00:25.178Z",
+  "updatedAt": "2026-12-06T21:00:22.336Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A single thoughtful improvement shipped today beats ten grand plans waiting for ideal timing.",
-    "fingerprint": "2aa32e364d3f0f2a2d09c0d6c6c67cfa5bf9b10b8b19c1903b871a005f84175d",
+    "text": "Good tools amplify clear thinking, while messy goals only produce faster confusion.",
+    "fingerprint": "ca19405c7732a4b2d3cfcd79444e3105255a5a549b1602aad18594d91ca80fc4",
     "source": "ai",
-    "slot": 499052,
-    "at": "2026-12-06T20:00:25.178Z"
+    "slot": 499053,
+    "at": "2026-12-06T21:00:22.336Z"
   },
   "pending": [
-    {
-      "text": "Good tools amplify clear thinking, while messy goals only produce faster confusion.",
-      "fingerprint": "ca19405c7732a4b2d3cfcd79444e3105255a5a549b1602aad18594d91ca80fc4",
-      "source": "ai"
-    },
     {
       "text": "Take pride in quiet craftsmanship even on the days when nobody sees behind the curtain.",
       "fingerprint": "78e4bfc9b60cbfa973f8cc38597f2648745d078f3303b11ed9a56261419c37d9",
@@ -313,13 +308,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Replacing one vague goal with one specific appointment changes the odds immediately.",
-      "fingerprint": "bd2f7b892733b3463b6ed095fe9bc6c757a4ed48faf04bcfba061107b2f6da4e",
-      "source": "ai",
-      "slot": 498885,
-      "at": "2026-11-29T21:00:35.074Z"
-    },
     {
       "text": "A sharp problem statement often gets you halfway to a clean solution.",
       "fingerprint": "c93f4b0ada136901976c18def56a12f91bdb5f270b17de9ae8efe0045d92b2b4",
@@ -1488,6 +1476,13 @@
       "source": "ai",
       "slot": 499052,
       "at": "2026-12-06T20:00:25.178Z"
+    },
+    {
+      "text": "Good tools amplify clear thinking, while messy goals only produce faster confusion.",
+      "fingerprint": "ca19405c7732a4b2d3cfcd79444e3105255a5a549b1602aad18594d91ca80fc4",
+      "source": "ai",
+      "slot": 499053,
+      "at": "2026-12-06T21:00:22.336Z"
     }
   ],
   "used": [
@@ -3386,6 +3381,10 @@
     {
       "fingerprint": "2aa32e364d3f0f2a2d09c0d6c6c67cfa5bf9b10b8b19c1903b871a005f84175d",
       "at": "2026-12-06T20:00:25.178Z"
+    },
+    {
+      "fingerprint": "ca19405c7732a4b2d3cfcd79444e3105255a5a549b1602aad18594d91ca80fc4",
+      "at": "2026-12-06T21:00:22.336Z"
     }
   ]
 }
