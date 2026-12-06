@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-06T01:00:26.405Z",
+  "updatedAt": "2026-12-06T02:00:22.534Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "When motivation dips, return to the smallest version of the routine that keeps the chain alive.",
-    "fingerprint": "5dbb721185c8e6b5b59b63075cc02e76c462426a2db716dd7b29a21fe8b3b94a",
+    "text": "A rested mind spots patterns in minutes that an exhausted mind misses for hours.",
+    "fingerprint": "5c788ba4146f1e7317e0327b7ed0cc85c27090d822ae5817b3e3696211af8f80",
     "source": "ai",
-    "slot": 499033,
-    "at": "2026-12-06T01:00:26.405Z"
+    "slot": 499034,
+    "at": "2026-12-06T02:00:22.534Z"
   },
   "pending": [
-    {
-      "text": "A rested mind spots patterns in minutes that an exhausted mind misses for hours.",
-      "fingerprint": "5c788ba4146f1e7317e0327b7ed0cc85c27090d822ae5817b3e3696211af8f80",
-      "source": "ai"
-    },
     {
       "text": "Your environment shapes your defaults, so arrange your workspace for the habits you want.",
       "fingerprint": "c6df08a939ae89ad72e888883ba412c3dc56fd773351df2495bac1cb08ca40c2",
@@ -408,13 +403,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Check what actually worked last month before inventing a brand-new system from scratch.",
-      "fingerprint": "4534827ecead31e1bf07f06fa304a1a7036b409fbec2d7e6ac715f42ae30aea1",
-      "source": "ai",
-      "slot": 498866,
-      "at": "2026-11-29T02:00:26.463Z"
-    },
     {
       "text": "The willingness to revise your first idea is a sign of strength, not indecision.",
       "fingerprint": "121219789fc129ca9f8e51acd5795add338e6ed17218dd242f46191c697470ce",
@@ -1583,6 +1571,13 @@
       "source": "ai",
       "slot": 499033,
       "at": "2026-12-06T01:00:26.405Z"
+    },
+    {
+      "text": "A rested mind spots patterns in minutes that an exhausted mind misses for hours.",
+      "fingerprint": "5c788ba4146f1e7317e0327b7ed0cc85c27090d822ae5817b3e3696211af8f80",
+      "source": "ai",
+      "slot": 499034,
+      "at": "2026-12-06T02:00:22.534Z"
     }
   ],
   "used": [
@@ -3405,6 +3400,10 @@
     {
       "fingerprint": "5dbb721185c8e6b5b59b63075cc02e76c462426a2db716dd7b29a21fe8b3b94a",
       "at": "2026-12-06T01:00:26.405Z"
+    },
+    {
+      "fingerprint": "5c788ba4146f1e7317e0327b7ed0cc85c27090d822ae5817b3e3696211af8f80",
+      "at": "2026-12-06T02:00:22.534Z"
     }
   ]
 }
