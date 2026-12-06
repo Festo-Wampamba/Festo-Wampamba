@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-06T08:00:26.753Z",
+  "updatedAt": "2026-12-06T09:00:29.759Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Value progress you can sustain over milestones that leave you too depleted to enjoy them.",
-    "fingerprint": "a002d1935f7202ff52648fc279a999fa1234ebf0ac21a517e4b136c27c49b6ae",
+    "text": "A little extra care in onboarding yourself tomorrow starts with clean notes before closing today.",
+    "fingerprint": "ed37853a57f7f8c3e4cbbd9026e90be35a439d081f133439ada83216a25e845c",
     "source": "ai",
-    "slot": 499040,
-    "at": "2026-12-06T08:00:26.753Z"
+    "slot": 499041,
+    "at": "2026-12-06T09:00:29.759Z"
   },
   "pending": [
-    {
-      "text": "A little extra care in onboarding yourself tomorrow starts with clean notes before closing today.",
-      "fingerprint": "ed37853a57f7f8c3e4cbbd9026e90be35a439d081f133439ada83216a25e845c",
-      "source": "ai"
-    },
     {
       "text": "A steady twenty minutes every morning quietly outperforms occasional marathons.",
       "fingerprint": "996795db5628eb301eb752f7ea5926db0e469dbbbced3b02e6c89beab2bf2ea2",
@@ -373,13 +368,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Build small safety nets into your routines so one surprise does not derail the whole week.",
-      "fingerprint": "3a20979eb1191b30e68d2c9104a2773655b36cf886e9d447f34e2754f4eab4a2",
-      "source": "ai",
-      "slot": 498873,
-      "at": "2026-11-29T09:00:24.167Z"
-    },
     {
       "text": "Good boundaries protect both your focus today and your curiosity next month.",
       "fingerprint": "ff3e4daa5b5a69e952327c52d477300f889901700ef17305da68e37864331e0b",
@@ -1548,6 +1536,13 @@
       "source": "ai",
       "slot": 499040,
       "at": "2026-12-06T08:00:26.753Z"
+    },
+    {
+      "text": "A little extra care in onboarding yourself tomorrow starts with clean notes before closing today.",
+      "fingerprint": "ed37853a57f7f8c3e4cbbd9026e90be35a439d081f133439ada83216a25e845c",
+      "source": "ai",
+      "slot": 499041,
+      "at": "2026-12-06T09:00:29.759Z"
     }
   ],
   "used": [
@@ -3398,6 +3393,10 @@
     {
       "fingerprint": "a002d1935f7202ff52648fc279a999fa1234ebf0ac21a517e4b136c27c49b6ae",
       "at": "2026-12-06T08:00:26.753Z"
+    },
+    {
+      "fingerprint": "ed37853a57f7f8c3e4cbbd9026e90be35a439d081f133439ada83216a25e845c",
+      "at": "2026-12-06T09:00:29.759Z"
     }
   ]
 }
