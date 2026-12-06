@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-06T04:00:28.136Z",
+  "updatedAt": "2026-12-06T05:00:31.477Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A clear scope protects a good idea from collapsing under the weight of endless extras.",
-    "fingerprint": "b13a2be20570653510b49f391c03635ba6fdadda63c7778023e15edf60a3ec65",
+    "text": "Good craftsmanship shows up in the edges nobody explicitly asked you to polish.",
+    "fingerprint": "50ace230b592fcb18619036e2494951a225ce5e53439a3774301e31320fa7168",
     "source": "ai",
-    "slot": 499036,
-    "at": "2026-12-06T04:00:28.136Z"
+    "slot": 499037,
+    "at": "2026-12-06T05:00:31.477Z"
   },
   "pending": [
-    {
-      "text": "Good craftsmanship shows up in the edges nobody explicitly asked you to polish.",
-      "fingerprint": "50ace230b592fcb18619036e2494951a225ce5e53439a3774301e31320fa7168",
-      "source": "ai"
-    },
     {
       "text": "Practical optimism means seeing the obstacles clearly and still looking for the next workable move.",
       "fingerprint": "b92ff6bd37fb7b743722f7d9b8c4c155b58b3a5b1377e158ea0ca608b1ec1d45",
@@ -393,13 +388,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Trust grows quickly when your actions match your calendar and your updates stay honest.",
-      "fingerprint": "ceadc29dbcea272d7673224075841143badeb6f0e118e460fd1b42b7d0700802",
-      "source": "ai",
-      "slot": 498869,
-      "at": "2026-11-29T05:00:33.745Z"
-    },
     {
       "text": "Even five minutes of tidying your tools makes returning to the desk tomorrow more inviting.",
       "fingerprint": "64ba0812154636096bbab842d54e8bf6111c64c81d82aaec5b160a26a2863a3c",
@@ -1568,6 +1556,13 @@
       "source": "ai",
       "slot": 499036,
       "at": "2026-12-06T04:00:28.136Z"
+    },
+    {
+      "text": "Good craftsmanship shows up in the edges nobody explicitly asked you to polish.",
+      "fingerprint": "50ace230b592fcb18619036e2494951a225ce5e53439a3774301e31320fa7168",
+      "source": "ai",
+      "slot": 499037,
+      "at": "2026-12-06T05:00:31.477Z"
     }
   ],
   "used": [
@@ -3402,6 +3397,10 @@
     {
       "fingerprint": "b13a2be20570653510b49f391c03635ba6fdadda63c7778023e15edf60a3ec65",
       "at": "2026-12-06T04:00:28.136Z"
+    },
+    {
+      "fingerprint": "50ace230b592fcb18619036e2494951a225ce5e53439a3774301e31320fa7168",
+      "at": "2026-12-06T05:00:31.477Z"
     }
   ]
 }
