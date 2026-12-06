@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-06T07:00:25.497Z",
+  "updatedAt": "2026-12-06T08:00:26.753Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "When instructions are unclear, propose a sensible option instead of waiting in silence.",
-    "fingerprint": "d0eea87fb40464e26bd06349f2c8ff602c2a676bcba5bb75c9506229998dc25f",
+    "text": "Value progress you can sustain over milestones that leave you too depleted to enjoy them.",
+    "fingerprint": "a002d1935f7202ff52648fc279a999fa1234ebf0ac21a517e4b136c27c49b6ae",
     "source": "ai",
-    "slot": 499039,
-    "at": "2026-12-06T07:00:25.497Z"
+    "slot": 499040,
+    "at": "2026-12-06T08:00:26.753Z"
   },
   "pending": [
-    {
-      "text": "Value progress you can sustain over milestones that leave you too depleted to enjoy them.",
-      "fingerprint": "a002d1935f7202ff52648fc279a999fa1234ebf0ac21a517e4b136c27c49b6ae",
-      "source": "ai"
-    },
     {
       "text": "A little extra care in onboarding yourself tomorrow starts with clean notes before closing today.",
       "fingerprint": "ed37853a57f7f8c3e4cbbd9026e90be35a439d081f133439ada83216a25e845c",
@@ -378,13 +373,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Remember that asking for clarity early is a sign of professionalism, not weakness.",
-      "fingerprint": "98942a70792e123437078eecbf5d53bfd8ec8d55a7d9f894d81db35a1981484c",
-      "source": "ai",
-      "slot": 498872,
-      "at": "2026-11-29T08:00:22.115Z"
-    },
     {
       "text": "Build small safety nets into your routines so one surprise does not derail the whole week.",
       "fingerprint": "3a20979eb1191b30e68d2c9104a2773655b36cf886e9d447f34e2754f4eab4a2",
@@ -1553,6 +1541,13 @@
       "source": "ai",
       "slot": 499039,
       "at": "2026-12-06T07:00:25.497Z"
+    },
+    {
+      "text": "Value progress you can sustain over milestones that leave you too depleted to enjoy them.",
+      "fingerprint": "a002d1935f7202ff52648fc279a999fa1234ebf0ac21a517e4b136c27c49b6ae",
+      "source": "ai",
+      "slot": 499040,
+      "at": "2026-12-06T08:00:26.753Z"
     }
   ],
   "used": [
@@ -3399,6 +3394,10 @@
     {
       "fingerprint": "d0eea87fb40464e26bd06349f2c8ff602c2a676bcba5bb75c9506229998dc25f",
       "at": "2026-12-06T07:00:25.497Z"
+    },
+    {
+      "fingerprint": "a002d1935f7202ff52648fc279a999fa1234ebf0ac21a517e4b136c27c49b6ae",
+      "at": "2026-12-06T08:00:26.753Z"
     }
   ]
 }
