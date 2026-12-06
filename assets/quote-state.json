@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-06T19:00:22.121Z",
+  "updatedAt": "2026-12-06T20:00:25.178Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Your past mistakes are paid tuition; keep the wisdom and stop paying interest on the guilt.",
-    "fingerprint": "c6ce1aee79b0af029b9f61f0a479b575fe7260a1f7f2ec939778ea8b6ffd7659",
+    "text": "A single thoughtful improvement shipped today beats ten grand plans waiting for ideal timing.",
+    "fingerprint": "2aa32e364d3f0f2a2d09c0d6c6c67cfa5bf9b10b8b19c1903b871a005f84175d",
     "source": "ai",
-    "slot": 499051,
-    "at": "2026-12-06T19:00:22.121Z"
+    "slot": 499052,
+    "at": "2026-12-06T20:00:25.178Z"
   },
   "pending": [
-    {
-      "text": "A single thoughtful improvement shipped today beats ten grand plans waiting for ideal timing.",
-      "fingerprint": "2aa32e364d3f0f2a2d09c0d6c6c67cfa5bf9b10b8b19c1903b871a005f84175d",
-      "source": "ai"
-    },
     {
       "text": "Good tools amplify clear thinking, while messy goals only produce faster confusion.",
       "fingerprint": "ca19405c7732a4b2d3cfcd79444e3105255a5a549b1602aad18594d91ca80fc4",
@@ -318,13 +313,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When everything feels urgent, step back and ask what actually matters a week from now.",
-      "fingerprint": "33a26d32d0521125ba64910af91818d4d10a4b37ee76d1437d42a84d69969e3c",
-      "source": "ai",
-      "slot": 498884,
-      "at": "2026-11-29T20:00:27.898Z"
-    },
     {
       "text": "Replacing one vague goal with one specific appointment changes the odds immediately.",
       "fingerprint": "bd2f7b892733b3463b6ed095fe9bc6c757a4ed48faf04bcfba061107b2f6da4e",
@@ -1493,6 +1481,13 @@
       "source": "ai",
       "slot": 499051,
       "at": "2026-12-06T19:00:22.121Z"
+    },
+    {
+      "text": "A single thoughtful improvement shipped today beats ten grand plans waiting for ideal timing.",
+      "fingerprint": "2aa32e364d3f0f2a2d09c0d6c6c67cfa5bf9b10b8b19c1903b871a005f84175d",
+      "source": "ai",
+      "slot": 499052,
+      "at": "2026-12-06T20:00:25.178Z"
     }
   ],
   "used": [
@@ -3387,6 +3382,10 @@
     {
       "fingerprint": "c6ce1aee79b0af029b9f61f0a479b575fe7260a1f7f2ec939778ea8b6ffd7659",
       "at": "2026-12-06T19:00:22.121Z"
+    },
+    {
+      "fingerprint": "2aa32e364d3f0f2a2d09c0d6c6c67cfa5bf9b10b8b19c1903b871a005f84175d",
+      "at": "2026-12-06T20:00:25.178Z"
     }
   ]
 }
