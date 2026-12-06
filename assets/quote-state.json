@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-06T13:00:21.289Z",
+  "updatedAt": "2026-12-06T14:00:27.707Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Trust the slow accumulation of thoughtful choices even before the visible results catch up.",
-    "fingerprint": "89d20ceb4df2d74b895e247ee4169a441c92a1cb0fcfe19911422db34332f1b7",
+    "text": "Courage grows every time you act on your values before the outcome is guaranteed.",
+    "fingerprint": "61e4c5e2bac4f199387c2e9c1089ac860a8d77f68f1bd13e1196e2b9d5188930",
     "source": "ai",
-    "slot": 499045,
-    "at": "2026-12-06T13:00:21.289Z"
+    "slot": 499046,
+    "at": "2026-12-06T14:00:27.707Z"
   },
   "pending": [
-    {
-      "text": "Courage grows every time you act on your values before the outcome is guaranteed.",
-      "fingerprint": "61e4c5e2bac4f199387c2e9c1089ac860a8d77f68f1bd13e1196e2b9d5188930",
-      "source": "ai"
-    },
     {
       "text": "A focused hour with no notifications can rescue an entire day that started off track.",
       "fingerprint": "596d80e8897c771c18e2fd300e81e3c1a21a2955860ea1868dc920e34a894bf2",
@@ -348,13 +343,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Good judgment grows from noticing small consequences before they become big ones.",
-      "fingerprint": "06550d0493edc605ec5440e11d61e88cf3924a59c4b8a7ab16b88c2708a72ffd",
-      "source": "ai",
-      "slot": 498878,
-      "at": "2026-11-29T14:00:22.802Z"
-    },
     {
       "text": "Listening closely to a beginner's confusion often highlights a design flaw experts stopped seeing.",
       "fingerprint": "fdf963219219d926d02a06e50ed719b9ed748bf630811240705fa6b086358797",
@@ -1523,6 +1511,13 @@
       "source": "ai",
       "slot": 499045,
       "at": "2026-12-06T13:00:21.289Z"
+    },
+    {
+      "text": "Courage grows every time you act on your values before the outcome is guaranteed.",
+      "fingerprint": "61e4c5e2bac4f199387c2e9c1089ac860a8d77f68f1bd13e1196e2b9d5188930",
+      "source": "ai",
+      "slot": 499046,
+      "at": "2026-12-06T14:00:27.707Z"
     }
   ],
   "used": [
@@ -3393,6 +3388,10 @@
     {
       "fingerprint": "89d20ceb4df2d74b895e247ee4169a441c92a1cb0fcfe19911422db34332f1b7",
       "at": "2026-12-06T13:00:21.289Z"
+    },
+    {
+      "fingerprint": "61e4c5e2bac4f199387c2e9c1089ac860a8d77f68f1bd13e1196e2b9d5188930",
+      "at": "2026-12-06T14:00:27.707Z"
     }
   ]
 }
