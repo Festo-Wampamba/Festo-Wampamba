@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-06T09:00:29.759Z",
+  "updatedAt": "2026-12-06T10:00:34.746Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A little extra care in onboarding yourself tomorrow starts with clean notes before closing today.",
-    "fingerprint": "ed37853a57f7f8c3e4cbbd9026e90be35a439d081f133439ada83216a25e845c",
+    "text": "A steady twenty minutes every morning quietly outperforms occasional marathons.",
+    "fingerprint": "996795db5628eb301eb752f7ea5926db0e469dbbbced3b02e6c89beab2bf2ea2",
     "source": "ai",
-    "slot": 499041,
-    "at": "2026-12-06T09:00:29.759Z"
+    "slot": 499042,
+    "at": "2026-12-06T10:00:34.746Z"
   },
   "pending": [
-    {
-      "text": "A steady twenty minutes every morning quietly outperforms occasional marathons.",
-      "fingerprint": "996795db5628eb301eb752f7ea5926db0e469dbbbced3b02e6c89beab2bf2ea2",
-      "source": "ai"
-    },
     {
       "text": "Rest taken before exhaustion costs far less than recovery forced after burnout.",
       "fingerprint": "c9d845bd204ab5eb4974b6ab95f410f990f76ebeeeba753efbf62f50111aa605",
@@ -368,13 +363,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Good boundaries protect both your focus today and your curiosity next month.",
-      "fingerprint": "ff3e4daa5b5a69e952327c52d477300f889901700ef17305da68e37864331e0b",
-      "source": "ai",
-      "slot": 498874,
-      "at": "2026-11-29T10:00:32.403Z"
-    },
     {
       "text": "Progress becomes durable when you pair clear vision with gentle, repeatable daily execution.",
       "fingerprint": "ad07e5614f2bae4fa3078b4895211b2e1330b77a642035ea40ca92d223edb053",
@@ -1543,6 +1531,13 @@
       "source": "ai",
       "slot": 499041,
       "at": "2026-12-06T09:00:29.759Z"
+    },
+    {
+      "text": "A steady twenty minutes every morning quietly outperforms occasional marathons.",
+      "fingerprint": "996795db5628eb301eb752f7ea5926db0e469dbbbced3b02e6c89beab2bf2ea2",
+      "source": "ai",
+      "slot": 499042,
+      "at": "2026-12-06T10:00:34.746Z"
     }
   ],
   "used": [
@@ -3397,6 +3392,10 @@
     {
       "fingerprint": "ed37853a57f7f8c3e4cbbd9026e90be35a439d081f133439ada83216a25e845c",
       "at": "2026-12-06T09:00:29.759Z"
+    },
+    {
+      "fingerprint": "996795db5628eb301eb752f7ea5926db0e469dbbbced3b02e6c89beab2bf2ea2",
+      "at": "2026-12-06T10:00:34.746Z"
     }
   ]
 }
