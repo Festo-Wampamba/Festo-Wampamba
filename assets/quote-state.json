@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-06T02:00:22.534Z",
+  "updatedAt": "2026-12-06T03:00:25.666Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A rested mind spots patterns in minutes that an exhausted mind misses for hours.",
-    "fingerprint": "5c788ba4146f1e7317e0327b7ed0cc85c27090d822ae5817b3e3696211af8f80",
+    "text": "Your environment shapes your defaults, so arrange your workspace for the habits you want.",
+    "fingerprint": "c6df08a939ae89ad72e888883ba412c3dc56fd773351df2495bac1cb08ca40c2",
     "source": "ai",
-    "slot": 499034,
-    "at": "2026-12-06T02:00:22.534Z"
+    "slot": 499035,
+    "at": "2026-12-06T03:00:25.666Z"
   },
   "pending": [
-    {
-      "text": "Your environment shapes your defaults, so arrange your workspace for the habits you want.",
-      "fingerprint": "c6df08a939ae89ad72e888883ba412c3dc56fd773351df2495bac1cb08ca40c2",
-      "source": "ai"
-    },
     {
       "text": "A clear scope protects a good idea from collapsing under the weight of endless extras.",
       "fingerprint": "b13a2be20570653510b49f391c03635ba6fdadda63c7778023e15edf60a3ec65",
@@ -403,13 +398,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "The willingness to revise your first idea is a sign of strength, not indecision.",
-      "fingerprint": "121219789fc129ca9f8e51acd5795add338e6ed17218dd242f46191c697470ce",
-      "source": "ai",
-      "slot": 498867,
-      "at": "2026-11-29T03:00:26.180Z"
-    },
     {
       "text": "Keep experimenting with gentler ways to stay disciplined; harshness rarely lasts.",
       "fingerprint": "071d19353582e3bbae4bc7acced325952ce999b026bf8041163d3342d91b6d68",
@@ -1578,6 +1566,13 @@
       "source": "ai",
       "slot": 499034,
       "at": "2026-12-06T02:00:22.534Z"
+    },
+    {
+      "text": "Your environment shapes your defaults, so arrange your workspace for the habits you want.",
+      "fingerprint": "c6df08a939ae89ad72e888883ba412c3dc56fd773351df2495bac1cb08ca40c2",
+      "source": "ai",
+      "slot": 499035,
+      "at": "2026-12-06T03:00:25.666Z"
     }
   ],
   "used": [
@@ -3404,6 +3399,10 @@
     {
       "fingerprint": "5c788ba4146f1e7317e0327b7ed0cc85c27090d822ae5817b3e3696211af8f80",
       "at": "2026-12-06T02:00:22.534Z"
+    },
+    {
+      "fingerprint": "c6df08a939ae89ad72e888883ba412c3dc56fd773351df2495bac1cb08ca40c2",
+      "at": "2026-12-06T03:00:25.666Z"
     }
   ]
 }
