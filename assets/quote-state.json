@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-06T06:00:22.341Z",
+  "updatedAt": "2026-12-06T07:00:25.497Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Practical optimism means seeing the obstacles clearly and still looking for the next workable move.",
-    "fingerprint": "b92ff6bd37fb7b743722f7d9b8c4c155b58b3a5b1377e158ea0ca608b1ec1d45",
+    "text": "When instructions are unclear, propose a sensible option instead of waiting in silence.",
+    "fingerprint": "d0eea87fb40464e26bd06349f2c8ff602c2a676bcba5bb75c9506229998dc25f",
     "source": "ai",
-    "slot": 499038,
-    "at": "2026-12-06T06:00:22.341Z"
+    "slot": 499039,
+    "at": "2026-12-06T07:00:25.497Z"
   },
   "pending": [
-    {
-      "text": "When instructions are unclear, propose a sensible option instead of waiting in silence.",
-      "fingerprint": "d0eea87fb40464e26bd06349f2c8ff602c2a676bcba5bb75c9506229998dc25f",
-      "source": "ai"
-    },
     {
       "text": "Value progress you can sustain over milestones that leave you too depleted to enjoy them.",
       "fingerprint": "a002d1935f7202ff52648fc279a999fa1234ebf0ac21a517e4b136c27c49b6ae",
@@ -383,13 +378,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A well-placed thank-you strengthens the community around your work more than you realize.",
-      "fingerprint": "a347aa23dcaf8899c4a0446182a87522126e47709091b0bc8d9e5bfd4a22321e",
-      "source": "ai",
-      "slot": 498871,
-      "at": "2026-11-29T07:00:24.537Z"
-    },
     {
       "text": "Remember that asking for clarity early is a sign of professionalism, not weakness.",
       "fingerprint": "98942a70792e123437078eecbf5d53bfd8ec8d55a7d9f894d81db35a1981484c",
@@ -1558,6 +1546,13 @@
       "source": "ai",
       "slot": 499038,
       "at": "2026-12-06T06:00:22.341Z"
+    },
+    {
+      "text": "When instructions are unclear, propose a sensible option instead of waiting in silence.",
+      "fingerprint": "d0eea87fb40464e26bd06349f2c8ff602c2a676bcba5bb75c9506229998dc25f",
+      "source": "ai",
+      "slot": 499039,
+      "at": "2026-12-06T07:00:25.497Z"
     }
   ],
   "used": [
@@ -3400,6 +3395,10 @@
     {
       "fingerprint": "b92ff6bd37fb7b743722f7d9b8c4c155b58b3a5b1377e158ea0ca608b1ec1d45",
       "at": "2026-12-06T06:00:22.341Z"
+    },
+    {
+      "fingerprint": "d0eea87fb40464e26bd06349f2c8ff602c2a676bcba5bb75c9506229998dc25f",
+      "at": "2026-12-06T07:00:25.497Z"
     }
   ]
 }
