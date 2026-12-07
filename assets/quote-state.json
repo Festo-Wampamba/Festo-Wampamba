@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-06T23:00:22.844Z",
+  "updatedAt": "2026-12-07T00:00:29.059Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Invest time in understanding the people you build for, not only the tools you build with.",
-    "fingerprint": "f87924671f2d43271e1224329271cec84f4d6c422b72815165280818a2dbc13c",
+    "text": "Give credit out loud and work through friction thoughtfully; teams remember how you handle both.",
+    "fingerprint": "20a82b1c41961e09d3e7a29170eaf922c586946a6680399397f733ed3904dcba",
     "source": "ai",
-    "slot": 499055,
-    "at": "2026-12-06T23:00:22.844Z"
+    "slot": 499056,
+    "at": "2026-12-07T00:00:29.059Z"
   },
   "pending": [
-    {
-      "text": "Give credit out loud and work through friction thoughtfully; teams remember how you handle both.",
-      "fingerprint": "20a82b1c41961e09d3e7a29170eaf922c586946a6680399397f733ed3904dcba",
-      "source": "ai"
-    },
     {
       "text": "You rarely regret taking an extra minute to double-check work that other people rely on.",
       "fingerprint": "0b593f6844510298c679afb8db64866c9c3c5943a88f894c3bc3e572138a6d40",
@@ -298,13 +293,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Steady effort on an ordinary Wednesday builds the life that inspired weekends only imagine.",
-      "fingerprint": "4fff62f424e6ed592c0a5ab0780c8eb011c7400a649c78769026bac179aa7f12",
-      "source": "ai",
-      "slot": 498888,
-      "at": "2026-11-30T00:00:30.895Z"
-    },
     {
       "text": "Comparison steals energy from the exact craft that would have moved you ahead.",
       "fingerprint": "48b1e692acedba6eeff2cee1b25db3c7ca1fd9f0f3ed910b246f35edbc7b738b",
@@ -1473,6 +1461,13 @@
       "source": "ai",
       "slot": 499055,
       "at": "2026-12-06T23:00:22.844Z"
+    },
+    {
+      "text": "Give credit out loud and work through friction thoughtfully; teams remember how you handle both.",
+      "fingerprint": "20a82b1c41961e09d3e7a29170eaf922c586946a6680399397f733ed3904dcba",
+      "source": "ai",
+      "slot": 499056,
+      "at": "2026-12-07T00:00:29.059Z"
     }
   ],
   "used": [
@@ -3383,6 +3378,10 @@
     {
       "fingerprint": "f87924671f2d43271e1224329271cec84f4d6c422b72815165280818a2dbc13c",
       "at": "2026-12-06T23:00:22.844Z"
+    },
+    {
+      "fingerprint": "20a82b1c41961e09d3e7a29170eaf922c586946a6680399397f733ed3904dcba",
+      "at": "2026-12-07T00:00:29.059Z"
     }
   ]
 }
