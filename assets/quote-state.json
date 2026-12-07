@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-07T03:00:27.806Z",
+  "updatedAt": "2026-12-07T04:00:22.508Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Confidence is a side effect of keeping small commitments to yourself day after day.",
-    "fingerprint": "f624adf6af81f22044b36fa9206020706d2eec9575a1e5ef25c1efabee526e75",
+    "text": "When deciding between clever and clear, choose clear every time someone else will read it.",
+    "fingerprint": "a7bd63f1cf9611d3613333c064e9b95680c730385ea1afa24d41863fd378e1c5",
     "source": "ai",
-    "slot": 499059,
-    "at": "2026-12-07T03:00:27.806Z"
+    "slot": 499060,
+    "at": "2026-12-07T04:00:22.508Z"
   },
   "pending": [
-    {
-      "text": "When deciding between clever and clear, choose clear every time someone else will read it.",
-      "fingerprint": "a7bd63f1cf9611d3613333c064e9b95680c730385ea1afa24d41863fd378e1c5",
-      "source": "ai"
-    },
     {
       "text": "Small repairs done promptly keep ordinary friction from hardening into permanent frustration.",
       "fingerprint": "147b49924bb3807d62f1dd53dd390374b930054d8e883992e09267f0afb59add",
@@ -278,13 +273,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Consistency looks boring up close and remarkable from a year away.",
-      "fingerprint": "d1d09708c032e94a0845fa1fda95acf37438c3241ef768d86a2e3541eb876557",
-      "source": "ai",
-      "slot": 498892,
-      "at": "2026-11-30T04:00:22.918Z"
-    },
     {
       "text": "When a problem feels tangled, write down what you know before guessing what is broken.",
       "fingerprint": "a73bd0bff2cd6dc13771d11d9266730a39af88321ed46b97ec153d1640e3f70e",
@@ -1453,6 +1441,13 @@
       "source": "ai",
       "slot": 499059,
       "at": "2026-12-07T03:00:27.806Z"
+    },
+    {
+      "text": "When deciding between clever and clear, choose clear every time someone else will read it.",
+      "fingerprint": "a7bd63f1cf9611d3613333c064e9b95680c730385ea1afa24d41863fd378e1c5",
+      "source": "ai",
+      "slot": 499060,
+      "at": "2026-12-07T04:00:22.508Z"
     }
   ],
   "used": [
@@ -3379,6 +3374,10 @@
     {
       "fingerprint": "f624adf6af81f22044b36fa9206020706d2eec9575a1e5ef25c1efabee526e75",
       "at": "2026-12-07T03:00:27.806Z"
+    },
+    {
+      "fingerprint": "a7bd63f1cf9611d3613333c064e9b95680c730385ea1afa24d41863fd378e1c5",
+      "at": "2026-12-07T04:00:22.508Z"
     }
   ]
 }
