@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-07T21:00:29.827Z",
+  "updatedAt": "2026-12-07T22:00:23.411Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Real growth feels slightly awkward before it starts feeling natural.",
-    "fingerprint": "d46360ac0e550277c4da841eb3b4bc50b6d9234ad3d78ca6a5f1dec30aa29c97",
+    "text": "Restful evenings are built by deciding when the workday is genuinely finished.",
+    "fingerprint": "69ce636c1fe9d76ec51c2660631953f3ce216ddbe61002fa7f99c2b022b21d7d",
     "source": "ai",
-    "slot": 499077,
-    "at": "2026-12-07T21:00:29.827Z"
+    "slot": 499078,
+    "at": "2026-12-07T22:00:23.411Z"
   },
   "pending": [
-    {
-      "text": "Restful evenings are built by deciding when the workday is genuinely finished.",
-      "fingerprint": "69ce636c1fe9d76ec51c2660631953f3ce216ddbe61002fa7f99c2b022b21d7d",
-      "source": "ai"
-    },
     {
       "text": "Staying calm while others rush lets you notice options that urgency hides.",
       "fingerprint": "8d177746a4a4469f68a0d91bae5925f576fea30356bc860bc3a859057ce97326",
@@ -188,13 +183,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When energy is low, pick a maintenance task that makes tomorrow noticeably smoother.",
-      "fingerprint": "aea44962ff733971fc1ffddce0aa0c3120118396a509397a76949dc0c7f3dda2",
-      "source": "ai",
-      "slot": 498910,
-      "at": "2026-11-30T22:00:29.644Z"
-    },
     {
       "text": "Patience with the learning curve is what turns a beginner into a dependable builder.",
       "fingerprint": "9a62d363ac609ca39e423b7a5104fa3e073ed839eaddfb00cb9468f94b95e5d9",
@@ -1363,6 +1351,13 @@
       "source": "ai",
       "slot": 499077,
       "at": "2026-12-07T21:00:29.827Z"
+    },
+    {
+      "text": "Restful evenings are built by deciding when the workday is genuinely finished.",
+      "fingerprint": "69ce636c1fe9d76ec51c2660631953f3ce216ddbe61002fa7f99c2b022b21d7d",
+      "source": "ai",
+      "slot": 499078,
+      "at": "2026-12-07T22:00:23.411Z"
     }
   ],
   "used": [
@@ -3361,6 +3356,10 @@
     {
       "fingerprint": "d46360ac0e550277c4da841eb3b4bc50b6d9234ad3d78ca6a5f1dec30aa29c97",
       "at": "2026-12-07T21:00:29.827Z"
+    },
+    {
+      "fingerprint": "69ce636c1fe9d76ec51c2660631953f3ce216ddbe61002fa7f99c2b022b21d7d",
+      "at": "2026-12-07T22:00:23.411Z"
     }
   ]
 }
