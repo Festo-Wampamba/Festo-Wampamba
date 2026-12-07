@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-07T12:00:30.592Z",
+  "updatedAt": "2026-12-07T13:00:25.782Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Every honest conversation clears fog that polite avoidance would have left hanging for months.",
-    "fingerprint": "4d7fb9b89574c531101008502d4b349be3701f5296255e4f4dec1a33d97bc589",
+    "text": "Let curiosity pull you into unfamiliar tools without expecting instant mastery.",
+    "fingerprint": "317fcb3aa6d50fb8edcee87b4400d07086a804b552cbf2a3de37b3e9e2fe3fdb",
     "source": "ai",
-    "slot": 499068,
-    "at": "2026-12-07T12:00:30.592Z"
+    "slot": 499069,
+    "at": "2026-12-07T13:00:25.782Z"
   },
   "pending": [
-    {
-      "text": "Let curiosity pull you into unfamiliar tools without expecting instant mastery.",
-      "fingerprint": "317fcb3aa6d50fb8edcee87b4400d07086a804b552cbf2a3de37b3e9e2fe3fdb",
-      "source": "ai"
-    },
     {
       "text": "When your desk and priorities are clear, starting stops feeling like an uphill climb.",
       "fingerprint": "84cda2ceab22762e6679343b61a8cded4275d25c8abaa88699522772a049d36e",
@@ -233,13 +228,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Small, thoughtful rituals at the start of work help your mind shift gears without friction.",
-      "fingerprint": "3da8c18633fe8b22fe715d7d609da7fae4595481d5110bdcd79fdf9a93372808",
-      "source": "ai",
-      "slot": 498901,
-      "at": "2026-11-30T13:00:31.683Z"
-    },
     {
       "text": "Return to your work with fresh respect after a break; perspective is often the missing ingredient.",
       "fingerprint": "ccedcfcf44bccdee9eebdcad1180f5c87ada15f232d4af6d1e2027b561b8b48c",
@@ -1408,6 +1396,13 @@
       "source": "ai",
       "slot": 499068,
       "at": "2026-12-07T12:00:30.592Z"
+    },
+    {
+      "text": "Let curiosity pull you into unfamiliar tools without expecting instant mastery.",
+      "fingerprint": "317fcb3aa6d50fb8edcee87b4400d07086a804b552cbf2a3de37b3e9e2fe3fdb",
+      "source": "ai",
+      "slot": 499069,
+      "at": "2026-12-07T13:00:25.782Z"
     }
   ],
   "used": [
@@ -3370,6 +3365,10 @@
     {
       "fingerprint": "4d7fb9b89574c531101008502d4b349be3701f5296255e4f4dec1a33d97bc589",
       "at": "2026-12-07T12:00:30.592Z"
+    },
+    {
+      "fingerprint": "317fcb3aa6d50fb8edcee87b4400d07086a804b552cbf2a3de37b3e9e2fe3fdb",
+      "at": "2026-12-07T13:00:25.782Z"
     }
   ]
 }
