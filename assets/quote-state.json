@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-07T17:00:27.422Z",
+  "updatedAt": "2026-12-07T18:00:28.987Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Break intimidating work into pieces small enough that starting requires almost no debate.",
-    "fingerprint": "79044472445090d965c15b69d8b61c960a64085947caa6f7b9a2fb374328fdd9",
+    "text": "Guard your focus during peak hours like a scarce resource, because it is one.",
+    "fingerprint": "8a69974bea103160fb2da7f4f1c2fe42dc8705e628ec2929fc9eb4933c2865f5",
     "source": "ai",
-    "slot": 499073,
-    "at": "2026-12-07T17:00:27.422Z"
+    "slot": 499074,
+    "at": "2026-12-07T18:00:28.987Z"
   },
   "pending": [
-    {
-      "text": "Guard your focus during peak hours like a scarce resource, because it is one.",
-      "fingerprint": "8a69974bea103160fb2da7f4f1c2fe42dc8705e628ec2929fc9eb4933c2865f5",
-      "source": "ai"
-    },
     {
       "text": "Courage can be as quiet as hitting publish on work you spent weeks refining.",
       "fingerprint": "9c5400ed445bf9b164c979fb10d850bda4737fe3e4e2e5cef21995af68029ea7",
@@ -208,13 +203,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You do not need a dramatic burst of motivation to complete a well-scoped task.",
-      "fingerprint": "8ca345ecee3369b6b2042e17f08d8b4452d97f5edddfdf1ef71c1a6b96ce2809",
-      "source": "ai",
-      "slot": 498906,
-      "at": "2026-11-30T18:00:28.436Z"
-    },
     {
       "text": "Learning the fundamentals slowly pays rent on every project that follows.",
       "fingerprint": "f75f6a638012b7d056663ea84e744216e5a993d231d2cf4887cabce9cd444e7f",
@@ -1383,6 +1371,13 @@
       "source": "ai",
       "slot": 499073,
       "at": "2026-12-07T17:00:27.422Z"
+    },
+    {
+      "text": "Guard your focus during peak hours like a scarce resource, because it is one.",
+      "fingerprint": "8a69974bea103160fb2da7f4f1c2fe42dc8705e628ec2929fc9eb4933c2865f5",
+      "source": "ai",
+      "slot": 499074,
+      "at": "2026-12-07T18:00:28.987Z"
     }
   ],
   "used": [
@@ -3365,6 +3360,10 @@
     {
       "fingerprint": "79044472445090d965c15b69d8b61c960a64085947caa6f7b9a2fb374328fdd9",
       "at": "2026-12-07T17:00:27.422Z"
+    },
+    {
+      "fingerprint": "8a69974bea103160fb2da7f4f1c2fe42dc8705e628ec2929fc9eb4933c2865f5",
+      "at": "2026-12-07T18:00:28.987Z"
     }
   ]
 }
