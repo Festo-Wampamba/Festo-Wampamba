@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-07T11:00:33.663Z",
+  "updatedAt": "2026-12-07T12:00:30.592Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "When learning something complex, build a tiny working example before reading another chapter.",
-    "fingerprint": "602ff99ec69802f87a3d18cff74f2189d5351b5950287ffe86d6298c71f9e514",
+    "text": "Every honest conversation clears fog that polite avoidance would have left hanging for months.",
+    "fingerprint": "4d7fb9b89574c531101008502d4b349be3701f5296255e4f4dec1a33d97bc589",
     "source": "ai",
-    "slot": 499067,
-    "at": "2026-12-07T11:00:33.663Z"
+    "slot": 499068,
+    "at": "2026-12-07T12:00:30.592Z"
   },
   "pending": [
-    {
-      "text": "Every honest conversation clears fog that polite avoidance would have left hanging for months.",
-      "fingerprint": "4d7fb9b89574c531101008502d4b349be3701f5296255e4f4dec1a33d97bc589",
-      "source": "ai"
-    },
     {
       "text": "Let curiosity pull you into unfamiliar tools without expecting instant mastery.",
       "fingerprint": "317fcb3aa6d50fb8edcee87b4400d07086a804b552cbf2a3de37b3e9e2fe3fdb",
@@ -238,13 +233,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Consistent follow-through builds more trust than grand promises made on energetic days.",
-      "fingerprint": "3fba796434ba8b8fb44e69cbb767e97d791bb77b774a424323b6f968c8da1531",
-      "source": "ai",
-      "slot": 498900,
-      "at": "2026-11-30T12:00:27.365Z"
-    },
     {
       "text": "Small, thoughtful rituals at the start of work help your mind shift gears without friction.",
       "fingerprint": "3da8c18633fe8b22fe715d7d609da7fae4595481d5110bdcd79fdf9a93372808",
@@ -1413,6 +1401,13 @@
       "source": "ai",
       "slot": 499067,
       "at": "2026-12-07T11:00:33.663Z"
+    },
+    {
+      "text": "Every honest conversation clears fog that polite avoidance would have left hanging for months.",
+      "fingerprint": "4d7fb9b89574c531101008502d4b349be3701f5296255e4f4dec1a33d97bc589",
+      "source": "ai",
+      "slot": 499068,
+      "at": "2026-12-07T12:00:30.592Z"
     }
   ],
   "used": [
@@ -3371,6 +3366,10 @@
     {
       "fingerprint": "602ff99ec69802f87a3d18cff74f2189d5351b5950287ffe86d6298c71f9e514",
       "at": "2026-12-07T11:00:33.663Z"
+    },
+    {
+      "fingerprint": "4d7fb9b89574c531101008502d4b349be3701f5296255e4f4dec1a33d97bc589",
+      "at": "2026-12-07T12:00:30.592Z"
     }
   ]
 }
