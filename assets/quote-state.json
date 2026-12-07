@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-07T13:00:25.782Z",
+  "updatedAt": "2026-12-07T14:00:26.275Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Let curiosity pull you into unfamiliar tools without expecting instant mastery.",
-    "fingerprint": "317fcb3aa6d50fb8edcee87b4400d07086a804b552cbf2a3de37b3e9e2fe3fdb",
+    "text": "When your desk and priorities are clear, starting stops feeling like an uphill climb.",
+    "fingerprint": "84cda2ceab22762e6679343b61a8cded4275d25c8abaa88699522772a049d36e",
     "source": "ai",
-    "slot": 499069,
-    "at": "2026-12-07T13:00:25.782Z"
+    "slot": 499070,
+    "at": "2026-12-07T14:00:26.275Z"
   },
   "pending": [
-    {
-      "text": "When your desk and priorities are clear, starting stops feeling like an uphill climb.",
-      "fingerprint": "84cda2ceab22762e6679343b61a8cded4275d25c8abaa88699522772a049d36e",
-      "source": "ai"
-    },
     {
       "text": "An uninterrupted conversation with a friend can restore perspective faster than another productivity hack.",
       "fingerprint": "7ee6d1090b7f4239e43d3a67a44542533ddc62af17a1241fcc764a432fa5fa7d",
@@ -228,13 +223,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Return to your work with fresh respect after a break; perspective is often the missing ingredient.",
-      "fingerprint": "ccedcfcf44bccdee9eebdcad1180f5c87ada15f232d4af6d1e2027b561b8b48c",
-      "source": "ai",
-      "slot": 498902,
-      "at": "2026-11-30T14:00:23.758Z"
-    },
     {
       "text": "Calm persistence often accomplishes what frantic intensity leaves half-finished.",
       "fingerprint": "62859159fc27979056037039c86ea99ae700e5a95ac756673572346c40e84483",
@@ -1403,6 +1391,13 @@
       "source": "ai",
       "slot": 499069,
       "at": "2026-12-07T13:00:25.782Z"
+    },
+    {
+      "text": "When your desk and priorities are clear, starting stops feeling like an uphill climb.",
+      "fingerprint": "84cda2ceab22762e6679343b61a8cded4275d25c8abaa88699522772a049d36e",
+      "source": "ai",
+      "slot": 499070,
+      "at": "2026-12-07T14:00:26.275Z"
     }
   ],
   "used": [
@@ -3369,6 +3364,10 @@
     {
       "fingerprint": "317fcb3aa6d50fb8edcee87b4400d07086a804b552cbf2a3de37b3e9e2fe3fdb",
       "at": "2026-12-07T13:00:25.782Z"
+    },
+    {
+      "fingerprint": "84cda2ceab22762e6679343b61a8cded4275d25c8abaa88699522772a049d36e",
+      "at": "2026-12-07T14:00:26.275Z"
     }
   ]
 }
