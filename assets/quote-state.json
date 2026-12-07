@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-07T22:00:23.411Z",
+  "updatedAt": "2026-12-07T23:00:31.272Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Restful evenings are built by deciding when the workday is genuinely finished.",
-    "fingerprint": "69ce636c1fe9d76ec51c2660631953f3ce216ddbe61002fa7f99c2b022b21d7d",
+    "text": "Staying calm while others rush lets you notice options that urgency hides.",
+    "fingerprint": "8d177746a4a4469f68a0d91bae5925f576fea30356bc860bc3a859057ce97326",
     "source": "ai",
-    "slot": 499078,
-    "at": "2026-12-07T22:00:23.411Z"
+    "slot": 499079,
+    "at": "2026-12-07T23:00:31.272Z"
   },
   "pending": [
-    {
-      "text": "Staying calm while others rush lets you notice options that urgency hides.",
-      "fingerprint": "8d177746a4a4469f68a0d91bae5925f576fea30356bc860bc3a859057ce97326",
-      "source": "ai"
-    },
     {
       "text": "You can admire ambitious goals while still respecting the ordinary bricks needed to reach them.",
       "fingerprint": "250c12eda3fdc1f059b535d97d0972106aa9e3b937d1659efacd36a6b9767cde",
@@ -183,13 +178,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Patience with the learning curve is what turns a beginner into a dependable builder.",
-      "fingerprint": "9a62d363ac609ca39e423b7a5104fa3e073ed839eaddfb00cb9468f94b95e5d9",
-      "source": "ai",
-      "slot": 498911,
-      "at": "2026-11-30T23:00:29.145Z"
-    },
     {
       "text": "Make the right habit easy to start and the distracting habit slightly harder to reach.",
       "fingerprint": "c03cca8cf678ecde6a43b0cbf301250f89e9d2c48126fedf3808ca7a676909b8",
@@ -1358,6 +1346,13 @@
       "source": "ai",
       "slot": 499078,
       "at": "2026-12-07T22:00:23.411Z"
+    },
+    {
+      "text": "Staying calm while others rush lets you notice options that urgency hides.",
+      "fingerprint": "8d177746a4a4469f68a0d91bae5925f576fea30356bc860bc3a859057ce97326",
+      "source": "ai",
+      "slot": 499079,
+      "at": "2026-12-07T23:00:31.272Z"
     }
   ],
   "used": [
@@ -3360,6 +3355,10 @@
     {
       "fingerprint": "69ce636c1fe9d76ec51c2660631953f3ce216ddbe61002fa7f99c2b022b21d7d",
       "at": "2026-12-07T22:00:23.411Z"
+    },
+    {
+      "fingerprint": "8d177746a4a4469f68a0d91bae5925f576fea30356bc860bc3a859057ce97326",
+      "at": "2026-12-07T23:00:31.272Z"
     }
   ]
 }
