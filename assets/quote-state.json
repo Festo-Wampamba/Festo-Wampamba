@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-07T07:00:28.426Z",
+  "updatedAt": "2026-12-07T08:00:30.314Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Listening without preparing your rebuttal often reveals the simplest path forward.",
-    "fingerprint": "77f3a52f8f65c7e181cc3003b644120d0bf7133dbfbd003be63f2c148010f8b1",
+    "text": "One clear boundary said politely prevents a dozen quiet resentments later.",
+    "fingerprint": "8e84cfcde70adb6c6a87881e5572bcae89d5a9ec7be03de9b9c7391f8b5be3e3",
     "source": "ai",
-    "slot": 499063,
-    "at": "2026-12-07T07:00:28.426Z"
+    "slot": 499064,
+    "at": "2026-12-07T08:00:30.314Z"
   },
   "pending": [
-    {
-      "text": "One clear boundary said politely prevents a dozen quiet resentments later.",
-      "fingerprint": "8e84cfcde70adb6c6a87881e5572bcae89d5a9ec7be03de9b9c7391f8b5be3e3",
-      "source": "ai"
-    },
     {
       "text": "You can outgrow an old approach with appreciation for how far it carried you.",
       "fingerprint": "54fc5b9dec6b9c1601d4f0768f9cdc7759e9da020881c85e69f504f4db9486e4",
@@ -258,13 +253,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Quiet practice builds the composure that urgent deadlines always test.",
-      "fingerprint": "27db46160a98b1bff9458fa89d1d7f76e74656a0820eaad992fa68c3f875fe30",
-      "source": "ai",
-      "slot": 498896,
-      "at": "2026-11-30T08:00:32.938Z"
-    },
     {
       "text": "Celebrate steady maintenance as much as bold launches; both keep important work healthy.",
       "fingerprint": "cc12fbf830077348aa7942f4a9f711f469f02f76a2f209bd27fafe44c4680ae9",
@@ -1433,6 +1421,13 @@
       "source": "ai",
       "slot": 499063,
       "at": "2026-12-07T07:00:28.426Z"
+    },
+    {
+      "text": "One clear boundary said politely prevents a dozen quiet resentments later.",
+      "fingerprint": "8e84cfcde70adb6c6a87881e5572bcae89d5a9ec7be03de9b9c7391f8b5be3e3",
+      "source": "ai",
+      "slot": 499064,
+      "at": "2026-12-07T08:00:30.314Z"
     }
   ],
   "used": [
@@ -3375,6 +3370,10 @@
     {
       "fingerprint": "77f3a52f8f65c7e181cc3003b644120d0bf7133dbfbd003be63f2c148010f8b1",
       "at": "2026-12-07T07:00:28.426Z"
+    },
+    {
+      "fingerprint": "8e84cfcde70adb6c6a87881e5572bcae89d5a9ec7be03de9b9c7391f8b5be3e3",
+      "at": "2026-12-07T08:00:30.314Z"
     }
   ]
 }
