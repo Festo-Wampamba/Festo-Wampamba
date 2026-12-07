@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-07T20:00:31.609Z",
+  "updatedAt": "2026-12-07T21:00:29.827Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Simple designs survive pressure because fewer moving parts are competing to break.",
-    "fingerprint": "4293a0e99eaced4228d72f27aa286887d9943614e6c6bcba641d1dad15cb5302",
+    "text": "Real growth feels slightly awkward before it starts feeling natural.",
+    "fingerprint": "d46360ac0e550277c4da841eb3b4bc50b6d9234ad3d78ca6a5f1dec30aa29c97",
     "source": "ai",
-    "slot": 499076,
-    "at": "2026-12-07T20:00:31.609Z"
+    "slot": 499077,
+    "at": "2026-12-07T21:00:29.827Z"
   },
   "pending": [
-    {
-      "text": "Real growth feels slightly awkward before it starts feeling natural.",
-      "fingerprint": "d46360ac0e550277c4da841eb3b4bc50b6d9234ad3d78ca6a5f1dec30aa29c97",
-      "source": "ai"
-    },
     {
       "text": "Restful evenings are built by deciding when the workday is genuinely finished.",
       "fingerprint": "69ce636c1fe9d76ec51c2660631953f3ce216ddbe61002fa7f99c2b022b21d7d",
@@ -193,13 +188,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "The best time to tidy a foundation is right after you notice the first small crack.",
-      "fingerprint": "b0980b336d9cf31c97f4949d405c0c7a0d001853df351e81cf6b1993d3e833d7",
-      "source": "ai",
-      "slot": 498909,
-      "at": "2026-11-30T21:00:30.202Z"
-    },
     {
       "text": "When energy is low, pick a maintenance task that makes tomorrow noticeably smoother.",
       "fingerprint": "aea44962ff733971fc1ffddce0aa0c3120118396a509397a76949dc0c7f3dda2",
@@ -1368,6 +1356,13 @@
       "source": "ai",
       "slot": 499076,
       "at": "2026-12-07T20:00:31.609Z"
+    },
+    {
+      "text": "Real growth feels slightly awkward before it starts feeling natural.",
+      "fingerprint": "d46360ac0e550277c4da841eb3b4bc50b6d9234ad3d78ca6a5f1dec30aa29c97",
+      "source": "ai",
+      "slot": 499077,
+      "at": "2026-12-07T21:00:29.827Z"
     }
   ],
   "used": [
@@ -3362,6 +3357,10 @@
     {
       "fingerprint": "4293a0e99eaced4228d72f27aa286887d9943614e6c6bcba641d1dad15cb5302",
       "at": "2026-12-07T20:00:31.609Z"
+    },
+    {
+      "fingerprint": "d46360ac0e550277c4da841eb3b4bc50b6d9234ad3d78ca6a5f1dec30aa29c97",
+      "at": "2026-12-07T21:00:29.827Z"
     }
   ]
 }
