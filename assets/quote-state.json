@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-07T06:00:26.694Z",
+  "updatedAt": "2026-12-07T07:00:28.426Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Silence between tasks gives your brain space to connect ideas that rushing keeps apart.",
-    "fingerprint": "6664adda7c24d4ca1ad282f079a14802cde8c05c9058d354fbac3fdd36f3ed36",
+    "text": "Listening without preparing your rebuttal often reveals the simplest path forward.",
+    "fingerprint": "77f3a52f8f65c7e181cc3003b644120d0bf7133dbfbd003be63f2c148010f8b1",
     "source": "ai",
-    "slot": 499062,
-    "at": "2026-12-07T06:00:26.694Z"
+    "slot": 499063,
+    "at": "2026-12-07T07:00:28.426Z"
   },
   "pending": [
-    {
-      "text": "Listening without preparing your rebuttal often reveals the simplest path forward.",
-      "fingerprint": "77f3a52f8f65c7e181cc3003b644120d0bf7133dbfbd003be63f2c148010f8b1",
-      "source": "ai"
-    },
     {
       "text": "One clear boundary said politely prevents a dozen quiet resentments later.",
       "fingerprint": "8e84cfcde70adb6c6a87881e5572bcae89d5a9ec7be03de9b9c7391f8b5be3e3",
@@ -263,13 +258,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When you hit a plateau, revisit the basics with fresh eyes; small gaps often hide there.",
-      "fingerprint": "88648d16328fb47f4ff500f8604cce0b97517ce6486463bf918558202ce6298e",
-      "source": "ai",
-      "slot": 498895,
-      "at": "2026-11-30T07:00:24.069Z"
-    },
     {
       "text": "Quiet practice builds the composure that urgent deadlines always test.",
       "fingerprint": "27db46160a98b1bff9458fa89d1d7f76e74656a0820eaad992fa68c3f875fe30",
@@ -1438,6 +1426,13 @@
       "source": "ai",
       "slot": 499062,
       "at": "2026-12-07T06:00:26.694Z"
+    },
+    {
+      "text": "Listening without preparing your rebuttal often reveals the simplest path forward.",
+      "fingerprint": "77f3a52f8f65c7e181cc3003b644120d0bf7133dbfbd003be63f2c148010f8b1",
+      "source": "ai",
+      "slot": 499063,
+      "at": "2026-12-07T07:00:28.426Z"
     }
   ],
   "used": [
@@ -3376,6 +3371,10 @@
     {
       "fingerprint": "6664adda7c24d4ca1ad282f079a14802cde8c05c9058d354fbac3fdd36f3ed36",
       "at": "2026-12-07T06:00:26.694Z"
+    },
+    {
+      "fingerprint": "77f3a52f8f65c7e181cc3003b644120d0bf7133dbfbd003be63f2c148010f8b1",
+      "at": "2026-12-07T07:00:28.426Z"
     }
   ]
 }
