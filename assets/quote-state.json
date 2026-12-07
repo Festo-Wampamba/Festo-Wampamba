@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-07T05:00:30.556Z",
+  "updatedAt": "2026-12-07T06:00:26.694Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Small repairs done promptly keep ordinary friction from hardening into permanent frustration.",
-    "fingerprint": "147b49924bb3807d62f1dd53dd390374b930054d8e883992e09267f0afb59add",
+    "text": "Silence between tasks gives your brain space to connect ideas that rushing keeps apart.",
+    "fingerprint": "6664adda7c24d4ca1ad282f079a14802cde8c05c9058d354fbac3fdd36f3ed36",
     "source": "ai",
-    "slot": 499061,
-    "at": "2026-12-07T05:00:30.556Z"
+    "slot": 499062,
+    "at": "2026-12-07T06:00:26.694Z"
   },
   "pending": [
-    {
-      "text": "Silence between tasks gives your brain space to connect ideas that rushing keeps apart.",
-      "fingerprint": "6664adda7c24d4ca1ad282f079a14802cde8c05c9058d354fbac3fdd36f3ed36",
-      "source": "ai"
-    },
     {
       "text": "Listening without preparing your rebuttal often reveals the simplest path forward.",
       "fingerprint": "77f3a52f8f65c7e181cc3003b644120d0bf7133dbfbd003be63f2c148010f8b1",
@@ -268,13 +263,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Every difficult skill is mostly a collection of simple moves practiced until they link smoothly.",
-      "fingerprint": "c7462347f45601de5f5f062b7faac51e4f184bbe9a5289c250a2294955d232a3",
-      "source": "ai",
-      "slot": 498894,
-      "at": "2026-11-30T06:00:27.852Z"
-    },
     {
       "text": "When you hit a plateau, revisit the basics with fresh eyes; small gaps often hide there.",
       "fingerprint": "88648d16328fb47f4ff500f8604cce0b97517ce6486463bf918558202ce6298e",
@@ -1443,6 +1431,13 @@
       "source": "ai",
       "slot": 499061,
       "at": "2026-12-07T05:00:30.556Z"
+    },
+    {
+      "text": "Silence between tasks gives your brain space to connect ideas that rushing keeps apart.",
+      "fingerprint": "6664adda7c24d4ca1ad282f079a14802cde8c05c9058d354fbac3fdd36f3ed36",
+      "source": "ai",
+      "slot": 499062,
+      "at": "2026-12-07T06:00:26.694Z"
     }
   ],
   "used": [
@@ -3377,6 +3372,10 @@
     {
       "fingerprint": "147b49924bb3807d62f1dd53dd390374b930054d8e883992e09267f0afb59add",
       "at": "2026-12-07T05:00:30.556Z"
+    },
+    {
+      "fingerprint": "6664adda7c24d4ca1ad282f079a14802cde8c05c9058d354fbac3fdd36f3ed36",
+      "at": "2026-12-07T06:00:26.694Z"
     }
   ]
 }
