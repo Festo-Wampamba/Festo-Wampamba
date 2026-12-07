@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-07T19:00:29.671Z",
+  "updatedAt": "2026-12-07T20:00:31.609Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Courage can be as quiet as hitting publish on work you spent weeks refining.",
-    "fingerprint": "9c5400ed445bf9b164c979fb10d850bda4737fe3e4e2e5cef21995af68029ea7",
+    "text": "Simple designs survive pressure because fewer moving parts are competing to break.",
+    "fingerprint": "4293a0e99eaced4228d72f27aa286887d9943614e6c6bcba641d1dad15cb5302",
     "source": "ai",
-    "slot": 499075,
-    "at": "2026-12-07T19:00:29.671Z"
+    "slot": 499076,
+    "at": "2026-12-07T20:00:31.609Z"
   },
   "pending": [
-    {
-      "text": "Simple designs survive pressure because fewer moving parts are competing to break.",
-      "fingerprint": "4293a0e99eaced4228d72f27aa286887d9943614e6c6bcba641d1dad15cb5302",
-      "source": "ai"
-    },
     {
       "text": "Real growth feels slightly awkward before it starts feeling natural.",
       "fingerprint": "d46360ac0e550277c4da841eb3b4bc50b6d9234ad3d78ca6a5f1dec30aa29c97",
@@ -198,13 +193,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When doubt gets loud, check your actual track record instead of believing the loudest fear.",
-      "fingerprint": "25404fdcbb0bc75ad27e2087f2fd2bf9d3bd7219ac62e69012bf486ea8e321cf",
-      "source": "ai",
-      "slot": 498908,
-      "at": "2026-11-30T20:00:34.483Z"
-    },
     {
       "text": "The best time to tidy a foundation is right after you notice the first small crack.",
       "fingerprint": "b0980b336d9cf31c97f4949d405c0c7a0d001853df351e81cf6b1993d3e833d7",
@@ -1373,6 +1361,13 @@
       "source": "ai",
       "slot": 499075,
       "at": "2026-12-07T19:00:29.671Z"
+    },
+    {
+      "text": "Simple designs survive pressure because fewer moving parts are competing to break.",
+      "fingerprint": "4293a0e99eaced4228d72f27aa286887d9943614e6c6bcba641d1dad15cb5302",
+      "source": "ai",
+      "slot": 499076,
+      "at": "2026-12-07T20:00:31.609Z"
     }
   ],
   "used": [
@@ -3363,6 +3358,10 @@
     {
       "fingerprint": "9c5400ed445bf9b164c979fb10d850bda4737fe3e4e2e5cef21995af68029ea7",
       "at": "2026-12-07T19:00:29.671Z"
+    },
+    {
+      "fingerprint": "4293a0e99eaced4228d72f27aa286887d9943614e6c6bcba641d1dad15cb5302",
+      "at": "2026-12-07T20:00:31.609Z"
     }
   ]
 }
