@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-07T15:00:32.672Z",
+  "updatedAt": "2026-12-07T16:00:36.702Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "An uninterrupted conversation with a friend can restore perspective faster than another productivity hack.",
-    "fingerprint": "7ee6d1090b7f4239e43d3a67a44542533ddc62af17a1241fcc764a432fa5fa7d",
+    "text": "Take a second look at the simplest explanation before building an elaborate theory.",
+    "fingerprint": "8474ffac2ab0b947fdd99b9f08495ee195380a2241217dc0f6b705b0e36703ec",
     "source": "ai",
-    "slot": 499071,
-    "at": "2026-12-07T15:00:32.672Z"
+    "slot": 499072,
+    "at": "2026-12-07T16:00:36.702Z"
   },
   "pending": [
-    {
-      "text": "Take a second look at the simplest explanation before building an elaborate theory.",
-      "fingerprint": "8474ffac2ab0b947fdd99b9f08495ee195380a2241217dc0f6b705b0e36703ec",
-      "source": "ai"
-    },
     {
       "text": "Break intimidating work into pieces small enough that starting requires almost no debate.",
       "fingerprint": "79044472445090d965c15b69d8b61c960a64085947caa6f7b9a2fb374328fdd9",
@@ -218,13 +213,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Real confidence leaves plenty of room to say you do not know yet and will find out.",
-      "fingerprint": "de8f368aa9a074f6500beb4980484af29960b6202ba7e6ff8fda3ab562419f28",
-      "source": "ai",
-      "slot": 498904,
-      "at": "2026-11-30T16:00:23.902Z"
-    },
     {
       "text": "A reliable backup plan turns bold experiments into calculated learning instead of reckless bets.",
       "fingerprint": "5fb2f212c01e30607733f01a020cec72dd02f2587a80a9acc96d296240058573",
@@ -1393,6 +1381,13 @@
       "source": "ai",
       "slot": 499071,
       "at": "2026-12-07T15:00:32.672Z"
+    },
+    {
+      "text": "Take a second look at the simplest explanation before building an elaborate theory.",
+      "fingerprint": "8474ffac2ab0b947fdd99b9f08495ee195380a2241217dc0f6b705b0e36703ec",
+      "source": "ai",
+      "slot": 499072,
+      "at": "2026-12-07T16:00:36.702Z"
     }
   ],
   "used": [
@@ -3367,6 +3362,10 @@
     {
       "fingerprint": "7ee6d1090b7f4239e43d3a67a44542533ddc62af17a1241fcc764a432fa5fa7d",
       "at": "2026-12-07T15:00:32.672Z"
+    },
+    {
+      "fingerprint": "8474ffac2ab0b947fdd99b9f08495ee195380a2241217dc0f6b705b0e36703ec",
+      "at": "2026-12-07T16:00:36.702Z"
     }
   ]
 }
