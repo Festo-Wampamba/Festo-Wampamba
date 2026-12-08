@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-08T05:00:28.423Z",
+  "updatedAt": "2026-12-08T06:00:21.263Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "An honest postmortem teaches far more than pretending a setback never happened.",
-    "fingerprint": "1f4250cafe04fea69a11db98a53c5cd7963df6e3293c550254a87de78cb279cd",
+    "text": "Separate your identity from your first draft so improving the work never feels personal.",
+    "fingerprint": "6164eb2a47ed4d24297b093ef74bd13389094fb1560588a39eacd2aa89271a4e",
     "source": "ai",
-    "slot": 499085,
-    "at": "2026-12-08T05:00:28.423Z"
+    "slot": 499086,
+    "at": "2026-12-08T06:00:21.263Z"
   },
   "pending": [
-    {
-      "text": "Separate your identity from your first draft so improving the work never feels personal.",
-      "fingerprint": "6164eb2a47ed4d24297b093ef74bd13389094fb1560588a39eacd2aa89271a4e",
-      "source": "ai"
-    },
     {
       "text": "Calmly testing one variable at a time beats changing five things and hoping for luck.",
       "fingerprint": "e11f9342191639436c1cef91c02d4e8d8f96136e1fbd9530d6d65dc6c64a8d88",
@@ -148,13 +143,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Good preparation turns unexpected pressure into something you can navigate with grace.",
-      "fingerprint": "9b334eb710c6c931a408ccc2825bafa55546a647a6a12bdf52f0b55a76fe8174",
-      "source": "ai",
-      "slot": 498918,
-      "at": "2026-12-01T06:00:26.376Z"
-    },
     {
       "text": "Build bridges between what you learn and what you share so knowledge stays alive.",
       "fingerprint": "8fed65394a5e7d7ca47c4be9b5eccf3d3ca5ab6d5bbbfff2af96a3b464d2ed6b",
@@ -1323,6 +1311,13 @@
       "source": "ai",
       "slot": 499085,
       "at": "2026-12-08T05:00:28.423Z"
+    },
+    {
+      "text": "Separate your identity from your first draft so improving the work never feels personal.",
+      "fingerprint": "6164eb2a47ed4d24297b093ef74bd13389094fb1560588a39eacd2aa89271a4e",
+      "source": "ai",
+      "slot": 499086,
+      "at": "2026-12-08T06:00:21.263Z"
     }
   ],
   "used": [
@@ -3353,6 +3348,10 @@
     {
       "fingerprint": "1f4250cafe04fea69a11db98a53c5cd7963df6e3293c550254a87de78cb279cd",
       "at": "2026-12-08T05:00:28.423Z"
+    },
+    {
+      "fingerprint": "6164eb2a47ed4d24297b093ef74bd13389094fb1560588a39eacd2aa89271a4e",
+      "at": "2026-12-08T06:00:21.263Z"
     }
   ]
 }
