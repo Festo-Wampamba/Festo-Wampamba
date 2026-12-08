@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-08T09:00:34.095Z",
+  "updatedAt": "2026-12-08T10:00:22.833Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Finishing the last ten percent with care is what separates usable work from memorable work.",
-    "fingerprint": "1a4953bd1a65107edafe2e0c7143eaecc2031697f6b28e77fc9ecf1085924c64",
+    "text": "A realistic pace finished consistently beats an heroic pace abandoned after two weeks.",
+    "fingerprint": "6d9a7698f3a8585651595676f95fe0a6a5fc988f42faf19102d67fc1f590dce0",
     "source": "ai",
-    "slot": 499089,
-    "at": "2026-12-08T09:00:34.095Z"
+    "slot": 499090,
+    "at": "2026-12-08T10:00:22.833Z"
   },
   "pending": [
-    {
-      "text": "A realistic pace finished consistently beats an heroic pace abandoned after two weeks.",
-      "fingerprint": "6d9a7698f3a8585651595676f95fe0a6a5fc988f42faf19102d67fc1f590dce0",
-      "source": "ai"
-    },
     {
       "text": "Your willingness to do the unglamorous maintenance is what keeps good work alive.",
       "fingerprint": "ee4ecd565356decd7adeba086d0017c2a147de239ab56c6b318675c9b3b766f0",
@@ -128,13 +123,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Let each completed project teach you one thing to keep and one thing to leave behind.",
-      "fingerprint": "2e23a75972fb015e51b41081f67cf86baa4169e5e730993b7956ab3475253094",
-      "source": "ai",
-      "slot": 498922,
-      "at": "2026-12-01T10:00:25.772Z"
-    },
     {
       "text": "A dependable system handles bad days gracefully so your goals do not depend on constant perfection.",
       "fingerprint": "f4074f2db7a40821784e2dffa013134a8eb1630163b85a251bbca50511b9af16",
@@ -1303,6 +1291,13 @@
       "source": "ai",
       "slot": 499089,
       "at": "2026-12-08T09:00:34.095Z"
+    },
+    {
+      "text": "A realistic pace finished consistently beats an heroic pace abandoned after two weeks.",
+      "fingerprint": "6d9a7698f3a8585651595676f95fe0a6a5fc988f42faf19102d67fc1f590dce0",
+      "source": "ai",
+      "slot": 499090,
+      "at": "2026-12-08T10:00:22.833Z"
     }
   ],
   "used": [
@@ -3349,6 +3344,10 @@
     {
       "fingerprint": "1a4953bd1a65107edafe2e0c7143eaecc2031697f6b28e77fc9ecf1085924c64",
       "at": "2026-12-08T09:00:34.095Z"
+    },
+    {
+      "fingerprint": "6d9a7698f3a8585651595676f95fe0a6a5fc988f42faf19102d67fc1f590dce0",
+      "at": "2026-12-08T10:00:22.833Z"
     }
   ]
 }
