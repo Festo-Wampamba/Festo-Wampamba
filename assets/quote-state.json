@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-08T20:00:28.011Z",
+  "updatedAt": "2026-12-08T21:00:28.882Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Celebrate keeping a promise to yourself even when the result looks small from the outside.",
-    "fingerprint": "5758bf3389fa92824f37b8db1e1ddba34eb107d004ee01dd99bfef3aa0969949",
+    "text": "When a plan changes unexpectedly, salvage the useful parts instead of throwing away everything.",
+    "fingerprint": "ee5ae3721ac7f00254571a29f953c24b281f9e13b7faddc1c0bad6d077221867",
     "source": "ai",
-    "slot": 499100,
-    "at": "2026-12-08T20:00:28.011Z"
+    "slot": 499101,
+    "at": "2026-12-08T21:00:28.882Z"
   },
   "pending": [
-    {
-      "text": "When a plan changes unexpectedly, salvage the useful parts instead of throwing away everything.",
-      "fingerprint": "ee5ae3721ac7f00254571a29f953c24b281f9e13b7faddc1c0bad6d077221867",
-      "source": "ai"
-    },
     {
       "text": "Notice what sparks your genuine energy and find practical ways to do more of it.",
       "fingerprint": "14b0947f48ef6a1fc5ba019e0d84a955be1baa87b8c80e41d854900b32ba43bd",
@@ -73,13 +68,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Notice the difference between motion that feels busy and traction that changes the outcome.",
-      "fingerprint": "e8a89bf7723ad056d991151d90a2e557b7dd3c1c73f426b6b3e6389070271e63",
-      "source": "ai",
-      "slot": 498933,
-      "at": "2026-12-01T21:00:24.163Z"
-    },
     {
       "text": "Ask whether a shortcut saves real time or merely moves the cost onto next week.",
       "fingerprint": "3a29a2929495f114e67134c6b4ecce8d01db1c9a17da0df0237b0a879f23fb2c",
@@ -1248,6 +1236,13 @@
       "source": "ai",
       "slot": 499100,
       "at": "2026-12-08T20:00:28.011Z"
+    },
+    {
+      "text": "When a plan changes unexpectedly, salvage the useful parts instead of throwing away everything.",
+      "fingerprint": "ee5ae3721ac7f00254571a29f953c24b281f9e13b7faddc1c0bad6d077221867",
+      "source": "ai",
+      "slot": 499101,
+      "at": "2026-12-08T21:00:28.882Z"
     }
   ],
   "used": [
@@ -3338,6 +3333,10 @@
     {
       "fingerprint": "5758bf3389fa92824f37b8db1e1ddba34eb107d004ee01dd99bfef3aa0969949",
       "at": "2026-12-08T20:00:28.011Z"
+    },
+    {
+      "fingerprint": "ee5ae3721ac7f00254571a29f953c24b281f9e13b7faddc1c0bad6d077221867",
+      "at": "2026-12-08T21:00:28.882Z"
     }
   ]
 }
