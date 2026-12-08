@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-08T18:00:26.221Z",
+  "updatedAt": "2026-12-08T19:00:38.239Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Take notes as if a tired version of yourself will need them six months from now.",
-    "fingerprint": "4fbead4ea7345dcd397be92f439cbec26a075da69d49d78883d783084d47f7af",
+    "text": "A fresh walk away from the screen often solves what another hour of staring cannot.",
+    "fingerprint": "b2e2f34a94216f080e6b4e52db74978256b4679e0cee58553983ecaf15d7c0a2",
     "source": "ai",
-    "slot": 499098,
-    "at": "2026-12-08T18:00:26.221Z"
+    "slot": 499099,
+    "at": "2026-12-08T19:00:38.239Z"
   },
   "pending": [
-    {
-      "text": "A fresh walk away from the screen often solves what another hour of staring cannot.",
-      "fingerprint": "b2e2f34a94216f080e6b4e52db74978256b4679e0cee58553983ecaf15d7c0a2",
-      "source": "ai"
-    },
     {
       "text": "Celebrate keeping a promise to yourself even when the result looks small from the outside.",
       "fingerprint": "5758bf3389fa92824f37b8db1e1ddba34eb107d004ee01dd99bfef3aa0969949",
@@ -83,13 +78,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Keep a short list of wins so rough weeks do not rewrite the story of your effort.",
-      "fingerprint": "4c7303f98f9c4ea4e27abc52e6f932b7b97109c24efb006cc3c1850d479ea211",
-      "source": "ai",
-      "slot": 498931,
-      "at": "2026-12-01T19:00:24.041Z"
-    },
     {
       "text": "Make room for laughter and ease alongside ambition so the journey stays worth walking.",
       "fingerprint": "099617139e4f4d149e2736fd67a4249c6ba8f80741b6b08b1c96d82fdb4359b7",
@@ -1258,6 +1246,13 @@
       "source": "ai",
       "slot": 499098,
       "at": "2026-12-08T18:00:26.221Z"
+    },
+    {
+      "text": "A fresh walk away from the screen often solves what another hour of staring cannot.",
+      "fingerprint": "b2e2f34a94216f080e6b4e52db74978256b4679e0cee58553983ecaf15d7c0a2",
+      "source": "ai",
+      "slot": 499099,
+      "at": "2026-12-08T19:00:38.239Z"
     }
   ],
   "used": [
@@ -3340,6 +3335,10 @@
     {
       "fingerprint": "4fbead4ea7345dcd397be92f439cbec26a075da69d49d78883d783084d47f7af",
       "at": "2026-12-08T18:00:26.221Z"
+    },
+    {
+      "fingerprint": "b2e2f34a94216f080e6b4e52db74978256b4679e0cee58553983ecaf15d7c0a2",
+      "at": "2026-12-08T19:00:38.239Z"
     }
   ]
 }
