@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-08T02:00:24.535Z",
+  "updatedAt": "2026-12-08T03:00:29.951Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Focus on being genuinely helpful and the right opportunities become much easier to recognize.",
-    "fingerprint": "48b1fe57af343de827b8523890961dabc07753ab26fc1cddfcd9aca54f1e4bbb",
+    "text": "A calendar reflects what you value more accurately than a wish list ever will.",
+    "fingerprint": "a3dcfb91b2b206ee66574309b7d1f77245ec6cc5ce8a935f4baa45d879c89b7b",
     "source": "ai",
-    "slot": 499082,
-    "at": "2026-12-08T02:00:24.535Z"
+    "slot": 499083,
+    "at": "2026-12-08T03:00:29.951Z"
   },
   "pending": [
-    {
-      "text": "A calendar reflects what you value more accurately than a wish list ever will.",
-      "fingerprint": "a3dcfb91b2b206ee66574309b7d1f77245ec6cc5ce8a935f4baa45d879c89b7b",
-      "source": "ai"
-    },
     {
       "text": "When you feel overwhelmed, shrink the horizon down to the next thirty honest minutes.",
       "fingerprint": "3d9cedc41fdf5d5a1fe4580c0faf6a19cdd6333c0a26de6e6e05f75aeea0c24c",
@@ -163,13 +158,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Every skill compounds faster when you pair study with hands-on experiments.",
-      "fingerprint": "e3b53508e91f32fa916f4a35fa690c16de6f220f8f7198161e87ba926fad8417",
-      "source": "ai",
-      "slot": 498915,
-      "at": "2026-12-01T03:00:26.314Z"
-    },
     {
       "text": "Verify the basics first; many complex mysteries turn out to have surprisingly ordinary causes.",
       "fingerprint": "3cb2d78370093d2630ef5430d9290b10af42453bb07c905c671a8a37fafd2d2b",
@@ -1338,6 +1326,13 @@
       "source": "ai",
       "slot": 499082,
       "at": "2026-12-08T02:00:24.535Z"
+    },
+    {
+      "text": "A calendar reflects what you value more accurately than a wish list ever will.",
+      "fingerprint": "a3dcfb91b2b206ee66574309b7d1f77245ec6cc5ce8a935f4baa45d879c89b7b",
+      "source": "ai",
+      "slot": 499083,
+      "at": "2026-12-08T03:00:29.951Z"
     }
   ],
   "used": [
@@ -3356,6 +3351,10 @@
     {
       "fingerprint": "48b1fe57af343de827b8523890961dabc07753ab26fc1cddfcd9aca54f1e4bbb",
       "at": "2026-12-08T02:00:24.535Z"
+    },
+    {
+      "fingerprint": "a3dcfb91b2b206ee66574309b7d1f77245ec6cc5ce8a935f4baa45d879c89b7b",
+      "at": "2026-12-08T03:00:29.951Z"
     }
   ]
 }
