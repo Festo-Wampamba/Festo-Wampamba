@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-08T01:00:21.949Z",
+  "updatedAt": "2026-12-08T02:00:24.535Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Clear naming is an act of kindness toward whoever maintains your work next.",
-    "fingerprint": "dc5b0b21ec5048a4b846244329ea4e4e292fdbfb76c4798618e8b292671f3365",
+    "text": "Focus on being genuinely helpful and the right opportunities become much easier to recognize.",
+    "fingerprint": "48b1fe57af343de827b8523890961dabc07753ab26fc1cddfcd9aca54f1e4bbb",
     "source": "ai",
-    "slot": 499081,
-    "at": "2026-12-08T01:00:21.949Z"
+    "slot": 499082,
+    "at": "2026-12-08T02:00:24.535Z"
   },
   "pending": [
-    {
-      "text": "Focus on being genuinely helpful and the right opportunities become much easier to recognize.",
-      "fingerprint": "48b1fe57af343de827b8523890961dabc07753ab26fc1cddfcd9aca54f1e4bbb",
-      "source": "ai"
-    },
     {
       "text": "A calendar reflects what you value more accurately than a wish list ever will.",
       "fingerprint": "a3dcfb91b2b206ee66574309b7d1f77245ec6cc5ce8a935f4baa45d879c89b7b",
@@ -168,13 +163,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Learning to pause between impulse and response gives you back control of your day.",
-      "fingerprint": "103ffcc20db683772d9409bfbcdf6cab299ab1cb19f2e6e3cdf74257ff79eee4",
-      "source": "ai",
-      "slot": 498914,
-      "at": "2026-12-01T02:00:26.830Z"
-    },
     {
       "text": "Every skill compounds faster when you pair study with hands-on experiments.",
       "fingerprint": "e3b53508e91f32fa916f4a35fa690c16de6f220f8f7198161e87ba926fad8417",
@@ -1343,6 +1331,13 @@
       "source": "ai",
       "slot": 499081,
       "at": "2026-12-08T01:00:21.949Z"
+    },
+    {
+      "text": "Focus on being genuinely helpful and the right opportunities become much easier to recognize.",
+      "fingerprint": "48b1fe57af343de827b8523890961dabc07753ab26fc1cddfcd9aca54f1e4bbb",
+      "source": "ai",
+      "slot": 499082,
+      "at": "2026-12-08T02:00:24.535Z"
     }
   ],
   "used": [
@@ -3357,6 +3352,10 @@
     {
       "fingerprint": "dc5b0b21ec5048a4b846244329ea4e4e292fdbfb76c4798618e8b292671f3365",
       "at": "2026-12-08T01:00:21.949Z"
+    },
+    {
+      "fingerprint": "48b1fe57af343de827b8523890961dabc07753ab26fc1cddfcd9aca54f1e4bbb",
+      "at": "2026-12-08T02:00:24.535Z"
     }
   ]
 }
