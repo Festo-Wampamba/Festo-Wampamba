@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-08T12:00:32.683Z",
+  "updatedAt": "2026-12-08T13:00:24.263Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Curiosity turns a frustrating bug into a chance to understand how the system really works.",
-    "fingerprint": "66f8b91d7851906b31392d43937e1f3e15fbad48c083bdb77652158942673a47",
+    "text": "Finish one small loose thread before starting a new adventure and your mind will feel lighter.",
+    "fingerprint": "44d895e380413ad0ca7ab9887234079443e5865383453b29960abe3c2cb26d32",
     "source": "ai",
-    "slot": 499092,
-    "at": "2026-12-08T12:00:32.683Z"
+    "slot": 499093,
+    "at": "2026-12-08T13:00:24.263Z"
   },
   "pending": [
-    {
-      "text": "Finish one small loose thread before starting a new adventure and your mind will feel lighter.",
-      "fingerprint": "44d895e380413ad0ca7ab9887234079443e5865383453b29960abe3c2cb26d32",
-      "source": "ai"
-    },
     {
       "text": "A working prototype teaches lessons that endless planning sessions can never uncover.",
       "fingerprint": "13d9791032b66a893fee339c2ec6433eee018978e25cd997b2107636c1d0466f",
@@ -113,13 +108,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When a routine breaks, restart on the very next opportunity instead of waiting for Monday.",
-      "fingerprint": "449eb47108081bf267a92c0b77a3e0ffcb5885056dd0282eb60a3dfe625d4a0f",
-      "source": "ai",
-      "slot": 498925,
-      "at": "2026-12-01T13:00:29.187Z"
-    },
     {
       "text": "Check whether you are tired before deciding that a problem is impossible.",
       "fingerprint": "ed529b41b80b00d50b5ca699b8a127245881018c0daedda887e66d456b5eff8e",
@@ -1288,6 +1276,13 @@
       "source": "ai",
       "slot": 499092,
       "at": "2026-12-08T12:00:32.683Z"
+    },
+    {
+      "text": "Finish one small loose thread before starting a new adventure and your mind will feel lighter.",
+      "fingerprint": "44d895e380413ad0ca7ab9887234079443e5865383453b29960abe3c2cb26d32",
+      "source": "ai",
+      "slot": 499093,
+      "at": "2026-12-08T13:00:24.263Z"
     }
   ],
   "used": [
@@ -3346,6 +3341,10 @@
     {
       "fingerprint": "66f8b91d7851906b31392d43937e1f3e15fbad48c083bdb77652158942673a47",
       "at": "2026-12-08T12:00:32.683Z"
+    },
+    {
+      "fingerprint": "44d895e380413ad0ca7ab9887234079443e5865383453b29960abe3c2cb26d32",
+      "at": "2026-12-08T13:00:24.263Z"
     }
   ]
 }
