@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-08T00:00:33.564Z",
+  "updatedAt": "2026-12-08T01:00:21.949Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "You can admire ambitious goals while still respecting the ordinary bricks needed to reach them.",
-    "fingerprint": "250c12eda3fdc1f059b535d97d0972106aa9e3b937d1659efacd36a6b9767cde",
+    "text": "Clear naming is an act of kindness toward whoever maintains your work next.",
+    "fingerprint": "dc5b0b21ec5048a4b846244329ea4e4e292fdbfb76c4798618e8b292671f3365",
     "source": "ai",
-    "slot": 499080,
-    "at": "2026-12-08T00:00:33.564Z"
+    "slot": 499081,
+    "at": "2026-12-08T01:00:21.949Z"
   },
   "pending": [
-    {
-      "text": "Clear naming is an act of kindness toward whoever maintains your work next.",
-      "fingerprint": "dc5b0b21ec5048a4b846244329ea4e4e292fdbfb76c4798618e8b292671f3365",
-      "source": "ai"
-    },
     {
       "text": "Focus on being genuinely helpful and the right opportunities become much easier to recognize.",
       "fingerprint": "48b1fe57af343de827b8523890961dabc07753ab26fc1cddfcd9aca54f1e4bbb",
@@ -173,13 +168,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Clean interfaces and clear habits share the same secret: remove everything that creates needless friction.",
-      "fingerprint": "cccef487e18302ed53862b342be3701980fdc00c089637e9373df7a2e4b5058d",
-      "source": "ai",
-      "slot": 498913,
-      "at": "2026-12-01T01:00:28.670Z"
-    },
     {
       "text": "Learning to pause between impulse and response gives you back control of your day.",
       "fingerprint": "103ffcc20db683772d9409bfbcdf6cab299ab1cb19f2e6e3cdf74257ff79eee4",
@@ -1348,6 +1336,13 @@
       "source": "ai",
       "slot": 499080,
       "at": "2026-12-08T00:00:33.564Z"
+    },
+    {
+      "text": "Clear naming is an act of kindness toward whoever maintains your work next.",
+      "fingerprint": "dc5b0b21ec5048a4b846244329ea4e4e292fdbfb76c4798618e8b292671f3365",
+      "source": "ai",
+      "slot": 499081,
+      "at": "2026-12-08T01:00:21.949Z"
     }
   ],
   "used": [
@@ -3358,6 +3353,10 @@
     {
       "fingerprint": "250c12eda3fdc1f059b535d97d0972106aa9e3b937d1659efacd36a6b9767cde",
       "at": "2026-12-08T00:00:33.564Z"
+    },
+    {
+      "fingerprint": "dc5b0b21ec5048a4b846244329ea4e4e292fdbfb76c4798618e8b292671f3365",
+      "at": "2026-12-08T01:00:21.949Z"
     }
   ]
 }
