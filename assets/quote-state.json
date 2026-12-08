@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-08T15:00:33.388Z",
+  "updatedAt": "2026-12-08T16:00:29.290Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A quiet hour of reading deepens your perspective in ways quick summaries rarely match.",
-    "fingerprint": "1b58292ca1d6c65a4071509555a2c414c908d9422cfef998a9e8b42501ac9980",
+    "text": "When two approaches look similar, choose the one that will be easiest to debug at midnight.",
+    "fingerprint": "5fe3086820f6497b2521ee0a39f52970262515adf39dabde19ea634a00ad959b",
     "source": "ai",
-    "slot": 499095,
-    "at": "2026-12-08T15:00:33.388Z"
+    "slot": 499096,
+    "at": "2026-12-08T16:00:29.290Z"
   },
   "pending": [
-    {
-      "text": "When two approaches look similar, choose the one that will be easiest to debug at midnight.",
-      "fingerprint": "5fe3086820f6497b2521ee0a39f52970262515adf39dabde19ea634a00ad959b",
-      "source": "ai"
-    },
     {
       "text": "Let your curiosity stay brave enough to try approaches that might only teach you what does not fit.",
       "fingerprint": "ef03b20be0e6c048b16d67d8ce99c6f1d69bb1c33958a4e03bd7d1a44ad2c20b",
@@ -98,13 +93,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "An ordinary habit practiced faithfully quietly builds the margin for extraordinary seasons.",
-      "fingerprint": "00da7ce48208a7251b9bb68d8c0da3e031b26abe87fe3701bef383bab2b22192",
-      "source": "ai",
-      "slot": 498928,
-      "at": "2026-12-01T16:00:26.875Z"
-    },
     {
       "text": "Teach yourself to enjoy the craft of revising; most strong work is shaped in the second pass.",
       "fingerprint": "89c86f373ea6a42643cd0ac15f0379dca0791f02e2b7a49b48a65c7470ea03e9",
@@ -1273,6 +1261,13 @@
       "source": "ai",
       "slot": 499095,
       "at": "2026-12-08T15:00:33.388Z"
+    },
+    {
+      "text": "When two approaches look similar, choose the one that will be easiest to debug at midnight.",
+      "fingerprint": "5fe3086820f6497b2521ee0a39f52970262515adf39dabde19ea634a00ad959b",
+      "source": "ai",
+      "slot": 499096,
+      "at": "2026-12-08T16:00:29.290Z"
     }
   ],
   "used": [
@@ -3343,6 +3338,10 @@
     {
       "fingerprint": "1b58292ca1d6c65a4071509555a2c414c908d9422cfef998a9e8b42501ac9980",
       "at": "2026-12-08T15:00:33.388Z"
+    },
+    {
+      "fingerprint": "5fe3086820f6497b2521ee0a39f52970262515adf39dabde19ea634a00ad959b",
+      "at": "2026-12-08T16:00:29.290Z"
     }
   ]
 }
