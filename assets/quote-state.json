@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-08T07:00:28.134Z",
+  "updatedAt": "2026-12-08T08:00:27.594Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Calmly testing one variable at a time beats changing five things and hoping for luck.",
-    "fingerprint": "e11f9342191639436c1cef91c02d4e8d8f96136e1fbd9530d6d65dc6c64a8d88",
+    "text": "Curiosity about how things fail makes you far better at designing things that last.",
+    "fingerprint": "4cc0a988945fbf6c967c7f2f12d92f68f934664b13478cd4e55a0431be0bd389",
     "source": "ai",
-    "slot": 499087,
-    "at": "2026-12-08T07:00:28.134Z"
+    "slot": 499088,
+    "at": "2026-12-08T08:00:27.594Z"
   },
   "pending": [
-    {
-      "text": "Curiosity about how things fail makes you far better at designing things that last.",
-      "fingerprint": "4cc0a988945fbf6c967c7f2f12d92f68f934664b13478cd4e55a0431be0bd389",
-      "source": "ai"
-    },
     {
       "text": "Finishing the last ten percent with care is what separates usable work from memorable work.",
       "fingerprint": "1a4953bd1a65107edafe2e0c7143eaecc2031697f6b28e77fc9ecf1085924c64",
@@ -138,13 +133,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Let your work speak through clarity and usefulness rather than volume.",
-      "fingerprint": "6e6b299374109a3b6faaffe38523da96b588686b5ad9c2db9162473bfe97fb1c",
-      "source": "ai",
-      "slot": 498920,
-      "at": "2026-12-01T08:00:30.827Z"
-    },
     {
       "text": "Close the extra tabs in your mind by writing the next concrete action onto paper.",
       "fingerprint": "ffb85f720f772dd97c885f872f104a630680041f9e6ca60a737dd016f2e7e940",
@@ -1313,6 +1301,13 @@
       "source": "ai",
       "slot": 499087,
       "at": "2026-12-08T07:00:28.134Z"
+    },
+    {
+      "text": "Curiosity about how things fail makes you far better at designing things that last.",
+      "fingerprint": "4cc0a988945fbf6c967c7f2f12d92f68f934664b13478cd4e55a0431be0bd389",
+      "source": "ai",
+      "slot": 499088,
+      "at": "2026-12-08T08:00:27.594Z"
     }
   ],
   "used": [
@@ -3351,6 +3346,10 @@
     {
       "fingerprint": "e11f9342191639436c1cef91c02d4e8d8f96136e1fbd9530d6d65dc6c64a8d88",
       "at": "2026-12-08T07:00:28.134Z"
+    },
+    {
+      "fingerprint": "4cc0a988945fbf6c967c7f2f12d92f68f934664b13478cd4e55a0431be0bd389",
+      "at": "2026-12-08T08:00:27.594Z"
     }
   ]
 }
