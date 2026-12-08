@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-08T16:00:29.290Z",
+  "updatedAt": "2026-12-08T17:00:30.394Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "When two approaches look similar, choose the one that will be easiest to debug at midnight.",
-    "fingerprint": "5fe3086820f6497b2521ee0a39f52970262515adf39dabde19ea634a00ad959b",
+    "text": "Let your curiosity stay brave enough to try approaches that might only teach you what does not fit.",
+    "fingerprint": "ef03b20be0e6c048b16d67d8ce99c6f1d69bb1c33958a4e03bd7d1a44ad2c20b",
     "source": "ai",
-    "slot": 499096,
-    "at": "2026-12-08T16:00:29.290Z"
+    "slot": 499097,
+    "at": "2026-12-08T17:00:30.394Z"
   },
   "pending": [
-    {
-      "text": "Let your curiosity stay brave enough to try approaches that might only teach you what does not fit.",
-      "fingerprint": "ef03b20be0e6c048b16d67d8ce99c6f1d69bb1c33958a4e03bd7d1a44ad2c20b",
-      "source": "ai"
-    },
     {
       "text": "Take notes as if a tired version of yourself will need them six months from now.",
       "fingerprint": "4fbead4ea7345dcd397be92f439cbec26a075da69d49d78883d783084d47f7af",
@@ -93,13 +88,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Teach yourself to enjoy the craft of revising; most strong work is shaped in the second pass.",
-      "fingerprint": "89c86f373ea6a42643cd0ac15f0379dca0791f02e2b7a49b48a65c7470ea03e9",
-      "source": "ai",
-      "slot": 498929,
-      "at": "2026-12-01T17:00:24.767Z"
-    },
     {
       "text": "The simplest way to build momentum is to keep one modest promise before noon.",
       "fingerprint": "a3eff00b62c7abe2b7669f20ee96ce8547288b8231b2af0eab07dac0a9a724c6",
@@ -1268,6 +1256,13 @@
       "source": "ai",
       "slot": 499096,
       "at": "2026-12-08T16:00:29.290Z"
+    },
+    {
+      "text": "Let your curiosity stay brave enough to try approaches that might only teach you what does not fit.",
+      "fingerprint": "ef03b20be0e6c048b16d67d8ce99c6f1d69bb1c33958a4e03bd7d1a44ad2c20b",
+      "source": "ai",
+      "slot": 499097,
+      "at": "2026-12-08T17:00:30.394Z"
     }
   ],
   "used": [
@@ -3342,6 +3337,10 @@
     {
       "fingerprint": "5fe3086820f6497b2521ee0a39f52970262515adf39dabde19ea634a00ad959b",
       "at": "2026-12-08T16:00:29.290Z"
+    },
+    {
+      "fingerprint": "ef03b20be0e6c048b16d67d8ce99c6f1d69bb1c33958a4e03bd7d1a44ad2c20b",
+      "at": "2026-12-08T17:00:30.394Z"
     }
   ]
 }
