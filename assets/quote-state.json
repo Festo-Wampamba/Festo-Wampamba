@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-08T03:00:29.951Z",
+  "updatedAt": "2026-12-08T04:00:23.834Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A calendar reflects what you value more accurately than a wish list ever will.",
-    "fingerprint": "a3dcfb91b2b206ee66574309b7d1f77245ec6cc5ce8a935f4baa45d879c89b7b",
+    "text": "When you feel overwhelmed, shrink the horizon down to the next thirty honest minutes.",
+    "fingerprint": "3d9cedc41fdf5d5a1fe4580c0faf6a19cdd6333c0a26de6e6e05f75aeea0c24c",
     "source": "ai",
-    "slot": 499083,
-    "at": "2026-12-08T03:00:29.951Z"
+    "slot": 499084,
+    "at": "2026-12-08T04:00:23.834Z"
   },
   "pending": [
-    {
-      "text": "When you feel overwhelmed, shrink the horizon down to the next thirty honest minutes.",
-      "fingerprint": "3d9cedc41fdf5d5a1fe4580c0faf6a19cdd6333c0a26de6e6e05f75aeea0c24c",
-      "source": "ai"
-    },
     {
       "text": "An honest postmortem teaches far more than pretending a setback never happened.",
       "fingerprint": "1f4250cafe04fea69a11db98a53c5cd7963df6e3293c550254a87de78cb279cd",
@@ -158,13 +153,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Verify the basics first; many complex mysteries turn out to have surprisingly ordinary causes.",
-      "fingerprint": "3cb2d78370093d2630ef5430d9290b10af42453bb07c905c671a8a37fafd2d2b",
-      "source": "ai",
-      "slot": 498916,
-      "at": "2026-12-01T04:00:25.146Z"
-    },
     {
       "text": "You can respect someone else's pace while still staying faithful to your own route.",
       "fingerprint": "0703a80f8b337c76090d2a7ab05c5075830d8aaebba5ae988db6693270031c9c",
@@ -1333,6 +1321,13 @@
       "source": "ai",
       "slot": 499083,
       "at": "2026-12-08T03:00:29.951Z"
+    },
+    {
+      "text": "When you feel overwhelmed, shrink the horizon down to the next thirty honest minutes.",
+      "fingerprint": "3d9cedc41fdf5d5a1fe4580c0faf6a19cdd6333c0a26de6e6e05f75aeea0c24c",
+      "source": "ai",
+      "slot": 499084,
+      "at": "2026-12-08T04:00:23.834Z"
     }
   ],
   "used": [
@@ -3355,6 +3350,10 @@
     {
       "fingerprint": "a3dcfb91b2b206ee66574309b7d1f77245ec6cc5ce8a935f4baa45d879c89b7b",
       "at": "2026-12-08T03:00:29.951Z"
+    },
+    {
+      "fingerprint": "3d9cedc41fdf5d5a1fe4580c0faf6a19cdd6333c0a26de6e6e05f75aeea0c24c",
+      "at": "2026-12-08T04:00:23.834Z"
     }
   ]
 }
