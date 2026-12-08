@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-08T22:00:35.391Z",
+  "updatedAt": "2026-12-08T23:00:24.367Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Notice what sparks your genuine energy and find practical ways to do more of it.",
-    "fingerprint": "14b0947f48ef6a1fc5ba019e0d84a955be1baa87b8c80e41d854900b32ba43bd",
+    "text": "Write down what surprised you today; surprises are usually where the real learning lives.",
+    "fingerprint": "99df14c58cb861543b8764b98159314b9878a04a266f5b130734b242b83cccf2",
     "source": "ai",
-    "slot": 499102,
-    "at": "2026-12-08T22:00:35.391Z"
+    "slot": 499103,
+    "at": "2026-12-08T23:00:24.367Z"
   },
   "pending": [
-    {
-      "text": "Write down what surprised you today; surprises are usually where the real learning lives.",
-      "fingerprint": "99df14c58cb861543b8764b98159314b9878a04a266f5b130734b242b83cccf2",
-      "source": "ai"
-    },
     {
       "text": "Start with the smallest truthful test and let real evidence guide the next change.",
       "fingerprint": "82bc3f60fe8c2f06de4c601dd539966501fd7a63b83caa962ea1fdfeb70ff003",
@@ -63,13 +58,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You do not have to feel fearless to take the next responsible action.",
-      "fingerprint": "f4993f6afbeec29398e0c82a69a80e5718201adc9b85971dbfc24ecd0b42d806",
-      "source": "ai",
-      "slot": 498935,
-      "at": "2026-12-01T23:00:22.826Z"
-    },
     {
       "text": "Step into unfamiliar challenges knowing you have already survived every hard season before this one.",
       "fingerprint": "8be19fc43fe61cf8ba06f0bf2f0849ca7414ca71210f1c1afe9be5984ccffd12",
@@ -1238,6 +1226,13 @@
       "source": "ai",
       "slot": 499102,
       "at": "2026-12-08T22:00:35.391Z"
+    },
+    {
+      "text": "Write down what surprised you today; surprises are usually where the real learning lives.",
+      "fingerprint": "99df14c58cb861543b8764b98159314b9878a04a266f5b130734b242b83cccf2",
+      "source": "ai",
+      "slot": 499103,
+      "at": "2026-12-08T23:00:24.367Z"
     }
   ],
   "used": [
@@ -3336,6 +3331,10 @@
     {
       "fingerprint": "14b0947f48ef6a1fc5ba019e0d84a955be1baa87b8c80e41d854900b32ba43bd",
       "at": "2026-12-08T22:00:35.391Z"
+    },
+    {
+      "fingerprint": "99df14c58cb861543b8764b98159314b9878a04a266f5b130734b242b83cccf2",
+      "at": "2026-12-08T23:00:24.367Z"
     }
   ]
 }
