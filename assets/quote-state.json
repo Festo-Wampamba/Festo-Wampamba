@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-08T17:00:30.394Z",
+  "updatedAt": "2026-12-08T18:00:26.221Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Let your curiosity stay brave enough to try approaches that might only teach you what does not fit.",
-    "fingerprint": "ef03b20be0e6c048b16d67d8ce99c6f1d69bb1c33958a4e03bd7d1a44ad2c20b",
+    "text": "Take notes as if a tired version of yourself will need them six months from now.",
+    "fingerprint": "4fbead4ea7345dcd397be92f439cbec26a075da69d49d78883d783084d47f7af",
     "source": "ai",
-    "slot": 499097,
-    "at": "2026-12-08T17:00:30.394Z"
+    "slot": 499098,
+    "at": "2026-12-08T18:00:26.221Z"
   },
   "pending": [
-    {
-      "text": "Take notes as if a tired version of yourself will need them six months from now.",
-      "fingerprint": "4fbead4ea7345dcd397be92f439cbec26a075da69d49d78883d783084d47f7af",
-      "source": "ai"
-    },
     {
       "text": "A fresh walk away from the screen often solves what another hour of staring cannot.",
       "fingerprint": "b2e2f34a94216f080e6b4e52db74978256b4679e0cee58553983ecaf15d7c0a2",
@@ -88,13 +83,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "The simplest way to build momentum is to keep one modest promise before noon.",
-      "fingerprint": "a3eff00b62c7abe2b7669f20ee96ce8547288b8231b2af0eab07dac0a9a724c6",
-      "source": "ai",
-      "slot": 498930,
-      "at": "2026-12-01T18:00:32.198Z"
-    },
     {
       "text": "Keep a short list of wins so rough weeks do not rewrite the story of your effort.",
       "fingerprint": "4c7303f98f9c4ea4e27abc52e6f932b7b97109c24efb006cc3c1850d479ea211",
@@ -1263,6 +1251,13 @@
       "source": "ai",
       "slot": 499097,
       "at": "2026-12-08T17:00:30.394Z"
+    },
+    {
+      "text": "Take notes as if a tired version of yourself will need them six months from now.",
+      "fingerprint": "4fbead4ea7345dcd397be92f439cbec26a075da69d49d78883d783084d47f7af",
+      "source": "ai",
+      "slot": 499098,
+      "at": "2026-12-08T18:00:26.221Z"
     }
   ],
   "used": [
@@ -3341,6 +3336,10 @@
     {
       "fingerprint": "ef03b20be0e6c048b16d67d8ce99c6f1d69bb1c33958a4e03bd7d1a44ad2c20b",
       "at": "2026-12-08T17:00:30.394Z"
+    },
+    {
+      "fingerprint": "4fbead4ea7345dcd397be92f439cbec26a075da69d49d78883d783084d47f7af",
+      "at": "2026-12-08T18:00:26.221Z"
     }
   ]
 }
