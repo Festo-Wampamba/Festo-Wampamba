@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T00:00:26.055Z",
+  "updatedAt": "2026-12-09T01:00:34.049Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Start with the smallest truthful test and let real evidence guide the next change.",
-    "fingerprint": "82bc3f60fe8c2f06de4c601dd539966501fd7a63b83caa962ea1fdfeb70ff003",
+    "text": "Resilience is not refusing to feel tired; it is knowing how to reset and return.",
+    "fingerprint": "e0538a93cde8839852f0c0ee34a85d4b046824e84c6589f555efacf6b9d8fb08",
     "source": "ai",
-    "slot": 499104,
-    "at": "2026-12-09T00:00:26.055Z"
+    "slot": 499105,
+    "at": "2026-12-09T01:00:34.049Z"
   },
   "pending": [
-    {
-      "text": "Resilience is not refusing to feel tired; it is knowing how to reset and return.",
-      "fingerprint": "e0538a93cde8839852f0c0ee34a85d4b046824e84c6589f555efacf6b9d8fb08",
-      "source": "ai"
-    },
     {
       "text": "Build margin into your schedule so a single delay does not turn into panic.",
       "fingerprint": "b46f847900339fc63eeda1cbd12ddbb2790c11de3214aefe88930003aca993d3",
@@ -53,13 +48,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Steady breathing and a blank sheet of paper are underrated debugging tools.",
-      "fingerprint": "f75d8e3466fe6f130a70ae89170f074fdc175fec1bcd3aa8f868d72cd3f6af34",
-      "source": "ai",
-      "slot": 498937,
-      "at": "2026-12-02T01:00:30.059Z"
-    },
     {
       "text": "Honest estimates build stronger partnerships than optimistic timelines that everyone quietly doubts.",
       "fingerprint": "42545c31f8add127f120e772c5e255b68adf562ce7fb97f48a6d9cd18ca1b7e3",
@@ -1228,6 +1216,13 @@
       "source": "ai",
       "slot": 499104,
       "at": "2026-12-09T00:00:26.055Z"
+    },
+    {
+      "text": "Resilience is not refusing to feel tired; it is knowing how to reset and return.",
+      "fingerprint": "e0538a93cde8839852f0c0ee34a85d4b046824e84c6589f555efacf6b9d8fb08",
+      "source": "ai",
+      "slot": 499105,
+      "at": "2026-12-09T01:00:34.049Z"
     }
   ],
   "used": [
@@ -3334,6 +3329,10 @@
     {
       "fingerprint": "82bc3f60fe8c2f06de4c601dd539966501fd7a63b83caa962ea1fdfeb70ff003",
       "at": "2026-12-09T00:00:26.055Z"
+    },
+    {
+      "fingerprint": "e0538a93cde8839852f0c0ee34a85d4b046824e84c6589f555efacf6b9d8fb08",
+      "at": "2026-12-09T01:00:34.049Z"
     }
   ]
 }
