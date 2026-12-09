@@ -1,30 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T07:00:27.552Z",
+  "updatedAt": "2026-12-09T08:00:26.524Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Clarity of purpose makes saying no feel grounded rather than defensive.",
-    "fingerprint": "258d59c20be9900386bda94afcd9cec79c46a8488610173de564b8705a1cc265",
+    "text": "Steady craftsmanship outlasts hype every time the spotlight moves elsewhere.",
+    "fingerprint": "b7cc4be8391c3bdc1cfec9eabba2a4344912e97ae63e16c2dbed17a0ffde7997",
     "source": "ai",
-    "slot": 499111,
-    "at": "2026-12-09T07:00:27.552Z"
+    "slot": 499112,
+    "at": "2026-12-09T08:00:26.524Z"
   },
-  "pending": [
-    {
-      "text": "Steady craftsmanship outlasts hype every time the spotlight moves elsewhere.",
-      "fingerprint": "b7cc4be8391c3bdc1cfec9eabba2a4344912e97ae63e16c2dbed17a0ffde7997",
-      "source": "ai"
-    }
-  ],
+  "pending": [],
   "recent": [
-    {
-      "text": "Pause before saying yes so every commitment you take on receives the care it deserves.",
-      "fingerprint": "27838961b10ecb11fbc7c4c7888e85a36cf69cf99b34e82f3bb0923e3229ea22",
-      "source": "ai",
-      "slot": 498944,
-      "at": "2026-12-02T08:00:25.697Z"
-    },
     {
       "text": "Gratitude for how far you have come steadies your footing for how far you want to go.",
       "fingerprint": "f3c35b0334755a52f4a294dcc2c001369ee5424679d1a6e6963efd4bc50b11f0",
@@ -1193,6 +1180,13 @@
       "source": "ai",
       "slot": 499111,
       "at": "2026-12-09T07:00:27.552Z"
+    },
+    {
+      "text": "Steady craftsmanship outlasts hype every time the spotlight moves elsewhere.",
+      "fingerprint": "b7cc4be8391c3bdc1cfec9eabba2a4344912e97ae63e16c2dbed17a0ffde7997",
+      "source": "ai",
+      "slot": 499112,
+      "at": "2026-12-09T08:00:26.524Z"
     }
   ],
   "used": [
@@ -3327,6 +3321,10 @@
     {
       "fingerprint": "258d59c20be9900386bda94afcd9cec79c46a8488610173de564b8705a1cc265",
       "at": "2026-12-09T07:00:27.552Z"
+    },
+    {
+      "fingerprint": "b7cc4be8391c3bdc1cfec9eabba2a4344912e97ae63e16c2dbed17a0ffde7997",
+      "at": "2026-12-09T08:00:26.524Z"
     }
   ]
 }
