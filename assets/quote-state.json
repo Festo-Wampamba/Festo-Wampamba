@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T08:00:26.524Z",
+  "updatedAt": "2026-12-09T09:00:31.695Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Steady craftsmanship outlasts hype every time the spotlight moves elsewhere.",
-    "fingerprint": "b7cc4be8391c3bdc1cfec9eabba2a4344912e97ae63e16c2dbed17a0ffde7997",
-    "source": "ai",
-    "slot": 499112,
-    "at": "2026-12-09T08:00:26.524Z"
+    "text": "Learning slowly still leaves you knowing more than before. Give the hardest part of the task your calmest ten minutes.",
+    "fingerprint": "1ac59cae6a9619c2ae192eb90f8bf5a37acd2a78a84d7ede98936037e479834c",
+    "source": "reserve",
+    "slot": 499113,
+    "at": "2026-12-09T09:00:31.695Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Gratitude for how far you have come steadies your footing for how far you want to go.",
-      "fingerprint": "f3c35b0334755a52f4a294dcc2c001369ee5424679d1a6e6963efd4bc50b11f0",
-      "source": "ai",
-      "slot": 498945,
-      "at": "2026-12-02T09:00:27.687Z"
-    },
     {
       "text": "When pressure rises, return to the fundamentals you have already practiced until they feel steady.",
       "fingerprint": "9b1f0d4e4a98ae88d60649db244175db30f1ab7bdc54a387652f4a7fa559d2a3",
@@ -1187,6 +1180,13 @@
       "source": "ai",
       "slot": 499112,
       "at": "2026-12-09T08:00:26.524Z"
+    },
+    {
+      "text": "Learning slowly still leaves you knowing more than before. Give the hardest part of the task your calmest ten minutes.",
+      "fingerprint": "1ac59cae6a9619c2ae192eb90f8bf5a37acd2a78a84d7ede98936037e479834c",
+      "source": "reserve",
+      "slot": 499113,
+      "at": "2026-12-09T09:00:31.695Z"
     }
   ],
   "used": [
@@ -3325,6 +3325,10 @@
     {
       "fingerprint": "b7cc4be8391c3bdc1cfec9eabba2a4344912e97ae63e16c2dbed17a0ffde7997",
       "at": "2026-12-09T08:00:26.524Z"
+    },
+    {
+      "fingerprint": "1ac59cae6a9619c2ae192eb90f8bf5a37acd2a78a84d7ede98936037e479834c",
+      "at": "2026-12-09T09:00:31.695Z"
     }
   ]
 }
