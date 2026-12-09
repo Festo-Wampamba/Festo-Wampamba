@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T20:00:26.090Z",
+  "updatedAt": "2026-12-09T21:00:30.003Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Your worth is larger than the outcome of this attempt. Treat today's friction as useful data for a smoother system.",
-    "fingerprint": "1ba3ceb431cb9951c746b9628e42d8cff058438b457b3a0d307c113cc5aeaacc",
+    "text": "You can take your goals seriously without losing your steadiness. Finish a small loose end so the bigger work can breathe.",
+    "fingerprint": "1ba748ac5830f1e8dc45bbdcd48a0a0c3a3057f7d870c65cbbd9b7a76fd06c9c",
     "source": "reserve",
-    "slot": 499124,
-    "at": "2026-12-09T20:00:26.090Z"
+    "slot": 499125,
+    "at": "2026-12-09T21:00:30.003Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Patience is not waiting passively; it is working steadily without demanding premature results.",
-      "fingerprint": "774083d3d823e952e38dac56fec8c4e3e64d40a51d5185ed8d17b685c68f8a64",
-      "source": "ai",
-      "slot": 498957,
-      "at": "2026-12-02T21:00:29.079Z"
-    },
     {
       "text": "Stay generous with credit when things go right and calm with ownership when they slip.",
       "fingerprint": "0d111371d01846023de7be85da06c393f9b2db25320b5d4c40ce37cd1d561b52",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499124,
       "at": "2026-12-09T20:00:26.090Z"
+    },
+    {
+      "text": "You can take your goals seriously without losing your steadiness. Finish a small loose end so the bigger work can breathe.",
+      "fingerprint": "1ba748ac5830f1e8dc45bbdcd48a0a0c3a3057f7d870c65cbbd9b7a76fd06c9c",
+      "source": "reserve",
+      "slot": 499125,
+      "at": "2026-12-09T21:00:30.003Z"
     }
   ],
   "used": [
@@ -3373,6 +3373,10 @@
     {
       "fingerprint": "1ba3ceb431cb9951c746b9628e42d8cff058438b457b3a0d307c113cc5aeaacc",
       "at": "2026-12-09T20:00:26.090Z"
+    },
+    {
+      "fingerprint": "1ba748ac5830f1e8dc45bbdcd48a0a0c3a3057f7d870c65cbbd9b7a76fd06c9c",
+      "at": "2026-12-09T21:00:30.003Z"
     }
   ]
 }
