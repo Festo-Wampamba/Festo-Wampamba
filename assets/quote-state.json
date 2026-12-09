@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T19:00:35.563Z",
+  "updatedAt": "2026-12-09T20:00:26.090Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Learning slowly still leaves you knowing more than before. Value dependable execution over dramatic bursts of activity.",
-    "fingerprint": "1b9fb358f34dd4ffdd045278ef0c5e58ad83dfdb1e02e8ad3e320c4caac607d1",
+    "text": "Your worth is larger than the outcome of this attempt. Treat today's friction as useful data for a smoother system.",
+    "fingerprint": "1ba3ceb431cb9951c746b9628e42d8cff058438b457b3a0d307c113cc5aeaacc",
     "source": "reserve",
-    "slot": 499123,
-    "at": "2026-12-09T19:00:35.563Z"
+    "slot": 499124,
+    "at": "2026-12-09T20:00:26.090Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Keep your learning grounded in real problems so every concept has somewhere practical to land.",
-      "fingerprint": "057a42dc6ca6b2f61c1abd2a74a6adb0fe730bdb42b7ce5456230f8b0e8e45fb",
-      "source": "ai",
-      "slot": 498956,
-      "at": "2026-12-02T20:00:36.430Z"
-    },
     {
       "text": "Patience is not waiting passively; it is working steadily without demanding premature results.",
       "fingerprint": "774083d3d823e952e38dac56fec8c4e3e64d40a51d5185ed8d17b685c68f8a64",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499123,
       "at": "2026-12-09T19:00:35.563Z"
+    },
+    {
+      "text": "Your worth is larger than the outcome of this attempt. Treat today's friction as useful data for a smoother system.",
+      "fingerprint": "1ba3ceb431cb9951c746b9628e42d8cff058438b457b3a0d307c113cc5aeaacc",
+      "source": "reserve",
+      "slot": 499124,
+      "at": "2026-12-09T20:00:26.090Z"
     }
   ],
   "used": [
@@ -3369,6 +3369,10 @@
     {
       "fingerprint": "1b9fb358f34dd4ffdd045278ef0c5e58ad83dfdb1e02e8ad3e320c4caac607d1",
       "at": "2026-12-09T19:00:35.563Z"
+    },
+    {
+      "fingerprint": "1ba3ceb431cb9951c746b9628e42d8cff058438b457b3a0d307c113cc5aeaacc",
+      "at": "2026-12-09T20:00:26.090Z"
     }
   ]
 }
