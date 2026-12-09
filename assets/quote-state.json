@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T18:00:29.489Z",
+  "updatedAt": "2026-12-09T19:00:35.563Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Small promises kept can rebuild your confidence. Take the time to understand before you rush to prove yourself.",
-    "fingerprint": "1b6f80b01adf0f3cc01ce5860e91b7ce5493b6961eb469538795060ed9998e21",
+    "text": "Learning slowly still leaves you knowing more than before. Value dependable execution over dramatic bursts of activity.",
+    "fingerprint": "1b9fb358f34dd4ffdd045278ef0c5e58ad83dfdb1e02e8ad3e320c4caac607d1",
     "source": "reserve",
-    "slot": 499122,
-    "at": "2026-12-09T18:00:29.489Z"
+    "slot": 499123,
+    "at": "2026-12-09T19:00:35.563Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Most breakthroughs are ordinary improvements that someone refused to abandon early.",
-      "fingerprint": "524dc6fb468c850bc4a14182fa19cd7b244dcd1c805353d331731ddecb59ed86",
-      "source": "ai",
-      "slot": 498955,
-      "at": "2026-12-02T19:00:37.394Z"
-    },
     {
       "text": "Keep your learning grounded in real problems so every concept has somewhere practical to land.",
       "fingerprint": "057a42dc6ca6b2f61c1abd2a74a6adb0fe730bdb42b7ce5456230f8b0e8e45fb",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499122,
       "at": "2026-12-09T18:00:29.489Z"
+    },
+    {
+      "text": "Learning slowly still leaves you knowing more than before. Value dependable execution over dramatic bursts of activity.",
+      "fingerprint": "1b9fb358f34dd4ffdd045278ef0c5e58ad83dfdb1e02e8ad3e320c4caac607d1",
+      "source": "reserve",
+      "slot": 499123,
+      "at": "2026-12-09T19:00:35.563Z"
     }
   ],
   "used": [
@@ -3365,6 +3365,10 @@
     {
       "fingerprint": "1b6f80b01adf0f3cc01ce5860e91b7ce5493b6961eb469538795060ed9998e21",
       "at": "2026-12-09T18:00:29.489Z"
+    },
+    {
+      "fingerprint": "1b9fb358f34dd4ffdd045278ef0c5e58ad83dfdb1e02e8ad3e320c4caac607d1",
+      "at": "2026-12-09T19:00:35.563Z"
     }
   ]
 }
