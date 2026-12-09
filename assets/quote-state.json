@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T05:00:29.358Z",
+  "updatedAt": "2026-12-09T06:00:33.075Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "The hours you spend sharpening your craft rarely show up on the scoreboard immediately.",
-    "fingerprint": "151e8cb6efcc97b51d6b0ee53ff359a71cb4c3a35ef985cf0a2819fe1ed79a67",
+    "text": "Every clear explanation you write makes both your own thinking and your reader's day sharper.",
+    "fingerprint": "fcc74a3038c306b763754055703111b45c29bbe24a6633f44f864e6defd9b573",
     "source": "ai",
-    "slot": 499109,
-    "at": "2026-12-09T05:00:29.358Z"
+    "slot": 499110,
+    "at": "2026-12-09T06:00:33.075Z"
   },
   "pending": [
-    {
-      "text": "Every clear explanation you write makes both your own thinking and your reader's day sharper.",
-      "fingerprint": "fcc74a3038c306b763754055703111b45c29bbe24a6633f44f864e6defd9b573",
-      "source": "ai"
-    },
     {
       "text": "Clarity of purpose makes saying no feel grounded rather than defensive.",
       "fingerprint": "258d59c20be9900386bda94afcd9cec79c46a8488610173de564b8705a1cc265",
@@ -28,13 +23,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Kindness and high standards belong in the same room; neither requires sacrificing the other.",
-      "fingerprint": "cb3b322415f22392b7501ec69999a961296d9671ca12f95a3c3d59b81fd09dd3",
-      "source": "ai",
-      "slot": 498942,
-      "at": "2026-12-02T06:00:30.420Z"
-    },
     {
       "text": "Asking a plain question early beats defending a complicated assumption later.",
       "fingerprint": "7017c6d2804946b3cf41f8a58cc3ea90af4bf1aec33a96a5022d3db7da2a6e7a",
@@ -1203,6 +1191,13 @@
       "source": "ai",
       "slot": 499109,
       "at": "2026-12-09T05:00:29.358Z"
+    },
+    {
+      "text": "Every clear explanation you write makes both your own thinking and your reader's day sharper.",
+      "fingerprint": "fcc74a3038c306b763754055703111b45c29bbe24a6633f44f864e6defd9b573",
+      "source": "ai",
+      "slot": 499110,
+      "at": "2026-12-09T06:00:33.075Z"
     }
   ],
   "used": [
@@ -3329,6 +3324,10 @@
     {
       "fingerprint": "151e8cb6efcc97b51d6b0ee53ff359a71cb4c3a35ef985cf0a2819fe1ed79a67",
       "at": "2026-12-09T05:00:29.358Z"
+    },
+    {
+      "fingerprint": "fcc74a3038c306b763754055703111b45c29bbe24a6633f44f864e6defd9b573",
+      "at": "2026-12-09T06:00:33.075Z"
     }
   ]
 }
