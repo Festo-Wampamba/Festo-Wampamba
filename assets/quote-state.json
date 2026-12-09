@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T12:00:25.475Z",
+  "updatedAt": "2026-12-09T13:00:29.012Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Your worth is larger than the outcome of this attempt. Take one honest step now and let momentum meet you there.",
-    "fingerprint": "1af3717dda2962466d2a8b2572248d352df4abf567ef6ee44e7c766e4d451776",
+    "text": "Real momentum grows when you finish what you already began. Spend less energy judging the beginning and more energy shaping it.",
+    "fingerprint": "1b0a47b27edb8aa3560a829a8e962e35513c12e512284ef1357ddfe53ec49eff",
     "source": "reserve",
-    "slot": 499116,
-    "at": "2026-12-09T12:00:25.475Z"
+    "slot": 499117,
+    "at": "2026-12-09T13:00:29.012Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Measure your week by what moved forward, not by how many notifications you answered.",
-      "fingerprint": "afddde186e9c9dadf6d49caf71f25c66fc862491496d7167584e6a0f59941037",
-      "source": "ai",
-      "slot": 498949,
-      "at": "2026-12-02T13:00:31.002Z"
-    },
     {
       "text": "Protect your curiosity from cynicism; cynicism feels clever while curiosity actually builds things.",
       "fingerprint": "114705e28efa2cb88d6bc3bad2d63b6e89ce7838691a712a4c29fbd464f1cd90",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499116,
       "at": "2026-12-09T12:00:25.475Z"
+    },
+    {
+      "text": "Real momentum grows when you finish what you already began. Spend less energy judging the beginning and more energy shaping it.",
+      "fingerprint": "1b0a47b27edb8aa3560a829a8e962e35513c12e512284ef1357ddfe53ec49eff",
+      "source": "reserve",
+      "slot": 499117,
+      "at": "2026-12-09T13:00:29.012Z"
     }
   ],
   "used": [
@@ -3341,6 +3341,10 @@
     {
       "fingerprint": "1af3717dda2962466d2a8b2572248d352df4abf567ef6ee44e7c766e4d451776",
       "at": "2026-12-09T12:00:25.475Z"
+    },
+    {
+      "fingerprint": "1b0a47b27edb8aa3560a829a8e962e35513c12e512284ef1357ddfe53ec49eff",
+      "at": "2026-12-09T13:00:29.012Z"
     }
   ]
 }
