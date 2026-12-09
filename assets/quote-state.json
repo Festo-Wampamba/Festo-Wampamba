@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T06:00:33.075Z",
+  "updatedAt": "2026-12-09T07:00:27.552Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Every clear explanation you write makes both your own thinking and your reader's day sharper.",
-    "fingerprint": "fcc74a3038c306b763754055703111b45c29bbe24a6633f44f864e6defd9b573",
+    "text": "Clarity of purpose makes saying no feel grounded rather than defensive.",
+    "fingerprint": "258d59c20be9900386bda94afcd9cec79c46a8488610173de564b8705a1cc265",
     "source": "ai",
-    "slot": 499110,
-    "at": "2026-12-09T06:00:33.075Z"
+    "slot": 499111,
+    "at": "2026-12-09T07:00:27.552Z"
   },
   "pending": [
-    {
-      "text": "Clarity of purpose makes saying no feel grounded rather than defensive.",
-      "fingerprint": "258d59c20be9900386bda94afcd9cec79c46a8488610173de564b8705a1cc265",
-      "source": "ai"
-    },
     {
       "text": "Steady craftsmanship outlasts hype every time the spotlight moves elsewhere.",
       "fingerprint": "b7cc4be8391c3bdc1cfec9eabba2a4344912e97ae63e16c2dbed17a0ffde7997",
@@ -23,13 +18,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Asking a plain question early beats defending a complicated assumption later.",
-      "fingerprint": "7017c6d2804946b3cf41f8a58cc3ea90af4bf1aec33a96a5022d3db7da2a6e7a",
-      "source": "ai",
-      "slot": 498943,
-      "at": "2026-12-02T07:00:35.478Z"
-    },
     {
       "text": "Pause before saying yes so every commitment you take on receives the care it deserves.",
       "fingerprint": "27838961b10ecb11fbc7c4c7888e85a36cf69cf99b34e82f3bb0923e3229ea22",
@@ -1198,6 +1186,13 @@
       "source": "ai",
       "slot": 499110,
       "at": "2026-12-09T06:00:33.075Z"
+    },
+    {
+      "text": "Clarity of purpose makes saying no feel grounded rather than defensive.",
+      "fingerprint": "258d59c20be9900386bda94afcd9cec79c46a8488610173de564b8705a1cc265",
+      "source": "ai",
+      "slot": 499111,
+      "at": "2026-12-09T07:00:27.552Z"
     }
   ],
   "used": [
@@ -3328,6 +3323,10 @@
     {
       "fingerprint": "fcc74a3038c306b763754055703111b45c29bbe24a6633f44f864e6defd9b573",
       "at": "2026-12-09T06:00:33.075Z"
+    },
+    {
+      "fingerprint": "258d59c20be9900386bda94afcd9cec79c46a8488610173de564b8705a1cc265",
+      "at": "2026-12-09T07:00:27.552Z"
     }
   ]
 }
