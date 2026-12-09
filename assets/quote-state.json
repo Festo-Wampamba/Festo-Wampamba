@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-08T23:00:24.367Z",
+  "updatedAt": "2026-12-09T00:00:26.055Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Write down what surprised you today; surprises are usually where the real learning lives.",
-    "fingerprint": "99df14c58cb861543b8764b98159314b9878a04a266f5b130734b242b83cccf2",
+    "text": "Start with the smallest truthful test and let real evidence guide the next change.",
+    "fingerprint": "82bc3f60fe8c2f06de4c601dd539966501fd7a63b83caa962ea1fdfeb70ff003",
     "source": "ai",
-    "slot": 499103,
-    "at": "2026-12-08T23:00:24.367Z"
+    "slot": 499104,
+    "at": "2026-12-09T00:00:26.055Z"
   },
   "pending": [
-    {
-      "text": "Start with the smallest truthful test and let real evidence guide the next change.",
-      "fingerprint": "82bc3f60fe8c2f06de4c601dd539966501fd7a63b83caa962ea1fdfeb70ff003",
-      "source": "ai"
-    },
     {
       "text": "Resilience is not refusing to feel tired; it is knowing how to reset and return.",
       "fingerprint": "e0538a93cde8839852f0c0ee34a85d4b046824e84c6589f555efacf6b9d8fb08",
@@ -58,13 +53,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Step into unfamiliar challenges knowing you have already survived every hard season before this one.",
-      "fingerprint": "8be19fc43fe61cf8ba06f0bf2f0849ca7414ca71210f1c1afe9be5984ccffd12",
-      "source": "ai",
-      "slot": 498936,
-      "at": "2026-12-02T00:00:26.928Z"
-    },
     {
       "text": "Steady breathing and a blank sheet of paper are underrated debugging tools.",
       "fingerprint": "f75d8e3466fe6f130a70ae89170f074fdc175fec1bcd3aa8f868d72cd3f6af34",
@@ -1233,6 +1221,13 @@
       "source": "ai",
       "slot": 499103,
       "at": "2026-12-08T23:00:24.367Z"
+    },
+    {
+      "text": "Start with the smallest truthful test and let real evidence guide the next change.",
+      "fingerprint": "82bc3f60fe8c2f06de4c601dd539966501fd7a63b83caa962ea1fdfeb70ff003",
+      "source": "ai",
+      "slot": 499104,
+      "at": "2026-12-09T00:00:26.055Z"
     }
   ],
   "used": [
@@ -3335,6 +3330,10 @@
     {
       "fingerprint": "99df14c58cb861543b8764b98159314b9878a04a266f5b130734b242b83cccf2",
       "at": "2026-12-08T23:00:24.367Z"
+    },
+    {
+      "fingerprint": "82bc3f60fe8c2f06de4c601dd539966501fd7a63b83caa962ea1fdfeb70ff003",
+      "at": "2026-12-09T00:00:26.055Z"
     }
   ]
 }
