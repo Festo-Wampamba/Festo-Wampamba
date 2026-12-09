@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T04:00:29.396Z",
+  "updatedAt": "2026-12-09T05:00:29.358Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Leave a clear trail behind every experiment so you never have to re-learn the same lesson twice.",
-    "fingerprint": "580f9282de5c1d6e0f0302794e0a800b35a4058fec227904ae06ae4dc9c6c160",
+    "text": "The hours you spend sharpening your craft rarely show up on the scoreboard immediately.",
+    "fingerprint": "151e8cb6efcc97b51d6b0ee53ff359a71cb4c3a35ef985cf0a2819fe1ed79a67",
     "source": "ai",
-    "slot": 499108,
-    "at": "2026-12-09T04:00:29.396Z"
+    "slot": 499109,
+    "at": "2026-12-09T05:00:29.358Z"
   },
   "pending": [
-    {
-      "text": "The hours you spend sharpening your craft rarely show up on the scoreboard immediately.",
-      "fingerprint": "151e8cb6efcc97b51d6b0ee53ff359a71cb4c3a35ef985cf0a2819fe1ed79a67",
-      "source": "ai"
-    },
     {
       "text": "Every clear explanation you write makes both your own thinking and your reader's day sharper.",
       "fingerprint": "fcc74a3038c306b763754055703111b45c29bbe24a6633f44f864e6defd9b573",
@@ -33,13 +28,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Documenting why a choice was made protects future decisions from repeating old mistakes.",
-      "fingerprint": "ce2ec76e508c667efd0c59991004ca6749022cb76848c86ca81906bd56d58d49",
-      "source": "ai",
-      "slot": 498941,
-      "at": "2026-12-02T05:00:30.319Z"
-    },
     {
       "text": "Kindness and high standards belong in the same room; neither requires sacrificing the other.",
       "fingerprint": "cb3b322415f22392b7501ec69999a961296d9671ca12f95a3c3d59b81fd09dd3",
@@ -1208,6 +1196,13 @@
       "source": "ai",
       "slot": 499108,
       "at": "2026-12-09T04:00:29.396Z"
+    },
+    {
+      "text": "The hours you spend sharpening your craft rarely show up on the scoreboard immediately.",
+      "fingerprint": "151e8cb6efcc97b51d6b0ee53ff359a71cb4c3a35ef985cf0a2819fe1ed79a67",
+      "source": "ai",
+      "slot": 499109,
+      "at": "2026-12-09T05:00:29.358Z"
     }
   ],
   "used": [
@@ -3330,6 +3325,10 @@
     {
       "fingerprint": "580f9282de5c1d6e0f0302794e0a800b35a4058fec227904ae06ae4dc9c6c160",
       "at": "2026-12-09T04:00:29.396Z"
+    },
+    {
+      "fingerprint": "151e8cb6efcc97b51d6b0ee53ff359a71cb4c3a35ef985cf0a2819fe1ed79a67",
+      "at": "2026-12-09T05:00:29.358Z"
     }
   ]
 }
