@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T21:00:30.003Z",
+  "updatedAt": "2026-12-09T22:00:25.268Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "You can take your goals seriously without losing your steadiness. Finish a small loose end so the bigger work can breathe.",
-    "fingerprint": "1ba748ac5830f1e8dc45bbdcd48a0a0c3a3057f7d870c65cbbd9b7a76fd06c9c",
+    "text": "A slower week can still move the important work forward. Test the smallest working version before refining every edge.",
+    "fingerprint": "1bb029677490eaad50f1ca675ed47e335c2044a187ecfdc9b720973ae9a38af5",
     "source": "reserve",
-    "slot": 499125,
-    "at": "2026-12-09T21:00:30.003Z"
+    "slot": 499126,
+    "at": "2026-12-09T22:00:25.268Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Stay generous with credit when things go right and calm with ownership when they slip.",
-      "fingerprint": "0d111371d01846023de7be85da06c393f9b2db25320b5d4c40ce37cd1d561b52",
-      "source": "ai",
-      "slot": 498958,
-      "at": "2026-12-02T22:00:33.340Z"
-    },
     {
       "text": "You can pause a project to gather better information without calling it failure.",
       "fingerprint": "58829f79e42bdaa7cbbe93759edb91064b5bb9c1a71ddd992ce7682df5a056d7",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499125,
       "at": "2026-12-09T21:00:30.003Z"
+    },
+    {
+      "text": "A slower week can still move the important work forward. Test the smallest working version before refining every edge.",
+      "fingerprint": "1bb029677490eaad50f1ca675ed47e335c2044a187ecfdc9b720973ae9a38af5",
+      "source": "reserve",
+      "slot": 499126,
+      "at": "2026-12-09T22:00:25.268Z"
     }
   ],
   "used": [
@@ -3377,6 +3377,10 @@
     {
       "fingerprint": "1ba748ac5830f1e8dc45bbdcd48a0a0c3a3057f7d870c65cbbd9b7a76fd06c9c",
       "at": "2026-12-09T21:00:30.003Z"
+    },
+    {
+      "fingerprint": "1bb029677490eaad50f1ca675ed47e335c2044a187ecfdc9b720973ae9a38af5",
+      "at": "2026-12-09T22:00:25.268Z"
     }
   ]
 }
