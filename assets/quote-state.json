@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T15:00:30.575Z",
+  "updatedAt": "2026-12-09T16:00:25.866Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A slower week can still move the important work forward. Leave room to refine your work once the first shape exists.",
-    "fingerprint": "1b32f26945dad6d54ada28b6149107a6e8fae7f02db57067ed578e890de5b443",
+    "text": "Steady curiosity often outlasts sudden bursts of urgency. Treat today's friction as useful data for a smoother system.",
+    "fingerprint": "1b525167df39c58e65d0dd4e0f91e6385f75c8470d4349d4532a3e0a8be6151e",
     "source": "reserve",
-    "slot": 499119,
-    "at": "2026-12-09T15:00:30.575Z"
+    "slot": 499120,
+    "at": "2026-12-09T16:00:25.866Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Steady character shows up in how carefully you treat small details when no one is watching.",
-      "fingerprint": "eeda0f81f8ca0f3f84df4f485c26bd43af81911420279a3aac42036d4167f6e4",
-      "source": "ai",
-      "slot": 498952,
-      "at": "2026-12-02T16:00:26.171Z"
-    },
     {
       "text": "Your notes, scripts, and habits are quiet collaborators for every future project you take on.",
       "fingerprint": "1a9f020b838248c89fe1bf292fbda8b07f89f3793d338b76c4647334581e741e",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499119,
       "at": "2026-12-09T15:00:30.575Z"
+    },
+    {
+      "text": "Steady curiosity often outlasts sudden bursts of urgency. Treat today's friction as useful data for a smoother system.",
+      "fingerprint": "1b525167df39c58e65d0dd4e0f91e6385f75c8470d4349d4532a3e0a8be6151e",
+      "source": "reserve",
+      "slot": 499120,
+      "at": "2026-12-09T16:00:25.866Z"
     }
   ],
   "used": [
@@ -3353,6 +3353,10 @@
     {
       "fingerprint": "1b32f26945dad6d54ada28b6149107a6e8fae7f02db57067ed578e890de5b443",
       "at": "2026-12-09T15:00:30.575Z"
+    },
+    {
+      "fingerprint": "1b525167df39c58e65d0dd4e0f91e6385f75c8470d4349d4532a3e0a8be6151e",
+      "at": "2026-12-09T16:00:25.866Z"
     }
   ]
 }
