@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T10:00:21.223Z",
+  "updatedAt": "2026-12-09T11:00:32.135Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "The next chapter does not have to repeat the last one. Simplify the path until the first step feels obvious.",
-    "fingerprint": "1ac5c27af92d4515986f7d4a1b2a32fce4a93e33295708fe9eb3334d9c7fe27c",
+    "text": "Even a brief pause can prevent a costly shortcut. Take a breath before deciding what comes next.",
+    "fingerprint": "1acb6f9a97e7462ef2229749ed3405ae8eb46b7431bd8dcb52c1fa9c0197b2c0",
     "source": "reserve",
-    "slot": 499114,
-    "at": "2026-12-09T10:00:21.223Z"
+    "slot": 499115,
+    "at": "2026-12-09T11:00:32.135Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Good sleep is not a detour from productivity; it is part of the infrastructure behind it.",
-      "fingerprint": "82a914abff27e5dd90d344aee94b402b1cddef4479779bc5c4146bff10ee5151",
-      "source": "ai",
-      "slot": 498947,
-      "at": "2026-12-02T11:00:31.669Z"
-    },
     {
       "text": "Routine maintenance is quiet insurance against the emergencies nobody wants on a Friday evening.",
       "fingerprint": "ef4123dc94c7f25b9d2d7ee79d33894f01869201e9b9b03757daa1a12eaba529",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499114,
       "at": "2026-12-09T10:00:21.223Z"
+    },
+    {
+      "text": "Even a brief pause can prevent a costly shortcut. Take a breath before deciding what comes next.",
+      "fingerprint": "1acb6f9a97e7462ef2229749ed3405ae8eb46b7431bd8dcb52c1fa9c0197b2c0",
+      "source": "reserve",
+      "slot": 499115,
+      "at": "2026-12-09T11:00:32.135Z"
     }
   ],
   "used": [
@@ -3333,6 +3333,10 @@
     {
       "fingerprint": "1ac5c27af92d4515986f7d4a1b2a32fce4a93e33295708fe9eb3334d9c7fe27c",
       "at": "2026-12-09T10:00:21.223Z"
+    },
+    {
+      "fingerprint": "1acb6f9a97e7462ef2229749ed3405ae8eb46b7431bd8dcb52c1fa9c0197b2c0",
+      "at": "2026-12-09T11:00:32.135Z"
     }
   ]
 }
