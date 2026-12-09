@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T13:00:29.012Z",
+  "updatedAt": "2026-12-09T14:00:27.453Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Real momentum grows when you finish what you already began. Spend less energy judging the beginning and more energy shaping it.",
-    "fingerprint": "1b0a47b27edb8aa3560a829a8e962e35513c12e512284ef1357ddfe53ec49eff",
+    "text": "Showing up prepared is a quiet form of respect for your craft. Choose one useful thing and give it a fair attempt.",
+    "fingerprint": "1b1eaec5bffcfe2ed0b48155e6af256ef521062e7f603c66519a85f987eaf6ed",
     "source": "reserve",
-    "slot": 499117,
-    "at": "2026-12-09T13:00:29.012Z"
+    "slot": 499118,
+    "at": "2026-12-09T14:00:27.453Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Protect your curiosity from cynicism; cynicism feels clever while curiosity actually builds things.",
-      "fingerprint": "114705e28efa2cb88d6bc3bad2d63b6e89ce7838691a712a4c29fbd464f1cd90",
-      "source": "ai",
-      "slot": 498950,
-      "at": "2026-12-02T14:00:27.702Z"
-    },
     {
       "text": "A clean checklist turns a noisy morning into work you can actually finish.",
       "fingerprint": "e8cc98d22ebedbe46bebc01a6de46b7aee8b7e29cde8d11116c6a445ddaf311b",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499117,
       "at": "2026-12-09T13:00:29.012Z"
+    },
+    {
+      "text": "Showing up prepared is a quiet form of respect for your craft. Choose one useful thing and give it a fair attempt.",
+      "fingerprint": "1b1eaec5bffcfe2ed0b48155e6af256ef521062e7f603c66519a85f987eaf6ed",
+      "source": "reserve",
+      "slot": 499118,
+      "at": "2026-12-09T14:00:27.453Z"
     }
   ],
   "used": [
@@ -3345,6 +3345,10 @@
     {
       "fingerprint": "1b0a47b27edb8aa3560a829a8e962e35513c12e512284ef1357ddfe53ec49eff",
       "at": "2026-12-09T13:00:29.012Z"
+    },
+    {
+      "fingerprint": "1b1eaec5bffcfe2ed0b48155e6af256ef521062e7f603c66519a85f987eaf6ed",
+      "at": "2026-12-09T14:00:27.453Z"
     }
   ]
 }
