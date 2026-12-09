@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T09:00:31.695Z",
+  "updatedAt": "2026-12-09T10:00:21.223Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Learning slowly still leaves you knowing more than before. Give the hardest part of the task your calmest ten minutes.",
-    "fingerprint": "1ac59cae6a9619c2ae192eb90f8bf5a37acd2a78a84d7ede98936037e479834c",
+    "text": "The next chapter does not have to repeat the last one. Simplify the path until the first step feels obvious.",
+    "fingerprint": "1ac5c27af92d4515986f7d4a1b2a32fce4a93e33295708fe9eb3334d9c7fe27c",
     "source": "reserve",
-    "slot": 499113,
-    "at": "2026-12-09T09:00:31.695Z"
+    "slot": 499114,
+    "at": "2026-12-09T10:00:21.223Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "When pressure rises, return to the fundamentals you have already practiced until they feel steady.",
-      "fingerprint": "9b1f0d4e4a98ae88d60649db244175db30f1ab7bdc54a387652f4a7fa559d2a3",
-      "source": "ai",
-      "slot": 498946,
-      "at": "2026-12-02T10:00:29.425Z"
-    },
     {
       "text": "Good sleep is not a detour from productivity; it is part of the infrastructure behind it.",
       "fingerprint": "82a914abff27e5dd90d344aee94b402b1cddef4479779bc5c4146bff10ee5151",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499113,
       "at": "2026-12-09T09:00:31.695Z"
+    },
+    {
+      "text": "The next chapter does not have to repeat the last one. Simplify the path until the first step feels obvious.",
+      "fingerprint": "1ac5c27af92d4515986f7d4a1b2a32fce4a93e33295708fe9eb3334d9c7fe27c",
+      "source": "reserve",
+      "slot": 499114,
+      "at": "2026-12-09T10:00:21.223Z"
     }
   ],
   "used": [
@@ -3329,6 +3329,10 @@
     {
       "fingerprint": "1ac59cae6a9619c2ae192eb90f8bf5a37acd2a78a84d7ede98936037e479834c",
       "at": "2026-12-09T09:00:31.695Z"
+    },
+    {
+      "fingerprint": "1ac5c27af92d4515986f7d4a1b2a32fce4a93e33295708fe9eb3334d9c7fe27c",
+      "at": "2026-12-09T10:00:21.223Z"
     }
   ]
 }
