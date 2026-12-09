@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T03:00:22.574Z",
+  "updatedAt": "2026-12-09T04:00:29.396Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Protect the first hour of your workday for creation before stepping into everyone else's inbox.",
-    "fingerprint": "24bc9ad27570d6dd00010ddf528c06631af06a816f354fd7db0f3e1a65063b79",
+    "text": "Leave a clear trail behind every experiment so you never have to re-learn the same lesson twice.",
+    "fingerprint": "580f9282de5c1d6e0f0302794e0a800b35a4058fec227904ae06ae4dc9c6c160",
     "source": "ai",
-    "slot": 499107,
-    "at": "2026-12-09T03:00:22.574Z"
+    "slot": 499108,
+    "at": "2026-12-09T04:00:29.396Z"
   },
   "pending": [
-    {
-      "text": "Leave a clear trail behind every experiment so you never have to re-learn the same lesson twice.",
-      "fingerprint": "580f9282de5c1d6e0f0302794e0a800b35a4058fec227904ae06ae4dc9c6c160",
-      "source": "ai"
-    },
     {
       "text": "The hours you spend sharpening your craft rarely show up on the scoreboard immediately.",
       "fingerprint": "151e8cb6efcc97b51d6b0ee53ff359a71cb4c3a35ef985cf0a2819fe1ed79a67",
@@ -38,13 +33,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Look for the assumption hiding underneath a stubborn disagreement before arguing louder.",
-      "fingerprint": "216a573924c9602e2bd8d3abca3bf42cdae289bf443de981e328703bfb72931b",
-      "source": "ai",
-      "slot": 498940,
-      "at": "2026-12-02T04:00:25.872Z"
-    },
     {
       "text": "Documenting why a choice was made protects future decisions from repeating old mistakes.",
       "fingerprint": "ce2ec76e508c667efd0c59991004ca6749022cb76848c86ca81906bd56d58d49",
@@ -1213,6 +1201,13 @@
       "source": "ai",
       "slot": 499107,
       "at": "2026-12-09T03:00:22.574Z"
+    },
+    {
+      "text": "Leave a clear trail behind every experiment so you never have to re-learn the same lesson twice.",
+      "fingerprint": "580f9282de5c1d6e0f0302794e0a800b35a4058fec227904ae06ae4dc9c6c160",
+      "source": "ai",
+      "slot": 499108,
+      "at": "2026-12-09T04:00:29.396Z"
     }
   ],
   "used": [
@@ -3331,6 +3326,10 @@
     {
       "fingerprint": "24bc9ad27570d6dd00010ddf528c06631af06a816f354fd7db0f3e1a65063b79",
       "at": "2026-12-09T03:00:22.574Z"
+    },
+    {
+      "fingerprint": "580f9282de5c1d6e0f0302794e0a800b35a4058fec227904ae06ae4dc9c6c160",
+      "at": "2026-12-09T04:00:29.396Z"
     }
   ]
 }
