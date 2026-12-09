@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T11:00:32.135Z",
+  "updatedAt": "2026-12-09T12:00:25.475Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Even a brief pause can prevent a costly shortcut. Take a breath before deciding what comes next.",
-    "fingerprint": "1acb6f9a97e7462ef2229749ed3405ae8eb46b7431bd8dcb52c1fa9c0197b2c0",
+    "text": "Your worth is larger than the outcome of this attempt. Take one honest step now and let momentum meet you there.",
+    "fingerprint": "1af3717dda2962466d2a8b2572248d352df4abf567ef6ee44e7c766e4d451776",
     "source": "reserve",
-    "slot": 499115,
-    "at": "2026-12-09T11:00:32.135Z"
+    "slot": 499116,
+    "at": "2026-12-09T12:00:25.475Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Routine maintenance is quiet insurance against the emergencies nobody wants on a Friday evening.",
-      "fingerprint": "ef4123dc94c7f25b9d2d7ee79d33894f01869201e9b9b03757daa1a12eaba529",
-      "source": "ai",
-      "slot": 498948,
-      "at": "2026-12-02T12:00:28.997Z"
-    },
     {
       "text": "Measure your week by what moved forward, not by how many notifications you answered.",
       "fingerprint": "afddde186e9c9dadf6d49caf71f25c66fc862491496d7167584e6a0f59941037",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499115,
       "at": "2026-12-09T11:00:32.135Z"
+    },
+    {
+      "text": "Your worth is larger than the outcome of this attempt. Take one honest step now and let momentum meet you there.",
+      "fingerprint": "1af3717dda2962466d2a8b2572248d352df4abf567ef6ee44e7c766e4d451776",
+      "source": "reserve",
+      "slot": 499116,
+      "at": "2026-12-09T12:00:25.475Z"
     }
   ],
   "used": [
@@ -3337,6 +3337,10 @@
     {
       "fingerprint": "1acb6f9a97e7462ef2229749ed3405ae8eb46b7431bd8dcb52c1fa9c0197b2c0",
       "at": "2026-12-09T11:00:32.135Z"
+    },
+    {
+      "fingerprint": "1af3717dda2962466d2a8b2572248d352df4abf567ef6ee44e7c766e4d451776",
+      "at": "2026-12-09T12:00:25.475Z"
     }
   ]
 }
