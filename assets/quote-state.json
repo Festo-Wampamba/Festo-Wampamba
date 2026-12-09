@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T17:00:26.510Z",
+  "updatedAt": "2026-12-09T18:00:29.489Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "You are allowed to outgrow methods that no longer fit. Finish a small loose end so the bigger work can breathe.",
-    "fingerprint": "1b57d3402b0b0f7ddb4922e3abcdc0def880ad24944f5c7ac9c9c3a973307912",
+    "text": "Small promises kept can rebuild your confidence. Take the time to understand before you rush to prove yourself.",
+    "fingerprint": "1b6f80b01adf0f3cc01ce5860e91b7ce5493b6961eb469538795060ed9998e21",
     "source": "reserve",
-    "slot": 499121,
-    "at": "2026-12-09T17:00:26.510Z"
+    "slot": 499122,
+    "at": "2026-12-09T18:00:29.489Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Generosity with knowledge rarely shrinks your edge; it usually deepens your mastery.",
-      "fingerprint": "e1b078542ca7db1d7dd35c2ce5f397a7bb49a8f1e37b77237b29f1a3a0b944c0",
-      "source": "ai",
-      "slot": 498954,
-      "at": "2026-12-02T18:00:31.100Z"
-    },
     {
       "text": "Most breakthroughs are ordinary improvements that someone refused to abandon early.",
       "fingerprint": "524dc6fb468c850bc4a14182fa19cd7b244dcd1c805353d331731ddecb59ed86",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499121,
       "at": "2026-12-09T17:00:26.510Z"
+    },
+    {
+      "text": "Small promises kept can rebuild your confidence. Take the time to understand before you rush to prove yourself.",
+      "fingerprint": "1b6f80b01adf0f3cc01ce5860e91b7ce5493b6961eb469538795060ed9998e21",
+      "source": "reserve",
+      "slot": 499122,
+      "at": "2026-12-09T18:00:29.489Z"
     }
   ],
   "used": [
@@ -3361,6 +3361,10 @@
     {
       "fingerprint": "1b57d3402b0b0f7ddb4922e3abcdc0def880ad24944f5c7ac9c9c3a973307912",
       "at": "2026-12-09T17:00:26.510Z"
+    },
+    {
+      "fingerprint": "1b6f80b01adf0f3cc01ce5860e91b7ce5493b6961eb469538795060ed9998e21",
+      "at": "2026-12-09T18:00:29.489Z"
     }
   ]
 }
