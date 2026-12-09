@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T14:00:27.453Z",
+  "updatedAt": "2026-12-09T15:00:30.575Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Showing up prepared is a quiet form of respect for your craft. Choose one useful thing and give it a fair attempt.",
-    "fingerprint": "1b1eaec5bffcfe2ed0b48155e6af256ef521062e7f603c66519a85f987eaf6ed",
+    "text": "A slower week can still move the important work forward. Leave room to refine your work once the first shape exists.",
+    "fingerprint": "1b32f26945dad6d54ada28b6149107a6e8fae7f02db57067ed578e890de5b443",
     "source": "reserve",
-    "slot": 499118,
-    "at": "2026-12-09T14:00:27.453Z"
+    "slot": 499119,
+    "at": "2026-12-09T15:00:30.575Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "A clean checklist turns a noisy morning into work you can actually finish.",
-      "fingerprint": "e8cc98d22ebedbe46bebc01a6de46b7aee8b7e29cde8d11116c6a445ddaf311b",
-      "source": "ai",
-      "slot": 498951,
-      "at": "2026-12-02T15:00:33.586Z"
-    },
     {
       "text": "Steady character shows up in how carefully you treat small details when no one is watching.",
       "fingerprint": "eeda0f81f8ca0f3f84df4f485c26bd43af81911420279a3aac42036d4167f6e4",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499118,
       "at": "2026-12-09T14:00:27.453Z"
+    },
+    {
+      "text": "A slower week can still move the important work forward. Leave room to refine your work once the first shape exists.",
+      "fingerprint": "1b32f26945dad6d54ada28b6149107a6e8fae7f02db57067ed578e890de5b443",
+      "source": "reserve",
+      "slot": 499119,
+      "at": "2026-12-09T15:00:30.575Z"
     }
   ],
   "used": [
@@ -3349,6 +3349,10 @@
     {
       "fingerprint": "1b1eaec5bffcfe2ed0b48155e6af256ef521062e7f603c66519a85f987eaf6ed",
       "at": "2026-12-09T14:00:27.453Z"
+    },
+    {
+      "fingerprint": "1b32f26945dad6d54ada28b6149107a6e8fae7f02db57067ed578e890de5b443",
+      "at": "2026-12-09T15:00:30.575Z"
     }
   ]
 }
