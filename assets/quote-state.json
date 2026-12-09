@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T16:00:25.866Z",
+  "updatedAt": "2026-12-09T17:00:26.510Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Steady curiosity often outlasts sudden bursts of urgency. Treat today's friction as useful data for a smoother system.",
-    "fingerprint": "1b525167df39c58e65d0dd4e0f91e6385f75c8470d4349d4532a3e0a8be6151e",
+    "text": "You are allowed to outgrow methods that no longer fit. Finish a small loose end so the bigger work can breathe.",
+    "fingerprint": "1b57d3402b0b0f7ddb4922e3abcdc0def880ad24944f5c7ac9c9c3a973307912",
     "source": "reserve",
-    "slot": 499120,
-    "at": "2026-12-09T16:00:25.866Z"
+    "slot": 499121,
+    "at": "2026-12-09T17:00:26.510Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Your notes, scripts, and habits are quiet collaborators for every future project you take on.",
-      "fingerprint": "1a9f020b838248c89fe1bf292fbda8b07f89f3793d338b76c4647334581e741e",
-      "source": "ai",
-      "slot": 498953,
-      "at": "2026-12-02T17:00:28.665Z"
-    },
     {
       "text": "Generosity with knowledge rarely shrinks your edge; it usually deepens your mastery.",
       "fingerprint": "e1b078542ca7db1d7dd35c2ce5f397a7bb49a8f1e37b77237b29f1a3a0b944c0",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499120,
       "at": "2026-12-09T16:00:25.866Z"
+    },
+    {
+      "text": "You are allowed to outgrow methods that no longer fit. Finish a small loose end so the bigger work can breathe.",
+      "fingerprint": "1b57d3402b0b0f7ddb4922e3abcdc0def880ad24944f5c7ac9c9c3a973307912",
+      "source": "reserve",
+      "slot": 499121,
+      "at": "2026-12-09T17:00:26.510Z"
     }
   ],
   "used": [
@@ -3357,6 +3357,10 @@
     {
       "fingerprint": "1b525167df39c58e65d0dd4e0f91e6385f75c8470d4349d4532a3e0a8be6151e",
       "at": "2026-12-09T16:00:25.866Z"
+    },
+    {
+      "fingerprint": "1b57d3402b0b0f7ddb4922e3abcdc0def880ad24944f5c7ac9c9c3a973307912",
+      "at": "2026-12-09T17:00:26.510Z"
     }
   ]
 }
