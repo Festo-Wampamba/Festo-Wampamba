@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T15:00:36.190Z",
+  "updatedAt": "2026-12-10T16:00:27.805Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Patience gives your effort room to become visible. Set down the comparison long enough to hear your own priorities.",
-    "fingerprint": "1c95d739d09862d6a97615842bd68510151b3d9e5f6cc071950d46a7d6cc4477",
+    "text": "A clear intention grows stronger through a simple routine. Take the time to understand before you rush to prove yourself.",
+    "fingerprint": "1ca11c86b274cd4893e223c8dccb0054d55139501d657956cf9510321f98c1ad",
     "source": "reserve",
-    "slot": 499143,
-    "at": "2026-12-10T15:00:36.190Z"
+    "slot": 499144,
+    "at": "2026-12-10T16:00:27.805Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Keep one notebook or file where half-formed ideas can wait without cluttering today's focus.",
-      "fingerprint": "4b7c210411601007820bcffb155ec42579ff2daa3b7663ac8191e1a437bcb12e",
-      "source": "ai",
-      "slot": 498976,
-      "at": "2026-12-03T16:00:36.037Z"
-    },
     {
       "text": "Leaving a system easier to understand than you found it is one of the best habits in craft.",
       "fingerprint": "725238efd87311ec4b9f3d4202e077961b863302c3e092aef046de2123a298ed",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499143,
       "at": "2026-12-10T15:00:36.190Z"
+    },
+    {
+      "text": "A clear intention grows stronger through a simple routine. Take the time to understand before you rush to prove yourself.",
+      "fingerprint": "1ca11c86b274cd4893e223c8dccb0054d55139501d657956cf9510321f98c1ad",
+      "source": "reserve",
+      "slot": 499144,
+      "at": "2026-12-10T16:00:27.805Z"
     }
   ],
   "used": [
@@ -3449,6 +3449,10 @@
     {
       "fingerprint": "1c95d739d09862d6a97615842bd68510151b3d9e5f6cc071950d46a7d6cc4477",
       "at": "2026-12-10T15:00:36.190Z"
+    },
+    {
+      "fingerprint": "1ca11c86b274cd4893e223c8dccb0054d55139501d657956cf9510321f98c1ad",
+      "at": "2026-12-10T16:00:27.805Z"
     }
   ]
 }
