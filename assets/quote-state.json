@@ -2,7 +2,7 @@
   "version": 1,
   "intervalMs": 3600000,
   "updatedAt": "2026-12-10T18:00:27.532Z",
-  "lastRefillAt": "2026-11-25T11:03:56.240Z",
+  "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
     "text": "A difficult day can still contain a useful decision. Allow an imperfect action to move the work forward.",
     "fingerprint": "1ca5ac853d88287e30fdc8c58ff52fd52398c2fd78132884feeef1baefb27c91",
@@ -10,7 +10,1088 @@
     "slot": 499146,
     "at": "2026-12-10T18:00:27.532Z"
   },
-  "pending": [],
+  "pending": [
+    {
+      "text": "Do not confuse constant motion with meaningful progress; sometimes the wisest move is to sit and think.",
+      "fingerprint": "9418bcc089da461c554b926ddee82db17fc69bfccebacfa9e1c8f014b94e953c",
+      "source": "ai"
+    },
+    {
+      "text": "Discipline is mostly about making the right next choice slightly easier than the distraction.",
+      "fingerprint": "fbcc12c2aa3b476871553915e982027a14961b08656ebfc3aa1563784c5a99e0",
+      "source": "ai"
+    },
+    {
+      "text": "When your mind feels noisy, write down the next physical step and let the rest wait its turn.",
+      "fingerprint": "69bf1ffec85a9de8e27771ad45b322f5e5938b8e9d1270623a715c682caa2daf",
+      "source": "ai"
+    },
+    {
+      "text": "Make room for unscheduled time; that is usually where your most original ideas finally surface.",
+      "fingerprint": "69d2cb02b905033e45d010aa2bca1b5f004abe7890d56903dc57c4d6a61ff078",
+      "source": "ai"
+    },
+    {
+      "text": "The most useful code review comments are the ones that teach you why, not just what.",
+      "fingerprint": "6bd13ad58d7cdf7a7035aa1e2a77491dcad96a5d737d6986eb68399a86a28fda",
+      "source": "ai"
+    },
+    {
+      "text": "Great mentors do not hand you answers; they help you ask better questions.",
+      "fingerprint": "37e1fadd31dd952c0479aad5375a7b89956b3f311f88d650d6226f46342e384d",
+      "source": "ai"
+    },
+    {
+      "text": "When everything feels urgent, pause for five minutes and ask what actually breaks if it waits.",
+      "fingerprint": "8fb3513ce56efaf016fe7ad33afd360679778dc6755c229a1b1856b671866479",
+      "source": "ai"
+    },
+    {
+      "text": "Spend more time understanding the problem than defending your first solution.",
+      "fingerprint": "6999bf6c0361425caeda23f66540214133da399693b0144ffac40d41b6251738",
+      "source": "ai"
+    },
+    {
+      "text": "True mastery looks simple from the outside because someone practiced the basics for years.",
+      "fingerprint": "f58c9c87a6baa76eca0e78114ed6fc7dd937ab0dbe54637a9bdc3eac834d8625",
+      "source": "ai"
+    },
+    {
+      "text": "Measure your growth against where you stood six months ago, not against someone else.",
+      "fingerprint": "c7d2bd39c6c710ccf4cfba556774039e6cabc9d6583f6b1e6d33326130118044",
+      "source": "ai"
+    },
+    {
+      "text": "Every complex system you admire was once a fragile prototype someone refused to abandon.",
+      "fingerprint": "441126a3a81dd101c1765948256bd6b18ecd665ab7b0f172073a5137903c3ff8",
+      "source": "ai"
+    },
+    {
+      "text": "Step away from the screen when your thoughts loop; clarity often arrives on a short walk.",
+      "fingerprint": "b4ba1691b0ae1cc026fcfb373697c001547aaf94d26c808947216048d351ea08",
+      "source": "ai"
+    },
+    {
+      "text": "Good debugging starts with admitting your first assumption might be wrong.",
+      "fingerprint": "91bfceb3c6637a9db262391d86336f77e6edd3e8d81a006e7892ac36ffd02083",
+      "source": "ai"
+    },
+    {
+      "text": "Protect your mornings for deep thinking before other people's priorities fill the day.",
+      "fingerprint": "dc756403a1db23429aebe146c7d19e8721bb9c329a275448d9b2bea9964e494f",
+      "source": "ai"
+    },
+    {
+      "text": "A cluttered workspace often mirrors a cluttered mind; clear one corner and see how your focus shifts.",
+      "fingerprint": "1a00b39c47153664861a8eace456fc9318a3c6c71af2938e74ca43f40d68be5c",
+      "source": "ai"
+    },
+    {
+      "text": "Real progress often looks like removing friction rather than adding more hours to your schedule.",
+      "fingerprint": "0ad51b03d52c0f2242a98c56681afb4339234da497fb589e5c776cfff71c2d96",
+      "source": "ai"
+    },
+    {
+      "text": "True productivity is finishing what matters most, not checking off the longest list of trivial tasks.",
+      "fingerprint": "ae43f5b87f332256f5b58588fcb470edb7dfb79a7ab88fe7aa6e3861228b8c83",
+      "source": "ai"
+    },
+    {
+      "text": "The clearest thinkers are rarely the loudest; they are the ones who take time to test their assumptions.",
+      "fingerprint": "e250256ed9e7565a3984040c0e1b0b0836cdcd794b4e8716d7092638bc69903b",
+      "source": "ai"
+    },
+    {
+      "text": "Learning in public takes courage, but sharing your honest process helps others feel less alone.",
+      "fingerprint": "00877ef2db55fece30e6ddf1e7ace590c1cf28e3e824758a8f16fa3219a0a33b",
+      "source": "ai"
+    },
+    {
+      "text": "Consistent effort beats occasional intensity almost every time over a long career.",
+      "fingerprint": "9018855863ad18334ece661582e697ee406628b2eb2c83e43b50ccdc4a985e5d",
+      "source": "ai"
+    },
+    {
+      "text": "Be patient with your learning curve; every expert once struggled with the setup steps.",
+      "fingerprint": "15f2578b8aec710ef84bb8810930d3999fd89fb3936648adf655368c6bdf0730",
+      "source": "ai"
+    },
+    {
+      "text": "Learning in public invites useful conversations you would never have alone.",
+      "fingerprint": "bf20678f0665b75db866ee3ee075c191458e11ae9c108284724c44870527ecd2",
+      "source": "ai"
+    },
+    {
+      "text": "When a concept feels foggy, try explaining it out loud in plain language until the gaps appear.",
+      "fingerprint": "3babd578a564201158de07068029b96b55d4e21b6bc8bf0ede05629c4d73df5c",
+      "source": "ai"
+    },
+    {
+      "text": "You do not need to feel inspired to begin; you only need a clear desk and ten honest minutes.",
+      "fingerprint": "6e376f8b3f7d36776e52325aa0fc551f9214693290eb10537d20100a76849916",
+      "source": "ai"
+    },
+    {
+      "text": "Consistency beats intensity when you are trying to master a skill that takes years.",
+      "fingerprint": "7e6c18d84ca769cfdb1158c9ae067c30ac9716631b0b392baaff727d828be759",
+      "source": "ai"
+    },
+    {
+      "text": "You can care deeply about your craft without letting it consume every quiet hour of your evening.",
+      "fingerprint": "a8ccd8c23c2bcd913c2c755b32c4f9d82778e363b63a19f4ba2936a3ce8a0f45",
+      "source": "ai"
+    },
+    {
+      "text": "Curiosity thrives when you stop trying to look smart and start asking the simple questions.",
+      "fingerprint": "59c27019850fba7974d191fa116a9c9487952f75123817688674dfa646a08b8c",
+      "source": "ai"
+    },
+    {
+      "text": "Silence your phone for an hour and notice how much lighter your mental load immediately feels.",
+      "fingerprint": "e7a78bd545b5e15c488bec27417e0984b9763a88cad795685dca7482e498607b",
+      "source": "ai"
+    },
+    {
+      "text": "Keep a simple log of completed tasks so you can see how much ground you actually covered.",
+      "fingerprint": "db19a4067443d7de5e14b8fec6525776fa4dddc59747b276fa265e9d74a65742",
+      "source": "ai"
+    },
+    {
+      "text": "When everything feels urgent, pick one thing that reduces tomorrow's friction.",
+      "fingerprint": "466e2d199ec7871587af58295884b6cbbec6cf3d5cccb6dd4f459f63154d8217",
+      "source": "ai"
+    },
+    {
+      "text": "Courage in engineering often means admitting you do not know yet and starting the research anyway.",
+      "fingerprint": "ac1a88016329e392969e1e47eabbca46be33ca2b83cdd5f5623e0df1a1136c93",
+      "source": "ai"
+    },
+    {
+      "text": "Courage in daily work often means admitting you do not know yet and asking for a second pair of eyes.",
+      "fingerprint": "c630f7bde1bd82b0cf32ce8a854b424283c6961aec365c0baaa4c7b6221694ed",
+      "source": "ai"
+    },
+    {
+      "text": "Good engineering and good living both rely on knowing what to leave out of the current iteration.",
+      "fingerprint": "7c31423bbf4bc1a936842368649203790cb60a9fd51ca31a6c435397fbeb045c",
+      "source": "ai"
+    },
+    {
+      "text": "Write down what you learned today so your future self has a clearer path to follow.",
+      "fingerprint": "1dd3e56c0e13e3a2f4254f82b1ee2d2b70dfa66564d8bf6c905ea3d17117ae6b",
+      "source": "ai"
+    },
+    {
+      "text": "Honest self-reflection helps you spot habits that are quietly slowing your growth.",
+      "fingerprint": "a61ec1507de5d342adde019ad776fbe87d72104058c8489bfe19b346d0791652",
+      "source": "ai"
+    },
+    {
+      "text": "Focus is less about forcing concentration and more about gently removing what pulls you away.",
+      "fingerprint": "b17338b8f6fcd3e14f6da61098d06b11f04585d303989d2ef1c0283ae2d2daa9",
+      "source": "ai"
+    },
+    {
+      "text": "You do not have to fix the whole system today; stabilize one piece first.",
+      "fingerprint": "c11930d8e7af81c02405d84e7b69ad7930f71b0d2ed1126cb4dd21035db66fd9",
+      "source": "ai"
+    },
+    {
+      "text": "Learning in public feels vulnerable, yet it attracts the exact peers who can help you grow.",
+      "fingerprint": "2066a7c9a1f775e5295b3f269fc862245a22166d51da784562b9f768f38c07e2",
+      "source": "ai"
+    },
+    {
+      "text": "Practical progress favors the person who ships something honest and learns from it.",
+      "fingerprint": "cd6cd8e147273ac77693c963704e62f3a72adb757a0c18895a7f65de24e61ed3",
+      "source": "ai"
+    },
+    {
+      "text": "Calmness under pressure is usually just preparation meeting a familiar pattern.",
+      "fingerprint": "7089747b89ab3967ff309927ee9ca8035bdb85fd1e01da95d77c2a1f8ee55bc4",
+      "source": "ai"
+    },
+    {
+      "text": "Quiet hours are where your sharpest thinking happens. Guard them with the same care you give your deadlines.",
+      "fingerprint": "14ad15bc56a9f3bbbb2fa3c655af00791c576ec60a8bf4f9deb1814da4935b9f",
+      "source": "ai"
+    },
+    {
+      "text": "Practice turning vague worries into concrete experiments you can actually test.",
+      "fingerprint": "d1c198261b9acbc35e55b03c66d3efa49f94bbedefbc0dfd5bdd9d978aef8d97",
+      "source": "ai"
+    },
+    {
+      "text": "Every expert was once a beginner who kept showing up after the initial excitement faded.",
+      "fingerprint": "82b6dd557b47f9fb5b33ae265ce15103f039d57ee809abb2b51e17e622002444",
+      "source": "ai"
+    },
+    {
+      "text": "A single focused hour without notifications can accomplish more than a scattered day.",
+      "fingerprint": "70f081d139a22da55f6dd6585f0ee4e52e1c87f906e79a5ee747ddeb565d8873",
+      "source": "ai"
+    },
+    {
+      "text": "You do not need full confidence to take the next sensible step forward.",
+      "fingerprint": "e4da71d4a866aee3723dc2bab067cf1ef98e4e60648c3d2ddbee7508f4a28f05",
+      "source": "ai"
+    },
+    {
+      "text": "Kindness and clarity in feedback make it possible for teams to improve without fear.",
+      "fingerprint": "3891c8454e744f82c116e56c4b07496dc7deb8410ccd597696e476ee328b3ad6",
+      "source": "ai"
+    },
+    {
+      "text": "Share credit generously and take responsibility quietly; people remember how you work.",
+      "fingerprint": "3571c1054410deabf33139f298197dcc96fa6666671068e3a7a1c3e69a7be83e",
+      "source": "ai"
+    },
+    {
+      "text": "Take pride in writing code that the next person on your team can read without a headache.",
+      "fingerprint": "46857c72fada9abb47ecb6e2a9661a8b7aaa741e199a5561e40f3667a5557973",
+      "source": "ai"
+    },
+    {
+      "text": "Break the overwhelming task into one concrete step you can finish before lunch.",
+      "fingerprint": "aa3ede85b2928012203f46a76fe464cafbc8355c60ad483824e2273b50c22b67",
+      "source": "ai"
+    },
+    {
+      "text": "Every complex skill is built from small habits practiced on ordinary days.",
+      "fingerprint": "e3d681ad2b8086fd520552a065c8f8651585fd636406234ac171020304a434d9",
+      "source": "ai"
+    },
+    {
+      "text": "Calm recovery begins the moment you stop arguing with what already happened.",
+      "fingerprint": "eb9052b489a964c8b05cbe23de934a740d236ad14bc2f42463f4f676d1e65330",
+      "source": "ai"
+    },
+    {
+      "text": "Honest feedback stings less when you remember it is aimed at the work, not at your worth.",
+      "fingerprint": "f7e18e482c7773209417785f9b44b56f816d9c2b45550252675197a16a58837b",
+      "source": "ai"
+    },
+    {
+      "text": "Progress in any craft looks like trading old mistakes for slightly more interesting new ones.",
+      "fingerprint": "8f4a6624eef5d98efcb4d34ac11b928432ec54d8949c70a535efdefbbabfb43b",
+      "source": "ai"
+    },
+    {
+      "text": "Setbacks often reveal which parts of your process were only working by luck.",
+      "fingerprint": "cf065dd0294e8b4d8afcbf0e8958d567b008fe0a8ea53d897d65939113cecebc",
+      "source": "ai"
+    },
+    {
+      "text": "Step away from the keyboard when you are stuck; your subconscious still works on the problem.",
+      "fingerprint": "6654cbb8a459f20fccba316d1da53fc649fc3e70d0fb714287533fb27ce30a0c",
+      "source": "ai"
+    },
+    {
+      "text": "A calm pace lets you notice the subtle bugs and quiet opportunities that haste always misses.",
+      "fingerprint": "947be8fe5569e752b9946d8b00ac821eed0eda6c1709c9348f432fd23776137b",
+      "source": "ai"
+    },
+    {
+      "text": "Teach what you just learned while the struggle is still fresh, because that is when you are most helpful.",
+      "fingerprint": "0b294e982fe36195edc72be0f2759421b894f4557ddde73b71c42ba3df1f5395",
+      "source": "ai"
+    },
+    {
+      "text": "Seek out people who will tell you when your idea has a blind spot before the users do.",
+      "fingerprint": "67209ee7e2a79831254fe592d07196fb9b7cfd732671c2ab0c0184746a5ed266",
+      "source": "ai"
+    },
+    {
+      "text": "Ask the simple question in the room; half the people there are quietly hoping someone will.",
+      "fingerprint": "b077d7f850f98ff3428f6bbe5a13a03d0bbb24da2354e05b701e802e0ca30e0e",
+      "source": "ai"
+    },
+    {
+      "text": "Give yourself permission to be a beginner again whenever you step into a new domain.",
+      "fingerprint": "a1373cd0e4ae66a4bb6cc7257cab1af16de42111732c9371dbbdb7e6987ca49b",
+      "source": "ai"
+    },
+    {
+      "text": "Listening closely to a teammate's perspective is one of the fastest ways to sharpen your own thinking.",
+      "fingerprint": "695233b3e894a2bc37c7e338a0ebaea70df6c09b3506a0dce98396f8c63937a8",
+      "source": "ai"
+    },
+    {
+      "text": "Protecting your mornings from other people's urgency gives your own curiosity room to breathe.",
+      "fingerprint": "e3876996a6e5a01d62c1d36cd0d55492dcb7de55acb837193550fe5d5f2e9174",
+      "source": "ai"
+    },
+    {
+      "text": "You do not need to match anyone else's speed to build work you are proud of.",
+      "fingerprint": "c78b935769c714d24dfb6a26a7a6b28248b3c55b080b15b19e931b298a1dc745",
+      "source": "ai"
+    },
+    {
+      "text": "Intentional rest means stepping away without guilt, knowing your subconscious is still sorting things out.",
+      "fingerprint": "10b101774360a7e7b510830c2a18ff823996e58e3881e0861222cb6a111f235b",
+      "source": "ai"
+    },
+    {
+      "text": "Protecting an hour of focused time each morning changes what you can build in a week.",
+      "fingerprint": "84a465d3dcc1657a5d6002d2781ebf36d10421384a6ba7caf2d0cbc05e767903",
+      "source": "ai"
+    },
+    {
+      "text": "Every expert you admire once stared at a blank screen wondering where to begin.",
+      "fingerprint": "3ddb8dcb2c070b3789835341b5350a00ba82e1d9abe676996819aa301fa159be",
+      "source": "ai"
+    },
+    {
+      "text": "Keep a simple log of what you shipped this week so you can see your own momentum clearly.",
+      "fingerprint": "ad265473d23ae16f4c8d4be8dd8a754330c1a2cd9729f79cf6594388d8a48e76",
+      "source": "ai"
+    },
+    {
+      "text": "Curiosity turns an intimidating topic into a series of manageable experiments.",
+      "fingerprint": "7624862854a3db28fc1bac5492d25f8ba4ccd222d6abcdf4665ea651318cea72",
+      "source": "ai"
+    },
+    {
+      "text": "Stay curious about how things work under the hood, even when the surface looks fine.",
+      "fingerprint": "1a3ef51ecaf646c7740c3f40635ecb1086218b48336e38049fc5c139db245158",
+      "source": "ai"
+    },
+    {
+      "text": "Protecting your focus means saying no to good ideas that arrive at the wrong time.",
+      "fingerprint": "52edb83d1636e8513585c1de330424576263b0b1b873061b06b9d9d937eb8725",
+      "source": "ai"
+    },
+    {
+      "text": "Fatigue makes small problems look permanent; sleep often restores the right scale.",
+      "fingerprint": "2e8675703daf81894f660855d9cb1c93cad34b5d2d2b0f9268aecd6523052ccd",
+      "source": "ai"
+    },
+    {
+      "text": "Honor your limits today so you can bring steady energy to the work next week.",
+      "fingerprint": "717ef297a3c3d7bb07b531d79d06d3c7ec72b1f21990d66a8fe1bbb20f850189",
+      "source": "ai"
+    },
+    {
+      "text": "When your energy drops, shrink the scope until the next step feels clear.",
+      "fingerprint": "3e20ced81d35f998de83c01945b1b8bb4a4bf05c80e508ee7a9125c9e6aced9b",
+      "source": "ai"
+    },
+    {
+      "text": "Share what you are learning before you feel like an authority on the subject.",
+      "fingerprint": "648e1bcbaf9b014a11b944ba12f26b92476e97b5cb8767fdb036d38007cf824f",
+      "source": "ai"
+    },
+    {
+      "text": "Courage in technical work often looks like asking a basic question out loud.",
+      "fingerprint": "b2c3b0aeaf8617a4e9dedd1ac752be18f62868a79b8789740cba145494c9863f",
+      "source": "ai"
+    },
+    {
+      "text": "Do the hardest piece of thinking while your mind is fresh, not at the end of the day.",
+      "fingerprint": "63a94de37227a3cfd1fe89f9d8e4f246a1add79035332b3824d731a0480f7919",
+      "source": "ai"
+    },
+    {
+      "text": "You can hold high standards for your work while still being patient with yourself.",
+      "fingerprint": "5f3b523092d7ae092651a12f6d4b30c081d82edb1afb51d7f499ce55a1a52626",
+      "source": "ai"
+    },
+    {
+      "text": "When you feel stuck, explain the problem out loud as if teaching a beginner.",
+      "fingerprint": "824272deda4e42dfe6574046562757b984a0380c3ea930d0fbc71a1b192a2cd9",
+      "source": "ai"
+    },
+    {
+      "text": "Teaching a concept to someone else reveals the exact gaps in your own understanding.",
+      "fingerprint": "8628d4e818d9c45eb44002713577403cfe4f4e8c9c047d0569d3fa1e66641e5d",
+      "source": "ai"
+    },
+    {
+      "text": "Good tools matter, but clear thinking still does most of the heavy lifting.",
+      "fingerprint": "11e9f538b766afb6b38f5ca896d5994f6a106e0fcbcc6fb1151e55e87facf26d",
+      "source": "ai"
+    },
+    {
+      "text": "Good documentation is a gift to every teammate who joins after the rush is over.",
+      "fingerprint": "8b5e4d49f332cb88530358b660bb53651a098d365b4fbcd5af1ad2adf46c3011",
+      "source": "ai"
+    },
+    {
+      "text": "Sometimes the bravest technical decision is deleting features nobody actually uses.",
+      "fingerprint": "d5fb91d3f6c0e5bf5272a85ecd71de858e1225b2381b1405d89debcfff9d10a2",
+      "source": "ai"
+    },
+    {
+      "text": "Letting go of a sunk cost frees your attention for something that actually works.",
+      "fingerprint": "62579c1bc3c7527e5b28b93e118e4e8baccf0816ece3a60d6287119707d0fb5a",
+      "source": "ai"
+    },
+    {
+      "text": "When you feel overwhelmed, shrink the scope until you find a piece you can finish today.",
+      "fingerprint": "33232f548eb1c894979c96d9d68d3666e148cd9a2f0c26b2e57a11db54bd34f0",
+      "source": "ai"
+    },
+    {
+      "text": "The best tools cannot replace a clear mental model of what you are trying to build.",
+      "fingerprint": "cd3d5412cce934b28061c1e98ca0b9e162cf537702e347220b0cc662fc78867f",
+      "source": "ai"
+    },
+    {
+      "text": "Mistakes made in good faith are just tuition paid toward deeper competence.",
+      "fingerprint": "38624fd65f04eb0d02686e7cf0285fbb43b5e450516900735991e299976e54ed",
+      "source": "ai"
+    },
+    {
+      "text": "Rest is not a reward you earn after burnout; it is the foundation that keeps your judgment steady.",
+      "fingerprint": "ad42b7341c0ed333db5350ce36af7528eed8fccf1e8d9a25816b78505ff5e525",
+      "source": "ai"
+    },
+    {
+      "text": "Sharing what you learned today might save someone else hours of confusion tomorrow.",
+      "fingerprint": "47d281e4e5d252e312133179259edaa2b8d31d97a405cfa6ee73cff793e6c7f1",
+      "source": "ai"
+    },
+    {
+      "text": "You can pause a project without abandoning the reason you started it.",
+      "fingerprint": "15d3f3de3b763f9ac0edb557ef11882138383425b214ff8040c5a378965309de",
+      "source": "ai"
+    },
+    {
+      "text": "A well-rested mind solves in twenty minutes what an exhausted mind wrestles with all evening.",
+      "fingerprint": "6a2e7fa64010d3cdf85723b2681d771637761f264b196c5b4fea7fb5285860a6",
+      "source": "ai"
+    },
+    {
+      "text": "The best documentation you can write is a clear record of what confused you and how you solved it.",
+      "fingerprint": "2c20e993e1c142cd4f4c97578f35ed663b019dd9f6302de2fa297caec375d7ca",
+      "source": "ai"
+    },
+    {
+      "text": "Curiosity keeps you growing long after external pressure stops pushing you.",
+      "fingerprint": "80bb06d9f8597f8fb01e7e24945f3e73d10afa30dbeef0cc8edb93d3dd9ceec6",
+      "source": "ai"
+    },
+    {
+      "text": "The habit of testing your assumptions will save you more time than any shortcut.",
+      "fingerprint": "3b62ff1ebf88f438624976165eee163f9a8ea5a2a8a4d13aeea14175b9897a52",
+      "source": "ai"
+    },
+    {
+      "text": "A brief pause before reacting gives you space to choose a more helpful response.",
+      "fingerprint": "cc586597233490bc7f7d051683369608877d24cafb5b9ff9d0a5ba90d59c4b78",
+      "source": "ai"
+    },
+    {
+      "text": "Kindness toward yourself after a setback helps you recover and try again sooner.",
+      "fingerprint": "619f89f9510712045fde19b6222c8320cabcb5447d043f1eac1ad18a9fc21e35",
+      "source": "ai"
+    },
+    {
+      "text": "A clear question is already halfway to a useful answer.",
+      "fingerprint": "01e4b2a63d51b5aeb53a99eabc9abcf5be175c317f86d9e4a3baa193ebb04553",
+      "source": "ai"
+    },
+    {
+      "text": "Simplify the process until you can repeat it even on your busiest days.",
+      "fingerprint": "107486d387ab26172850f081a36239d3c8fa7027641595332b70d1c03e4497fd",
+      "source": "ai"
+    },
+    {
+      "text": "Even when a release goes sideways, your ability to respond calmly remains yours.",
+      "fingerprint": "15b836f3881a0513ad3eee7d2e8ed263a710647a99b1b8f52c7510edeb3a5224",
+      "source": "ai"
+    },
+    {
+      "text": "Curiosity turns a frustrating error message into a trail of clues worth following.",
+      "fingerprint": "b4a2f6498fd364407e380d0b5c35eeb0c8cbb66de4f3e58ea7877f32a39bc581",
+      "source": "ai"
+    },
+    {
+      "text": "Your attention is finite, so treat every open tab and notification as a deliberate choice, not a default.",
+      "fingerprint": "bcb5caf67fa38600e915f1b794c1efe5773a7f329a653167cef72efe83211127",
+      "source": "ai"
+    },
+    {
+      "text": "Your pace does not need to match anyone else's timeline to be genuinely worthwhile.",
+      "fingerprint": "a8969ef09646e7e5f08b1b20458d59ec098d77901f807ffcab862214887d4213",
+      "source": "ai"
+    },
+    {
+      "text": "Resilience is built in the quiet moments when you decide to debug one more time.",
+      "fingerprint": "3205ccad62d24f4e29a7f923e3434f09326b9b64433a6afe9f66cf8809d2db48",
+      "source": "ai"
+    },
+    {
+      "text": "A sustainable pace lets you stay in the game long enough to see your skills mature.",
+      "fingerprint": "cd33b9aeb0a622c39c4ff2fe56dad0a201a2f0660f097e0e138882e23e3dbeae",
+      "source": "ai"
+    },
+    {
+      "text": "Notice what drains your focus and design small boundaries to guard your attention.",
+      "fingerprint": "39f6678b9b9fb2b5b9b5b3095c26e8d68b53bb84b4b6c25c4b263b1f0deaedf8",
+      "source": "ai"
+    },
+    {
+      "text": "A calm mind solves hard problems faster than a panicked rush to look busy.",
+      "fingerprint": "416b185ff58575e7c4c04e3a48ad788a05ee97c528f68474702c01c88d0f4020",
+      "source": "ai"
+    },
+    {
+      "text": "Build recovery into your week the same way you build tests into your code: before things break.",
+      "fingerprint": "f5720b1739bdc218220527030b15fd31b6cf688ee458e60cfdf8bc0c299be6b2",
+      "source": "ai"
+    },
+    {
+      "text": "Learning sticks better when you build something small right after reading about it.",
+      "fingerprint": "4a28a2a076677ef5c0d1c012f63e19801d3cbaff6130d50a14ab88b6d7ba1c0e",
+      "source": "ai"
+    },
+    {
+      "text": "Honest feedback stings briefly, then saves you weeks of heading in the wrong direction.",
+      "fingerprint": "93aaeb062917316b0ad7c909a6fcdc8a2ebb30cd506673bd59f77fd6f78309b0",
+      "source": "ai"
+    },
+    {
+      "text": "Discipline is choosing what matters most over what feels easiest in the moment.",
+      "fingerprint": "ffad3799f8539e1a2b06bceaedfbdacaa60de62d62608a6647615f0a237c25cb",
+      "source": "ai"
+    },
+    {
+      "text": "Stay curious about how things work under the hood, even when the abstraction seems fine.",
+      "fingerprint": "070a0ab10996e6657cf3d4dedd7b163d723c4040192e1d752fb0904296965487",
+      "source": "ai"
+    },
+    {
+      "text": "Small, repeatable improvements to your workflow compound quietly over months and years.",
+      "fingerprint": "9917a19df1a809d536b1dbb3e16f232592601447a34a79175a56a5025f9e4a30",
+      "source": "ai"
+    },
+    {
+      "text": "Notice where your energy goes each afternoon, and adjust your environment before blaming your willpower.",
+      "fingerprint": "afc3dae98081c2cd8b641246806c92786a48bcaa80cf70d67c67f54463e2b7fd",
+      "source": "ai"
+    },
+    {
+      "text": "Progress rarely feels dramatic while it is happening; it looks like showing up again.",
+      "fingerprint": "8947da47a12e39e2190d7528b0127cf36dfcc1ef84c94fc4a3e066a98a3d583f",
+      "source": "ai"
+    },
+    {
+      "text": "Debugging a stubborn problem teaches patience that carries over into every part of your work.",
+      "fingerprint": "ad7bdaa1cff1dc93c24f1593b7b9095426c8188cfb6c523fd67584816490d759",
+      "source": "ai"
+    },
+    {
+      "text": "Give yourself permission to close twenty browser tabs and focus on a single problem.",
+      "fingerprint": "3cb0e038936318485c1dbb90b594dcfd0c7b9115eec00056afe2ce90661bcfa8",
+      "source": "ai"
+    },
+    {
+      "text": "Do not confuse being busy with making meaningful progress on the things that matter.",
+      "fingerprint": "1e3ca54fa5d5076ddc09e157913366f3b00cf0ea9af04d2b44e0670a41985f26",
+      "source": "ai"
+    },
+    {
+      "text": "A fresh perspective often comes from explaining your problem out loud to a colleague.",
+      "fingerprint": "cd35c30867ac8d0e1be564ce6c00f8188834b091a3609a7fba79d7a8cddb439d",
+      "source": "ai"
+    },
+    {
+      "text": "Your environment shapes your habits, so make the right action the easiest one to start.",
+      "fingerprint": "b49179205840cc97ec3b93a2151178ed48667af6f880dce254ba7a21317af14a",
+      "source": "ai"
+    },
+    {
+      "text": "Leaving clean notes for your teammates is a quiet form of respect for everyone's time.",
+      "fingerprint": "1dc3e52c48b35bc66c096ff739bf260569dde31ba54b1e9f1732958eb4c3d94c",
+      "source": "ai"
+    },
+    {
+      "text": "Let your early drafts be messy so your later revisions have something real to shape.",
+      "fingerprint": "a076a0264ed6647383a000ee176c23882e69449ee447a3828c3220f624488134",
+      "source": "ai"
+    },
+    {
+      "text": "Resilience means adjusting your approach without abandoning your long-term direction.",
+      "fingerprint": "99850541e9dee1fbb67a26b138b399ac567806184c618119d9d98c9a9da09f25",
+      "source": "ai"
+    },
+    {
+      "text": "Teach what you just learned; nothing reveals hidden assumptions faster than a beginner's question.",
+      "fingerprint": "70dfd0dceabd15c7529fdc94feaf28de63a93bc2863c8b6a2d1b98e5f7e7d65f",
+      "source": "ai"
+    },
+    {
+      "text": "Listening well is a technical skill that prevents more rework than any framework.",
+      "fingerprint": "634d654d29c74e679d87b2027c4ecfb95047015b23423d04f0f3cfb157d31037",
+      "source": "ai"
+    },
+    {
+      "text": "Documenting why a decision was made is just as valuable as the decision itself.",
+      "fingerprint": "da059484afb21e75c383e1605e8ca59551e03ae227000f29ad01569c30dd6593",
+      "source": "ai"
+    },
+    {
+      "text": "Good documentation is a kindness you leave for your future self on a busy Tuesday.",
+      "fingerprint": "ba536668adf3ea9608f53180b87db2b0bddbed547553c25797e062f023ab420c",
+      "source": "ai"
+    },
+    {
+      "text": "Steady progress rarely feels dramatic while you are actually making it.",
+      "fingerprint": "d4fbea29adc912302bcca0ba82e63242e4a6ba6da45249d286e885ef6bcb2770",
+      "source": "ai"
+    },
+    {
+      "text": "Notice what drains your focus and design your workspace to protect your attention.",
+      "fingerprint": "8f52656f84c3ce1372255fc7aa37d60e9ee52ac34e9e913117e3345af48d0cb5",
+      "source": "ai"
+    },
+    {
+      "text": "Consistent daily practice builds more capability than occasional bursts of intense effort.",
+      "fingerprint": "9c95addbf4ce0613147b80ea3f74c0fee1487f2fa1e91a9286dbc2aa9752ae27",
+      "source": "ai"
+    },
+    {
+      "text": "Listening carefully to a user or student is often faster than guessing what they need.",
+      "fingerprint": "8f372366ad108047509d8b193ce86111185f3ef5a021fcafcf546b304315e5ae",
+      "source": "ai"
+    },
+    {
+      "text": "Real understanding usually arrives after you build something small, break it, and fix it yourself.",
+      "fingerprint": "7f3b0087ae6b6ef8c1d20203a4bbdc1e8d4692691ea7d4b0d94584e8210566a0",
+      "source": "ai"
+    },
+    {
+      "text": "A short walk without your phone can untangle a problem that hours of staring could not.",
+      "fingerprint": "5ab5d6fe7dbb205f6cb4f2726a61bfdd5f88f3ad27fb6df91083b1803d709c0f",
+      "source": "ai"
+    },
+    {
+      "text": "Rest is not a reward for finishing everything; it is how you stay capable.",
+      "fingerprint": "258172e818b687f677c9a13bba3d101855e3bcc0a7ad5b72e7decb4f5ac52dbe",
+      "source": "ai"
+    },
+    {
+      "text": "Confidence grows naturally when you keep small promises to yourself day after day.",
+      "fingerprint": "9661d50e0bf44439f9a5ad92f940be9f7b62b619e4c20f7599da2a0a1f327df5",
+      "source": "ai"
+    },
+    {
+      "text": "Resilience is not about never feeling overwhelmed; it is about knowing how to reset when you do.",
+      "fingerprint": "90e283b250cc9fdf27b17a22b9d195ff35a9d50e1953e7e518c42f33e37c94c9",
+      "source": "ai"
+    },
+    {
+      "text": "Consistency is kinder than intensity because it lets you build a life alongside your craft.",
+      "fingerprint": "a26405bb28d081f2b62a62aa8579113aac17b47446fadf86b762f9b35979c4ce",
+      "source": "ai"
+    },
+    {
+      "text": "Give yourself permission to close the laptop at the end of the day without guilt.",
+      "fingerprint": "1d6563a8df5f6c04da61ce19e5bef1d9b96269d34b29fa2fd433fa42d176280e",
+      "source": "ai"
+    },
+    {
+      "text": "Curiosity turns a frustrating error into something worth understanding.",
+      "fingerprint": "ccfc0751f35c7ec0333ade4bf05780fa1e84543b6c5428e658474c72faf3f4f6",
+      "source": "ai"
+    },
+    {
+      "text": "Stepping away from the screen for ten minutes often solves what staring could not.",
+      "fingerprint": "2c61e54aa6c57c3143bca087aaed08ea723ec6a98dd6e2453b013edbc5570882",
+      "source": "ai"
+    },
+    {
+      "text": "Teaching someone else is one of the fastest ways to spot gaps in your own thinking.",
+      "fingerprint": "19d58643811a6d95a54f9d59b7db1c749a27fa7e643913ee50c71b7e9a7b9689",
+      "source": "ai"
+    },
+    {
+      "text": "Read the documentation slowly before reaching for a complicated workaround.",
+      "fingerprint": "b84fe32c95da70f2949b4f35fb19829009fd4c4f021d7bef76f20234b5362eaf",
+      "source": "ai"
+    },
+    {
+      "text": "Starting small is not a lack of ambition; it is how real momentum begins.",
+      "fingerprint": "193a7b0c6e85056ea1cd80fef83eb0dda806610e5fa692475b325b3d3afb2f6f",
+      "source": "ai"
+    },
+    {
+      "text": "Good tools help, but clear thinking and steady execution matter far more.",
+      "fingerprint": "48933f2e28a8be88cca89ade5258991ee7a1293985f7269828b55ca4f8c34ce5",
+      "source": "ai"
+    },
+    {
+      "text": "Rest is not a reward for finishing everything; it is the foundation for thinking clearly tomorrow.",
+      "fingerprint": "46e50ad3469ff04e235a8df89ffbc520863322a1516f5780aa807f273957e92e",
+      "source": "ai"
+    },
+    {
+      "text": "You are allowed to outgrow methods that used to work well for you.",
+      "fingerprint": "a3dcd598341829ae8ea5d7ac15504ab8dfac8ca2313daa41726f84bcbc7d691f",
+      "source": "ai"
+    },
+    {
+      "text": "Build things that solve real annoyances in your own life; motivation follows utility.",
+      "fingerprint": "7c3f7322167709f960dae2952dc75f750de8dd35268c885779e87da6864d77f1",
+      "source": "ai"
+    },
+    {
+      "text": "Ending your workday on purpose helps your mind actually rest when you log off.",
+      "fingerprint": "434a041d7389c43c38e3e2231e0b52908da29a2695fd18e33a959441538157e9",
+      "source": "ai"
+    },
+    {
+      "text": "Forgive yourself for yesterday's distractions and start this hour with a clean slate.",
+      "fingerprint": "5536a82b354d3e01c1a772e2b2400d830ab25c1dec06ebb4dc1bfd1d9155c509",
+      "source": "ai"
+    },
+    {
+      "text": "Take breaks before you feel depleted, and your afternoon self will thank you with better code.",
+      "fingerprint": "50f2628423420367541c986d6e836cfeed2c69ec73c8c9bea3e4840e1ab3bc2c",
+      "source": "ai"
+    },
+    {
+      "text": "A missed deadline is feedback about estimation, not a verdict on your worth.",
+      "fingerprint": "9e17991d9580e5029439a985fe822f73882445eb9de59823e51b15c50699febd",
+      "source": "ai"
+    },
+    {
+      "text": "Ask yourself what would make today feel complete, and let everything else be optional.",
+      "fingerprint": "271525c07205c5c8c326a8399a028e5d753e88fd146992da1a0e7d51c8b25e56",
+      "source": "ai"
+    },
+    {
+      "text": "Setbacks test your foundation, and they also show you where to reinforce it.",
+      "fingerprint": "d5bd4131154764a97fc28a728941725eeb6cf0f38fb6318be83f7f5b161a5fe6",
+      "source": "ai"
+    },
+    {
+      "text": "Reliability is built through dozens of small promises kept to yourself and others.",
+      "fingerprint": "18826926f252a44ed680f50e88779b1a827628b97f203ba18bb3c223694734fb",
+      "source": "ai"
+    },
+    {
+      "text": "Resilience is not pretending things are fine; it is deciding how to move next.",
+      "fingerprint": "215e6920666ff04b5e66e291ba06c0918c47a297e2c1e1ffeb6b33ad40f24879",
+      "source": "ai"
+    },
+    {
+      "text": "Accepting that you will always be a beginner at something keeps your mind flexible.",
+      "fingerprint": "cd5af2ffb148dddcc56c17f557bb9bbb8fc5a67575d238a5a2088f5ae688b49b",
+      "source": "ai"
+    },
+    {
+      "text": "A rough draft gives you something concrete to improve instead of an empty page.",
+      "fingerprint": "ffb94eb5a9821cfd8beeb481575b6091e54c2479b5442dd46d9b0f23c3a18d24",
+      "source": "ai"
+    },
+    {
+      "text": "You are allowed to close the laptop at five and trust that tomorrow's mind will handle the rest.",
+      "fingerprint": "6c309265d343c0b800e01a4db433bd8525ad72b179d991e423d45bbf2a8fc326",
+      "source": "ai"
+    },
+    {
+      "text": "Celebrate small breakthroughs; they are the fuel that keeps long projects alive.",
+      "fingerprint": "4eee5cfd0140f87e3dd88976620f1f195a703c82f28d7b0384a543f98dfeeda8",
+      "source": "ai"
+    },
+    {
+      "text": "End your workday by writing down the very next step so tomorrow starts with momentum.",
+      "fingerprint": "07770fc385d72ba9b3ca4ca11961dbcdf686418b04d4a5b37ab0def7ff5ab39a",
+      "source": "ai"
+    },
+    {
+      "text": "A quiet reset after a hard afternoon can save the rest of your week.",
+      "fingerprint": "b355b6b7e62f8abc4852877edcf41f26dfe9a8c3147c687cdccc96f184d50ad9",
+      "source": "ai"
+    },
+    {
+      "text": "Refining a core skill daily is more reliable than chasing every new trend.",
+      "fingerprint": "46a090f58be7aaf963a710d6fc8ea0c63e86d8d5ee7bf845a1027da064f63719",
+      "source": "ai"
+    },
+    {
+      "text": "When a plan breaks down, treat the outcome as data rather than a personal failure.",
+      "fingerprint": "222323b24d504ba87620038829b1eae2e72e87147b73c635279415231d70fb7d",
+      "source": "ai"
+    },
+    {
+      "text": "When a plan falls apart, treat it as new data rather than a personal failure.",
+      "fingerprint": "57a131471cde282fe8e141aff3e3481ac8cb4b1da1de9dd8095527a0aceadbf0",
+      "source": "ai"
+    },
+    {
+      "text": "Discipline means choosing what matters most even when the novelty wears off.",
+      "fingerprint": "99b67cb9a073a82a3fc4b7ce658cb65d6a8f91fc96f6a0b6e50b858c81ffdd0b",
+      "source": "ai"
+    },
+    {
+      "text": "Saying no to a low-value request creates room for the work you truly care about.",
+      "fingerprint": "6b9637cbc5f89d9fae5d3e83c685b70b5a314bf21cc35e165899d590b47d8146",
+      "source": "ai"
+    },
+    {
+      "text": "Deep focus starts with saying no to three good ideas so you can finish one meaningful thing.",
+      "fingerprint": "61d7e1d2159533fa8ef89afa79b7ba999699103f6e4e29ad0c708d6339dfce14",
+      "source": "ai"
+    },
+    {
+      "text": "Ask one honest question when you feel stuck instead of pretending you already have the answer.",
+      "fingerprint": "31982e301130c555b1a9abec355b3048eac00872356c5e93995218424a5cece8",
+      "source": "ai"
+    },
+    {
+      "text": "Mistakes made in public feel heavy, yet they rarely define you as long as you fear.",
+      "fingerprint": "b377f558ca1730fd1fb53797dbde2b2e764711e9deb1e354e6de24a5cc4e9b2e",
+      "source": "ai"
+    },
+    {
+      "text": "Trust the slow accumulation of daily effort even when results take time to appear.",
+      "fingerprint": "3ec5a13fbb998d820b24fcf578e58993c3a622fe477627808e3031e5b7cd3ad6",
+      "source": "ai"
+    },
+    {
+      "text": "Protecting your attention is an act of self-respect in a world designed to fragment it.",
+      "fingerprint": "dbf0a197a0417225abf8a47fcb5f901c7b76d5a0d0db1b1a0a09c50d79085749",
+      "source": "ai"
+    },
+    {
+      "text": "Honest reflection turns a rough sprint into better judgment for the next one.",
+      "fingerprint": "3f6fba4119a05c1dc7f5c79fbbf549fcc3bfb001be175b434633b26ece52d34a",
+      "source": "ai"
+    },
+    {
+      "text": "A quiet routine anchors your day when external priorities keep shifting.",
+      "fingerprint": "3571f6931cbc59a186faea80320211a5aadacd009de95861a1b5543e09d7f622",
+      "source": "ai"
+    },
+    {
+      "text": "Sometimes the bravest engineering choice is deleting code you worked hard to write.",
+      "fingerprint": "dae0f8994e388ef16bb47fcdfb0f4c2b50049974b1e83cdfb175a8a4e74206ea",
+      "source": "ai"
+    },
+    {
+      "text": "Slowing down to read the error message carefully saves more time than any shortcut ever will.",
+      "fingerprint": "1ae3e9b7b3eaa1ec8d4024248f6ddd56205a29169d2f46af3020832666e5e598",
+      "source": "ai"
+    },
+    {
+      "text": "Small, steady improvements to your daily habits compound quietly into remarkable craft over time.",
+      "fingerprint": "59fb0a983d91ce8bb8bae4558d215641329223355a6c8053fa7c88f4573ee899",
+      "source": "ai"
+    },
+    {
+      "text": "Curiosity turns a frustrating bug into a puzzle worth understanding.",
+      "fingerprint": "35baa7c8f5d8752740ebe27f254db9c5a71c5e34d0ba1a38bfe9b08a0f09b817",
+      "source": "ai"
+    },
+    {
+      "text": "A willingness to look foolish for five minutes is often the price of learning something new.",
+      "fingerprint": "d6162ae640e88e9d476648b285304988dc9d3a47a333ed3b23a424f9375a1d16",
+      "source": "ai"
+    },
+    {
+      "text": "Choose depth over speed whenever you are building something meant to last.",
+      "fingerprint": "12451f56535540cdeac88bd32d3676825809d89140810ab047cf6c7b59a1844b",
+      "source": "ai"
+    },
+    {
+      "text": "Listening well is an underrated technical skill that saves weeks of building the wrong thing.",
+      "fingerprint": "b41c8a1b77b202ffc880daefe76205e82fcb1bd8f463a258c871794960c66dbe",
+      "source": "ai"
+    },
+    {
+      "text": "A calm mind notices details that panic walks right past.",
+      "fingerprint": "6865f14f994d134adad04dde4af0b025bc8983512ab9f78b985b7a607d3831fa",
+      "source": "ai"
+    },
+    {
+      "text": "Courage often looks like hitting send on a draft you know is not quite perfect yet.",
+      "fingerprint": "d7aab8c1c94f0b688b2e819b2b713e68ebd4e86c1cdc8eee0bdcdfb97fb5bf39",
+      "source": "ai"
+    },
+    {
+      "text": "Discipline feels sustainable when it serves your values instead of your inner critic.",
+      "fingerprint": "de5378df85f8bf098c7d79fa3728bba3b91ea9b018767d49fed309bb66b03f02",
+      "source": "ai"
+    },
+    {
+      "text": "Make time for hobbies that have nothing to do with screens or productivity.",
+      "fingerprint": "4bbf948b9fdd80f0bb7d22b92cb7aa0fa87799ba6dab6c67bc18263c237ee263",
+      "source": "ai"
+    },
+    {
+      "text": "Leaving clear notes for your future self is a quiet form of professional kindness.",
+      "fingerprint": "d9fdf56fd91a3bb5cccabf088e046b7483ba08ef56e1fa5546359c18de9d146a",
+      "source": "ai"
+    },
+    {
+      "text": "When motivation fades, rely on a gentle routine that lowers the barrier to starting.",
+      "fingerprint": "88ef309b2406c6e7f28d02827f9995a3b8d6eb65e5df66d9db831b05c18de2aa",
+      "source": "ai"
+    },
+    {
+      "text": "Purpose often emerges after you commit to doing useful work, not before you start.",
+      "fingerprint": "fd6eb824038f7dfe4c36e82ab7dca59eb8cdf9fb0a10fd2f9dd5945a3cabdb02",
+      "source": "ai"
+    },
+    {
+      "text": "Clarity arrives faster when you write down what you know and what you do not.",
+      "fingerprint": "b6723eacc1b87f254862d1a2b99e08856db5f8f1cd0f7947730bf108bdb909da",
+      "source": "ai"
+    },
+    {
+      "text": "Purpose grows clearer when you pay attention to which problems you enjoy solving.",
+      "fingerprint": "c530aa181072ccaba307b475fcaf1c89cd09e44d16cc9f93732353f7d3d4b0d6",
+      "source": "ai"
+    },
+    {
+      "text": "Clear communication saves more time than any shortcut in code or planning.",
+      "fingerprint": "7c5859b8cc02f094d4269906c21f1f44008f4eb9e7713cee75ac97be0ce415d2",
+      "source": "ai"
+    },
+    {
+      "text": "Every time you refactor messy work, you are practicing care for your craft.",
+      "fingerprint": "579823e77cdddeea00fdb1ab48062e05c8ffb9b689ed13562b859b22cc103fbd",
+      "source": "ai"
+    },
+    {
+      "text": "Deep understanding takes time, and rushing past the fundamentals always charges interest.",
+      "fingerprint": "1a4ac2a11393ad114a7bf25ac6ffbdee1795901b88bdb511e85736a6eba5f32a",
+      "source": "ai"
+    },
+    {
+      "text": "Resilience grows each time you recover your footing without harsh self-criticism.",
+      "fingerprint": "a859848e9001af55660c9fba34243e24f55ac4238f873405442132e304bb5532",
+      "source": "ai"
+    },
+    {
+      "text": "When a problem resists you, narrow the scope until you find something you can test today.",
+      "fingerprint": "f7be1f684daece3df955d2735857f53aa203ac5bfb72a0900dcf906fba2b569f",
+      "source": "ai"
+    },
+    {
+      "text": "A healthy pace lets you care about your craft without burning through your life.",
+      "fingerprint": "e7eb049c62275ab78250d4310190d8421e93ac114748b73eaec8846bea70a2f0",
+      "source": "ai"
+    },
+    {
+      "text": "Slow down enough to read the full error message before guessing at a fix.",
+      "fingerprint": "c7ffc25ce5d0e8b7c0c6fa479f83c8f788a460079a9411b017720a07aa55cd30",
+      "source": "ai"
+    },
+    {
+      "text": "Build the habit of finishing what you start, even if the final version is modest.",
+      "fingerprint": "8de6121239c2ef382848282bb601a30992ecdb67f924ecb25d0b5dfc8fdc1d3f",
+      "source": "ai"
+    },
+    {
+      "text": "You learn faster by shipping a modest project than by reading five more tutorials.",
+      "fingerprint": "d78ccadd264a1d1d79960687d90c3a76d2d9f977a88acf4f60febea6f3717101",
+      "source": "ai"
+    },
+    {
+      "text": "A notebook beside your desk can catch fleeting ideas before they derail your focus.",
+      "fingerprint": "630f984ab0d3d1eecc73afa34396d2a358d1ce151d530a701845cd2a54f83ab2",
+      "source": "ai"
+    },
+    {
+      "text": "Purpose does not have to be loud; it just needs to keep you showing up.",
+      "fingerprint": "b29f317388e0fb68c1ad6e52025e5ac333b83ebc71325f173bd0b487b8cc4ddb",
+      "source": "ai"
+    },
+    {
+      "text": "When energy is low, choose a maintenance task that still moves the project forward.",
+      "fingerprint": "563c4df3c25360ac22fafc1e3e964f67c403d80279c41d37d09db2280926ebbf",
+      "source": "ai"
+    },
+    {
+      "text": "Progress often hides in the unglamorous work of cleaning up and simplifying.",
+      "fingerprint": "e91c13f434bb3a92e326482e5921f9e7d979877d28ebd555f126c4d0fe539d15",
+      "source": "ai"
+    },
+    {
+      "text": "Rest is not a reward for finishing everything; it is how you stay sharp enough to solve hard problems.",
+      "fingerprint": "d777c67cd148340814cac00029ef0bb9e89067e943296ab92b9d87dc3c1cd8f7",
+      "source": "ai"
+    },
+    {
+      "text": "Growth feels awkward because you are practicing something before it feels natural.",
+      "fingerprint": "4dd9bf2fe4706c6c9fb9451d7cf41cd2f680175db1851fea9c416729dfd22bbf",
+      "source": "ai"
+    },
+    {
+      "text": "Treat every bug report as a free lesson in how someone else experiences what you built.",
+      "fingerprint": "cdc4b2defdaab0fc94d077f908a05c0aee52ae5f04320008addfe581b9cb66b5",
+      "source": "ai"
+    },
+    {
+      "text": "Test your assumptions early while the cost of changing direction is still low.",
+      "fingerprint": "8da9c33d477260463424ebf49b5f54c869a783d9beef038b431df23e7fd40c80",
+      "source": "ai"
+    },
+    {
+      "text": "Welcome constructive critique early, while changes are still cheap and easy to make.",
+      "fingerprint": "3f8d1cca0e086386e35242d65e888cda3cf9e523c0d19969e5cf96c706ebe57a",
+      "source": "ai"
+    },
+    {
+      "text": "Celebrate finishing the unglamorous maintenance work that keeps everything else running.",
+      "fingerprint": "7d74dee79916663889a11b7fc574486402934eca19e2edb27a8a98a417302fdb",
+      "source": "ai"
+    },
+    {
+      "text": "Every complex skill is built from small, unglamorous repetitions that nobody else sees.",
+      "fingerprint": "558482dd319513b7d120bda046e1a91ceb9494263457eb76ef7882cf7cf043c6",
+      "source": "ai"
+    },
+    {
+      "text": "Do not let the fear of an imperfect start keep you from gathering real-world feedback.",
+      "fingerprint": "3db84ddeceb02920b4eebfcd438e0929faa89f3c31b2c66500503fc7516d0a14",
+      "source": "ai"
+    },
+    {
+      "text": "Organize your workspace tonight so tomorrow morning starts with less mental clutter.",
+      "fingerprint": "3f07496f33aada9b6e080f6bd20c69d17ea2555d4328b994beb79de763d857e4",
+      "source": "ai"
+    },
+    {
+      "text": "Your worth is not measured by how quickly you reply to messages or how full your calendar looks.",
+      "fingerprint": "bc15260b29077634442468e65cb40c006d571e9c89cb627210bb943faa37295b",
+      "source": "ai"
+    },
+    {
+      "text": "Steady habits reduce the friction between wanting to improve and actually doing the work.",
+      "fingerprint": "70938a6872cf93bcdd0785752e2ea900e823bd65ff3f0773413057eb73095148",
+      "source": "ai"
+    },
+    {
+      "text": "Stepping away from the screen is not losing time; it is how you return with fresh eyes for the real problem.",
+      "fingerprint": "ea5cd73e85ab7601324f1daa3cf18e3ea81834137e346b425bb7d9ba789d0d3f",
+      "source": "ai"
+    },
+    {
+      "text": "Recovery is active work: hydrate, step outside, and let your attention settle.",
+      "fingerprint": "19a1b9b2df1cf3cc738c475884750346ca521c3393f20fb7df9a6a9eeb40c3e0",
+      "source": "ai"
+    },
+    {
+      "text": "A short walk without headphones can untangle a problem that hours at the keyboard could not.",
+      "fingerprint": "59df974cebb295e5dc92c936011ee87526c6211828001cb3f419e3c1b65db93c",
+      "source": "ai"
+    },
+    {
+      "text": "Purpose becomes clearer when you pay attention to which problems you enjoy solving.",
+      "fingerprint": "d63346037dad5939967cf0af6a548f0faeb77c449fc619c258b3a90495d75012",
+      "source": "ai"
+    },
+    {
+      "text": "You do not need to feel inspired to sit down and make ten minutes of genuine progress.",
+      "fingerprint": "4b1fab92c0714ad181691a233d5b4c5df74b638a6e371d77127436dee74ad2c1",
+      "source": "ai"
+    }
+  ],
   "recent": [
     {
       "text": "Keep your feedback specific to the work so people can improve without feeling diminished.",
