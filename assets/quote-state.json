@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T06:00:30.814Z",
+  "updatedAt": "2026-12-10T07:00:22.260Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Your pace can be gentle and your direction can be clear. Find a pace that leaves room for both effort and living.",
-    "fingerprint": "1c14630a13c3e5d573270fb77222c0463e921e36311c0370fc7e1283986b6060",
+    "text": "An honest mistake can become a valuable teacher. Create a little evidence that the next step is possible.",
+    "fingerprint": "1c2f30ac63ff023c1cfac673f72f982946ee2c41fee3c53c7868b96787fe84a2",
     "source": "reserve",
-    "slot": 499134,
-    "at": "2026-12-10T06:00:30.814Z"
+    "slot": 499135,
+    "at": "2026-12-10T07:00:22.260Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Give difficult conversations the calm attention they deserve instead of rushing past them.",
-      "fingerprint": "8e3f7f6b552b38ca803892fc0b59f5aae2dfeed5d206be6bd413c6bc61e1d33a",
-      "source": "ai",
-      "slot": 498967,
-      "at": "2026-12-03T07:00:30.099Z"
-    },
     {
       "text": "You learn more from shipping something modest than from polishing an idea nobody ever sees.",
       "fingerprint": "9def5f155d99bc743746fa9a1e14194a4dcac122ae4195bc259a66964580ff56",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499134,
       "at": "2026-12-10T06:00:30.814Z"
+    },
+    {
+      "text": "An honest mistake can become a valuable teacher. Create a little evidence that the next step is possible.",
+      "fingerprint": "1c2f30ac63ff023c1cfac673f72f982946ee2c41fee3c53c7868b96787fe84a2",
+      "source": "reserve",
+      "slot": 499135,
+      "at": "2026-12-10T07:00:22.260Z"
     }
   ],
   "used": [
@@ -3413,6 +3413,10 @@
     {
       "fingerprint": "1c14630a13c3e5d573270fb77222c0463e921e36311c0370fc7e1283986b6060",
       "at": "2026-12-10T06:00:30.814Z"
+    },
+    {
+      "fingerprint": "1c2f30ac63ff023c1cfac673f72f982946ee2c41fee3c53c7868b96787fe84a2",
+      "at": "2026-12-10T07:00:22.260Z"
     }
   ]
 }
