@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T05:00:34.982Z",
+  "updatedAt": "2026-12-10T06:00:30.814Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Confidence follows repeated follow-through more reliably than praise. Set down the comparison long enough to hear your own priorities.",
-    "fingerprint": "1bfd8098aff6ce78334017a7d662b48c249870ee6dd090959478b9573962544e",
+    "text": "Your pace can be gentle and your direction can be clear. Find a pace that leaves room for both effort and living.",
+    "fingerprint": "1c14630a13c3e5d573270fb77222c0463e921e36311c0370fc7e1283986b6060",
     "source": "reserve",
-    "slot": 499133,
-    "at": "2026-12-10T05:00:34.982Z"
+    "slot": 499134,
+    "at": "2026-12-10T06:00:30.814Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Leave room in your week for unhurried thinking; that is where your clearest choices begin.",
-      "fingerprint": "bcef7daf06006ea36e16ba7d0f04f5a6b48c726f0029132656374237bfa67c9f",
-      "source": "ai",
-      "slot": 498966,
-      "at": "2026-12-03T06:00:27.266Z"
-    },
     {
       "text": "Give difficult conversations the calm attention they deserve instead of rushing past them.",
       "fingerprint": "8e3f7f6b552b38ca803892fc0b59f5aae2dfeed5d206be6bd413c6bc61e1d33a",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499133,
       "at": "2026-12-10T05:00:34.982Z"
+    },
+    {
+      "text": "Your pace can be gentle and your direction can be clear. Find a pace that leaves room for both effort and living.",
+      "fingerprint": "1c14630a13c3e5d573270fb77222c0463e921e36311c0370fc7e1283986b6060",
+      "source": "reserve",
+      "slot": 499134,
+      "at": "2026-12-10T06:00:30.814Z"
     }
   ],
   "used": [
@@ -3409,6 +3409,10 @@
     {
       "fingerprint": "1bfd8098aff6ce78334017a7d662b48c249870ee6dd090959478b9573962544e",
       "at": "2026-12-10T05:00:34.982Z"
+    },
+    {
+      "fingerprint": "1c14630a13c3e5d573270fb77222c0463e921e36311c0370fc7e1283986b6060",
+      "at": "2026-12-10T06:00:30.814Z"
     }
   ]
 }
