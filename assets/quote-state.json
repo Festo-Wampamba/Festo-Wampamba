@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T07:00:22.260Z",
+  "updatedAt": "2026-12-10T08:00:23.583Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "An honest mistake can become a valuable teacher. Create a little evidence that the next step is possible.",
-    "fingerprint": "1c2f30ac63ff023c1cfac673f72f982946ee2c41fee3c53c7868b96787fe84a2",
+    "text": "A modest routine can support an ambitious season. Make room for an action your future self will appreciate.",
+    "fingerprint": "1c300b8b7de9140799aa1d9a3190d7e7a4b4ad88978a94f6be92f9aad036f296",
     "source": "reserve",
-    "slot": 499135,
-    "at": "2026-12-10T07:00:22.260Z"
+    "slot": 499136,
+    "at": "2026-12-10T08:00:23.583Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "You learn more from shipping something modest than from polishing an idea nobody ever sees.",
-      "fingerprint": "9def5f155d99bc743746fa9a1e14194a4dcac122ae4195bc259a66964580ff56",
-      "source": "ai",
-      "slot": 498968,
-      "at": "2026-12-03T08:00:29.768Z"
-    },
     {
       "text": "Step away from perfectionism long enough to let real-world feedback sharpen your work.",
       "fingerprint": "9243c65bd66ce870a48da80ecb66ce22466067758b1632935dca020602c54b62",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499135,
       "at": "2026-12-10T07:00:22.260Z"
+    },
+    {
+      "text": "A modest routine can support an ambitious season. Make room for an action your future self will appreciate.",
+      "fingerprint": "1c300b8b7de9140799aa1d9a3190d7e7a4b4ad88978a94f6be92f9aad036f296",
+      "source": "reserve",
+      "slot": 499136,
+      "at": "2026-12-10T08:00:23.583Z"
     }
   ],
   "used": [
@@ -3417,6 +3417,10 @@
     {
       "fingerprint": "1c2f30ac63ff023c1cfac673f72f982946ee2c41fee3c53c7868b96787fe84a2",
       "at": "2026-12-10T07:00:22.260Z"
+    },
+    {
+      "fingerprint": "1c300b8b7de9140799aa1d9a3190d7e7a4b4ad88978a94f6be92f9aad036f296",
+      "at": "2026-12-10T08:00:23.583Z"
     }
   ]
 }
