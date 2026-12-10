@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T17:00:26.815Z",
+  "updatedAt": "2026-12-10T18:00:27.532Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Simple systems endure long after bursts of willpower fade. Leave one small part of the situation better than you found it.",
-    "fingerprint": "1ca4d461358ac59aa455cdac732b8fa74d064727f6a4279f0c1e3a49de684bff",
+    "text": "A difficult day can still contain a useful decision. Allow an imperfect action to move the work forward.",
+    "fingerprint": "1ca5ac853d88287e30fdc8c58ff52fd52398c2fd78132884feeef1baefb27c91",
     "source": "reserve",
-    "slot": 499145,
-    "at": "2026-12-10T17:00:26.815Z"
+    "slot": 499146,
+    "at": "2026-12-10T18:00:27.532Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Give your full presence to one conversation at a time; people can feel the difference immediately.",
-      "fingerprint": "602e91c5deed074c11ae10e4153589a45464f646f9f29689648ab310429e7235",
-      "source": "ai",
-      "slot": 498978,
-      "at": "2026-12-03T18:00:37.828Z"
-    },
     {
       "text": "Keep your feedback specific to the work so people can improve without feeling diminished.",
       "fingerprint": "1547b93bad07a6ad18f80171d5fa92720cfa7362f83c47931ccbe5f269132378",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499145,
       "at": "2026-12-10T17:00:26.815Z"
+    },
+    {
+      "text": "A difficult day can still contain a useful decision. Allow an imperfect action to move the work forward.",
+      "fingerprint": "1ca5ac853d88287e30fdc8c58ff52fd52398c2fd78132884feeef1baefb27c91",
+      "source": "reserve",
+      "slot": 499146,
+      "at": "2026-12-10T18:00:27.532Z"
     }
   ],
   "used": [
@@ -3457,6 +3457,10 @@
     {
       "fingerprint": "1ca4d461358ac59aa455cdac732b8fa74d064727f6a4279f0c1e3a49de684bff",
       "at": "2026-12-10T17:00:26.815Z"
+    },
+    {
+      "fingerprint": "1ca5ac853d88287e30fdc8c58ff52fd52398c2fd78132884feeef1baefb27c91",
+      "at": "2026-12-10T18:00:27.532Z"
     }
   ]
 }
