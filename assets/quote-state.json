@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T14:00:30.658Z",
+  "updatedAt": "2026-12-10T15:00:36.190Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Protecting your energy is part of protecting your best work. Start with what you can influence in this moment.",
-    "fingerprint": "1c95c2b400451b4f458f39d71e083c955fd428e8aa8e62897524400ed88b065f",
+    "text": "Patience gives your effort room to become visible. Set down the comparison long enough to hear your own priorities.",
+    "fingerprint": "1c95d739d09862d6a97615842bd68510151b3d9e5f6cc071950d46a7d6cc4477",
     "source": "reserve",
-    "slot": 499142,
-    "at": "2026-12-10T14:00:30.658Z"
+    "slot": 499143,
+    "at": "2026-12-10T15:00:36.190Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Keep your learning public enough to stay accountable and private enough to stay honest.",
-      "fingerprint": "a2d9fec7dc39bede36de4a7339448466089be750c50bc1e049647c475ab516ac",
-      "source": "ai",
-      "slot": 498975,
-      "at": "2026-12-03T15:00:30.749Z"
-    },
     {
       "text": "Keep one notebook or file where half-formed ideas can wait without cluttering today's focus.",
       "fingerprint": "4b7c210411601007820bcffb155ec42579ff2daa3b7663ac8191e1a437bcb12e",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499142,
       "at": "2026-12-10T14:00:30.658Z"
+    },
+    {
+      "text": "Patience gives your effort room to become visible. Set down the comparison long enough to hear your own priorities.",
+      "fingerprint": "1c95d739d09862d6a97615842bd68510151b3d9e5f6cc071950d46a7d6cc4477",
+      "source": "reserve",
+      "slot": 499143,
+      "at": "2026-12-10T15:00:36.190Z"
     }
   ],
   "used": [
@@ -3445,6 +3445,10 @@
     {
       "fingerprint": "1c95c2b400451b4f458f39d71e083c955fd428e8aa8e62897524400ed88b065f",
       "at": "2026-12-10T14:00:30.658Z"
+    },
+    {
+      "fingerprint": "1c95d739d09862d6a97615842bd68510151b3d9e5f6cc071950d46a7d6cc4477",
+      "at": "2026-12-10T15:00:36.190Z"
     }
   ]
 }
