@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T21:00:27.167Z",
+  "updatedAt": "2026-12-10T22:00:28.267Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "When your mind feels noisy, write down the next physical step and let the rest wait its turn.",
-    "fingerprint": "69bf1ffec85a9de8e27771ad45b322f5e5938b8e9d1270623a715c682caa2daf",
+    "text": "Make room for unscheduled time; that is usually where your most original ideas finally surface.",
+    "fingerprint": "69d2cb02b905033e45d010aa2bca1b5f004abe7890d56903dc57c4d6a61ff078",
     "source": "ai",
-    "slot": 499149,
-    "at": "2026-12-10T21:00:27.167Z"
+    "slot": 499150,
+    "at": "2026-12-10T22:00:28.267Z"
   },
   "pending": [
-    {
-      "text": "Make room for unscheduled time; that is usually where your most original ideas finally surface.",
-      "fingerprint": "69d2cb02b905033e45d010aa2bca1b5f004abe7890d56903dc57c4d6a61ff078",
-      "source": "ai"
-    },
     {
       "text": "The most useful code review comments are the ones that teach you why, not just what.",
       "fingerprint": "6bd13ad58d7cdf7a7035aa1e2a77491dcad96a5d737d6986eb68399a86a28fda",
@@ -1078,13 +1073,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You do not have to finish everything by sundown to have made meaningful headway.",
-      "fingerprint": "805122f974da0b695c8f2efc8b4607d0329d01bfc6e7cd84f349d6894527824b",
-      "source": "ai",
-      "slot": 498982,
-      "at": "2026-12-03T22:00:25.447Z"
-    },
     {
       "text": "Let your routines serve your life rather than turning your life into a performance of routines.",
       "fingerprint": "f1a4c93caf3930761fe4fb69652cc5b6c5152408cd95806aa0d40c9c7ca915f3",
@@ -2253,6 +2241,13 @@
       "source": "ai",
       "slot": 499149,
       "at": "2026-12-10T21:00:27.167Z"
+    },
+    {
+      "text": "Make room for unscheduled time; that is usually where your most original ideas finally surface.",
+      "fingerprint": "69d2cb02b905033e45d010aa2bca1b5f004abe7890d56903dc57c4d6a61ff078",
+      "source": "ai",
+      "slot": 499150,
+      "at": "2026-12-10T22:00:28.267Z"
     }
   ],
   "used": [
@@ -4539,6 +4534,10 @@
     {
       "fingerprint": "69bf1ffec85a9de8e27771ad45b322f5e5938b8e9d1270623a715c682caa2daf",
       "at": "2026-12-10T21:00:27.167Z"
+    },
+    {
+      "fingerprint": "69d2cb02b905033e45d010aa2bca1b5f004abe7890d56903dc57c4d6a61ff078",
+      "at": "2026-12-10T22:00:28.267Z"
     }
   ]
 }
