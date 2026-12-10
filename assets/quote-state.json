@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T01:00:31.129Z",
+  "updatedAt": "2026-12-10T02:00:29.785Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "You can begin again without beginning from nothing. Choose clarity over speed whenever the two pull apart.",
-    "fingerprint": "1bc5a6c0181b9e6c5edf387f3271fad7b20c6f366baab897d66ee295d21dba7c",
+    "text": "The work you repeat is shaping the person you become. Trust the compound effect of thoughtful work done regularly.",
+    "fingerprint": "1bc5b893d52e32b58dae69844868ec175f8339bcf58ea7314b540fffe6aecb74",
     "source": "reserve",
-    "slot": 499129,
-    "at": "2026-12-10T01:00:31.129Z"
+    "slot": 499130,
+    "at": "2026-12-10T02:00:29.785Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Take time to understand why a rule exists before deciding whether it still serves the goal.",
-      "fingerprint": "7f39f4b7772122a0b84f8fb5768e931562dd0a7051f861ffca46a00cb10a0ebc",
-      "source": "ai",
-      "slot": 498962,
-      "at": "2026-12-03T02:00:31.049Z"
-    },
     {
       "text": "When you feel stuck, change the scale of the step rather than abandoning the destination.",
       "fingerprint": "0ee898bd96127811b6dd3a10994d39e218b5b50f3d9c614d85a3f9463b73b234",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499129,
       "at": "2026-12-10T01:00:31.129Z"
+    },
+    {
+      "text": "The work you repeat is shaping the person you become. Trust the compound effect of thoughtful work done regularly.",
+      "fingerprint": "1bc5b893d52e32b58dae69844868ec175f8339bcf58ea7314b540fffe6aecb74",
+      "source": "reserve",
+      "slot": 499130,
+      "at": "2026-12-10T02:00:29.785Z"
     }
   ],
   "used": [
@@ -3393,6 +3393,10 @@
     {
       "fingerprint": "1bc5a6c0181b9e6c5edf387f3271fad7b20c6f366baab897d66ee295d21dba7c",
       "at": "2026-12-10T01:00:31.129Z"
+    },
+    {
+      "fingerprint": "1bc5b893d52e32b58dae69844868ec175f8339bcf58ea7314b540fffe6aecb74",
+      "at": "2026-12-10T02:00:29.785Z"
     }
   ]
 }
