@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T03:00:28.885Z",
+  "updatedAt": "2026-12-10T04:00:22.217Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Clarity tends to arrive after you start, not before. Use this hour to make tomorrow morning noticeably lighter.",
-    "fingerprint": "1bd97068989d497d5cec11fa7fa859bf514f33374f35774aecfdfcf89792f44b",
+    "text": "Clarity tends to arrive after you start, not before. Let the next improvement be simple enough to repeat.",
+    "fingerprint": "1be0f78e487d18b3fee6120923b24062a9496b4ba196aab5448609099f46a32b",
     "source": "reserve",
-    "slot": 499131,
-    "at": "2026-12-10T03:00:28.885Z"
+    "slot": 499132,
+    "at": "2026-12-10T04:00:22.217Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Treat your calendar like a budget; every yes quietly spends hours from somewhere else.",
-      "fingerprint": "4530a61fcdac3d81ea33584ae1fd819cbf3eb157180396e990ab299b1a5ddb27",
-      "source": "ai",
-      "slot": 498964,
-      "at": "2026-12-03T04:00:25.546Z"
-    },
     {
       "text": "Make space for hobbies that expect nothing from you except enjoyment and presence.",
       "fingerprint": "c4277f7c3e6137157a29f1bb844565a26a275c95f3100ec8606e3a78a915588c",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499131,
       "at": "2026-12-10T03:00:28.885Z"
+    },
+    {
+      "text": "Clarity tends to arrive after you start, not before. Let the next improvement be simple enough to repeat.",
+      "fingerprint": "1be0f78e487d18b3fee6120923b24062a9496b4ba196aab5448609099f46a32b",
+      "source": "reserve",
+      "slot": 499132,
+      "at": "2026-12-10T04:00:22.217Z"
     }
   ],
   "used": [
@@ -3401,6 +3401,10 @@
     {
       "fingerprint": "1bd97068989d497d5cec11fa7fa859bf514f33374f35774aecfdfcf89792f44b",
       "at": "2026-12-10T03:00:28.885Z"
+    },
+    {
+      "fingerprint": "1be0f78e487d18b3fee6120923b24062a9496b4ba196aab5448609099f46a32b",
+      "at": "2026-12-10T04:00:22.217Z"
     }
   ]
 }
