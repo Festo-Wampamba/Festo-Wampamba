@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T19:00:37.957Z",
+  "updatedAt": "2026-12-10T20:00:29.201Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Do not confuse constant motion with meaningful progress; sometimes the wisest move is to sit and think.",
-    "fingerprint": "9418bcc089da461c554b926ddee82db17fc69bfccebacfa9e1c8f014b94e953c",
+    "text": "Discipline is mostly about making the right next choice slightly easier than the distraction.",
+    "fingerprint": "fbcc12c2aa3b476871553915e982027a14961b08656ebfc3aa1563784c5a99e0",
     "source": "ai",
-    "slot": 499147,
-    "at": "2026-12-10T19:00:37.957Z"
+    "slot": 499148,
+    "at": "2026-12-10T20:00:29.201Z"
   },
   "pending": [
-    {
-      "text": "Discipline is mostly about making the right next choice slightly easier than the distraction.",
-      "fingerprint": "fbcc12c2aa3b476871553915e982027a14961b08656ebfc3aa1563784c5a99e0",
-      "source": "ai"
-    },
     {
       "text": "When your mind feels noisy, write down the next physical step and let the rest wait its turn.",
       "fingerprint": "69bf1ffec85a9de8e27771ad45b322f5e5938b8e9d1270623a715c682caa2daf",
@@ -1088,13 +1083,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Your best work often emerges right after you strip away the parts that were only there to impress.",
-      "fingerprint": "c216a3070dd53beab829ee8d7d822351dac6abd660d2ac0e792827e05c17b945",
-      "source": "ai",
-      "slot": 498980,
-      "at": "2026-12-03T20:00:25.436Z"
-    },
     {
       "text": "You are allowed to rest even when the to-do list still has items waiting.",
       "fingerprint": "9309ea6d4567cb893cc3e4044fecb528a75494c6c2ea745965eefe6ae841ad78",
@@ -2263,6 +2251,13 @@
       "source": "ai",
       "slot": 499147,
       "at": "2026-12-10T19:00:37.957Z"
+    },
+    {
+      "text": "Discipline is mostly about making the right next choice slightly easier than the distraction.",
+      "fingerprint": "fbcc12c2aa3b476871553915e982027a14961b08656ebfc3aa1563784c5a99e0",
+      "source": "ai",
+      "slot": 499148,
+      "at": "2026-12-10T20:00:29.201Z"
     }
   ],
   "used": [
@@ -4541,6 +4536,10 @@
     {
       "fingerprint": "9418bcc089da461c554b926ddee82db17fc69bfccebacfa9e1c8f014b94e953c",
       "at": "2026-12-10T19:00:37.957Z"
+    },
+    {
+      "fingerprint": "fbcc12c2aa3b476871553915e982027a14961b08656ebfc3aa1563784c5a99e0",
+      "at": "2026-12-10T20:00:29.201Z"
     }
   ]
 }
