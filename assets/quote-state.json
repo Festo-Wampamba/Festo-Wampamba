@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T22:00:28.267Z",
+  "updatedAt": "2026-12-10T23:00:35.751Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Make room for unscheduled time; that is usually where your most original ideas finally surface.",
-    "fingerprint": "69d2cb02b905033e45d010aa2bca1b5f004abe7890d56903dc57c4d6a61ff078",
+    "text": "The most useful code review comments are the ones that teach you why, not just what.",
+    "fingerprint": "6bd13ad58d7cdf7a7035aa1e2a77491dcad96a5d737d6986eb68399a86a28fda",
     "source": "ai",
-    "slot": 499150,
-    "at": "2026-12-10T22:00:28.267Z"
+    "slot": 499151,
+    "at": "2026-12-10T23:00:35.751Z"
   },
   "pending": [
-    {
-      "text": "The most useful code review comments are the ones that teach you why, not just what.",
-      "fingerprint": "6bd13ad58d7cdf7a7035aa1e2a77491dcad96a5d737d6986eb68399a86a28fda",
-      "source": "ai"
-    },
     {
       "text": "Great mentors do not hand you answers; they help you ask better questions.",
       "fingerprint": "37e1fadd31dd952c0479aad5375a7b89956b3f311f88d650d6226f46342e384d",
@@ -1073,13 +1068,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Let your routines serve your life rather than turning your life into a performance of routines.",
-      "fingerprint": "f1a4c93caf3930761fe4fb69652cc5b6c5152408cd95806aa0d40c9c7ca915f3",
-      "source": "ai",
-      "slot": 498983,
-      "at": "2026-12-03T23:00:27.020Z"
-    },
     {
       "text": "Every reliable habit starts smaller than your ambition thinks it should.",
       "fingerprint": "c0d4e3304b06f062237a006949fc7ae5ea93c99d88c11377df91dd2124d7eeed",
@@ -2248,6 +2236,13 @@
       "source": "ai",
       "slot": 499150,
       "at": "2026-12-10T22:00:28.267Z"
+    },
+    {
+      "text": "The most useful code review comments are the ones that teach you why, not just what.",
+      "fingerprint": "6bd13ad58d7cdf7a7035aa1e2a77491dcad96a5d737d6986eb68399a86a28fda",
+      "source": "ai",
+      "slot": 499151,
+      "at": "2026-12-10T23:00:35.751Z"
     }
   ],
   "used": [
@@ -4538,6 +4533,10 @@
     {
       "fingerprint": "69d2cb02b905033e45d010aa2bca1b5f004abe7890d56903dc57c4d6a61ff078",
       "at": "2026-12-10T22:00:28.267Z"
+    },
+    {
+      "fingerprint": "6bd13ad58d7cdf7a7035aa1e2a77491dcad96a5d737d6986eb68399a86a28fda",
+      "at": "2026-12-10T23:00:35.751Z"
     }
   ]
 }
