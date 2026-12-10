@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T02:00:29.785Z",
+  "updatedAt": "2026-12-10T03:00:28.885Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "The work you repeat is shaping the person you become. Trust the compound effect of thoughtful work done regularly.",
-    "fingerprint": "1bc5b893d52e32b58dae69844868ec175f8339bcf58ea7314b540fffe6aecb74",
+    "text": "Clarity tends to arrive after you start, not before. Use this hour to make tomorrow morning noticeably lighter.",
+    "fingerprint": "1bd97068989d497d5cec11fa7fa859bf514f33374f35774aecfdfcf89792f44b",
     "source": "reserve",
-    "slot": 499130,
-    "at": "2026-12-10T02:00:29.785Z"
+    "slot": 499131,
+    "at": "2026-12-10T03:00:28.885Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "When you feel stuck, change the scale of the step rather than abandoning the destination.",
-      "fingerprint": "0ee898bd96127811b6dd3a10994d39e218b5b50f3d9c614d85a3f9463b73b234",
-      "source": "ai",
-      "slot": 498963,
-      "at": "2026-12-03T03:00:31.963Z"
-    },
     {
       "text": "Treat your calendar like a budget; every yes quietly spends hours from somewhere else.",
       "fingerprint": "4530a61fcdac3d81ea33584ae1fd819cbf3eb157180396e990ab299b1a5ddb27",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499130,
       "at": "2026-12-10T02:00:29.785Z"
+    },
+    {
+      "text": "Clarity tends to arrive after you start, not before. Use this hour to make tomorrow morning noticeably lighter.",
+      "fingerprint": "1bd97068989d497d5cec11fa7fa859bf514f33374f35774aecfdfcf89792f44b",
+      "source": "reserve",
+      "slot": 499131,
+      "at": "2026-12-10T03:00:28.885Z"
     }
   ],
   "used": [
@@ -3397,6 +3397,10 @@
     {
       "fingerprint": "1bc5b893d52e32b58dae69844868ec175f8339bcf58ea7314b540fffe6aecb74",
       "at": "2026-12-10T02:00:29.785Z"
+    },
+    {
+      "fingerprint": "1bd97068989d497d5cec11fa7fa859bf514f33374f35774aecfdfcf89792f44b",
+      "at": "2026-12-10T03:00:28.885Z"
     }
   ]
 }
