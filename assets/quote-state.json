@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T20:00:29.201Z",
+  "updatedAt": "2026-12-10T21:00:27.167Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Discipline is mostly about making the right next choice slightly easier than the distraction.",
-    "fingerprint": "fbcc12c2aa3b476871553915e982027a14961b08656ebfc3aa1563784c5a99e0",
+    "text": "When your mind feels noisy, write down the next physical step and let the rest wait its turn.",
+    "fingerprint": "69bf1ffec85a9de8e27771ad45b322f5e5938b8e9d1270623a715c682caa2daf",
     "source": "ai",
-    "slot": 499148,
-    "at": "2026-12-10T20:00:29.201Z"
+    "slot": 499149,
+    "at": "2026-12-10T21:00:27.167Z"
   },
   "pending": [
-    {
-      "text": "When your mind feels noisy, write down the next physical step and let the rest wait its turn.",
-      "fingerprint": "69bf1ffec85a9de8e27771ad45b322f5e5938b8e9d1270623a715c682caa2daf",
-      "source": "ai"
-    },
     {
       "text": "Make room for unscheduled time; that is usually where your most original ideas finally surface.",
       "fingerprint": "69d2cb02b905033e45d010aa2bca1b5f004abe7890d56903dc57c4d6a61ff078",
@@ -1083,13 +1078,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You are allowed to rest even when the to-do list still has items waiting.",
-      "fingerprint": "9309ea6d4567cb893cc3e4044fecb528a75494c6c2ea745965eefe6ae841ad78",
-      "source": "ai",
-      "slot": 498981,
-      "at": "2026-12-03T21:00:25.940Z"
-    },
     {
       "text": "You do not have to finish everything by sundown to have made meaningful headway.",
       "fingerprint": "805122f974da0b695c8f2efc8b4607d0329d01bfc6e7cd84f349d6894527824b",
@@ -2258,6 +2246,13 @@
       "source": "ai",
       "slot": 499148,
       "at": "2026-12-10T20:00:29.201Z"
+    },
+    {
+      "text": "When your mind feels noisy, write down the next physical step and let the rest wait its turn.",
+      "fingerprint": "69bf1ffec85a9de8e27771ad45b322f5e5938b8e9d1270623a715c682caa2daf",
+      "source": "ai",
+      "slot": 499149,
+      "at": "2026-12-10T21:00:27.167Z"
     }
   ],
   "used": [
@@ -4540,6 +4535,10 @@
     {
       "fingerprint": "fbcc12c2aa3b476871553915e982027a14961b08656ebfc3aa1563784c5a99e0",
       "at": "2026-12-10T20:00:29.201Z"
+    },
+    {
+      "fingerprint": "69bf1ffec85a9de8e27771ad45b322f5e5938b8e9d1270623a715c682caa2daf",
+      "at": "2026-12-10T21:00:27.167Z"
     }
   ]
 }
