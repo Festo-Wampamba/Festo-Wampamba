@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T12:00:22.018Z",
+  "updatedAt": "2026-12-10T13:00:34.144Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A small action can give a large intention somewhere to begin. Give yourself permission to make a thoughtful first attempt.",
-    "fingerprint": "1c790970fdb407d50a68ba70f747ce3ea5f7b533ef8527121c06c3fb49bc987c",
+    "text": "You can respect the challenge without surrendering to it. Remember that an ordinary day can hold a meaningful choice.",
+    "fingerprint": "1c8b451391215862cdcbc79b9cd5221fa7ea8d7771f3829de8e4c5dadee42fe9",
     "source": "reserve",
-    "slot": 499140,
-    "at": "2026-12-10T12:00:22.018Z"
+    "slot": 499141,
+    "at": "2026-12-10T13:00:34.144Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "A thoughtful pause before replying often saves an entire afternoon of rework.",
-      "fingerprint": "8c019ded4dfb605e3288df4717cc286a49c755708ad9c3831ec49eae56023b78",
-      "source": "ai",
-      "slot": 498973,
-      "at": "2026-12-03T13:00:28.401Z"
-    },
     {
       "text": "Teach a concept in plain language and you will immediately discover where your grasp is thin.",
       "fingerprint": "6c409ff1b7fa08aa5ba81857482cd759c29fbc80aa1f587648b87eb6331c69a7",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499140,
       "at": "2026-12-10T12:00:22.018Z"
+    },
+    {
+      "text": "You can respect the challenge without surrendering to it. Remember that an ordinary day can hold a meaningful choice.",
+      "fingerprint": "1c8b451391215862cdcbc79b9cd5221fa7ea8d7771f3829de8e4c5dadee42fe9",
+      "source": "reserve",
+      "slot": 499141,
+      "at": "2026-12-10T13:00:34.144Z"
     }
   ],
   "used": [
@@ -3437,6 +3437,10 @@
     {
       "fingerprint": "1c790970fdb407d50a68ba70f747ce3ea5f7b533ef8527121c06c3fb49bc987c",
       "at": "2026-12-10T12:00:22.018Z"
+    },
+    {
+      "fingerprint": "1c8b451391215862cdcbc79b9cd5221fa7ea8d7771f3829de8e4c5dadee42fe9",
+      "at": "2026-12-10T13:00:34.144Z"
     }
   ]
 }
