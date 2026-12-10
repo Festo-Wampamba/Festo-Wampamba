@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-09T23:00:24.211Z",
+  "updatedAt": "2026-12-10T00:00:29.612Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A strong foundation is often built far from the spotlight. Keep your tools simple enough that nothing blocks you from starting.",
-    "fingerprint": "1bb7a59bcf47a7120853224d9aa586a3d4ac87fc6215e69393c60fbd2d232413",
+    "text": "A strong foundation is often built far from the spotlight. Leave room to refine your work once the first shape exists.",
+    "fingerprint": "1bbf760c48debeb0165204d31edea479a2c53405c77517a326c6e107f7d027e4",
     "source": "reserve",
-    "slot": 499127,
-    "at": "2026-12-09T23:00:24.211Z"
+    "slot": 499128,
+    "at": "2026-12-10T00:00:29.612Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Strong teams grow faster when admitting uncertainty feels safer than faking answers.",
-      "fingerprint": "9f4f9434bd42296a7bdb51580e33a80fc67dd63cf86e290a56cf3e8888828c64",
-      "source": "ai",
-      "slot": 498960,
-      "at": "2026-12-03T00:00:24.910Z"
-    },
     {
       "text": "Stay anchored to what is true right now rather than rehearsing worst-case stories.",
       "fingerprint": "60a31ab4616df1c8923c04cbe62fcc1bb1eb2c36ecd40c44016e061d3e791455",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499127,
       "at": "2026-12-09T23:00:24.211Z"
+    },
+    {
+      "text": "A strong foundation is often built far from the spotlight. Leave room to refine your work once the first shape exists.",
+      "fingerprint": "1bbf760c48debeb0165204d31edea479a2c53405c77517a326c6e107f7d027e4",
+      "source": "reserve",
+      "slot": 499128,
+      "at": "2026-12-10T00:00:29.612Z"
     }
   ],
   "used": [
@@ -3385,6 +3385,10 @@
     {
       "fingerprint": "1bb7a59bcf47a7120853224d9aa586a3d4ac87fc6215e69393c60fbd2d232413",
       "at": "2026-12-09T23:00:24.211Z"
+    },
+    {
+      "fingerprint": "1bbf760c48debeb0165204d31edea479a2c53405c77517a326c6e107f7d027e4",
+      "at": "2026-12-10T00:00:29.612Z"
     }
   ]
 }
