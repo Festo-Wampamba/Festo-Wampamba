@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T13:00:34.144Z",
+  "updatedAt": "2026-12-10T14:00:30.658Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "You can respect the challenge without surrendering to it. Remember that an ordinary day can hold a meaningful choice.",
-    "fingerprint": "1c8b451391215862cdcbc79b9cd5221fa7ea8d7771f3829de8e4c5dadee42fe9",
+    "text": "Protecting your energy is part of protecting your best work. Start with what you can influence in this moment.",
+    "fingerprint": "1c95c2b400451b4f458f39d71e083c955fd428e8aa8e62897524400ed88b065f",
     "source": "reserve",
-    "slot": 499141,
-    "at": "2026-12-10T13:00:34.144Z"
+    "slot": 499142,
+    "at": "2026-12-10T14:00:30.658Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Teach a concept in plain language and you will immediately discover where your grasp is thin.",
-      "fingerprint": "6c409ff1b7fa08aa5ba81857482cd759c29fbc80aa1f587648b87eb6331c69a7",
-      "source": "ai",
-      "slot": 498974,
-      "at": "2026-12-03T14:00:34.832Z"
-    },
     {
       "text": "Keep your learning public enough to stay accountable and private enough to stay honest.",
       "fingerprint": "a2d9fec7dc39bede36de4a7339448466089be750c50bc1e049647c475ab516ac",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499141,
       "at": "2026-12-10T13:00:34.144Z"
+    },
+    {
+      "text": "Protecting your energy is part of protecting your best work. Start with what you can influence in this moment.",
+      "fingerprint": "1c95c2b400451b4f458f39d71e083c955fd428e8aa8e62897524400ed88b065f",
+      "source": "reserve",
+      "slot": 499142,
+      "at": "2026-12-10T14:00:30.658Z"
     }
   ],
   "used": [
@@ -3441,6 +3441,10 @@
     {
       "fingerprint": "1c8b451391215862cdcbc79b9cd5221fa7ea8d7771f3829de8e4c5dadee42fe9",
       "at": "2026-12-10T13:00:34.144Z"
+    },
+    {
+      "fingerprint": "1c95c2b400451b4f458f39d71e083c955fd428e8aa8e62897524400ed88b065f",
+      "at": "2026-12-10T14:00:30.658Z"
     }
   ]
 }
