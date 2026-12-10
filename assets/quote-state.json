@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T10:00:29.913Z",
+  "updatedAt": "2026-12-10T11:00:23.260Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Good habits rarely look dramatic while they are forming. Honor the limits that keep your curiosity alive.",
-    "fingerprint": "1c565c194d8f1201cd9615344021efe2e3cf408743aada5e9ac497ffebf11889",
+    "text": "A slower week can still move the important work forward. Create a little evidence that the next step is possible.",
+    "fingerprint": "1c6132656e1d672176a91e0ab066c9d51bba8b7ce9e2d6c143971ce367d60942",
     "source": "reserve",
-    "slot": 499138,
-    "at": "2026-12-10T10:00:29.913Z"
+    "slot": 499139,
+    "at": "2026-12-10T11:00:23.260Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "A thoughtful constraint can spark better creativity than unlimited options ever do.",
-      "fingerprint": "96cf3fb8beb8596bb3e645d1d9f78c80cff36382f19b502ba33920874c52695d",
-      "source": "ai",
-      "slot": 498971,
-      "at": "2026-12-03T11:00:25.817Z"
-    },
     {
       "text": "Keep returning to the craft with beginner's curiosity even as your experience deepens.",
       "fingerprint": "78cdb415f79c22b070e718879103973f8fd18904d51078055cd65f900134886f",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499138,
       "at": "2026-12-10T10:00:29.913Z"
+    },
+    {
+      "text": "A slower week can still move the important work forward. Create a little evidence that the next step is possible.",
+      "fingerprint": "1c6132656e1d672176a91e0ab066c9d51bba8b7ce9e2d6c143971ce367d60942",
+      "source": "reserve",
+      "slot": 499139,
+      "at": "2026-12-10T11:00:23.260Z"
     }
   ],
   "used": [
@@ -3429,6 +3429,10 @@
     {
       "fingerprint": "1c565c194d8f1201cd9615344021efe2e3cf408743aada5e9ac497ffebf11889",
       "at": "2026-12-10T10:00:29.913Z"
+    },
+    {
+      "fingerprint": "1c6132656e1d672176a91e0ab066c9d51bba8b7ce9e2d6c143971ce367d60942",
+      "at": "2026-12-10T11:00:23.260Z"
     }
   ]
 }
