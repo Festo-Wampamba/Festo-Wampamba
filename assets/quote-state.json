@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T11:00:23.260Z",
+  "updatedAt": "2026-12-10T12:00:22.018Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "A slower week can still move the important work forward. Create a little evidence that the next step is possible.",
-    "fingerprint": "1c6132656e1d672176a91e0ab066c9d51bba8b7ce9e2d6c143971ce367d60942",
+    "text": "A small action can give a large intention somewhere to begin. Give yourself permission to make a thoughtful first attempt.",
+    "fingerprint": "1c790970fdb407d50a68ba70f747ce3ea5f7b533ef8527121c06c3fb49bc987c",
     "source": "reserve",
-    "slot": 499139,
-    "at": "2026-12-10T11:00:23.260Z"
+    "slot": 499140,
+    "at": "2026-12-10T12:00:22.018Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Keep returning to the craft with beginner's curiosity even as your experience deepens.",
-      "fingerprint": "78cdb415f79c22b070e718879103973f8fd18904d51078055cd65f900134886f",
-      "source": "ai",
-      "slot": 498972,
-      "at": "2026-12-03T12:00:30.430Z"
-    },
     {
       "text": "A thoughtful pause before replying often saves an entire afternoon of rework.",
       "fingerprint": "8c019ded4dfb605e3288df4717cc286a49c755708ad9c3831ec49eae56023b78",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499139,
       "at": "2026-12-10T11:00:23.260Z"
+    },
+    {
+      "text": "A small action can give a large intention somewhere to begin. Give yourself permission to make a thoughtful first attempt.",
+      "fingerprint": "1c790970fdb407d50a68ba70f747ce3ea5f7b533ef8527121c06c3fb49bc987c",
+      "source": "reserve",
+      "slot": 499140,
+      "at": "2026-12-10T12:00:22.018Z"
     }
   ],
   "used": [
@@ -3433,6 +3433,10 @@
     {
       "fingerprint": "1c6132656e1d672176a91e0ab066c9d51bba8b7ce9e2d6c143971ce367d60942",
       "at": "2026-12-10T11:00:23.260Z"
+    },
+    {
+      "fingerprint": "1c790970fdb407d50a68ba70f747ce3ea5f7b533ef8527121c06c3fb49bc987c",
+      "at": "2026-12-10T12:00:22.018Z"
     }
   ]
 }
