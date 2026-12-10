@@ -1,24 +1,17 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T04:00:22.217Z",
+  "updatedAt": "2026-12-10T05:00:34.982Z",
   "lastRefillAt": "2026-11-25T11:03:56.240Z",
   "current": {
-    "text": "Clarity tends to arrive after you start, not before. Let the next improvement be simple enough to repeat.",
-    "fingerprint": "1be0f78e487d18b3fee6120923b24062a9496b4ba196aab5448609099f46a32b",
+    "text": "Confidence follows repeated follow-through more reliably than praise. Set down the comparison long enough to hear your own priorities.",
+    "fingerprint": "1bfd8098aff6ce78334017a7d662b48c249870ee6dd090959478b9573962544e",
     "source": "reserve",
-    "slot": 499132,
-    "at": "2026-12-10T04:00:22.217Z"
+    "slot": 499133,
+    "at": "2026-12-10T05:00:34.982Z"
   },
   "pending": [],
   "recent": [
-    {
-      "text": "Make space for hobbies that expect nothing from you except enjoyment and presence.",
-      "fingerprint": "c4277f7c3e6137157a29f1bb844565a26a275c95f3100ec8606e3a78a915588c",
-      "source": "ai",
-      "slot": 498965,
-      "at": "2026-12-03T05:00:26.117Z"
-    },
     {
       "text": "Leave room in your week for unhurried thinking; that is where your clearest choices begin.",
       "fingerprint": "bcef7daf06006ea36e16ba7d0f04f5a6b48c726f0029132656374237bfa67c9f",
@@ -1187,6 +1180,13 @@
       "source": "reserve",
       "slot": 499132,
       "at": "2026-12-10T04:00:22.217Z"
+    },
+    {
+      "text": "Confidence follows repeated follow-through more reliably than praise. Set down the comparison long enough to hear your own priorities.",
+      "fingerprint": "1bfd8098aff6ce78334017a7d662b48c249870ee6dd090959478b9573962544e",
+      "source": "reserve",
+      "slot": 499133,
+      "at": "2026-12-10T05:00:34.982Z"
     }
   ],
   "used": [
@@ -3405,6 +3405,10 @@
     {
       "fingerprint": "1be0f78e487d18b3fee6120923b24062a9496b4ba196aab5448609099f46a32b",
       "at": "2026-12-10T04:00:22.217Z"
+    },
+    {
+      "fingerprint": "1bfd8098aff6ce78334017a7d662b48c249870ee6dd090959478b9573962544e",
+      "at": "2026-12-10T05:00:34.982Z"
     }
   ]
 }
