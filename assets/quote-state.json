@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T13:00:24.062Z",
+  "updatedAt": "2026-12-11T14:00:24.898Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Learning in public takes courage, but sharing your honest process helps others feel less alone.",
-    "fingerprint": "00877ef2db55fece30e6ddf1e7ace590c1cf28e3e824758a8f16fa3219a0a33b",
+    "text": "Consistent effort beats occasional intensity almost every time over a long career.",
+    "fingerprint": "9018855863ad18334ece661582e697ee406628b2eb2c83e43b50ccdc4a985e5d",
     "source": "ai",
-    "slot": 499165,
-    "at": "2026-12-11T13:00:24.062Z"
+    "slot": 499166,
+    "at": "2026-12-11T14:00:24.898Z"
   },
   "pending": [
-    {
-      "text": "Consistent effort beats occasional intensity almost every time over a long career.",
-      "fingerprint": "9018855863ad18334ece661582e697ee406628b2eb2c83e43b50ccdc4a985e5d",
-      "source": "ai"
-    },
     {
       "text": "Be patient with your learning curve; every expert once struggled with the setup steps.",
       "fingerprint": "15f2578b8aec710ef84bb8810930d3999fd89fb3936648adf655368c6bdf0730",
@@ -998,13 +993,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Slowing down for ten seconds to check the direction prevents running fast down the wrong road.",
-      "fingerprint": "f2cb8d924c6994231fd3da4af6dc89d882e971328274824cab788602f6e874d3",
-      "source": "ai",
-      "slot": 498998,
-      "at": "2026-12-04T14:00:26.068Z"
-    },
     {
       "text": "Clear expectations prevent far more conflict than heroic last-minute rescues ever solve.",
       "fingerprint": "596e6619a89b04e1e60cc3b13ad17a49cf9efd399e88bc42079d1174ede10c7d",
@@ -2173,6 +2161,13 @@
       "source": "ai",
       "slot": 499165,
       "at": "2026-12-11T13:00:24.062Z"
+    },
+    {
+      "text": "Consistent effort beats occasional intensity almost every time over a long career.",
+      "fingerprint": "9018855863ad18334ece661582e697ee406628b2eb2c83e43b50ccdc4a985e5d",
+      "source": "ai",
+      "slot": 499166,
+      "at": "2026-12-11T14:00:24.898Z"
     }
   ],
   "used": [
@@ -4523,6 +4518,10 @@
     {
       "fingerprint": "00877ef2db55fece30e6ddf1e7ace590c1cf28e3e824758a8f16fa3219a0a33b",
       "at": "2026-12-11T13:00:24.062Z"
+    },
+    {
+      "fingerprint": "9018855863ad18334ece661582e697ee406628b2eb2c83e43b50ccdc4a985e5d",
+      "at": "2026-12-11T14:00:24.898Z"
     }
   ]
 }
