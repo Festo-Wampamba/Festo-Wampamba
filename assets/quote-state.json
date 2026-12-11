@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T22:00:27.980Z",
+  "updatedAt": "2026-12-11T23:00:29.771Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Silence your phone for an hour and notice how much lighter your mental load immediately feels.",
-    "fingerprint": "e7a78bd545b5e15c488bec27417e0984b9763a88cad795685dca7482e498607b",
+    "text": "Keep a simple log of completed tasks so you can see how much ground you actually covered.",
+    "fingerprint": "db19a4067443d7de5e14b8fec6525776fa4dddc59747b276fa265e9d74a65742",
     "source": "ai",
-    "slot": 499174,
-    "at": "2026-12-11T22:00:27.980Z"
+    "slot": 499175,
+    "at": "2026-12-11T23:00:29.771Z"
   },
   "pending": [
-    {
-      "text": "Keep a simple log of completed tasks so you can see how much ground you actually covered.",
-      "fingerprint": "db19a4067443d7de5e14b8fec6525776fa4dddc59747b276fa265e9d74a65742",
-      "source": "ai"
-    },
     {
       "text": "When everything feels urgent, pick one thing that reduces tomorrow's friction.",
       "fingerprint": "466e2d199ec7871587af58295884b6cbbec6cf3d5cccb6dd4f459f63154d8217",
@@ -953,13 +948,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "If a commitment no longer fits your season, renegotiate it honestly instead of quietly fading.",
-      "fingerprint": "aafd9b6b008cfb06df4c28298c75e4c30023e36c8dab3201ea456b7f3ad9ba2e",
-      "source": "ai",
-      "slot": 499007,
-      "at": "2026-12-04T23:00:27.282Z"
-    },
     {
       "text": "Careful verification takes minutes; repairing rushed work can take days.",
       "fingerprint": "444d6493ccfcf68e35d3c8c08e85d4e9256c7e0eacc01153eb0010e64035f337",
@@ -2128,6 +2116,13 @@
       "source": "ai",
       "slot": 499174,
       "at": "2026-12-11T22:00:27.980Z"
+    },
+    {
+      "text": "Keep a simple log of completed tasks so you can see how much ground you actually covered.",
+      "fingerprint": "db19a4067443d7de5e14b8fec6525776fa4dddc59747b276fa265e9d74a65742",
+      "source": "ai",
+      "slot": 499175,
+      "at": "2026-12-11T23:00:29.771Z"
     }
   ],
   "used": [
@@ -4514,6 +4509,10 @@
     {
       "fingerprint": "e7a78bd545b5e15c488bec27417e0984b9763a88cad795685dca7482e498607b",
       "at": "2026-12-11T22:00:27.980Z"
+    },
+    {
+      "fingerprint": "db19a4067443d7de5e14b8fec6525776fa4dddc59747b276fa265e9d74a65742",
+      "at": "2026-12-11T23:00:29.771Z"
     }
   ]
 }
