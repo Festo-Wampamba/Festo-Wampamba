@@ -1,22 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 36 36" role="img" aria-label="Random Quotes icon">
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 36 36" role="img" aria-label="Random Quotes icon">
   <title>Festo's Random Quotes</title>
   <defs>
     <linearGradient id="hi-bg-quotes-light" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f4f2ea"/>
+      <stop offset="100%" stop-color="#f3f0e6"/>
     </linearGradient>
     <linearGradient id="qt-g-light" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#d99b18"/>
+      <stop offset="0%" stop-color="#e0a016"/>
       <stop offset="100%" stop-color="#b88414"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="32" height="32" rx="8.5" fill="url(#hi-bg-quotes-light)" stroke="#d8d4c8" stroke-width="1.2"/>
-  <path d="M9.2 19.6 C9.2 14.6 11.8 11.4 15.8 10.4 L16.6 12.6 C14.1 13.4 13.0 15.2 12.9 17.2 H15.8 V23.4 H9.2 Z" fill="url(#qt-g-light)"/>
-  <path d="M19.2 19.6 C19.2 14.6 21.8 11.4 25.8 10.4 L26.6 12.6 C24.1 13.4 23.0 15.2 22.9 17.2 H25.8 V23.4 H19.2 Z" fill="url(#qt-g-light)"/>
-  <line x1="9.2" y1="27.4" x2="26.6" y2="27.4" stroke="#0284c7" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="18" stroke-dashoffset="18">
-    <animate attributeName="stroke-dashoffset" values="18;0;0;18" keyTimes="0;0.45;0.82;1" dur="3s" repeatCount="indefinite"/>
-  </line>
-  <path d="M27.6 6.0 L28.3 8.1 L30.4 8.8 L28.3 9.5 L27.6 11.6 L26.9 9.5 L24.8 8.8 L26.9 8.1 Z" fill="#d99b18">
-    <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" repeatCount="indefinite"/>
-  </path>
+  <rect x="1.2" y="1.2" width="33.6" height="33.6" rx="8.5" fill="url(#hi-bg-quotes-light)" stroke="#d5d0c3" stroke-width="1.25"/>
+  <g transform="translate(18 18) scale(1.1) translate(-18 -18)">
+    <path d="M8.6 19.8 C8.6 14.4 11.4 11.0 15.8 9.9 L16.7 12.2 C14.0 13.1 12.8 15.0 12.7 17.2 H15.8 V23.8 H8.6 Z" fill="url(#qt-g-light)"/>
+    <path d="M19.2 19.8 C19.2 14.4 22.0 11.0 26.4 9.9 L27.3 12.2 C24.6 13.1 23.4 15.0 23.3 17.2 H26.4 V23.8 H19.2 Z" fill="url(#qt-g-light)"/>
+    <line x1="8.6" y1="28.0" x2="27.2" y2="28.0" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="19" stroke-dashoffset="19">
+      <animate attributeName="stroke-dashoffset" values="19;0;0;19" keyTimes="0;0.45;0.82;1" dur="3s" repeatCount="indefinite"/>
+    </line>
+    <path d="M27.8 5.4 L28.6 7.8 L31.0 8.6 L28.6 9.4 L27.8 11.8 L27.0 9.4 L24.6 8.6 L27.0 7.8 Z" fill="#e0a016">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
 </svg>
