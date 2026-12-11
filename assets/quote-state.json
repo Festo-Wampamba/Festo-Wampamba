@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T09:00:27.578Z",
+  "updatedAt": "2026-12-11T10:00:31.924Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "A cluttered workspace often mirrors a cluttered mind; clear one corner and see how your focus shifts.",
-    "fingerprint": "1a00b39c47153664861a8eace456fc9318a3c6c71af2938e74ca43f40d68be5c",
+    "text": "Real progress often looks like removing friction rather than adding more hours to your schedule.",
+    "fingerprint": "0ad51b03d52c0f2242a98c56681afb4339234da497fb589e5c776cfff71c2d96",
     "source": "ai",
-    "slot": 499161,
-    "at": "2026-12-11T09:00:27.578Z"
+    "slot": 499162,
+    "at": "2026-12-11T10:00:31.924Z"
   },
   "pending": [
-    {
-      "text": "Real progress often looks like removing friction rather than adding more hours to your schedule.",
-      "fingerprint": "0ad51b03d52c0f2242a98c56681afb4339234da497fb589e5c776cfff71c2d96",
-      "source": "ai"
-    },
     {
       "text": "True productivity is finishing what matters most, not checking off the longest list of trivial tasks.",
       "fingerprint": "ae43f5b87f332256f5b58588fcb470edb7dfb79a7ab88fe7aa6e3861228b8c83",
@@ -1018,13 +1013,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Learning to ask better follow-up questions unlocks depth faster than trying to memorize everything.",
-      "fingerprint": "d6416f2f634dcc2fc207710015b54d482b12b36ee5e5daa1af3f0c56744e70bf",
-      "source": "ai",
-      "slot": 498994,
-      "at": "2026-12-04T10:00:29.584Z"
-    },
     {
       "text": "You can care deeply about the outcome while staying calm about the next step.",
       "fingerprint": "cd2565a3d4325519f6c330fcb237434f846b420fe33e6bff6ea977822a278b91",
@@ -2193,6 +2181,13 @@
       "source": "ai",
       "slot": 499161,
       "at": "2026-12-11T09:00:27.578Z"
+    },
+    {
+      "text": "Real progress often looks like removing friction rather than adding more hours to your schedule.",
+      "fingerprint": "0ad51b03d52c0f2242a98c56681afb4339234da497fb589e5c776cfff71c2d96",
+      "source": "ai",
+      "slot": 499162,
+      "at": "2026-12-11T10:00:31.924Z"
     }
   ],
   "used": [
@@ -4527,6 +4522,10 @@
     {
       "fingerprint": "1a00b39c47153664861a8eace456fc9318a3c6c71af2938e74ca43f40d68be5c",
       "at": "2026-12-11T09:00:27.578Z"
+    },
+    {
+      "fingerprint": "0ad51b03d52c0f2242a98c56681afb4339234da497fb589e5c776cfff71c2d96",
+      "at": "2026-12-11T10:00:31.924Z"
     }
   ]
 }
