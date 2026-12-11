@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T12:00:25.220Z",
+  "updatedAt": "2026-12-11T13:00:24.062Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "The clearest thinkers are rarely the loudest; they are the ones who take time to test their assumptions.",
-    "fingerprint": "e250256ed9e7565a3984040c0e1b0b0836cdcd794b4e8716d7092638bc69903b",
+    "text": "Learning in public takes courage, but sharing your honest process helps others feel less alone.",
+    "fingerprint": "00877ef2db55fece30e6ddf1e7ace590c1cf28e3e824758a8f16fa3219a0a33b",
     "source": "ai",
-    "slot": 499164,
-    "at": "2026-12-11T12:00:25.220Z"
+    "slot": 499165,
+    "at": "2026-12-11T13:00:24.062Z"
   },
   "pending": [
-    {
-      "text": "Learning in public takes courage, but sharing your honest process helps others feel less alone.",
-      "fingerprint": "00877ef2db55fece30e6ddf1e7ace590c1cf28e3e824758a8f16fa3219a0a33b",
-      "source": "ai"
-    },
     {
       "text": "Consistent effort beats occasional intensity almost every time over a long career.",
       "fingerprint": "9018855863ad18334ece661582e697ee406628b2eb2c83e43b50ccdc4a985e5d",
@@ -1003,13 +998,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Notice the people whose quiet work makes your day easier and thank them specifically.",
-      "fingerprint": "abcb43c60f60064f62028bc18604501dd9f82acf59b6c22dc1e9ce5d30070b4d",
-      "source": "ai",
-      "slot": 498997,
-      "at": "2026-12-04T13:00:30.713Z"
-    },
     {
       "text": "Slowing down for ten seconds to check the direction prevents running fast down the wrong road.",
       "fingerprint": "f2cb8d924c6994231fd3da4af6dc89d882e971328274824cab788602f6e874d3",
@@ -2178,6 +2166,13 @@
       "source": "ai",
       "slot": 499164,
       "at": "2026-12-11T12:00:25.220Z"
+    },
+    {
+      "text": "Learning in public takes courage, but sharing your honest process helps others feel less alone.",
+      "fingerprint": "00877ef2db55fece30e6ddf1e7ace590c1cf28e3e824758a8f16fa3219a0a33b",
+      "source": "ai",
+      "slot": 499165,
+      "at": "2026-12-11T13:00:24.062Z"
     }
   ],
   "used": [
@@ -4524,6 +4519,10 @@
     {
       "fingerprint": "e250256ed9e7565a3984040c0e1b0b0836cdcd794b4e8716d7092638bc69903b",
       "at": "2026-12-11T12:00:25.220Z"
+    },
+    {
+      "fingerprint": "00877ef2db55fece30e6ddf1e7ace590c1cf28e3e824758a8f16fa3219a0a33b",
+      "at": "2026-12-11T13:00:24.062Z"
     }
   ]
 }
