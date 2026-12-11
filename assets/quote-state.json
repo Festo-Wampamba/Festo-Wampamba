@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T11:00:35.493Z",
+  "updatedAt": "2026-12-11T12:00:25.220Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "True productivity is finishing what matters most, not checking off the longest list of trivial tasks.",
-    "fingerprint": "ae43f5b87f332256f5b58588fcb470edb7dfb79a7ab88fe7aa6e3861228b8c83",
+    "text": "The clearest thinkers are rarely the loudest; they are the ones who take time to test their assumptions.",
+    "fingerprint": "e250256ed9e7565a3984040c0e1b0b0836cdcd794b4e8716d7092638bc69903b",
     "source": "ai",
-    "slot": 499163,
-    "at": "2026-12-11T11:00:35.493Z"
+    "slot": 499164,
+    "at": "2026-12-11T12:00:25.220Z"
   },
   "pending": [
-    {
-      "text": "The clearest thinkers are rarely the loudest; they are the ones who take time to test their assumptions.",
-      "fingerprint": "e250256ed9e7565a3984040c0e1b0b0836cdcd794b4e8716d7092638bc69903b",
-      "source": "ai"
-    },
     {
       "text": "Learning in public takes courage, but sharing your honest process helps others feel less alone.",
       "fingerprint": "00877ef2db55fece30e6ddf1e7ace590c1cf28e3e824758a8f16fa3219a0a33b",
@@ -1008,13 +1003,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Make space for quiet reflection each week so your speed never outruns your direction.",
-      "fingerprint": "0fa294b898f7a41dd8110d19d04e1f61c8b09fa159747fac00d7423289daccf6",
-      "source": "ai",
-      "slot": 498996,
-      "at": "2026-12-04T12:00:28.719Z"
-    },
     {
       "text": "Notice the people whose quiet work makes your day easier and thank them specifically.",
       "fingerprint": "abcb43c60f60064f62028bc18604501dd9f82acf59b6c22dc1e9ce5d30070b4d",
@@ -2183,6 +2171,13 @@
       "source": "ai",
       "slot": 499163,
       "at": "2026-12-11T11:00:35.493Z"
+    },
+    {
+      "text": "The clearest thinkers are rarely the loudest; they are the ones who take time to test their assumptions.",
+      "fingerprint": "e250256ed9e7565a3984040c0e1b0b0836cdcd794b4e8716d7092638bc69903b",
+      "source": "ai",
+      "slot": 499164,
+      "at": "2026-12-11T12:00:25.220Z"
     }
   ],
   "used": [
@@ -4525,6 +4520,10 @@
     {
       "fingerprint": "ae43f5b87f332256f5b58588fcb470edb7dfb79a7ab88fe7aa6e3861228b8c83",
       "at": "2026-12-11T11:00:35.493Z"
+    },
+    {
+      "fingerprint": "e250256ed9e7565a3984040c0e1b0b0836cdcd794b4e8716d7092638bc69903b",
+      "at": "2026-12-11T12:00:25.220Z"
     }
   ]
 }
