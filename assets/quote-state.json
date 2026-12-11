@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T20:00:26.686Z",
+  "updatedAt": "2026-12-11T21:00:29.990Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "You can care deeply about your craft without letting it consume every quiet hour of your evening.",
-    "fingerprint": "a8ccd8c23c2bcd913c2c755b32c4f9d82778e363b63a19f4ba2936a3ce8a0f45",
+    "text": "Curiosity thrives when you stop trying to look smart and start asking the simple questions.",
+    "fingerprint": "59c27019850fba7974d191fa116a9c9487952f75123817688674dfa646a08b8c",
     "source": "ai",
-    "slot": 499172,
-    "at": "2026-12-11T20:00:26.686Z"
+    "slot": 499173,
+    "at": "2026-12-11T21:00:29.990Z"
   },
   "pending": [
-    {
-      "text": "Curiosity thrives when you stop trying to look smart and start asking the simple questions.",
-      "fingerprint": "59c27019850fba7974d191fa116a9c9487952f75123817688674dfa646a08b8c",
-      "source": "ai"
-    },
     {
       "text": "Silence your phone for an hour and notice how much lighter your mental load immediately feels.",
       "fingerprint": "e7a78bd545b5e15c488bec27417e0984b9763a88cad795685dca7482e498607b",
@@ -963,13 +958,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "The craft you care about deserves patience when progress feels invisible.",
-      "fingerprint": "228b5d28e3c03e979ef3ebfdd2d2c0ac3fd4166057d365348cab6966f9c4fa45",
-      "source": "ai",
-      "slot": 499005,
-      "at": "2026-12-04T21:00:26.252Z"
-    },
     {
       "text": "A curious mindset ages far better than the need to always look like the smartest person present.",
       "fingerprint": "d0066849ab92f6fed3387917ad5774405ca89f5a78567f72ef1f9e4a2ce10346",
@@ -2138,6 +2126,13 @@
       "source": "ai",
       "slot": 499172,
       "at": "2026-12-11T20:00:26.686Z"
+    },
+    {
+      "text": "Curiosity thrives when you stop trying to look smart and start asking the simple questions.",
+      "fingerprint": "59c27019850fba7974d191fa116a9c9487952f75123817688674dfa646a08b8c",
+      "source": "ai",
+      "slot": 499173,
+      "at": "2026-12-11T21:00:29.990Z"
     }
   ],
   "used": [
@@ -4516,6 +4511,10 @@
     {
       "fingerprint": "a8ccd8c23c2bcd913c2c755b32c4f9d82778e363b63a19f4ba2936a3ce8a0f45",
       "at": "2026-12-11T20:00:26.686Z"
+    },
+    {
+      "fingerprint": "59c27019850fba7974d191fa116a9c9487952f75123817688674dfa646a08b8c",
+      "at": "2026-12-11T21:00:29.990Z"
     }
   ]
 }
