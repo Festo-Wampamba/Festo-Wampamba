@@ -1,5 +1,6 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { escape, replaceBlock } from './profile-card-ui.mjs';
+import { headingIconPicture } from './heading-icons.mjs';
 
 const root = new URL('../', import.meta.url), output = new URL('assets/tech/', root);
 const catalog = JSON.parse(await readFile(new URL('catalog.json', output), 'utf8'));
@@ -19,7 +20,7 @@ for (const badge of catalog) {
   if (!groups.has(badge.group)) groups.set(badge.group, []);
   groups.get(badge.group).push(`<img src="./assets/tech/${badge.id}.svg?v=rounded-v1" alt="${escape(badge.label)}" width="${width}" height="36" />`);
 }
-const content = `## 💻 Tech Stacks\n\n${[...groups].map(([name, badges]) => `#### ${name}\n\n<div>\n<p>${badges.join(' ')}</p>\n</div>`).join('\n\n')}`;
+const content = `## ${headingIconPicture('tech')} Tech Stacks\n\n${[...groups].map(([name, badges]) => `#### ${name}\n\n<div>\n<p>${badges.join(' ')}</p>\n</div>`).join('\n\n')}`;
 const path = new URL('README.md', root), readme = await readFile(path, 'utf8');
 const start = '<!-- PROFILE-TECH:START -->', end = '<!-- PROFILE-TECH:END -->';
 let next;

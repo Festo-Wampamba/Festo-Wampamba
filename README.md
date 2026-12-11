@@ -39,7 +39,7 @@
 ---
 
 <!-- PROFILE-ABOUT:START -->
-## 👨‍💻 About Me
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/about-dark.svg?v=icons-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/about-light.svg?v=icons-v1" /><img src="./assets/icons/about-dark.svg?v=icons-v1" alt="About Me icon" width="26" height="26" /></picture> About Me
 
 <div>
 <p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/about/education-dark-compact.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/about/education-light-compact.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/about/education-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/about/education-light.svg" /><img src="./assets/about/education-dark.svg" alt="EDUCATION: Business Computing. BBC student at Makerere University Business School" width="400" /></picture> <a href="https://github.com/Festo-Wampamba/kore-standards"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/about/building-dark-compact.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/about/building-light-compact.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/about/building-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/about/building-light.svg" /><img src="./assets/about/building-dark.svg" alt="BUILDING: Kore Standards. Lead Developer. Building innovative, industry-standard software." width="400" /></picture></a></p>
@@ -47,7 +47,7 @@
 <p><a href="mailto:festotechug@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about/email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/about/email-light.svg" /><img src="./assets/about/email-dark.svg" alt="Email: festotechug@gmail.com" width="280" /></picture></a></p>
 </div>
 
-### 🤝 Connect with me
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/connect-dark.svg?v=icons-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/connect-light.svg?v=icons-v1" /><img src="./assets/icons/connect-dark.svg?v=icons-v1" alt="Modern connecting hands icon" width="24" height="24" /></picture> Connect with me
 
 <div>
 <p><a href="https://twitter.com/festo_techug"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about/x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/about/x-light.svg" /><img src="./assets/about/x-dark.svg" alt="X" width="82" /></picture></a> <a href="https://www.linkedin.com/in/festoug/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about/linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/about/linkedin-light.svg" /><img src="./assets/about/linkedin-dark.svg" alt="LinkedIn" width="132" /></picture></a> <a href="https://festoug.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about/website-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/about/website-light.svg" /><img src="./assets/about/website-dark.svg" alt="Website" width="128" /></picture></a> <a href="https://www.youtube.com/channel/UCSiPOa3Vowwi42t1BysexmQ"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about/youtube-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/about/youtube-light.svg" /><img src="./assets/about/youtube-dark.svg" alt="YouTube" width="132" /></picture></a></p>
@@ -58,7 +58,7 @@
 ---
 
 <!-- PROFILE-SHOWCASE:START -->
-## 📂 Project Showcase
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/showcase-dark.svg?v=icons-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/showcase-light.svg?v=icons-v1" /><img src="./assets/icons/showcase-dark.svg?v=icons-v1" alt="Project Showcase window icon" width="26" height="26" /></picture> Project Showcase
 
 <div>
 <p><a href="https://github.com/Festo-Wampamba/kore-standards"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/showcase/kore-dark-compact.svg?v=kore-logo-v1" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/showcase/kore-light-compact.svg?v=kore-logo-v1" /><source media="(prefers-color-scheme: dark)" srcset="./assets/showcase/kore-dark.svg?v=kore-logo-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/showcase/kore-light.svg?v=kore-logo-v1" /><img src="./assets/showcase/kore-dark.svg?v=kore-logo-v1" alt="Kore Standards: An AI-powered agentic job matching system connecting talent to the right opportunities. Next.js, Postgres, AI. View repository" width="400" /></picture></a> <a href="https://www.youtube.com/channel/UCSiPOa3Vowwi42t1BysexmQ?sub_confirmation=1"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/showcase/mastery-dark-compact.svg?v=eim-brand-v5" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/showcase/mastery-light-compact.svg?v=eim-brand-v5" /><source media="(prefers-color-scheme: dark)" srcset="./assets/showcase/mastery-dark.svg?v=eim-brand-v5" /><source media="(prefers-color-scheme: light)" srcset="./assets/showcase/mastery-light.svg?v=eim-brand-v5" /><img src="./assets/showcase/mastery-dark.svg?v=eim-brand-v5" alt="Enterprise IT Mastery: Practical tutorials on DevOps, networking and system administration. Learn, build and put your skills to work. DevOps, Networking, SysAdmin. Subscribe to channel" width="400" /></picture></a></p>
@@ -67,7 +67,9 @@
 
 ---
 
-### 📺 Featured YouTube Videos
+<!-- YOUTUBE-HEADING:START -->
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/youtube-dark.svg?v=icons-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/youtube-light.svg?v=icons-v1" /><img src="./assets/icons/youtube-dark.svg?v=icons-v1" alt="Dynamic YouTube Videos icon" width="24" height="24" /></picture> Featured YouTube Videos
+<!-- YOUTUBE-HEADING:END -->
 
 <!-- BEGIN YOUTUBE-CARDS -->
 <div>
@@ -83,12 +85,12 @@
 ---
 
 <!-- PROFILE-TECH:START -->
-## 💻 Tech Stacks
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/tech-dark.svg?v=icons-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/tech-light.svg?v=icons-v1" /><img src="./assets/icons/tech-dark.svg?v=icons-v1" alt="Layered Tech Stacks icon" width="26" height="26" /></picture> Tech Stacks
 
 #### Languages
 
 <div>
-<p><img src="./assets/tech/python.svg?v=rounded-v1" alt="Python" width="94" height="36" /> <img src="./assets/tech/typescript.svg?v=rounded-v1" alt="TypeScript" width="120" height="36" /> <img src="./assets/tech/javascript.svg?v=rounded-v1" alt="JavaScript" width="118" height="36" /> <img src="./assets/tech/shell-script.svg?v=rounded-v1" alt="Shell Script" width="122" height="36" /> <img src="./assets/tech/cplusplus.svg?v=rounded-v1" alt="C++" width="75" height="36" /></p>
+<p><img src="./assets/tech/python.svg?v=rounded-v1" alt="Python" width="94" height="36" /> <img src="./assets/tech/typescript.svg?v=rounded-v1" alt="TypeScript" width="120" height="36" /> <img src="./assets/tech/javascript.svg?v=rounded-v1" alt="JavaScript" width="118" height="36" /> <img src="./assets/tech/shell-script.svg?v=rounded-v1" alt="Shell Script" width="122" height="36" /> <img src="./assets/tech/php.svg?v=rounded-v1" alt="PHP" width="75" height="36" /> <img src="./assets/tech/cplusplus.svg?v=rounded-v1" alt="C++" width="75" height="36" /></p>
 </div>
 
 #### Frameworks & Libraries
@@ -106,7 +108,7 @@
 #### Database & Storage
 
 <div>
-<p><img src="./assets/tech/mysql.svg?v=rounded-v1" alt="MySQL" width="95" height="36" /> <img src="./assets/tech/postgresql.svg?v=rounded-v1" alt="PostgreSQL" width="126" height="36" /> <img src="./assets/tech/neon.svg?v=rounded-v1" alt="Neon" width="82" height="36" /> <img src="./assets/tech/drizzle-orm.svg?v=rounded-v1" alt="Drizzle ORM" width="93" height="36" /></p>
+<p><img src="./assets/tech/mysql.svg?v=rounded-v1" alt="MySQL" width="95" height="36" /> <img src="./assets/tech/postgresql.svg?v=rounded-v1" alt="PostgreSQL" width="126" height="36" /> <img src="./assets/tech/neon.svg?v=rounded-v1" alt="Neon" width="82" height="36" /> <img src="./assets/tech/mariadb.svg?v=rounded-v1" alt="MariaDB" width="103" height="36" /> <img src="./assets/tech/drizzle-orm.svg?v=rounded-v1" alt="Drizzle ORM" width="93" height="36" /></p>
 </div>
 
 #### Hosting & Servers
@@ -122,14 +124,16 @@
 </div>
 <!-- PROFILE-TECH:END -->
 
-### 📦 Top Repositories
+<!-- REPOS-HEADING:START -->
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/repos-dark.svg?v=icons-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/repos-light.svg?v=icons-v1" /><img src="./assets/icons/repos-dark.svg?v=icons-v1" alt="Top Repositories icon" width="24" height="24" /></picture> Top Repositories
+<!-- REPOS-HEADING:END -->
 
 <a href="https://github.com/Festo-Wampamba/kore-standards"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/stars/Festo-Wampamba/kore-standards.svg?variant=secondary&amp;mode=dark"><img alt="kore-standards ⭐ 3" src="https://www.shieldcn.dev/github/stars/Festo-Wampamba/kore-standards.svg?variant=secondary&amp;mode=light"></picture></a>
 
 ---
 
 <!-- PROFILE-COFFEE:START -->
-### ☕ Support my work
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/support-dark.svg?v=icons-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/support-light.svg?v=icons-v1" /><img src="./assets/icons/support-dark.svg?v=icons-v1" alt="Support my work coffee icon" width="24" height="24" /></picture> Support my work
 
 <div>
 <p><a href="https://www.buymeacoffee.com/festoug"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/support/coffee-dark-compact.gif?v=coffee-3d-v1" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/support/coffee-light-compact.gif?v=coffee-3d-v1" /><source media="(prefers-color-scheme: dark)" srcset="./assets/support/coffee-dark.gif?v=coffee-3d-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/support/coffee-light.gif?v=coffee-3d-v1" /><img src="./assets/support/coffee-dark.gif?v=coffee-3d-v1" alt="Buy me a coffee: animated 3D purchase to freshly served coffee card supporting tutorials and projects" width="400" /></picture></a></p>
@@ -168,7 +172,9 @@
 
 ---
 
-### ✍️ Festo's Random Quotes
+<!-- QUOTES-HEADING:START -->
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/quotes-dark.svg?v=icons-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/quotes-light.svg?v=icons-v1" /><img src="./assets/icons/quotes-dark.svg?v=icons-v1" alt="Random Quotes icon" width="24" height="24" /></picture> Festo's Random Quotes
+<!-- QUOTES-HEADING:END -->
 <div align="left">
   <picture>
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=vertical&amp;theme=dark&amp;quoteColor=e6edf3&amp;authorColor=e5c565&amp;backgroundColor=161b22&amp;symbolColor=30363d&amp;border=true" />
@@ -200,7 +206,7 @@
 <p><a href="https://github.com/Festo-Wampamba?tab=repositories"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/support/star-dark-compact.svg?v=glass-v1" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/support/star-light-compact.svg?v=glass-v1" /><source media="(prefers-color-scheme: dark)" srcset="./assets/support/star-dark.svg?v=glass-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/support/star-light.svg?v=glass-v1" /><img src="./assets/support/star-dark.svg?v=glass-v1" alt="Show some love by starring my repositories" width="400" /></picture></a></p>
 </div>
 
-## 💰 Support me by sponsoring my projects
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/sponsor-dark.svg?v=icons-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/sponsor-light.svg?v=icons-v1" /><img src="./assets/icons/sponsor-dark.svg?v=icons-v1" alt="Sponsor my projects heart icon" width="26" height="26" /></picture> Support me by sponsoring my projects
 
 <div>
 <p><a href="https://paypal.me/festo12"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/support/paypal-dark-compact.svg?v=glass-v1" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/support/paypal-light-compact.svg?v=glass-v1" /><source media="(prefers-color-scheme: dark)" srcset="./assets/support/paypal-dark.svg?v=glass-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/support/paypal-light.svg?v=glass-v1" /><img src="./assets/support/paypal-dark.svg?v=glass-v1" alt="Support my projects with PayPal" width="264" /></picture></a> <a href="https://ko-fi.com/festo"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/support/kofi-dark-compact.svg?v=glass-v1" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/support/kofi-light-compact.svg?v=glass-v1" /><source media="(prefers-color-scheme: dark)" srcset="./assets/support/kofi-dark.svg?v=glass-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/support/kofi-light.svg?v=glass-v1" /><img src="./assets/support/kofi-dark.svg?v=glass-v1" alt="Support my projects with Ko-fi" width="264" /></picture></a> <a href="https://patreon.com/SoftwareEngineer960"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/support/patreon-dark-compact.svg?v=glass-v1" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/support/patreon-light-compact.svg?v=glass-v1" /><source media="(prefers-color-scheme: dark)" srcset="./assets/support/patreon-dark.svg?v=glass-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/support/patreon-light.svg?v=glass-v1" /><img src="./assets/support/patreon-dark.svg?v=glass-v1" alt="Support my projects with Patreon" width="264" /></picture></a></p>
