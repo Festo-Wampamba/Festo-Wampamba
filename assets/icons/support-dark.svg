@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 36 36" role="img" aria-label="Support my work coffee icon">
+  <title>Support my work</title>
+  <defs>
+    <linearGradient id="hi-bg-support-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c2430"/>
+      <stop offset="100%" stop-color="#0f141c"/>
+    </linearGradient>
+    <linearGradient id="sp-cup-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe28a"/>
+      <stop offset="100%" stop-color="#e5c565"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="32" height="32" rx="8.5" fill="url(#hi-bg-support-dark)" stroke="#303a47" stroke-width="1.2"/>
+  <path d="M13.4 13.2 C12.4 11.2 14.4 9.6 13.4 7.6" fill="none" stroke="#ffe28a" stroke-width="1.5" stroke-linecap="round">
+    <animate attributeName="opacity" values="0.25;0.95;0.25" dur="2.2s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="0 1;0 -1.2;0 1" dur="2.2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M18.2 12.8 C17.2 10.6 19.2 9.0 18.2 6.8" fill="none" stroke="#e5c565" stroke-width="1.5" stroke-linecap="round">
+    <animate attributeName="opacity" values="0.9;0.25;0.9" dur="2.2s" begin="0.45s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="0 1;0 -1.4;0 1" dur="2.2s" begin="0.45s" repeatCount="indefinite"/>
+  </path>
+  <path d="M9.5 15.2 H22.8 V21.4 C22.8 24.8 20.1 27.2 16.15 27.2 C12.2 27.2 9.5 24.8 9.5 21.4 Z" fill="url(#sp-cup-dark)"/>
+  <path d="M22.8 17.0 H25.2 C26.8 17.0 27.8 18.1 27.8 19.7 C27.8 21.3 26.8 22.4 25.2 22.4 H22.8" fill="none" stroke="#e5c565" stroke-width="2" stroke-linecap="round"/>
+  <line x1="8.2" y1="29.2" x2="25.2" y2="29.2" stroke="#ffe28a" stroke-width="1.9" stroke-linecap="round"/>
+</svg>

@@ -1,6 +1,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { palettes } from './palette.mjs';
 import { escape, wrap, textLines, cardFrame, picture, replaceBlock } from './profile-card-ui.mjs';
+import { headingIconPicture } from './heading-icons.mjs';
 
 const root = new URL('../', import.meta.url), output = new URL('assets/support/', root);
 const logos = JSON.parse(await readFile(new URL('logos.json', output), 'utf8'));
@@ -35,8 +36,8 @@ const coffeePicture = (alt, revision = 'coffee-3d-v1', width = 400) => {
   return `<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="${src('dark', true)}" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="${src('light', true)}" /><source media="(prefers-color-scheme: dark)" srcset="${src('dark')}" /><source media="(prefers-color-scheme: light)" srcset="${src('light')}" /><img src="${src('dark')}" alt="${escape(alt)}" width="${width}" /></picture>`;
 };
 const link = (item, width = 400) => `<a href="${item.href}">${item.id === 'coffee' ? coffeePicture('Buy me a coffee: animated 3D purchase to freshly served coffee card supporting tutorials and projects', 'coffee-3d-v1', width) : picture('support', item.id, item.id === 'star' ? 'Show some love by starring my repositories' : `Support my projects with ${item.title}`, 'glass-v1', width)}</a>`;
-const coffeeBlock = `### ☕ Support my work\n\n<div>\n<p>${link(coffee)}</p>\n</div>`;
-const sponsorBlock = `<div>\n<p>${link(star)}</p>\n</div>\n\n## 💰 Support me by sponsoring my projects\n\n<div>\n<p>${sponsors.map(item => link(item, 264)).join(' ')}</p>\n</div>`;
+const coffeeBlock = `### ${headingIconPicture('support')} Support my work\n\n<div>\n<p>${link(coffee)}</p>\n</div>`;
+const sponsorBlock = `<div>\n<p>${link(star)}</p>\n</div>\n\n## ${headingIconPicture('sponsor')} Support me by sponsoring my projects\n\n<div>\n<p>${sponsors.map(item => link(item, 264)).join(' ')}</p>\n</div>`;
 const path = new URL('README.md', root);
 let readme = await readFile(path, 'utf8');
 for (const [id, content, original] of [

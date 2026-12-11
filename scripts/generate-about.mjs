@@ -1,5 +1,6 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { palettes } from './palette.mjs';
+import { headingIconPicture } from './heading-icons.mjs';
 
 const cards = [
   { id: 'education', label: 'EDUCATION', title: 'Business Computing', body: 'BBC student at Makerere University Business School', icon: 'book' },
@@ -58,7 +59,7 @@ function picture(id, alt, width, compact = false) {
   return `<picture>${compact ? `<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="${src('dark', true)}" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="${src('light', true)}" />` : ''}<source media="(prefers-color-scheme: dark)" srcset="${src('dark')}" /><source media="(prefers-color-scheme: light)" srcset="${src('light')}" /><img src="${src('dark')}" alt="${escape(alt)}" width="${width}" /></picture>`;
 }
 const cardHtml = card => { const image = picture(card.id, `${card.label}: ${card.title}. ${card.body}`, 400, true); return card.href ? `<a href="${card.href}">${image}</a>` : image; };
-const block = `## 👨‍💻 About Me\n\n<div>\n<p>${cards.slice(0, 2).map(cardHtml).join(' ')}</p>\n<p>${cards.slice(2).map(cardHtml).join(' ')}</p>\n<p><a href="mailto:${email}">${picture('email', 'Email: ' + email, 280)}</a></p>\n</div>\n\n### 🤝 Connect with me\n\n<div>\n<p>${socials.map(item => `<a href="${item.href}">${picture(item.id, item.label, item.width)}</a>`).join(' ')}</p>\n</div>`;
+const block = `## ${headingIconPicture('about')} About Me\n\n<div>\n<p>${cards.slice(0, 2).map(cardHtml).join(' ')}</p>\n<p>${cards.slice(2).map(cardHtml).join(' ')}</p>\n<p><a href="mailto:${email}">${picture('email', 'Email: ' + email, 280)}</a></p>\n</div>\n\n### ${headingIconPicture('connect')} Connect with me\n\n<div>\n<p>${socials.map(item => `<a href="${item.href}">${picture(item.id, item.label, item.width)}</a>`).join(' ')}</p>\n</div>`;
 const start = '<!-- PROFILE-ABOUT:START -->', end = '<!-- PROFILE-ABOUT:END -->', path = new URL('README.md', root), readme = await readFile(path, 'utf8');
 let next;
 if (readme.includes(start)) {
