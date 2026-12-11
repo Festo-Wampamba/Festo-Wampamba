@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T03:00:22.028Z",
+  "updatedAt": "2026-12-11T04:00:24.283Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "True mastery looks simple from the outside because someone practiced the basics for years.",
-    "fingerprint": "f58c9c87a6baa76eca0e78114ed6fc7dd937ab0dbe54637a9bdc3eac834d8625",
+    "text": "Measure your growth against where you stood six months ago, not against someone else.",
+    "fingerprint": "c7d2bd39c6c710ccf4cfba556774039e6cabc9d6583f6b1e6d33326130118044",
     "source": "ai",
-    "slot": 499155,
-    "at": "2026-12-11T03:00:22.028Z"
+    "slot": 499156,
+    "at": "2026-12-11T04:00:24.283Z"
   },
   "pending": [
-    {
-      "text": "Measure your growth against where you stood six months ago, not against someone else.",
-      "fingerprint": "c7d2bd39c6c710ccf4cfba556774039e6cabc9d6583f6b1e6d33326130118044",
-      "source": "ai"
-    },
     {
       "text": "Every complex system you admire was once a fragile prototype someone refused to abandon.",
       "fingerprint": "441126a3a81dd101c1765948256bd6b18ecd665ab7b0f172073a5137903c3ff8",
@@ -1048,13 +1043,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Let the next small step be honest, manageable, and aimed at something that genuinely matters.",
-      "fingerprint": "57ae0ae52f7295825def631401620fd7a4540c6873a78d254367989c52c75f71",
-      "source": "ai",
-      "slot": 498988,
-      "at": "2026-12-04T04:00:30.123Z"
-    },
     {
       "text": "Protect time to think long-term so daily emergencies do not quietly decide your direction.",
       "fingerprint": "a463bfb8bffe04d6376d40f0579a024e0fea197015956f6f6ffd42b3390d1c32",
@@ -2223,6 +2211,13 @@
       "source": "ai",
       "slot": 499155,
       "at": "2026-12-11T03:00:22.028Z"
+    },
+    {
+      "text": "Measure your growth against where you stood six months ago, not against someone else.",
+      "fingerprint": "c7d2bd39c6c710ccf4cfba556774039e6cabc9d6583f6b1e6d33326130118044",
+      "source": "ai",
+      "slot": 499156,
+      "at": "2026-12-11T04:00:24.283Z"
     }
   ],
   "used": [
@@ -4533,6 +4528,10 @@
     {
       "fingerprint": "f58c9c87a6baa76eca0e78114ed6fc7dd937ab0dbe54637a9bdc3eac834d8625",
       "at": "2026-12-11T03:00:22.028Z"
+    },
+    {
+      "fingerprint": "c7d2bd39c6c710ccf4cfba556774039e6cabc9d6583f6b1e6d33326130118044",
+      "at": "2026-12-11T04:00:24.283Z"
     }
   ]
 }
