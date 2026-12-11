@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-10T23:00:35.751Z",
+  "updatedAt": "2026-12-11T00:00:23.449Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "The most useful code review comments are the ones that teach you why, not just what.",
-    "fingerprint": "6bd13ad58d7cdf7a7035aa1e2a77491dcad96a5d737d6986eb68399a86a28fda",
+    "text": "Great mentors do not hand you answers; they help you ask better questions.",
+    "fingerprint": "37e1fadd31dd952c0479aad5375a7b89956b3f311f88d650d6226f46342e384d",
     "source": "ai",
-    "slot": 499151,
-    "at": "2026-12-10T23:00:35.751Z"
+    "slot": 499152,
+    "at": "2026-12-11T00:00:23.449Z"
   },
   "pending": [
-    {
-      "text": "Great mentors do not hand you answers; they help you ask better questions.",
-      "fingerprint": "37e1fadd31dd952c0479aad5375a7b89956b3f311f88d650d6226f46342e384d",
-      "source": "ai"
-    },
     {
       "text": "When everything feels urgent, pause for five minutes and ask what actually breaks if it waits.",
       "fingerprint": "8fb3513ce56efaf016fe7ad33afd360679778dc6755c229a1b1856b671866479",
@@ -1068,13 +1063,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Every reliable habit starts smaller than your ambition thinks it should.",
-      "fingerprint": "c0d4e3304b06f062237a006949fc7ae5ea93c99d88c11377df91dd2124d7eeed",
-      "source": "ai",
-      "slot": 498984,
-      "at": "2026-12-04T00:00:25.826Z"
-    },
     {
       "text": "Let a slow start still count as a start instead of writing off the entire day.",
       "fingerprint": "ecddcf3ab564b836ba64e2b391fb1123eb442b9362d250731c9408cd9407c115",
@@ -2243,6 +2231,13 @@
       "source": "ai",
       "slot": 499151,
       "at": "2026-12-10T23:00:35.751Z"
+    },
+    {
+      "text": "Great mentors do not hand you answers; they help you ask better questions.",
+      "fingerprint": "37e1fadd31dd952c0479aad5375a7b89956b3f311f88d650d6226f46342e384d",
+      "source": "ai",
+      "slot": 499152,
+      "at": "2026-12-11T00:00:23.449Z"
     }
   ],
   "used": [
@@ -4537,6 +4532,10 @@
     {
       "fingerprint": "6bd13ad58d7cdf7a7035aa1e2a77491dcad96a5d737d6986eb68399a86a28fda",
       "at": "2026-12-10T23:00:35.751Z"
+    },
+    {
+      "fingerprint": "37e1fadd31dd952c0479aad5375a7b89956b3f311f88d650d6226f46342e384d",
+      "at": "2026-12-11T00:00:23.449Z"
     }
   ]
 }
