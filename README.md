@@ -151,7 +151,9 @@
 
 ---
 
-## 📅 Contribution Calendar
+<!-- CALENDAR-HEADING:START -->
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/calendar-icon-dark.svg?v=2026-12-12" /><source media="(prefers-color-scheme: light)" srcset="./assets/calendar-icon-light.svg?v=2026-12-12" /><img src="./assets/calendar-icon-dark.svg?v=2026-12-12" alt="Calendar showing Dec 12" width="24" height="24" /></picture> Contribution Calendar
+<!-- CALENDAR-HEADING:END -->
 
 <div align="center">
   <picture>

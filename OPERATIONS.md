@@ -52,7 +52,7 @@ Core files: `quotes/engine.mjs`, `quotes/reserve.mjs`, `api/quote.js`, `scripts/
   - `MAX_RECENT = 168` (7 days of displayed text history).
   - `MAX_USED = 4600` (6+ calendar months of SHA-256 normalized fingerprints; `api/quote.js` ceiling = `1048576` bytes / 1 MB).
 - **Commit attribution**: Automated quote commits use author `Festo Wampamba <festotechug@gmail.com>` with committer `github-actions[bot]`:
-  - Hourly publish: `chore: publish an automated hourly reflection` (`README.md` + `assets/quote-state.json`).
+  - Hourly publish: `chore: publish an automated hourly reflection` (`README.md` + `assets/quote-state.json`, plus `assets/calendar-icon-{dark,light}.svg` automatically on `Africa/Kampala` midnight rollover via `scripts/calendar-icon.mjs` — zero extra commits, still ignored by Vercel builds).
   - Queue refill: `chore: replenish AI-written inspiration queue` (`assets/quote-state.json` only).
 
 ### Three refill tiers (zero conflict)

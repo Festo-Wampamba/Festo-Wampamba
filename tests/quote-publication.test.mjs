@@ -16,6 +16,11 @@ test('Vercel skips quote-only changes but preserves any code change since the la
     const script = new URL('../scripts/ignore-build.mjs', import.meta.url).pathname;
     const run = env => spawnSync(process.execPath, [script], { cwd: root, env: { ...process.env, VERCEL_GIT_PREVIOUS_SHA: base, ...env } }).status;
     assert.equal(run({}), 0);
+    await mkdir(join(root, 'assets'), { recursive: true });
+    await writeFile(join(root, 'assets/calendar-icon-dark.svg'), '<svg/>');
+    await writeFile(join(root, 'assets/calendar-icon-light.svg'), '<svg/>');
+    git(root, 'add', '.'); git(root, 'commit', '-m', 'calendar icon');
+    assert.equal(run({}), 0);
     await writeFile(join(root, 'source.js'), 'export const changed = true;'); git(root, 'add', '.'); git(root, 'commit', '-m', 'code');
     assert.equal(run({}), 1); assert.equal(run({ VERCEL_GIT_PREVIOUS_SHA: '' }), 1);
   } finally { await rm(root, { recursive: true, force: true }); }
