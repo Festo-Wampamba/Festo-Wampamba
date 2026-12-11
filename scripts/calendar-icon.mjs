@@ -56,7 +56,7 @@ export function renderCalendarIcon(dateParts, theme = 'dark') {
   const title = `Calendar showing ${dateParts.label}`;
 
   return [
-    `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 32 32" role="img" aria-label="${title}">`,
+    `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="${title}">`,
     `  <title>${title}</title>`,
     '  <defs>',
     `    <linearGradient id="cal-hdr-${theme}" x1="0" y1="0" x2="0" y2="1">`,
@@ -88,7 +88,7 @@ export function calendarHeadingBlock(dateParts) {
   const alt = `Calendar showing ${dateParts.label}`;
   return [
     CALENDAR_HEADING_START,
-    `## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/calendar-icon-dark.svg?v=${version}" /><source media="(prefers-color-scheme: light)" srcset="./assets/calendar-icon-light.svg?v=${version}" /><img src="./assets/calendar-icon-dark.svg?v=${version}" alt="${alt}" width="24" height="24" /></picture> Contribution Calendar`,
+    `## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/calendar-icon-dark.svg?v=${version}" /><source media="(prefers-color-scheme: light)" srcset="./assets/calendar-icon-light.svg?v=${version}" /><img src="./assets/calendar-icon-dark.svg?v=${version}" alt="${alt}" width="32" height="32" /></picture> Contribution Calendar`,
     CALENDAR_HEADING_END,
   ].join('\n');
 }

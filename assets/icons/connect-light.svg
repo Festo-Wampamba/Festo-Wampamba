@@ -1,40 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 36 36" role="img" aria-label="Modern connecting hands icon">
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="32" viewBox="0 0 54 36" role="img" aria-label="Modern connecting hands icon">
   <title>Connect with me</title>
   <defs>
     <linearGradient id="hi-bg-connect-light" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f4f2ea"/>
+      <stop offset="100%" stop-color="#f3f0e6"/>
     </linearGradient>
-    <linearGradient id="cn-l-light" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="cn-cuff-l-light" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0369a1"/>
       <stop offset="100%" stop-color="#0284c7"/>
     </linearGradient>
-    <linearGradient id="cn-r-light" x1="1" y1="0" x2="0" y2="0">
-      <stop offset="0%" stop-color="#b88414"/>
-      <stop offset="100%" stop-color="#d99b18"/>
+    <linearGradient id="cn-cuff-r-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0a016"/>
+      <stop offset="100%" stop-color="#b88414"/>
     </linearGradient>
+    <linearGradient id="cn-hand-l-light" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="cn-hand-r-light" x1="1" y1="0" x2="0" y2="0.4">
+      <stop offset="0%" stop-color="#b88414"/>
+      <stop offset="100%" stop-color="#e0a016"/>
+    </linearGradient>
+    <radialGradient id="cn-glow-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#0ea5e9" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#e0a016" stop-opacity="0"/>
+    </radialGradient>
     <clipPath id="cn-clip-light">
-      <rect x="3" y="3" width="30" height="30" rx="7.5"/>
+      <rect x="2.2" y="2.2" width="49.6" height="31.6" rx="7.5"/>
     </clipPath>
   </defs>
-  <rect x="2" y="2" width="32" height="32" rx="8.5" fill="url(#hi-bg-connect-light)" stroke="#d8d4c8" stroke-width="1.2"/>
+  <rect x="1.2" y="1.2" width="51.6" height="33.6" rx="8.5" fill="url(#hi-bg-connect-light)" stroke="#d5d0c3" stroke-width="1.25"/>
   <g clip-path="url(#cn-clip-light)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="-2.2 0;0.3 0;0.3 0;-2.2 0" keyTimes="0;0.42;0.66;1" dur="2.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
-      <path d="M2.5 21.8 L9.2 19.6 C10.6 19.1 11.7 17.6 13.6 17.4 L16.7 17.4 C17.5 17.4 17.9 18.0 17.9 18.6 C17.9 19.3 17.4 19.8 16.5 19.9 L13.8 20.1 L15.4 21.2 C16.0 21.6 16.0 22.5 15.3 22.9 C14.6 23.3 12.2 23.8 9.8 23.8 L2.5 25.4 Z" fill="url(#cn-l-light)"/>
-      <path d="M9.6 19.3 C10.5 17.4 12.0 15.8 13.6 15.4 C14.3 15.2 14.9 15.8 14.5 16.5 L13.2 18.1" fill="none" stroke="#0284c7" stroke-width="1.7" stroke-linecap="round"/>
-    </g>
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="2.2 0;-0.3 0;-0.3 0;2.2 0" keyTimes="0;0.42;0.66;1" dur="2.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
-      <path d="M33.5 14.2 L26.8 16.4 C25.4 16.9 24.3 18.4 22.4 18.6 L19.3 18.6 C18.5 18.6 18.1 18.0 18.1 17.4 C18.1 16.7 18.6 16.2 19.5 16.1 L22.2 15.9 L20.6 14.8 C20.0 14.4 20.0 13.5 20.7 13.1 C21.4 12.7 23.8 12.2 26.2 12.2 L33.5 10.6 Z" fill="url(#cn-r-light)"/>
-      <path d="M26.4 16.7 C25.5 18.6 24.0 20.2 22.4 20.6 C21.7 20.8 21.1 20.2 21.5 19.5 L22.8 17.9" fill="none" stroke="#d99b18" stroke-width="1.7" stroke-linecap="round"/>
-    </g>
-    <circle cx="18" cy="18" r="2" fill="none" stroke="#0284c7" stroke-width="1.3">
-      <animate attributeName="r" values="1.5;1.5;9.5;11" keyTimes="0;0.38;0.74;1" dur="2.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0;0.9;0" keyTimes="0;0.38;0.54;0.82" dur="2.8s" repeatCount="indefinite"/>
+    <circle cx="27" cy="18" r="12" fill="url(#cn-glow-light)">
+      <animate attributeName="opacity" values="0;0;0.9;0.75;0" keyTimes="0;0.34;0.48;0.68;0.88" dur="2.8s" repeatCount="indefinite"/>
     </circle>
-    <path d="M18 12.8 L19.1 16.9 L23.2 18 L19.1 19.1 L18 23.2 L16.9 19.1 L12.8 18 L16.9 16.9 Z" fill="#d99b18">
-      <animate attributeName="opacity" values="0;0;1;0.9;0" keyTimes="0;0.36;0.46;0.68;0.84" dur="2.8s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="-3.4 0;0.5 0;0.5 0;-3.4 0" keyTimes="0;0.40;0.68;1" dur="2.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.35 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
+      <path d="M1 17.5 L9.5 16.0 L10.8 25.4 L1 27.6 Z" fill="url(#cn-cuff-l-light)"/>
+      <path d="M9.6 16.4 L15.2 15.6 C16.3 15.4 17.4 14.3 18.8 13.6 C19.8 13.1 20.8 13.9 20.3 14.9 L18.9 16.7 L24.5 16.5 C25.7 16.5 26.3 17.2 26.3 18.0 C26.3 18.9 25.6 19.6 24.4 19.7 L19.6 20.0 L21.4 20.9 C22.3 21.3 22.3 22.4 21.3 22.8 L19.2 23.4 L20.1 24.0 C20.8 24.5 20.5 25.6 19.5 25.8 C17.0 26.2 13.5 25.9 10.6 25.1 Z" fill="url(#cn-hand-l-light)"/>
+      <path d="M18.8 16.8 L24.6 16.8" stroke="#ffffff" stroke-width="0.9" stroke-linecap="round" opacity="0.55"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="3.4 0;-0.5 0;-0.5 0;3.4 0" keyTimes="0;0.40;0.68;1" dur="2.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.35 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
+      <path d="M53 8.4 L44.5 10.6 L43.2 20.0 L53 18.5 Z" fill="url(#cn-cuff-r-light)"/>
+      <path d="M44.4 19.6 L38.8 20.4 C37.7 20.6 36.6 21.7 35.2 22.4 C34.2 22.9 33.2 22.1 33.7 21.1 L35.1 19.3 L29.5 19.5 C28.3 19.5 27.7 18.8 27.7 18.0 C27.7 17.1 28.4 16.4 29.6 16.3 L34.4 16.0 L32.6 15.1 C31.7 14.7 31.7 13.6 32.7 13.2 L34.8 12.6 L33.9 12.0 C33.2 11.5 33.5 10.4 34.5 10.2 C37.0 9.8 40.5 10.1 43.4 10.9 Z" fill="url(#cn-hand-r-light)"/>
+      <path d="M35.2 19.2 L29.4 19.2" stroke="#ffffff" stroke-width="0.9" stroke-linecap="round" opacity="0.55"/>
+    </g>
+    <circle cx="27" cy="18" r="2" fill="none" stroke="#0ea5e9" stroke-width="1.6">
+      <animate attributeName="r" values="1.5;1.5;11.5;14" keyTimes="0;0.37;0.74;1" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;0.95;0" keyTimes="0;0.37;0.52;0.84" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="27" cy="18" r="2" fill="none" stroke="#e0a016" stroke-width="1.2">
+      <animate attributeName="r" values="1.5;1.5;8;11" keyTimes="0;0.42;0.78;1" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;0.85;0" keyTimes="0;0.42;0.58;0.88" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M27 11.6 L28.4 16.6 L33.4 18 L28.4 19.4 L27 24.4 L25.6 19.4 L20.6 18 L25.6 16.6 Z" fill="#ffffff">
+      <animate attributeName="opacity" values="0;0;1;0.9;0" keyTimes="0;0.35;0.44;0.66;0.82" dur="2.8s" repeatCount="indefinite"/>
     </path>
   </g>
 </svg>

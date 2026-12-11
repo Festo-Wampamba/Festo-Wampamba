@@ -20,10 +20,10 @@ test('renderHeadingIcon outputs valid animated dark and light SVGs for every REA
 });
 
 test('headingIconPicture renders adaptive light/dark picture markup with cache-buster', () => {
-  const html = headingIconPicture('connect', 'icons-v1');
-  assert.match(html, /\.\/assets\/icons\/connect-dark\.svg\?v=icons-v1/);
-  assert.match(html, /\.\/assets\/icons\/connect-light\.svg\?v=icons-v1/);
-  assert.match(html, /width="24" height="24"/);
+  const html = headingIconPicture('connect', 'icons-v2');
+  assert.match(html, /\.\/assets\/icons\/connect-dark\.svg\?v=icons-v2/);
+  assert.match(html, /\.\/assets\/icons\/connect-light\.svg\?v=icons-v2/);
+  assert.match(html, /width="48" height="32"/);
 });
 
 test('updateStandaloneHeadings upgrades legacy emoji headings and is idempotent', () => {
