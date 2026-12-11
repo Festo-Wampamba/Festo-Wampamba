@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T04:00:24.283Z",
+  "updatedAt": "2026-12-11T05:00:22.968Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Measure your growth against where you stood six months ago, not against someone else.",
-    "fingerprint": "c7d2bd39c6c710ccf4cfba556774039e6cabc9d6583f6b1e6d33326130118044",
+    "text": "Every complex system you admire was once a fragile prototype someone refused to abandon.",
+    "fingerprint": "441126a3a81dd101c1765948256bd6b18ecd665ab7b0f172073a5137903c3ff8",
     "source": "ai",
-    "slot": 499156,
-    "at": "2026-12-11T04:00:24.283Z"
+    "slot": 499157,
+    "at": "2026-12-11T05:00:22.968Z"
   },
   "pending": [
-    {
-      "text": "Every complex system you admire was once a fragile prototype someone refused to abandon.",
-      "fingerprint": "441126a3a81dd101c1765948256bd6b18ecd665ab7b0f172073a5137903c3ff8",
-      "source": "ai"
-    },
     {
       "text": "Step away from the screen when your thoughts loop; clarity often arrives on a short walk.",
       "fingerprint": "b4ba1691b0ae1cc026fcfb373697c001547aaf94d26c808947216048d351ea08",
@@ -1043,13 +1038,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Protect time to think long-term so daily emergencies do not quietly decide your direction.",
-      "fingerprint": "a463bfb8bffe04d6376d40f0579a024e0fea197015956f6f6ffd42b3390d1c32",
-      "source": "ai",
-      "slot": 498989,
-      "at": "2026-12-04T05:00:27.179Z"
-    },
     {
       "text": "Checking the logs before changing the code is a mindset that applies well beyond software.",
       "fingerprint": "fa68fd18dcdd265f45ef61437816b811dce133ac31d865f3555e1598f2a87f01",
@@ -2218,6 +2206,13 @@
       "source": "ai",
       "slot": 499156,
       "at": "2026-12-11T04:00:24.283Z"
+    },
+    {
+      "text": "Every complex system you admire was once a fragile prototype someone refused to abandon.",
+      "fingerprint": "441126a3a81dd101c1765948256bd6b18ecd665ab7b0f172073a5137903c3ff8",
+      "source": "ai",
+      "slot": 499157,
+      "at": "2026-12-11T05:00:22.968Z"
     }
   ],
   "used": [
@@ -4532,6 +4527,10 @@
     {
       "fingerprint": "c7d2bd39c6c710ccf4cfba556774039e6cabc9d6583f6b1e6d33326130118044",
       "at": "2026-12-11T04:00:24.283Z"
+    },
+    {
+      "fingerprint": "441126a3a81dd101c1765948256bd6b18ecd665ab7b0f172073a5137903c3ff8",
+      "at": "2026-12-11T05:00:22.968Z"
     }
   ]
 }
