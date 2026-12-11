@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T00:00:23.449Z",
+  "updatedAt": "2026-12-11T01:00:25.061Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Great mentors do not hand you answers; they help you ask better questions.",
-    "fingerprint": "37e1fadd31dd952c0479aad5375a7b89956b3f311f88d650d6226f46342e384d",
+    "text": "When everything feels urgent, pause for five minutes and ask what actually breaks if it waits.",
+    "fingerprint": "8fb3513ce56efaf016fe7ad33afd360679778dc6755c229a1b1856b671866479",
     "source": "ai",
-    "slot": 499152,
-    "at": "2026-12-11T00:00:23.449Z"
+    "slot": 499153,
+    "at": "2026-12-11T01:00:25.061Z"
   },
   "pending": [
-    {
-      "text": "When everything feels urgent, pause for five minutes and ask what actually breaks if it waits.",
-      "fingerprint": "8fb3513ce56efaf016fe7ad33afd360679778dc6755c229a1b1856b671866479",
-      "source": "ai"
-    },
     {
       "text": "Spend more time understanding the problem than defending your first solution.",
       "fingerprint": "6999bf6c0361425caeda23f66540214133da399693b0144ffac40d41b6251738",
@@ -1063,13 +1058,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Let a slow start still count as a start instead of writing off the entire day.",
-      "fingerprint": "ecddcf3ab564b836ba64e2b391fb1123eb442b9362d250731c9408cd9407c115",
-      "source": "ai",
-      "slot": 498985,
-      "at": "2026-12-04T01:01:09.350Z"
-    },
     {
       "text": "The most useful mentors are often the ones who ask one clear question and let you think.",
       "fingerprint": "fd8fc047c6524a3a2400bb7b73e5f1d0f2ee13639637977a9fbad85050bcad08",
@@ -2238,6 +2226,13 @@
       "source": "ai",
       "slot": 499152,
       "at": "2026-12-11T00:00:23.449Z"
+    },
+    {
+      "text": "When everything feels urgent, pause for five minutes and ask what actually breaks if it waits.",
+      "fingerprint": "8fb3513ce56efaf016fe7ad33afd360679778dc6755c229a1b1856b671866479",
+      "source": "ai",
+      "slot": 499153,
+      "at": "2026-12-11T01:00:25.061Z"
     }
   ],
   "used": [
@@ -4536,6 +4531,10 @@
     {
       "fingerprint": "37e1fadd31dd952c0479aad5375a7b89956b3f311f88d650d6226f46342e384d",
       "at": "2026-12-11T00:00:23.449Z"
+    },
+    {
+      "fingerprint": "8fb3513ce56efaf016fe7ad33afd360679778dc6755c229a1b1856b671866479",
+      "at": "2026-12-11T01:00:25.061Z"
     }
   ]
 }
