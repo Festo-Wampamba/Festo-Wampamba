@@ -61,7 +61,7 @@
 ## 📂 Project Showcase
 
 <div>
-<p><a href="https://github.com/Festo-Wampamba/kore-standards"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/showcase/kore-dark-compact.svg?v=kore-logo-v1" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/showcase/kore-light-compact.svg?v=kore-logo-v1" /><source media="(prefers-color-scheme: dark)" srcset="./assets/showcase/kore-dark.svg?v=kore-logo-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/showcase/kore-light.svg?v=kore-logo-v1" /><img src="./assets/showcase/kore-dark.svg?v=kore-logo-v1" alt="Kore Standards: An AI-powered agentic job matching system connecting talent to the right opportunities. Next.js, Postgres, AI. View repository" width="400" /></picture></a> <a href="https://www.youtube.com/channel/UCSiPOa3Vowwi42t1BysexmQ?sub_confirmation=1"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/showcase/mastery-dark-compact.svg?v=eim-logo-v4" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/showcase/mastery-light-compact.svg?v=eim-logo-v4" /><source media="(prefers-color-scheme: dark)" srcset="./assets/showcase/mastery-dark.svg?v=eim-logo-v4" /><source media="(prefers-color-scheme: light)" srcset="./assets/showcase/mastery-light.svg?v=eim-logo-v4" /><img src="./assets/showcase/mastery-dark.svg?v=eim-logo-v4" alt="Enterprise IT Mastery: Practical tutorials on DevOps, networking and system administration. Learn, build and put your skills to work. Education, DevOps, Content. Subscribe to channel" width="400" /></picture></a></p>
+<p><a href="https://github.com/Festo-Wampamba/kore-standards"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/showcase/kore-dark-compact.svg?v=kore-logo-v1" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/showcase/kore-light-compact.svg?v=kore-logo-v1" /><source media="(prefers-color-scheme: dark)" srcset="./assets/showcase/kore-dark.svg?v=kore-logo-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/showcase/kore-light.svg?v=kore-logo-v1" /><img src="./assets/showcase/kore-dark.svg?v=kore-logo-v1" alt="Kore Standards: An AI-powered agentic job matching system connecting talent to the right opportunities. Next.js, Postgres, AI. View repository" width="400" /></picture></a> <a href="https://www.youtube.com/channel/UCSiPOa3Vowwi42t1BysexmQ?sub_confirmation=1"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/showcase/mastery-dark-compact.svg?v=eim-brand-v5" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/showcase/mastery-light-compact.svg?v=eim-brand-v5" /><source media="(prefers-color-scheme: dark)" srcset="./assets/showcase/mastery-dark.svg?v=eim-brand-v5" /><source media="(prefers-color-scheme: light)" srcset="./assets/showcase/mastery-light.svg?v=eim-brand-v5" /><img src="./assets/showcase/mastery-dark.svg?v=eim-brand-v5" alt="Enterprise IT Mastery: Practical tutorials on DevOps, networking and system administration. Learn, build and put your skills to work. DevOps, Networking, SysAdmin. Subscribe to channel" width="400" /></picture></a></p>
 </div>
 <!-- PROFILE-SHOWCASE:END -->
 
@@ -132,13 +132,15 @@
 ### ☕ Support my work
 
 <div>
-<p><a href="https://www.buymeacoffee.com/festoug"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/support/coffee-dark-compact.svg?v=glass-v1" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/support/coffee-light-compact.svg?v=glass-v1" /><source media="(prefers-color-scheme: dark)" srcset="./assets/support/coffee-dark.svg?v=glass-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/support/coffee-light.svg?v=glass-v1" /><img src="./assets/support/coffee-dark.svg?v=glass-v1" alt="Buy me a coffee: support my tutorials and projects" width="400" /></picture></a></p>
+<p><a href="https://www.buymeacoffee.com/festoug"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/support/coffee-dark-compact.gif?v=coffee-3d-v1" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/support/coffee-light-compact.gif?v=coffee-3d-v1" /><source media="(prefers-color-scheme: dark)" srcset="./assets/support/coffee-dark.gif?v=coffee-3d-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/support/coffee-light.gif?v=coffee-3d-v1" /><img src="./assets/support/coffee-dark.gif?v=coffee-3d-v1" alt="Buy me a coffee: animated 3D purchase to freshly served coffee card supporting tutorials and projects" width="400" /></picture></a></p>
 </div>
 <!-- PROFILE-COFFEE:END -->
 
 
 
-# 📊 GitHub Stats
+<!-- STATS-HEADING:START -->
+# <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-icon-dark.svg?v=stats-v1" /><source media="(prefers-color-scheme: light)" srcset="./assets/stats-icon-light.svg?v=stats-v1" /><img src="./assets/stats-icon-dark.svg?v=stats-v1" alt="Dynamic GitHub Stats icon" width="30" height="30" /></picture> GitHub Stats
+<!-- STATS-HEADING:END -->
 
 <div align="center">
   <picture>

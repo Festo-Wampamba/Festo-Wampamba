@@ -30,7 +30,11 @@ for (const theme of ['light', 'dark']) for (const compact of [false, true]) {
   for (const item of [coffee, star]) await writeFile(new URL(`${item.id}-${theme}${compact ? '-compact' : ''}.svg`, output), featureCard(item, theme, compact));
   for (const item of sponsors) await writeFile(new URL(`${item.id}-${theme}${compact ? '-compact' : ''}.svg`, output), sponsorCard(item, theme));
 }
-const link = (item, width = 400) => `<a href="${item.href}">${picture('support', item.id, item.id === 'star' ? 'Show some love by starring my repositories' : item.id === 'coffee' ? 'Buy me a coffee: support my tutorials and projects' : `Support my projects with ${item.title}`, 'glass-v1', width)}</a>`;
+const coffeePicture = (alt, revision = 'coffee-3d-v1', width = 400) => {
+  const src = (theme, compact = false) => `./assets/support/coffee-${theme}${compact ? '-compact' : ''}.gif?v=${revision}`;
+  return `<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="${src('dark', true)}" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="${src('light', true)}" /><source media="(prefers-color-scheme: dark)" srcset="${src('dark')}" /><source media="(prefers-color-scheme: light)" srcset="${src('light')}" /><img src="${src('dark')}" alt="${escape(alt)}" width="${width}" /></picture>`;
+};
+const link = (item, width = 400) => `<a href="${item.href}">${item.id === 'coffee' ? coffeePicture('Buy me a coffee: animated 3D purchase to freshly served coffee card supporting tutorials and projects', 'coffee-3d-v1', width) : picture('support', item.id, item.id === 'star' ? 'Show some love by starring my repositories' : `Support my projects with ${item.title}`, 'glass-v1', width)}</a>`;
 const coffeeBlock = `### ☕ Support my work\n\n<div>\n<p>${link(coffee)}</p>\n</div>`;
 const sponsorBlock = `<div>\n<p>${link(star)}</p>\n</div>\n\n## 💰 Support me by sponsoring my projects\n\n<div>\n<p>${sponsors.map(item => link(item, 264)).join(' ')}</p>\n</div>`;
 const path = new URL('README.md', root);
