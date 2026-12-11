@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T07:00:29.679Z",
+  "updatedAt": "2026-12-11T08:00:23.852Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Good debugging starts with admitting your first assumption might be wrong.",
-    "fingerprint": "91bfceb3c6637a9db262391d86336f77e6edd3e8d81a006e7892ac36ffd02083",
+    "text": "Protect your mornings for deep thinking before other people's priorities fill the day.",
+    "fingerprint": "dc756403a1db23429aebe146c7d19e8721bb9c329a275448d9b2bea9964e494f",
     "source": "ai",
-    "slot": 499159,
-    "at": "2026-12-11T07:00:29.679Z"
+    "slot": 499160,
+    "at": "2026-12-11T08:00:23.852Z"
   },
   "pending": [
-    {
-      "text": "Protect your mornings for deep thinking before other people's priorities fill the day.",
-      "fingerprint": "dc756403a1db23429aebe146c7d19e8721bb9c329a275448d9b2bea9964e494f",
-      "source": "ai"
-    },
     {
       "text": "A cluttered workspace often mirrors a cluttered mind; clear one corner and see how your focus shifts.",
       "fingerprint": "1a00b39c47153664861a8eace456fc9318a3c6c71af2938e74ca43f40d68be5c",
@@ -1028,13 +1023,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "An afternoon spent simplifying a messy process saves hours every month afterward.",
-      "fingerprint": "22666d518c790d015dcd6b88f5a5ae816b9033e5983b54a3a8226bd3412e9ed1",
-      "source": "ai",
-      "slot": 498992,
-      "at": "2026-12-04T08:00:26.882Z"
-    },
     {
       "text": "Treat every finished milestone as a moment to breathe before sprinting toward the next one.",
       "fingerprint": "dcdb15e0debca17daea25928ad44aae812be74739b8d5f16ae2f54735c3c58ce",
@@ -2203,6 +2191,13 @@
       "source": "ai",
       "slot": 499159,
       "at": "2026-12-11T07:00:29.679Z"
+    },
+    {
+      "text": "Protect your mornings for deep thinking before other people's priorities fill the day.",
+      "fingerprint": "dc756403a1db23429aebe146c7d19e8721bb9c329a275448d9b2bea9964e494f",
+      "source": "ai",
+      "slot": 499160,
+      "at": "2026-12-11T08:00:23.852Z"
     }
   ],
   "used": [
@@ -4529,6 +4524,10 @@
     {
       "fingerprint": "91bfceb3c6637a9db262391d86336f77e6edd3e8d81a006e7892ac36ffd02083",
       "at": "2026-12-11T07:00:29.679Z"
+    },
+    {
+      "fingerprint": "dc756403a1db23429aebe146c7d19e8721bb9c329a275448d9b2bea9964e494f",
+      "at": "2026-12-11T08:00:23.852Z"
     }
   ]
 }
