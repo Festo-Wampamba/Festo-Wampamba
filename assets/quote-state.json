@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T16:00:24.112Z",
+  "updatedAt": "2026-12-11T17:00:24.941Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Learning in public invites useful conversations you would never have alone.",
-    "fingerprint": "bf20678f0665b75db866ee3ee075c191458e11ae9c108284724c44870527ecd2",
+    "text": "When a concept feels foggy, try explaining it out loud in plain language until the gaps appear.",
+    "fingerprint": "3babd578a564201158de07068029b96b55d4e21b6bc8bf0ede05629c4d73df5c",
     "source": "ai",
-    "slot": 499168,
-    "at": "2026-12-11T16:00:24.112Z"
+    "slot": 499169,
+    "at": "2026-12-11T17:00:24.941Z"
   },
   "pending": [
-    {
-      "text": "When a concept feels foggy, try explaining it out loud in plain language until the gaps appear.",
-      "fingerprint": "3babd578a564201158de07068029b96b55d4e21b6bc8bf0ede05629c4d73df5c",
-      "source": "ai"
-    },
     {
       "text": "You do not need to feel inspired to begin; you only need a clear desk and ten honest minutes.",
       "fingerprint": "6e376f8b3f7d36776e52325aa0fc551f9214693290eb10537d20100a76849916",
@@ -983,13 +978,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Before optimizing a step, pause to check whether that step needs to exist at all.",
-      "fingerprint": "48393da65dd67082a0f705cb7c0a77e0e01567b18117e89804cf047c35dbbf93",
-      "source": "ai",
-      "slot": 499001,
-      "at": "2026-12-04T17:00:26.942Z"
-    },
     {
       "text": "Keep building evidence that you can learn hard things one patient session at a time.",
       "fingerprint": "9d97b122951ba93416087e3125b4b50d09b3d51ee7a862c09323dc1a053a678b",
@@ -2158,6 +2146,13 @@
       "source": "ai",
       "slot": 499168,
       "at": "2026-12-11T16:00:24.112Z"
+    },
+    {
+      "text": "When a concept feels foggy, try explaining it out loud in plain language until the gaps appear.",
+      "fingerprint": "3babd578a564201158de07068029b96b55d4e21b6bc8bf0ede05629c4d73df5c",
+      "source": "ai",
+      "slot": 499169,
+      "at": "2026-12-11T17:00:24.941Z"
     }
   ],
   "used": [
@@ -4520,6 +4515,10 @@
     {
       "fingerprint": "bf20678f0665b75db866ee3ee075c191458e11ae9c108284724c44870527ecd2",
       "at": "2026-12-11T16:00:24.112Z"
+    },
+    {
+      "fingerprint": "3babd578a564201158de07068029b96b55d4e21b6bc8bf0ede05629c4d73df5c",
+      "at": "2026-12-11T17:00:24.941Z"
     }
   ]
 }
