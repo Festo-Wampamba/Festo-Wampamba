@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T06:00:28.463Z",
+  "updatedAt": "2026-12-11T07:00:29.679Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Step away from the screen when your thoughts loop; clarity often arrives on a short walk.",
-    "fingerprint": "b4ba1691b0ae1cc026fcfb373697c001547aaf94d26c808947216048d351ea08",
+    "text": "Good debugging starts with admitting your first assumption might be wrong.",
+    "fingerprint": "91bfceb3c6637a9db262391d86336f77e6edd3e8d81a006e7892ac36ffd02083",
     "source": "ai",
-    "slot": 499158,
-    "at": "2026-12-11T06:00:28.463Z"
+    "slot": 499159,
+    "at": "2026-12-11T07:00:29.679Z"
   },
   "pending": [
-    {
-      "text": "Good debugging starts with admitting your first assumption might be wrong.",
-      "fingerprint": "91bfceb3c6637a9db262391d86336f77e6edd3e8d81a006e7892ac36ffd02083",
-      "source": "ai"
-    },
     {
       "text": "Protect your mornings for deep thinking before other people's priorities fill the day.",
       "fingerprint": "dc756403a1db23429aebe146c7d19e8721bb9c329a275448d9b2bea9964e494f",
@@ -1033,13 +1028,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Speak plainly about risks early while there is still plenty of room to steer around them.",
-      "fingerprint": "ca3d6e9dea9b11925fd99fe6c1210bc80b933c6559fd003af6e5c44e04853544",
-      "source": "ai",
-      "slot": 498991,
-      "at": "2026-12-04T07:00:23.904Z"
-    },
     {
       "text": "An afternoon spent simplifying a messy process saves hours every month afterward.",
       "fingerprint": "22666d518c790d015dcd6b88f5a5ae816b9033e5983b54a3a8226bd3412e9ed1",
@@ -2208,6 +2196,13 @@
       "source": "ai",
       "slot": 499158,
       "at": "2026-12-11T06:00:28.463Z"
+    },
+    {
+      "text": "Good debugging starts with admitting your first assumption might be wrong.",
+      "fingerprint": "91bfceb3c6637a9db262391d86336f77e6edd3e8d81a006e7892ac36ffd02083",
+      "source": "ai",
+      "slot": 499159,
+      "at": "2026-12-11T07:00:29.679Z"
     }
   ],
   "used": [
@@ -4530,6 +4525,10 @@
     {
       "fingerprint": "b4ba1691b0ae1cc026fcfb373697c001547aaf94d26c808947216048d351ea08",
       "at": "2026-12-11T06:00:28.463Z"
+    },
+    {
+      "fingerprint": "91bfceb3c6637a9db262391d86336f77e6edd3e8d81a006e7892ac36ffd02083",
+      "at": "2026-12-11T07:00:29.679Z"
     }
   ]
 }
