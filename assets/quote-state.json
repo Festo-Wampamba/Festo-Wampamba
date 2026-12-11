@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T18:00:26.619Z",
+  "updatedAt": "2026-12-11T19:00:31.561Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "You do not need to feel inspired to begin; you only need a clear desk and ten honest minutes.",
-    "fingerprint": "6e376f8b3f7d36776e52325aa0fc551f9214693290eb10537d20100a76849916",
+    "text": "Consistency beats intensity when you are trying to master a skill that takes years.",
+    "fingerprint": "7e6c18d84ca769cfdb1158c9ae067c30ac9716631b0b392baaff727d828be759",
     "source": "ai",
-    "slot": 499170,
-    "at": "2026-12-11T18:00:26.619Z"
+    "slot": 499171,
+    "at": "2026-12-11T19:00:31.561Z"
   },
   "pending": [
-    {
-      "text": "Consistency beats intensity when you are trying to master a skill that takes years.",
-      "fingerprint": "7e6c18d84ca769cfdb1158c9ae067c30ac9716631b0b392baaff727d828be759",
-      "source": "ai"
-    },
     {
       "text": "You can care deeply about your craft without letting it consume every quiet hour of your evening.",
       "fingerprint": "a8ccd8c23c2bcd913c2c755b32c4f9d82778e363b63a19f4ba2936a3ce8a0f45",
@@ -973,13 +968,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "If a plan only works on your best day, simplify it until it works on an average day.",
-      "fingerprint": "84b02532103eeb56b71618d640f5d33f44ac5e48b9184e43e5b5013faa1442ed",
-      "source": "ai",
-      "slot": 499003,
-      "at": "2026-12-04T19:00:29.913Z"
-    },
     {
       "text": "Progress accelerates when you stop hiding rough work from people who want to help you improve.",
       "fingerprint": "27bf17ede590112db5ddfe654ad9d9bf8ad047924d198cf669247fe344bd8cd5",
@@ -2148,6 +2136,13 @@
       "source": "ai",
       "slot": 499170,
       "at": "2026-12-11T18:00:26.619Z"
+    },
+    {
+      "text": "Consistency beats intensity when you are trying to master a skill that takes years.",
+      "fingerprint": "7e6c18d84ca769cfdb1158c9ae067c30ac9716631b0b392baaff727d828be759",
+      "source": "ai",
+      "slot": 499171,
+      "at": "2026-12-11T19:00:31.561Z"
     }
   ],
   "used": [
@@ -4518,6 +4513,10 @@
     {
       "fingerprint": "6e376f8b3f7d36776e52325aa0fc551f9214693290eb10537d20100a76849916",
       "at": "2026-12-11T18:00:26.619Z"
+    },
+    {
+      "fingerprint": "7e6c18d84ca769cfdb1158c9ae067c30ac9716631b0b392baaff727d828be759",
+      "at": "2026-12-11T19:00:31.561Z"
     }
   ]
 }
