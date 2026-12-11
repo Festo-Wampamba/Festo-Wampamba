@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T05:00:22.968Z",
+  "updatedAt": "2026-12-11T06:00:28.463Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Every complex system you admire was once a fragile prototype someone refused to abandon.",
-    "fingerprint": "441126a3a81dd101c1765948256bd6b18ecd665ab7b0f172073a5137903c3ff8",
+    "text": "Step away from the screen when your thoughts loop; clarity often arrives on a short walk.",
+    "fingerprint": "b4ba1691b0ae1cc026fcfb373697c001547aaf94d26c808947216048d351ea08",
     "source": "ai",
-    "slot": 499157,
-    "at": "2026-12-11T05:00:22.968Z"
+    "slot": 499158,
+    "at": "2026-12-11T06:00:28.463Z"
   },
   "pending": [
-    {
-      "text": "Step away from the screen when your thoughts loop; clarity often arrives on a short walk.",
-      "fingerprint": "b4ba1691b0ae1cc026fcfb373697c001547aaf94d26c808947216048d351ea08",
-      "source": "ai"
-    },
     {
       "text": "Good debugging starts with admitting your first assumption might be wrong.",
       "fingerprint": "91bfceb3c6637a9db262391d86336f77e6edd3e8d81a006e7892ac36ffd02083",
@@ -1038,13 +1033,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Checking the logs before changing the code is a mindset that applies well beyond software.",
-      "fingerprint": "fa68fd18dcdd265f45ef61437816b811dce133ac31d865f3555e1598f2a87f01",
-      "source": "ai",
-      "slot": 498990,
-      "at": "2026-12-04T06:00:27.621Z"
-    },
     {
       "text": "Speak plainly about risks early while there is still plenty of room to steer around them.",
       "fingerprint": "ca3d6e9dea9b11925fd99fe6c1210bc80b933c6559fd003af6e5c44e04853544",
@@ -2213,6 +2201,13 @@
       "source": "ai",
       "slot": 499157,
       "at": "2026-12-11T05:00:22.968Z"
+    },
+    {
+      "text": "Step away from the screen when your thoughts loop; clarity often arrives on a short walk.",
+      "fingerprint": "b4ba1691b0ae1cc026fcfb373697c001547aaf94d26c808947216048d351ea08",
+      "source": "ai",
+      "slot": 499158,
+      "at": "2026-12-11T06:00:28.463Z"
     }
   ],
   "used": [
@@ -4531,6 +4526,10 @@
     {
       "fingerprint": "441126a3a81dd101c1765948256bd6b18ecd665ab7b0f172073a5137903c3ff8",
       "at": "2026-12-11T05:00:22.968Z"
+    },
+    {
+      "fingerprint": "b4ba1691b0ae1cc026fcfb373697c001547aaf94d26c808947216048d351ea08",
+      "at": "2026-12-11T06:00:28.463Z"
     }
   ]
 }
