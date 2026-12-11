@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T08:00:23.852Z",
+  "updatedAt": "2026-12-11T09:00:27.578Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Protect your mornings for deep thinking before other people's priorities fill the day.",
-    "fingerprint": "dc756403a1db23429aebe146c7d19e8721bb9c329a275448d9b2bea9964e494f",
+    "text": "A cluttered workspace often mirrors a cluttered mind; clear one corner and see how your focus shifts.",
+    "fingerprint": "1a00b39c47153664861a8eace456fc9318a3c6c71af2938e74ca43f40d68be5c",
     "source": "ai",
-    "slot": 499160,
-    "at": "2026-12-11T08:00:23.852Z"
+    "slot": 499161,
+    "at": "2026-12-11T09:00:27.578Z"
   },
   "pending": [
-    {
-      "text": "A cluttered workspace often mirrors a cluttered mind; clear one corner and see how your focus shifts.",
-      "fingerprint": "1a00b39c47153664861a8eace456fc9318a3c6c71af2938e74ca43f40d68be5c",
-      "source": "ai"
-    },
     {
       "text": "Real progress often looks like removing friction rather than adding more hours to your schedule.",
       "fingerprint": "0ad51b03d52c0f2242a98c56681afb4339234da497fb589e5c776cfff71c2d96",
@@ -1023,13 +1018,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Treat every finished milestone as a moment to breathe before sprinting toward the next one.",
-      "fingerprint": "dcdb15e0debca17daea25928ad44aae812be74739b8d5f16ae2f54735c3c58ce",
-      "source": "ai",
-      "slot": 498993,
-      "at": "2026-12-04T09:00:24.163Z"
-    },
     {
       "text": "Learning to ask better follow-up questions unlocks depth faster than trying to memorize everything.",
       "fingerprint": "d6416f2f634dcc2fc207710015b54d482b12b36ee5e5daa1af3f0c56744e70bf",
@@ -2198,6 +2186,13 @@
       "source": "ai",
       "slot": 499160,
       "at": "2026-12-11T08:00:23.852Z"
+    },
+    {
+      "text": "A cluttered workspace often mirrors a cluttered mind; clear one corner and see how your focus shifts.",
+      "fingerprint": "1a00b39c47153664861a8eace456fc9318a3c6c71af2938e74ca43f40d68be5c",
+      "source": "ai",
+      "slot": 499161,
+      "at": "2026-12-11T09:00:27.578Z"
     }
   ],
   "used": [
@@ -4528,6 +4523,10 @@
     {
       "fingerprint": "dc756403a1db23429aebe146c7d19e8721bb9c329a275448d9b2bea9964e494f",
       "at": "2026-12-11T08:00:23.852Z"
+    },
+    {
+      "fingerprint": "1a00b39c47153664861a8eace456fc9318a3c6c71af2938e74ca43f40d68be5c",
+      "at": "2026-12-11T09:00:27.578Z"
     }
   ]
 }
