@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T19:00:31.561Z",
+  "updatedAt": "2026-12-11T20:00:26.686Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Consistency beats intensity when you are trying to master a skill that takes years.",
-    "fingerprint": "7e6c18d84ca769cfdb1158c9ae067c30ac9716631b0b392baaff727d828be759",
+    "text": "You can care deeply about your craft without letting it consume every quiet hour of your evening.",
+    "fingerprint": "a8ccd8c23c2bcd913c2c755b32c4f9d82778e363b63a19f4ba2936a3ce8a0f45",
     "source": "ai",
-    "slot": 499171,
-    "at": "2026-12-11T19:00:31.561Z"
+    "slot": 499172,
+    "at": "2026-12-11T20:00:26.686Z"
   },
   "pending": [
-    {
-      "text": "You can care deeply about your craft without letting it consume every quiet hour of your evening.",
-      "fingerprint": "a8ccd8c23c2bcd913c2c755b32c4f9d82778e363b63a19f4ba2936a3ce8a0f45",
-      "source": "ai"
-    },
     {
       "text": "Curiosity thrives when you stop trying to look smart and start asking the simple questions.",
       "fingerprint": "59c27019850fba7974d191fa116a9c9487952f75123817688674dfa646a08b8c",
@@ -968,13 +963,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Progress accelerates when you stop hiding rough work from people who want to help you improve.",
-      "fingerprint": "27bf17ede590112db5ddfe654ad9d9bf8ad047924d198cf669247fe344bd8cd5",
-      "source": "ai",
-      "slot": 499004,
-      "at": "2026-12-04T20:00:26.308Z"
-    },
     {
       "text": "The craft you care about deserves patience when progress feels invisible.",
       "fingerprint": "228b5d28e3c03e979ef3ebfdd2d2c0ac3fd4166057d365348cab6966f9c4fa45",
@@ -2143,6 +2131,13 @@
       "source": "ai",
       "slot": 499171,
       "at": "2026-12-11T19:00:31.561Z"
+    },
+    {
+      "text": "You can care deeply about your craft without letting it consume every quiet hour of your evening.",
+      "fingerprint": "a8ccd8c23c2bcd913c2c755b32c4f9d82778e363b63a19f4ba2936a3ce8a0f45",
+      "source": "ai",
+      "slot": 499172,
+      "at": "2026-12-11T20:00:26.686Z"
     }
   ],
   "used": [
@@ -4517,6 +4512,10 @@
     {
       "fingerprint": "7e6c18d84ca769cfdb1158c9ae067c30ac9716631b0b392baaff727d828be759",
       "at": "2026-12-11T19:00:31.561Z"
+    },
+    {
+      "fingerprint": "a8ccd8c23c2bcd913c2c755b32c4f9d82778e363b63a19f4ba2936a3ce8a0f45",
+      "at": "2026-12-11T20:00:26.686Z"
     }
   ]
 }
