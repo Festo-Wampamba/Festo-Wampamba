@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-12T00:00:25.137Z",
+  "updatedAt": "2026-12-12T01:00:28.194Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "When everything feels urgent, pick one thing that reduces tomorrow's friction.",
-    "fingerprint": "466e2d199ec7871587af58295884b6cbbec6cf3d5cccb6dd4f459f63154d8217",
+    "text": "Courage in engineering often means admitting you do not know yet and starting the research anyway.",
+    "fingerprint": "ac1a88016329e392969e1e47eabbca46be33ca2b83cdd5f5623e0df1a1136c93",
     "source": "ai",
-    "slot": 499176,
-    "at": "2026-12-12T00:00:25.137Z"
+    "slot": 499177,
+    "at": "2026-12-12T01:00:28.194Z"
   },
   "pending": [
-    {
-      "text": "Courage in engineering often means admitting you do not know yet and starting the research anyway.",
-      "fingerprint": "ac1a88016329e392969e1e47eabbca46be33ca2b83cdd5f5623e0df1a1136c93",
-      "source": "ai"
-    },
     {
       "text": "Courage in daily work often means admitting you do not know yet and asking for a second pair of eyes.",
       "fingerprint": "c630f7bde1bd82b0cf32ce8a854b424283c6961aec365c0baaa4c7b6221694ed",
@@ -943,13 +938,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Make it easy for people to understand what you need and when you need it.",
-      "fingerprint": "d93ead6c69c25ce9f14de1fee0ae345a8f5aad0d709a8e98456fc36f2ec38405",
-      "source": "ai",
-      "slot": 499009,
-      "at": "2026-12-05T01:00:25.947Z"
-    },
     {
       "text": "Humility keeps you teachable long after early talent stops being enough.",
       "fingerprint": "0145a093bf1b4ed32741c1c8c471740916ca578d9df3f9f1752d092e129c530a",
@@ -2118,6 +2106,13 @@
       "source": "ai",
       "slot": 499176,
       "at": "2026-12-12T00:00:25.137Z"
+    },
+    {
+      "text": "Courage in engineering often means admitting you do not know yet and starting the research anyway.",
+      "fingerprint": "ac1a88016329e392969e1e47eabbca46be33ca2b83cdd5f5623e0df1a1136c93",
+      "source": "ai",
+      "slot": 499177,
+      "at": "2026-12-12T01:00:28.194Z"
     }
   ],
   "used": [
@@ -4512,6 +4507,10 @@
     {
       "fingerprint": "466e2d199ec7871587af58295884b6cbbec6cf3d5cccb6dd4f459f63154d8217",
       "at": "2026-12-12T00:00:25.137Z"
+    },
+    {
+      "fingerprint": "ac1a88016329e392969e1e47eabbca46be33ca2b83cdd5f5623e0df1a1136c93",
+      "at": "2026-12-12T01:00:28.194Z"
     }
   ]
 }
