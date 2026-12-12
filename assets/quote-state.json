@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-12T06:00:26.706Z",
+  "updatedAt": "2026-12-12T07:00:32.163Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Focus is less about forcing concentration and more about gently removing what pulls you away.",
-    "fingerprint": "b17338b8f6fcd3e14f6da61098d06b11f04585d303989d2ef1c0283ae2d2daa9",
+    "text": "You do not have to fix the whole system today; stabilize one piece first.",
+    "fingerprint": "c11930d8e7af81c02405d84e7b69ad7930f71b0d2ed1126cb4dd21035db66fd9",
     "source": "ai",
-    "slot": 499182,
-    "at": "2026-12-12T06:00:26.706Z"
+    "slot": 499183,
+    "at": "2026-12-12T07:00:32.163Z"
   },
   "pending": [
-    {
-      "text": "You do not have to fix the whole system today; stabilize one piece first.",
-      "fingerprint": "c11930d8e7af81c02405d84e7b69ad7930f71b0d2ed1126cb4dd21035db66fd9",
-      "source": "ai"
-    },
     {
       "text": "Learning in public feels vulnerable, yet it attracts the exact peers who can help you grow.",
       "fingerprint": "2066a7c9a1f775e5295b3f269fc862245a22166d51da784562b9f768f38c07e2",
@@ -913,13 +908,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Even a modest improvement in clarity pays dividends every time someone reads your work.",
-      "fingerprint": "cb5c3f56120d670f674d986dccd3bacc01f46f208cd8f978d79d9e8463041a51",
-      "source": "ai",
-      "slot": 499015,
-      "at": "2026-12-05T07:00:24.126Z"
-    },
     {
       "text": "Keep your ego light enough that better evidence can change your mind without a battle.",
       "fingerprint": "00b0289ce06d57ea4433778672b093ff113b63adee907924464b535907a626cd",
@@ -2088,6 +2076,13 @@
       "source": "ai",
       "slot": 499182,
       "at": "2026-12-12T06:00:26.706Z"
+    },
+    {
+      "text": "You do not have to fix the whole system today; stabilize one piece first.",
+      "fingerprint": "c11930d8e7af81c02405d84e7b69ad7930f71b0d2ed1126cb4dd21035db66fd9",
+      "source": "ai",
+      "slot": 499183,
+      "at": "2026-12-12T07:00:32.163Z"
     }
   ],
   "used": [
@@ -4506,6 +4501,10 @@
     {
       "fingerprint": "b17338b8f6fcd3e14f6da61098d06b11f04585d303989d2ef1c0283ae2d2daa9",
       "at": "2026-12-12T06:00:26.706Z"
+    },
+    {
+      "fingerprint": "c11930d8e7af81c02405d84e7b69ad7930f71b0d2ed1126cb4dd21035db66fd9",
+      "at": "2026-12-12T07:00:32.163Z"
     }
   ]
 }
