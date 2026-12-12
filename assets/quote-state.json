@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-12T21:00:36.349Z",
+  "updatedAt": "2026-12-12T22:00:23.433Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Calm recovery begins the moment you stop arguing with what already happened.",
-    "fingerprint": "eb9052b489a964c8b05cbe23de934a740d236ad14bc2f42463f4f676d1e65330",
+    "text": "Honest feedback stings less when you remember it is aimed at the work, not at your worth.",
+    "fingerprint": "f7e18e482c7773209417785f9b44b56f816d9c2b45550252675197a16a58837b",
     "source": "ai",
-    "slot": 499197,
-    "at": "2026-12-12T21:00:36.349Z"
+    "slot": 499198,
+    "at": "2026-12-12T22:00:23.433Z"
   },
   "pending": [
-    {
-      "text": "Honest feedback stings less when you remember it is aimed at the work, not at your worth.",
-      "fingerprint": "f7e18e482c7773209417785f9b44b56f816d9c2b45550252675197a16a58837b",
-      "source": "ai"
-    },
     {
       "text": "Progress in any craft looks like trading old mistakes for slightly more interesting new ones.",
       "fingerprint": "8f4a6624eef5d98efcb4d34ac11b928432ec54d8949c70a535efdefbbabfb43b",
@@ -838,13 +833,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Solve the problem sitting in front of you cleanly before architecting for imaginary futures.",
-      "fingerprint": "ff6dc49dc078521dec1765b02f4273d11eba3d05a01a1611004c5f9a5a492e1f",
-      "source": "ai",
-      "slot": 499030,
-      "at": "2026-12-05T22:00:24.126Z"
-    },
     {
       "text": "An imperfect start today gives you real material to shape tomorrow.",
       "fingerprint": "e0fe0c944649db149ad643ecf2075d31a4e93645adf8968c573d214f1027a26c",
@@ -2013,6 +2001,13 @@
       "source": "ai",
       "slot": 499197,
       "at": "2026-12-12T21:00:36.349Z"
+    },
+    {
+      "text": "Honest feedback stings less when you remember it is aimed at the work, not at your worth.",
+      "fingerprint": "f7e18e482c7773209417785f9b44b56f816d9c2b45550252675197a16a58837b",
+      "source": "ai",
+      "slot": 499198,
+      "at": "2026-12-12T22:00:23.433Z"
     }
   ],
   "used": [
@@ -4491,6 +4486,10 @@
     {
       "fingerprint": "eb9052b489a964c8b05cbe23de934a740d236ad14bc2f42463f4f676d1e65330",
       "at": "2026-12-12T21:00:36.349Z"
+    },
+    {
+      "fingerprint": "f7e18e482c7773209417785f9b44b56f816d9c2b45550252675197a16a58837b",
+      "at": "2026-12-12T22:00:23.433Z"
     }
   ]
 }
