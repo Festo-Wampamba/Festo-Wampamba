@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-12T09:00:31.400Z",
+  "updatedAt": "2026-12-12T10:00:24.114Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Practical progress favors the person who ships something honest and learns from it.",
-    "fingerprint": "cd6cd8e147273ac77693c963704e62f3a72adb757a0c18895a7f65de24e61ed3",
+    "text": "Calmness under pressure is usually just preparation meeting a familiar pattern.",
+    "fingerprint": "7089747b89ab3967ff309927ee9ca8035bdb85fd1e01da95d77c2a1f8ee55bc4",
     "source": "ai",
-    "slot": 499185,
-    "at": "2026-12-12T09:00:31.400Z"
+    "slot": 499186,
+    "at": "2026-12-12T10:00:24.114Z"
   },
   "pending": [
-    {
-      "text": "Calmness under pressure is usually just preparation meeting a familiar pattern.",
-      "fingerprint": "7089747b89ab3967ff309927ee9ca8035bdb85fd1e01da95d77c2a1f8ee55bc4",
-      "source": "ai"
-    },
     {
       "text": "Quiet hours are where your sharpest thinking happens. Guard them with the same care you give your deadlines.",
       "fingerprint": "14ad15bc56a9f3bbbb2fa3c655af00791c576ec60a8bf4f9deb1814da4935b9f",
@@ -898,13 +893,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Trade the urge to look busy for the discipline of moving one real bottleneck.",
-      "fingerprint": "e41ccb84da31d535544877e77cf30d7a51cfde3260ffa124ad540e8ab9cbf312",
-      "source": "ai",
-      "slot": 499018,
-      "at": "2026-12-05T10:00:28.073Z"
-    },
     {
       "text": "Write shorter messages when stakes are high so the core point cannot get lost.",
       "fingerprint": "597dd7fce2acd2542b543bd25f09e68fd2339a4e7716ee39eccc3946dc9d2f4a",
@@ -2073,6 +2061,13 @@
       "source": "ai",
       "slot": 499185,
       "at": "2026-12-12T09:00:31.400Z"
+    },
+    {
+      "text": "Calmness under pressure is usually just preparation meeting a familiar pattern.",
+      "fingerprint": "7089747b89ab3967ff309927ee9ca8035bdb85fd1e01da95d77c2a1f8ee55bc4",
+      "source": "ai",
+      "slot": 499186,
+      "at": "2026-12-12T10:00:24.114Z"
     }
   ],
   "used": [
@@ -4503,6 +4498,10 @@
     {
       "fingerprint": "cd6cd8e147273ac77693c963704e62f3a72adb757a0c18895a7f65de24e61ed3",
       "at": "2026-12-12T09:00:31.400Z"
+    },
+    {
+      "fingerprint": "7089747b89ab3967ff309927ee9ca8035bdb85fd1e01da95d77c2a1f8ee55bc4",
+      "at": "2026-12-12T10:00:24.114Z"
     }
   ]
 }
