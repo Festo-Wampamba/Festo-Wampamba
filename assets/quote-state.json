@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-12T05:00:23.941Z",
+  "updatedAt": "2026-12-12T06:00:26.706Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Honest self-reflection helps you spot habits that are quietly slowing your growth.",
-    "fingerprint": "a61ec1507de5d342adde019ad776fbe87d72104058c8489bfe19b346d0791652",
+    "text": "Focus is less about forcing concentration and more about gently removing what pulls you away.",
+    "fingerprint": "b17338b8f6fcd3e14f6da61098d06b11f04585d303989d2ef1c0283ae2d2daa9",
     "source": "ai",
-    "slot": 499181,
-    "at": "2026-12-12T05:00:23.941Z"
+    "slot": 499182,
+    "at": "2026-12-12T06:00:26.706Z"
   },
   "pending": [
-    {
-      "text": "Focus is less about forcing concentration and more about gently removing what pulls you away.",
-      "fingerprint": "b17338b8f6fcd3e14f6da61098d06b11f04585d303989d2ef1c0283ae2d2daa9",
-      "source": "ai"
-    },
     {
       "text": "You do not have to fix the whole system today; stabilize one piece first.",
       "fingerprint": "c11930d8e7af81c02405d84e7b69ad7930f71b0d2ed1126cb4dd21035db66fd9",
@@ -918,13 +913,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Small acts of preparation compound into mornings that start with clarity instead of scramble.",
-      "fingerprint": "ce1158277bdf45460e51efc748b308741bbe437c90b47a902d450f17c7c796c3",
-      "source": "ai",
-      "slot": 499014,
-      "at": "2026-12-05T06:00:28.069Z"
-    },
     {
       "text": "Even a modest improvement in clarity pays dividends every time someone reads your work.",
       "fingerprint": "cb5c3f56120d670f674d986dccd3bacc01f46f208cd8f978d79d9e8463041a51",
@@ -2093,6 +2081,13 @@
       "source": "ai",
       "slot": 499181,
       "at": "2026-12-12T05:00:23.941Z"
+    },
+    {
+      "text": "Focus is less about forcing concentration and more about gently removing what pulls you away.",
+      "fingerprint": "b17338b8f6fcd3e14f6da61098d06b11f04585d303989d2ef1c0283ae2d2daa9",
+      "source": "ai",
+      "slot": 499182,
+      "at": "2026-12-12T06:00:26.706Z"
     }
   ],
   "used": [
@@ -4507,6 +4502,10 @@
     {
       "fingerprint": "a61ec1507de5d342adde019ad776fbe87d72104058c8489bfe19b346d0791652",
       "at": "2026-12-12T05:00:23.941Z"
+    },
+    {
+      "fingerprint": "b17338b8f6fcd3e14f6da61098d06b11f04585d303989d2ef1c0283ae2d2daa9",
+      "at": "2026-12-12T06:00:26.706Z"
     }
   ]
 }
