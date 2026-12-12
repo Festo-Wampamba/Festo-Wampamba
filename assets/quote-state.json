@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-12T11:00:29.045Z",
+  "updatedAt": "2026-12-12T12:00:28.723Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Quiet hours are where your sharpest thinking happens. Guard them with the same care you give your deadlines.",
-    "fingerprint": "14ad15bc56a9f3bbbb2fa3c655af00791c576ec60a8bf4f9deb1814da4935b9f",
+    "text": "Practice turning vague worries into concrete experiments you can actually test.",
+    "fingerprint": "d1c198261b9acbc35e55b03c66d3efa49f94bbedefbc0dfd5bdd9d978aef8d97",
     "source": "ai",
-    "slot": 499187,
-    "at": "2026-12-12T11:00:29.045Z"
+    "slot": 499188,
+    "at": "2026-12-12T12:00:28.723Z"
   },
   "pending": [
-    {
-      "text": "Practice turning vague worries into concrete experiments you can actually test.",
-      "fingerprint": "d1c198261b9acbc35e55b03c66d3efa49f94bbedefbc0dfd5bdd9d978aef8d97",
-      "source": "ai"
-    },
     {
       "text": "Every expert was once a beginner who kept showing up after the initial excitement faded.",
       "fingerprint": "82b6dd557b47f9fb5b33ae265ce15103f039d57ee809abb2b51e17e622002444",
@@ -888,13 +883,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Give yourself permission to iterate publicly on ideas that are still improving.",
-      "fingerprint": "4d892443fc1dc658b2ea4b9c715824ec4d37d818471f368bf088b3cb457b1413",
-      "source": "ai",
-      "slot": 499020,
-      "at": "2026-12-05T12:00:29.833Z"
-    },
     {
       "text": "A single honest metric beats a dashboard full of numbers nobody acts on.",
       "fingerprint": "32da5f5f6afd62def60df538bb24a848fbb2b8b8f611494fe2524cd4570767f2",
@@ -2063,6 +2051,13 @@
       "source": "ai",
       "slot": 499187,
       "at": "2026-12-12T11:00:29.045Z"
+    },
+    {
+      "text": "Practice turning vague worries into concrete experiments you can actually test.",
+      "fingerprint": "d1c198261b9acbc35e55b03c66d3efa49f94bbedefbc0dfd5bdd9d978aef8d97",
+      "source": "ai",
+      "slot": 499188,
+      "at": "2026-12-12T12:00:28.723Z"
     }
   ],
   "used": [
@@ -4501,6 +4496,10 @@
     {
       "fingerprint": "14ad15bc56a9f3bbbb2fa3c655af00791c576ec60a8bf4f9deb1814da4935b9f",
       "at": "2026-12-12T11:00:29.045Z"
+    },
+    {
+      "fingerprint": "d1c198261b9acbc35e55b03c66d3efa49f94bbedefbc0dfd5bdd9d978aef8d97",
+      "at": "2026-12-12T12:00:28.723Z"
     }
   ]
 }
