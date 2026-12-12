@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-11T23:00:29.771Z",
+  "updatedAt": "2026-12-12T00:00:25.137Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Keep a simple log of completed tasks so you can see how much ground you actually covered.",
-    "fingerprint": "db19a4067443d7de5e14b8fec6525776fa4dddc59747b276fa265e9d74a65742",
+    "text": "When everything feels urgent, pick one thing that reduces tomorrow's friction.",
+    "fingerprint": "466e2d199ec7871587af58295884b6cbbec6cf3d5cccb6dd4f459f63154d8217",
     "source": "ai",
-    "slot": 499175,
-    "at": "2026-12-11T23:00:29.771Z"
+    "slot": 499176,
+    "at": "2026-12-12T00:00:25.137Z"
   },
   "pending": [
-    {
-      "text": "When everything feels urgent, pick one thing that reduces tomorrow's friction.",
-      "fingerprint": "466e2d199ec7871587af58295884b6cbbec6cf3d5cccb6dd4f459f63154d8217",
-      "source": "ai"
-    },
     {
       "text": "Courage in engineering often means admitting you do not know yet and starting the research anyway.",
       "fingerprint": "ac1a88016329e392969e1e47eabbca46be33ca2b83cdd5f5623e0df1a1136c93",
@@ -948,13 +943,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Careful verification takes minutes; repairing rushed work can take days.",
-      "fingerprint": "444d6493ccfcf68e35d3c8c08e85d4e9256c7e0eacc01153eb0010e64035f337",
-      "source": "ai",
-      "slot": 499008,
-      "at": "2026-12-05T00:00:28.885Z"
-    },
     {
       "text": "Make it easy for people to understand what you need and when you need it.",
       "fingerprint": "d93ead6c69c25ce9f14de1fee0ae345a8f5aad0d709a8e98456fc36f2ec38405",
@@ -2123,6 +2111,13 @@
       "source": "ai",
       "slot": 499175,
       "at": "2026-12-11T23:00:29.771Z"
+    },
+    {
+      "text": "When everything feels urgent, pick one thing that reduces tomorrow's friction.",
+      "fingerprint": "466e2d199ec7871587af58295884b6cbbec6cf3d5cccb6dd4f459f63154d8217",
+      "source": "ai",
+      "slot": 499176,
+      "at": "2026-12-12T00:00:25.137Z"
     }
   ],
   "used": [
@@ -4513,6 +4508,10 @@
     {
       "fingerprint": "db19a4067443d7de5e14b8fec6525776fa4dddc59747b276fa265e9d74a65742",
       "at": "2026-12-11T23:00:29.771Z"
+    },
+    {
+      "fingerprint": "466e2d199ec7871587af58295884b6cbbec6cf3d5cccb6dd4f459f63154d8217",
+      "at": "2026-12-12T00:00:25.137Z"
     }
   ]
 }
