@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-12T12:00:28.723Z",
+  "updatedAt": "2026-12-12T13:00:34.549Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Practice turning vague worries into concrete experiments you can actually test.",
-    "fingerprint": "d1c198261b9acbc35e55b03c66d3efa49f94bbedefbc0dfd5bdd9d978aef8d97",
+    "text": "Every expert was once a beginner who kept showing up after the initial excitement faded.",
+    "fingerprint": "82b6dd557b47f9fb5b33ae265ce15103f039d57ee809abb2b51e17e622002444",
     "source": "ai",
-    "slot": 499188,
-    "at": "2026-12-12T12:00:28.723Z"
+    "slot": 499189,
+    "at": "2026-12-12T13:00:34.549Z"
   },
   "pending": [
-    {
-      "text": "Every expert was once a beginner who kept showing up after the initial excitement faded.",
-      "fingerprint": "82b6dd557b47f9fb5b33ae265ce15103f039d57ee809abb2b51e17e622002444",
-      "source": "ai"
-    },
     {
       "text": "A single focused hour without notifications can accomplish more than a scattered day.",
       "fingerprint": "70f081d139a22da55f6dd6585f0ee4e52e1c87f906e79a5ee747ddeb565d8873",
@@ -883,13 +878,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A single honest metric beats a dashboard full of numbers nobody acts on.",
-      "fingerprint": "32da5f5f6afd62def60df538bb24a848fbb2b8b8f611494fe2524cd4570767f2",
-      "source": "ai",
-      "slot": 499021,
-      "at": "2026-12-05T13:00:22.816Z"
-    },
     {
       "text": "Let usefulness guide your polish so you spend energy where people actually feel the difference.",
       "fingerprint": "9b608ba7e81c3e0c13c65ab31d9bad43f171939c9126351eba3ce35d313af7ac",
@@ -2058,6 +2046,13 @@
       "source": "ai",
       "slot": 499188,
       "at": "2026-12-12T12:00:28.723Z"
+    },
+    {
+      "text": "Every expert was once a beginner who kept showing up after the initial excitement faded.",
+      "fingerprint": "82b6dd557b47f9fb5b33ae265ce15103f039d57ee809abb2b51e17e622002444",
+      "source": "ai",
+      "slot": 499189,
+      "at": "2026-12-12T13:00:34.549Z"
     }
   ],
   "used": [
@@ -4500,6 +4495,10 @@
     {
       "fingerprint": "d1c198261b9acbc35e55b03c66d3efa49f94bbedefbc0dfd5bdd9d978aef8d97",
       "at": "2026-12-12T12:00:28.723Z"
+    },
+    {
+      "fingerprint": "82b6dd557b47f9fb5b33ae265ce15103f039d57ee809abb2b51e17e622002444",
+      "at": "2026-12-12T13:00:34.549Z"
     }
   ]
 }
