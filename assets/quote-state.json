@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-12T14:00:30.440Z",
+  "updatedAt": "2026-12-12T15:00:25.274Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "A single focused hour without notifications can accomplish more than a scattered day.",
-    "fingerprint": "70f081d139a22da55f6dd6585f0ee4e52e1c87f906e79a5ee747ddeb565d8873",
+    "text": "You do not need full confidence to take the next sensible step forward.",
+    "fingerprint": "e4da71d4a866aee3723dc2bab067cf1ef98e4e60648c3d2ddbee7508f4a28f05",
     "source": "ai",
-    "slot": 499190,
-    "at": "2026-12-12T14:00:30.440Z"
+    "slot": 499191,
+    "at": "2026-12-12T15:00:25.274Z"
   },
   "pending": [
-    {
-      "text": "You do not need full confidence to take the next sensible step forward.",
-      "fingerprint": "e4da71d4a866aee3723dc2bab067cf1ef98e4e60648c3d2ddbee7508f4a28f05",
-      "source": "ai"
-    },
     {
       "text": "Kindness and clarity in feedback make it possible for teams to improve without fear.",
       "fingerprint": "3891c8454e744f82c116e56c4b07496dc7deb8410ccd597696e476ee328b3ad6",
@@ -873,13 +868,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Every calm, deliberate hour you invest today quietly compounds into tomorrow's confidence.",
-      "fingerprint": "d6b42cf38a1a796f8d0c24feacbfdc462d9afd867debab2d3413e26441d92745",
-      "source": "ai",
-      "slot": 499023,
-      "at": "2026-12-05T15:00:21.022Z"
-    },
     {
       "text": "Invest a little energy in automating the repetitive chores that quietly steal your mornings.",
       "fingerprint": "3584918c2f1ca8af15d5236db742e32b973b615160faac7cd22b8b903299ae60",
@@ -2048,6 +2036,13 @@
       "source": "ai",
       "slot": 499190,
       "at": "2026-12-12T14:00:30.440Z"
+    },
+    {
+      "text": "You do not need full confidence to take the next sensible step forward.",
+      "fingerprint": "e4da71d4a866aee3723dc2bab067cf1ef98e4e60648c3d2ddbee7508f4a28f05",
+      "source": "ai",
+      "slot": 499191,
+      "at": "2026-12-12T15:00:25.274Z"
     }
   ],
   "used": [
@@ -4498,6 +4493,10 @@
     {
       "fingerprint": "70f081d139a22da55f6dd6585f0ee4e52e1c87f906e79a5ee747ddeb565d8873",
       "at": "2026-12-12T14:00:30.440Z"
+    },
+    {
+      "fingerprint": "e4da71d4a866aee3723dc2bab067cf1ef98e4e60648c3d2ddbee7508f4a28f05",
+      "at": "2026-12-12T15:00:25.274Z"
     }
   ]
 }
