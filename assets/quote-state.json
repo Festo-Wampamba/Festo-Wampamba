@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-12T17:00:28.054Z",
+  "updatedAt": "2026-12-12T18:00:33.302Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Share credit generously and take responsibility quietly; people remember how you work.",
-    "fingerprint": "3571c1054410deabf33139f298197dcc96fa6666671068e3a7a1c3e69a7be83e",
+    "text": "Take pride in writing code that the next person on your team can read without a headache.",
+    "fingerprint": "46857c72fada9abb47ecb6e2a9661a8b7aaa741e199a5561e40f3667a5557973",
     "source": "ai",
-    "slot": 499193,
-    "at": "2026-12-12T17:00:28.054Z"
+    "slot": 499194,
+    "at": "2026-12-12T18:00:33.302Z"
   },
   "pending": [
-    {
-      "text": "Take pride in writing code that the next person on your team can read without a headache.",
-      "fingerprint": "46857c72fada9abb47ecb6e2a9661a8b7aaa741e199a5561e40f3667a5557973",
-      "source": "ai"
-    },
     {
       "text": "Break the overwhelming task into one concrete step you can finish before lunch.",
       "fingerprint": "aa3ede85b2928012203f46a76fe464cafbc8355c60ad483824e2273b50c22b67",
@@ -858,13 +853,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Let today's effort be enough for today without borrowing tomorrow's worries.",
-      "fingerprint": "5dc0a1eb69e681870a92bed33ccc7cae60d0a3a9b606cc797cbd17450d1228d4",
-      "source": "ai",
-      "slot": 499026,
-      "at": "2026-12-05T18:00:27.387Z"
-    },
     {
       "text": "A five-minute review at the end of the day makes tomorrow's first decision effortless.",
       "fingerprint": "868ab683458e99c7ddd86da60d30b45d303fc392700ffb85d7c16ead26938069",
@@ -2033,6 +2021,13 @@
       "source": "ai",
       "slot": 499193,
       "at": "2026-12-12T17:00:28.054Z"
+    },
+    {
+      "text": "Take pride in writing code that the next person on your team can read without a headache.",
+      "fingerprint": "46857c72fada9abb47ecb6e2a9661a8b7aaa741e199a5561e40f3667a5557973",
+      "source": "ai",
+      "slot": 499194,
+      "at": "2026-12-12T18:00:33.302Z"
     }
   ],
   "used": [
@@ -4495,6 +4490,10 @@
     {
       "fingerprint": "3571c1054410deabf33139f298197dcc96fa6666671068e3a7a1c3e69a7be83e",
       "at": "2026-12-12T17:00:28.054Z"
+    },
+    {
+      "fingerprint": "46857c72fada9abb47ecb6e2a9661a8b7aaa741e199a5561e40f3667a5557973",
+      "at": "2026-12-12T18:00:33.302Z"
     }
   ]
 }
