@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-12T02:00:37.707Z",
+  "updatedAt": "2026-12-12T03:00:27.403Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Courage in daily work often means admitting you do not know yet and asking for a second pair of eyes.",
-    "fingerprint": "c630f7bde1bd82b0cf32ce8a854b424283c6961aec365c0baaa4c7b6221694ed",
+    "text": "Good engineering and good living both rely on knowing what to leave out of the current iteration.",
+    "fingerprint": "7c31423bbf4bc1a936842368649203790cb60a9fd51ca31a6c435397fbeb045c",
     "source": "ai",
-    "slot": 499178,
-    "at": "2026-12-12T02:00:37.707Z"
+    "slot": 499179,
+    "at": "2026-12-12T03:00:27.403Z"
   },
   "pending": [
-    {
-      "text": "Good engineering and good living both rely on knowing what to leave out of the current iteration.",
-      "fingerprint": "7c31423bbf4bc1a936842368649203790cb60a9fd51ca31a6c435397fbeb045c",
-      "source": "ai"
-    },
     {
       "text": "Write down what you learned today so your future self has a clearer path to follow.",
       "fingerprint": "1dd3e56c0e13e3a2f4254f82b1ee2d2b70dfa66564d8bf6c905ea3d17117ae6b",
@@ -933,13 +928,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Progress does not vanish just because one day went differently than you planned.",
-      "fingerprint": "1805597dc883cc767cce5623119c51b0c3b1052800830af53020cee57b380373",
-      "source": "ai",
-      "slot": 499011,
-      "at": "2026-12-05T03:00:22.330Z"
-    },
     {
       "text": "The work feels less heavy when you remember who benefits from it on the other side.",
       "fingerprint": "aeb058450018f4eb55034fc1c17b12d6d2dde08699c3e398fa1b88811c63a7f5",
@@ -2108,6 +2096,13 @@
       "source": "ai",
       "slot": 499178,
       "at": "2026-12-12T02:00:37.707Z"
+    },
+    {
+      "text": "Good engineering and good living both rely on knowing what to leave out of the current iteration.",
+      "fingerprint": "7c31423bbf4bc1a936842368649203790cb60a9fd51ca31a6c435397fbeb045c",
+      "source": "ai",
+      "slot": 499179,
+      "at": "2026-12-12T03:00:27.403Z"
     }
   ],
   "used": [
@@ -4510,6 +4505,10 @@
     {
       "fingerprint": "c630f7bde1bd82b0cf32ce8a854b424283c6961aec365c0baaa4c7b6221694ed",
       "at": "2026-12-12T02:00:37.707Z"
+    },
+    {
+      "fingerprint": "7c31423bbf4bc1a936842368649203790cb60a9fd51ca31a6c435397fbeb045c",
+      "at": "2026-12-12T03:00:27.403Z"
     }
   ]
 }
