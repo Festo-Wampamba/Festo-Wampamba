@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-12T18:00:33.302Z",
+  "updatedAt": "2026-12-12T19:00:23.432Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Take pride in writing code that the next person on your team can read without a headache.",
-    "fingerprint": "46857c72fada9abb47ecb6e2a9661a8b7aaa741e199a5561e40f3667a5557973",
+    "text": "Break the overwhelming task into one concrete step you can finish before lunch.",
+    "fingerprint": "aa3ede85b2928012203f46a76fe464cafbc8355c60ad483824e2273b50c22b67",
     "source": "ai",
-    "slot": 499194,
-    "at": "2026-12-12T18:00:33.302Z"
+    "slot": 499195,
+    "at": "2026-12-12T19:00:23.432Z"
   },
   "pending": [
-    {
-      "text": "Break the overwhelming task into one concrete step you can finish before lunch.",
-      "fingerprint": "aa3ede85b2928012203f46a76fe464cafbc8355c60ad483824e2273b50c22b67",
-      "source": "ai"
-    },
     {
       "text": "Every complex skill is built from small habits practiced on ordinary days.",
       "fingerprint": "e3d681ad2b8086fd520552a065c8f8651585fd636406234ac171020304a434d9",
@@ -853,13 +848,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A five-minute review at the end of the day makes tomorrow's first decision effortless.",
-      "fingerprint": "868ab683458e99c7ddd86da60d30b45d303fc392700ffb85d7c16ead26938069",
-      "source": "ai",
-      "slot": 499027,
-      "at": "2026-12-05T19:00:25.292Z"
-    },
     {
       "text": "Small improvements repeated across months transform what once felt intimidating into second nature.",
       "fingerprint": "bc96723041513576985514e4bb707daf0997790a44bec9a9b5a09220429fd4da",
@@ -2028,6 +2016,13 @@
       "source": "ai",
       "slot": 499194,
       "at": "2026-12-12T18:00:33.302Z"
+    },
+    {
+      "text": "Break the overwhelming task into one concrete step you can finish before lunch.",
+      "fingerprint": "aa3ede85b2928012203f46a76fe464cafbc8355c60ad483824e2273b50c22b67",
+      "source": "ai",
+      "slot": 499195,
+      "at": "2026-12-12T19:00:23.432Z"
     }
   ],
   "used": [
@@ -4494,6 +4489,10 @@
     {
       "fingerprint": "46857c72fada9abb47ecb6e2a9661a8b7aaa741e199a5561e40f3667a5557973",
       "at": "2026-12-12T18:00:33.302Z"
+    },
+    {
+      "fingerprint": "aa3ede85b2928012203f46a76fe464cafbc8355c60ad483824e2273b50c22b67",
+      "at": "2026-12-12T19:00:23.432Z"
     }
   ]
 }
