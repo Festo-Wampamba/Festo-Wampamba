@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-12T07:00:32.163Z",
+  "updatedAt": "2026-12-12T08:00:28.596Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "You do not have to fix the whole system today; stabilize one piece first.",
-    "fingerprint": "c11930d8e7af81c02405d84e7b69ad7930f71b0d2ed1126cb4dd21035db66fd9",
+    "text": "Learning in public feels vulnerable, yet it attracts the exact peers who can help you grow.",
+    "fingerprint": "2066a7c9a1f775e5295b3f269fc862245a22166d51da784562b9f768f38c07e2",
     "source": "ai",
-    "slot": 499183,
-    "at": "2026-12-12T07:00:32.163Z"
+    "slot": 499184,
+    "at": "2026-12-12T08:00:28.596Z"
   },
   "pending": [
-    {
-      "text": "Learning in public feels vulnerable, yet it attracts the exact peers who can help you grow.",
-      "fingerprint": "2066a7c9a1f775e5295b3f269fc862245a22166d51da784562b9f768f38c07e2",
-      "source": "ai"
-    },
     {
       "text": "Practical progress favors the person who ships something honest and learns from it.",
       "fingerprint": "cd6cd8e147273ac77693c963704e62f3a72adb757a0c18895a7f65de24e61ed3",
@@ -908,13 +903,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Keep your ego light enough that better evidence can change your mind without a battle.",
-      "fingerprint": "00b0289ce06d57ea4433778672b093ff113b63adee907924464b535907a626cd",
-      "source": "ai",
-      "slot": 499016,
-      "at": "2026-12-05T08:00:26.515Z"
-    },
     {
       "text": "A calm tone in a tense moment is a practical form of leadership anyone can practice.",
       "fingerprint": "33b769f7b07db9d5c12de928057f13810040d06c645b0b33889edd9a205b2fa6",
@@ -2083,6 +2071,13 @@
       "source": "ai",
       "slot": 499183,
       "at": "2026-12-12T07:00:32.163Z"
+    },
+    {
+      "text": "Learning in public feels vulnerable, yet it attracts the exact peers who can help you grow.",
+      "fingerprint": "2066a7c9a1f775e5295b3f269fc862245a22166d51da784562b9f768f38c07e2",
+      "source": "ai",
+      "slot": 499184,
+      "at": "2026-12-12T08:00:28.596Z"
     }
   ],
   "used": [
@@ -4505,6 +4500,10 @@
     {
       "fingerprint": "c11930d8e7af81c02405d84e7b69ad7930f71b0d2ed1126cb4dd21035db66fd9",
       "at": "2026-12-12T07:00:32.163Z"
+    },
+    {
+      "fingerprint": "2066a7c9a1f775e5295b3f269fc862245a22166d51da784562b9f768f38c07e2",
+      "at": "2026-12-12T08:00:28.596Z"
     }
   ]
 }
