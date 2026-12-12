@@ -5,11 +5,11 @@
 <!-- QUOTE:START -->
 <div align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499196&amp;layout=compact" />
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=light&amp;style=quiet&amp;v=499196&amp;layout=compact" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499196" />
-    <source media="(prefers-color-scheme: light)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=light&amp;style=quiet&amp;v=499196" />
-    <img src="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499196" alt="Every complex skill is built from small habits practiced on ordinary days." width="100%" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499197&amp;layout=compact" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=light&amp;style=quiet&amp;v=499197&amp;layout=compact" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499197" />
+    <source media="(prefers-color-scheme: light)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=light&amp;style=quiet&amp;v=499197" />
+    <img src="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499197" alt="Calm recovery begins the moment you stop arguing with what already happened." width="100%" />
   </picture>
   <p><a href="https://festo-contribution-journal.vercel.app/quotes/">Explore more inspiration ↗</a></p>
 </div>
@@ -158,7 +158,7 @@
 ---
 
 <!-- CALENDAR-HEADING:START -->
-## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/calendar-icon-dark.svg?v=2026-12-12" /><source media="(prefers-color-scheme: light)" srcset="./assets/calendar-icon-light.svg?v=2026-12-12" /><img src="./assets/calendar-icon-dark.svg?v=2026-12-12" alt="Calendar showing Dec 12" width="32" height="32" /></picture> Contribution Calendar
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/calendar-icon-dark.svg?v=2026-12-13" /><source media="(prefers-color-scheme: light)" srcset="./assets/calendar-icon-light.svg?v=2026-12-13" /><img src="./assets/calendar-icon-dark.svg?v=2026-12-13" alt="Calendar showing Dec 13" width="32" height="32" /></picture> Contribution Calendar
 <!-- CALENDAR-HEADING:END -->
 
 <div align="center">

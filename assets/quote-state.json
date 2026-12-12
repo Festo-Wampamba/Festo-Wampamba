@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-12T20:00:29.679Z",
+  "updatedAt": "2026-12-12T21:00:36.349Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Every complex skill is built from small habits practiced on ordinary days.",
-    "fingerprint": "e3d681ad2b8086fd520552a065c8f8651585fd636406234ac171020304a434d9",
+    "text": "Calm recovery begins the moment you stop arguing with what already happened.",
+    "fingerprint": "eb9052b489a964c8b05cbe23de934a740d236ad14bc2f42463f4f676d1e65330",
     "source": "ai",
-    "slot": 499196,
-    "at": "2026-12-12T20:00:29.679Z"
+    "slot": 499197,
+    "at": "2026-12-12T21:00:36.349Z"
   },
   "pending": [
-    {
-      "text": "Calm recovery begins the moment you stop arguing with what already happened.",
-      "fingerprint": "eb9052b489a964c8b05cbe23de934a740d236ad14bc2f42463f4f676d1e65330",
-      "source": "ai"
-    },
     {
       "text": "Honest feedback stings less when you remember it is aimed at the work, not at your worth.",
       "fingerprint": "f7e18e482c7773209417785f9b44b56f816d9c2b45550252675197a16a58837b",
@@ -843,13 +838,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Keep your curiosity wider than your job title; unexpected ideas often come from neighboring fields.",
-      "fingerprint": "dd13004f4a4b3bc495e01f863e196841aac56b9b4e68c7668f0a1652f8d0f7a8",
-      "source": "ai",
-      "slot": 499029,
-      "at": "2026-12-05T21:00:30.297Z"
-    },
     {
       "text": "Solve the problem sitting in front of you cleanly before architecting for imaginary futures.",
       "fingerprint": "ff6dc49dc078521dec1765b02f4273d11eba3d05a01a1611004c5f9a5a492e1f",
@@ -2018,6 +2006,13 @@
       "source": "ai",
       "slot": 499196,
       "at": "2026-12-12T20:00:29.679Z"
+    },
+    {
+      "text": "Calm recovery begins the moment you stop arguing with what already happened.",
+      "fingerprint": "eb9052b489a964c8b05cbe23de934a740d236ad14bc2f42463f4f676d1e65330",
+      "source": "ai",
+      "slot": 499197,
+      "at": "2026-12-12T21:00:36.349Z"
     }
   ],
   "used": [
@@ -4492,6 +4487,10 @@
     {
       "fingerprint": "e3d681ad2b8086fd520552a065c8f8651585fd636406234ac171020304a434d9",
       "at": "2026-12-12T20:00:29.679Z"
+    },
+    {
+      "fingerprint": "eb9052b489a964c8b05cbe23de934a740d236ad14bc2f42463f4f676d1e65330",
+      "at": "2026-12-12T21:00:36.349Z"
     }
   ]
 }
