@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-12T03:00:27.403Z",
+  "updatedAt": "2026-12-12T04:00:27.082Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Good engineering and good living both rely on knowing what to leave out of the current iteration.",
-    "fingerprint": "7c31423bbf4bc1a936842368649203790cb60a9fd51ca31a6c435397fbeb045c",
+    "text": "Write down what you learned today so your future self has a clearer path to follow.",
+    "fingerprint": "1dd3e56c0e13e3a2f4254f82b1ee2d2b70dfa66564d8bf6c905ea3d17117ae6b",
     "source": "ai",
-    "slot": 499179,
-    "at": "2026-12-12T03:00:27.403Z"
+    "slot": 499180,
+    "at": "2026-12-12T04:00:27.082Z"
   },
   "pending": [
-    {
-      "text": "Write down what you learned today so your future self has a clearer path to follow.",
-      "fingerprint": "1dd3e56c0e13e3a2f4254f82b1ee2d2b70dfa66564d8bf6c905ea3d17117ae6b",
-      "source": "ai"
-    },
     {
       "text": "Honest self-reflection helps you spot habits that are quietly slowing your growth.",
       "fingerprint": "a61ec1507de5d342adde019ad776fbe87d72104058c8489bfe19b346d0791652",
@@ -928,13 +923,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "The work feels less heavy when you remember who benefits from it on the other side.",
-      "fingerprint": "aeb058450018f4eb55034fc1c17b12d6d2dde08699c3e398fa1b88811c63a7f5",
-      "source": "ai",
-      "slot": 499012,
-      "at": "2026-12-05T04:00:19.887Z"
-    },
     {
       "text": "Give yourself the same encouragement you would gladly offer a teammate facing a steep climb.",
       "fingerprint": "a8d7f435f90cf21858eb003405a22488519c31281b6ba6e755f1b893f2d0e959",
@@ -2103,6 +2091,13 @@
       "source": "ai",
       "slot": 499179,
       "at": "2026-12-12T03:00:27.403Z"
+    },
+    {
+      "text": "Write down what you learned today so your future self has a clearer path to follow.",
+      "fingerprint": "1dd3e56c0e13e3a2f4254f82b1ee2d2b70dfa66564d8bf6c905ea3d17117ae6b",
+      "source": "ai",
+      "slot": 499180,
+      "at": "2026-12-12T04:00:27.082Z"
     }
   ],
   "used": [
@@ -4509,6 +4504,10 @@
     {
       "fingerprint": "7c31423bbf4bc1a936842368649203790cb60a9fd51ca31a6c435397fbeb045c",
       "at": "2026-12-12T03:00:27.403Z"
+    },
+    {
+      "fingerprint": "1dd3e56c0e13e3a2f4254f82b1ee2d2b70dfa66564d8bf6c905ea3d17117ae6b",
+      "at": "2026-12-12T04:00:27.082Z"
     }
   ]
 }
