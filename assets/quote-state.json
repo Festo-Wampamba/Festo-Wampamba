@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-13T05:00:26.861Z",
+  "updatedAt": "2026-12-13T06:00:36.316Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Ask the simple question in the room; half the people there are quietly hoping someone will.",
-    "fingerprint": "b077d7f850f98ff3428f6bbe5a13a03d0bbb24da2354e05b701e802e0ca30e0e",
+    "text": "Give yourself permission to be a beginner again whenever you step into a new domain.",
+    "fingerprint": "a1373cd0e4ae66a4bb6cc7257cab1af16de42111732c9371dbbdb7e6987ca49b",
     "source": "ai",
-    "slot": 499205,
-    "at": "2026-12-13T05:00:26.861Z"
+    "slot": 499206,
+    "at": "2026-12-13T06:00:36.316Z"
   },
   "pending": [
-    {
-      "text": "Give yourself permission to be a beginner again whenever you step into a new domain.",
-      "fingerprint": "a1373cd0e4ae66a4bb6cc7257cab1af16de42111732c9371dbbdb7e6987ca49b",
-      "source": "ai"
-    },
     {
       "text": "Listening closely to a teammate's perspective is one of the fastest ways to sharpen your own thinking.",
       "fingerprint": "695233b3e894a2bc37c7e338a0ebaea70df6c09b3506a0dce98396f8c63937a8",
@@ -798,13 +793,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Practical optimism means seeing the obstacles clearly and still looking for the next workable move.",
-      "fingerprint": "b92ff6bd37fb7b743722f7d9b8c4c155b58b3a5b1377e158ea0ca608b1ec1d45",
-      "source": "ai",
-      "slot": 499038,
-      "at": "2026-12-06T06:00:22.341Z"
-    },
     {
       "text": "When instructions are unclear, propose a sensible option instead of waiting in silence.",
       "fingerprint": "d0eea87fb40464e26bd06349f2c8ff602c2a676bcba5bb75c9506229998dc25f",
@@ -1973,6 +1961,13 @@
       "source": "ai",
       "slot": 499205,
       "at": "2026-12-13T05:00:26.861Z"
+    },
+    {
+      "text": "Give yourself permission to be a beginner again whenever you step into a new domain.",
+      "fingerprint": "a1373cd0e4ae66a4bb6cc7257cab1af16de42111732c9371dbbdb7e6987ca49b",
+      "source": "ai",
+      "slot": 499206,
+      "at": "2026-12-13T06:00:36.316Z"
     }
   ],
   "used": [
@@ -4483,6 +4478,10 @@
     {
       "fingerprint": "b077d7f850f98ff3428f6bbe5a13a03d0bbb24da2354e05b701e802e0ca30e0e",
       "at": "2026-12-13T05:00:26.861Z"
+    },
+    {
+      "fingerprint": "a1373cd0e4ae66a4bb6cc7257cab1af16de42111732c9371dbbdb7e6987ca49b",
+      "at": "2026-12-13T06:00:36.316Z"
     }
   ]
 }
