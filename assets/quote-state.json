@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-12T23:00:28.519Z",
+  "updatedAt": "2026-12-13T00:00:30.946Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Progress in any craft looks like trading old mistakes for slightly more interesting new ones.",
-    "fingerprint": "8f4a6624eef5d98efcb4d34ac11b928432ec54d8949c70a535efdefbbabfb43b",
+    "text": "Setbacks often reveal which parts of your process were only working by luck.",
+    "fingerprint": "cf065dd0294e8b4d8afcbf0e8958d567b008fe0a8ea53d897d65939113cecebc",
     "source": "ai",
-    "slot": 499199,
-    "at": "2026-12-12T23:00:28.519Z"
+    "slot": 499200,
+    "at": "2026-12-13T00:00:30.946Z"
   },
   "pending": [
-    {
-      "text": "Setbacks often reveal which parts of your process were only working by luck.",
-      "fingerprint": "cf065dd0294e8b4d8afcbf0e8958d567b008fe0a8ea53d897d65939113cecebc",
-      "source": "ai"
-    },
     {
       "text": "Step away from the keyboard when you are stuck; your subconscious still works on the problem.",
       "fingerprint": "6654cbb8a459f20fccba316d1da53fc649fc3e70d0fb714287533fb27ce30a0c",
@@ -828,13 +823,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When you receive tough feedback, pause long enough to separate the signal from the sting.",
-      "fingerprint": "2915092b065f4ea6bae2edaf6fbdd1ee1e1d3c177dd095ef3738fbd6cc1adb4d",
-      "source": "ai",
-      "slot": 499032,
-      "at": "2026-12-06T00:00:27.390Z"
-    },
     {
       "text": "When motivation dips, return to the smallest version of the routine that keeps the chain alive.",
       "fingerprint": "5dbb721185c8e6b5b59b63075cc02e76c462426a2db716dd7b29a21fe8b3b94a",
@@ -2003,6 +1991,13 @@
       "source": "ai",
       "slot": 499199,
       "at": "2026-12-12T23:00:28.519Z"
+    },
+    {
+      "text": "Setbacks often reveal which parts of your process were only working by luck.",
+      "fingerprint": "cf065dd0294e8b4d8afcbf0e8958d567b008fe0a8ea53d897d65939113cecebc",
+      "source": "ai",
+      "slot": 499200,
+      "at": "2026-12-13T00:00:30.946Z"
     }
   ],
   "used": [
@@ -4489,6 +4484,10 @@
     {
       "fingerprint": "8f4a6624eef5d98efcb4d34ac11b928432ec54d8949c70a535efdefbbabfb43b",
       "at": "2026-12-12T23:00:28.519Z"
+    },
+    {
+      "fingerprint": "cf065dd0294e8b4d8afcbf0e8958d567b008fe0a8ea53d897d65939113cecebc",
+      "at": "2026-12-13T00:00:30.946Z"
     }
   ]
 }
