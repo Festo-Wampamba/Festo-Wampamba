@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-13T09:00:33.069Z",
+  "updatedAt": "2026-12-13T10:00:24.670Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "You do not need to match anyone else's speed to build work you are proud of.",
-    "fingerprint": "c78b935769c714d24dfb6a26a7a6b28248b3c55b080b15b19e931b298a1dc745",
+    "text": "Intentional rest means stepping away without guilt, knowing your subconscious is still sorting things out.",
+    "fingerprint": "10b101774360a7e7b510830c2a18ff823996e58e3881e0861222cb6a111f235b",
     "source": "ai",
-    "slot": 499209,
-    "at": "2026-12-13T09:00:33.069Z"
+    "slot": 499210,
+    "at": "2026-12-13T10:00:24.670Z"
   },
   "pending": [
-    {
-      "text": "Intentional rest means stepping away without guilt, knowing your subconscious is still sorting things out.",
-      "fingerprint": "10b101774360a7e7b510830c2a18ff823996e58e3881e0861222cb6a111f235b",
-      "source": "ai"
-    },
     {
       "text": "Protecting an hour of focused time each morning changes what you can build in a week.",
       "fingerprint": "84a465d3dcc1657a5d6002d2781ebf36d10421384a6ba7caf2d0cbc05e767903",
@@ -778,13 +773,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A steady twenty minutes every morning quietly outperforms occasional marathons.",
-      "fingerprint": "996795db5628eb301eb752f7ea5926db0e469dbbbced3b02e6c89beab2bf2ea2",
-      "source": "ai",
-      "slot": 499042,
-      "at": "2026-12-06T10:00:34.746Z"
-    },
     {
       "text": "Rest taken before exhaustion costs far less than recovery forced after burnout.",
       "fingerprint": "c9d845bd204ab5eb4974b6ab95f410f990f76ebeeeba753efbf62f50111aa605",
@@ -1953,6 +1941,13 @@
       "source": "ai",
       "slot": 499209,
       "at": "2026-12-13T09:00:33.069Z"
+    },
+    {
+      "text": "Intentional rest means stepping away without guilt, knowing your subconscious is still sorting things out.",
+      "fingerprint": "10b101774360a7e7b510830c2a18ff823996e58e3881e0861222cb6a111f235b",
+      "source": "ai",
+      "slot": 499210,
+      "at": "2026-12-13T10:00:24.670Z"
     }
   ],
   "used": [
@@ -4479,6 +4474,10 @@
     {
       "fingerprint": "c78b935769c714d24dfb6a26a7a6b28248b3c55b080b15b19e931b298a1dc745",
       "at": "2026-12-13T09:00:33.069Z"
+    },
+    {
+      "fingerprint": "10b101774360a7e7b510830c2a18ff823996e58e3881e0861222cb6a111f235b",
+      "at": "2026-12-13T10:00:24.670Z"
     }
   ]
 }
