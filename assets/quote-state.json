@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-13T13:00:33.780Z",
+  "updatedAt": "2026-12-13T14:00:26.767Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Keep a simple log of what you shipped this week so you can see your own momentum clearly.",
-    "fingerprint": "ad265473d23ae16f4c8d4be8dd8a754330c1a2cd9729f79cf6594388d8a48e76",
+    "text": "Curiosity turns an intimidating topic into a series of manageable experiments.",
+    "fingerprint": "7624862854a3db28fc1bac5492d25f8ba4ccd222d6abcdf4665ea651318cea72",
     "source": "ai",
-    "slot": 499213,
-    "at": "2026-12-13T13:00:33.780Z"
+    "slot": 499214,
+    "at": "2026-12-13T14:00:26.767Z"
   },
   "pending": [
-    {
-      "text": "Curiosity turns an intimidating topic into a series of manageable experiments.",
-      "fingerprint": "7624862854a3db28fc1bac5492d25f8ba4ccd222d6abcdf4665ea651318cea72",
-      "source": "ai"
-    },
     {
       "text": "Stay curious about how things work under the hood, even when the surface looks fine.",
       "fingerprint": "1a3ef51ecaf646c7740c3f40635ecb1086218b48336e38049fc5c139db245158",
@@ -758,13 +753,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Courage grows every time you act on your values before the outcome is guaranteed.",
-      "fingerprint": "61e4c5e2bac4f199387c2e9c1089ac860a8d77f68f1bd13e1196e2b9d5188930",
-      "source": "ai",
-      "slot": 499046,
-      "at": "2026-12-06T14:00:27.707Z"
-    },
     {
       "text": "A focused hour with no notifications can rescue an entire day that started off track.",
       "fingerprint": "596d80e8897c771c18e2fd300e81e3c1a21a2955860ea1868dc920e34a894bf2",
@@ -1933,6 +1921,13 @@
       "source": "ai",
       "slot": 499213,
       "at": "2026-12-13T13:00:33.780Z"
+    },
+    {
+      "text": "Curiosity turns an intimidating topic into a series of manageable experiments.",
+      "fingerprint": "7624862854a3db28fc1bac5492d25f8ba4ccd222d6abcdf4665ea651318cea72",
+      "source": "ai",
+      "slot": 499214,
+      "at": "2026-12-13T14:00:26.767Z"
     }
   ],
   "used": [
@@ -4475,6 +4470,10 @@
     {
       "fingerprint": "ad265473d23ae16f4c8d4be8dd8a754330c1a2cd9729f79cf6594388d8a48e76",
       "at": "2026-12-13T13:00:33.780Z"
+    },
+    {
+      "fingerprint": "7624862854a3db28fc1bac5492d25f8ba4ccd222d6abcdf4665ea651318cea72",
+      "at": "2026-12-13T14:00:26.767Z"
     }
   ]
 }
