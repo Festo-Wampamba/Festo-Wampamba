@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-13T03:00:24.870Z",
+  "updatedAt": "2026-12-13T04:00:28.442Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Teach what you just learned while the struggle is still fresh, because that is when you are most helpful.",
-    "fingerprint": "0b294e982fe36195edc72be0f2759421b894f4557ddde73b71c42ba3df1f5395",
+    "text": "Seek out people who will tell you when your idea has a blind spot before the users do.",
+    "fingerprint": "67209ee7e2a79831254fe592d07196fb9b7cfd732671c2ab0c0184746a5ed266",
     "source": "ai",
-    "slot": 499203,
-    "at": "2026-12-13T03:00:24.870Z"
+    "slot": 499204,
+    "at": "2026-12-13T04:00:28.442Z"
   },
   "pending": [
-    {
-      "text": "Seek out people who will tell you when your idea has a blind spot before the users do.",
-      "fingerprint": "67209ee7e2a79831254fe592d07196fb9b7cfd732671c2ab0c0184746a5ed266",
-      "source": "ai"
-    },
     {
       "text": "Ask the simple question in the room; half the people there are quietly hoping someone will.",
       "fingerprint": "b077d7f850f98ff3428f6bbe5a13a03d0bbb24da2354e05b701e802e0ca30e0e",
@@ -808,13 +803,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A clear scope protects a good idea from collapsing under the weight of endless extras.",
-      "fingerprint": "b13a2be20570653510b49f391c03635ba6fdadda63c7778023e15edf60a3ec65",
-      "source": "ai",
-      "slot": 499036,
-      "at": "2026-12-06T04:00:28.136Z"
-    },
     {
       "text": "Good craftsmanship shows up in the edges nobody explicitly asked you to polish.",
       "fingerprint": "50ace230b592fcb18619036e2494951a225ce5e53439a3774301e31320fa7168",
@@ -1983,6 +1971,13 @@
       "source": "ai",
       "slot": 499203,
       "at": "2026-12-13T03:00:24.870Z"
+    },
+    {
+      "text": "Seek out people who will tell you when your idea has a blind spot before the users do.",
+      "fingerprint": "67209ee7e2a79831254fe592d07196fb9b7cfd732671c2ab0c0184746a5ed266",
+      "source": "ai",
+      "slot": 499204,
+      "at": "2026-12-13T04:00:28.442Z"
     }
   ],
   "used": [
@@ -4485,6 +4480,10 @@
     {
       "fingerprint": "0b294e982fe36195edc72be0f2759421b894f4557ddde73b71c42ba3df1f5395",
       "at": "2026-12-13T03:00:24.870Z"
+    },
+    {
+      "fingerprint": "67209ee7e2a79831254fe592d07196fb9b7cfd732671c2ab0c0184746a5ed266",
+      "at": "2026-12-13T04:00:28.442Z"
     }
   ]
 }
