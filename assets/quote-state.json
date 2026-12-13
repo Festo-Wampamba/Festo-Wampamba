@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-13T06:00:36.316Z",
+  "updatedAt": "2026-12-13T07:00:23.826Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Give yourself permission to be a beginner again whenever you step into a new domain.",
-    "fingerprint": "a1373cd0e4ae66a4bb6cc7257cab1af16de42111732c9371dbbdb7e6987ca49b",
+    "text": "Listening closely to a teammate's perspective is one of the fastest ways to sharpen your own thinking.",
+    "fingerprint": "695233b3e894a2bc37c7e338a0ebaea70df6c09b3506a0dce98396f8c63937a8",
     "source": "ai",
-    "slot": 499206,
-    "at": "2026-12-13T06:00:36.316Z"
+    "slot": 499207,
+    "at": "2026-12-13T07:00:23.826Z"
   },
   "pending": [
-    {
-      "text": "Listening closely to a teammate's perspective is one of the fastest ways to sharpen your own thinking.",
-      "fingerprint": "695233b3e894a2bc37c7e338a0ebaea70df6c09b3506a0dce98396f8c63937a8",
-      "source": "ai"
-    },
     {
       "text": "Protecting your mornings from other people's urgency gives your own curiosity room to breathe.",
       "fingerprint": "e3876996a6e5a01d62c1d36cd0d55492dcb7de55acb837193550fe5d5f2e9174",
@@ -793,13 +788,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When instructions are unclear, propose a sensible option instead of waiting in silence.",
-      "fingerprint": "d0eea87fb40464e26bd06349f2c8ff602c2a676bcba5bb75c9506229998dc25f",
-      "source": "ai",
-      "slot": 499039,
-      "at": "2026-12-06T07:00:25.497Z"
-    },
     {
       "text": "Value progress you can sustain over milestones that leave you too depleted to enjoy them.",
       "fingerprint": "a002d1935f7202ff52648fc279a999fa1234ebf0ac21a517e4b136c27c49b6ae",
@@ -1968,6 +1956,13 @@
       "source": "ai",
       "slot": 499206,
       "at": "2026-12-13T06:00:36.316Z"
+    },
+    {
+      "text": "Listening closely to a teammate's perspective is one of the fastest ways to sharpen your own thinking.",
+      "fingerprint": "695233b3e894a2bc37c7e338a0ebaea70df6c09b3506a0dce98396f8c63937a8",
+      "source": "ai",
+      "slot": 499207,
+      "at": "2026-12-13T07:00:23.826Z"
     }
   ],
   "used": [
@@ -4482,6 +4477,10 @@
     {
       "fingerprint": "a1373cd0e4ae66a4bb6cc7257cab1af16de42111732c9371dbbdb7e6987ca49b",
       "at": "2026-12-13T06:00:36.316Z"
+    },
+    {
+      "fingerprint": "695233b3e894a2bc37c7e338a0ebaea70df6c09b3506a0dce98396f8c63937a8",
+      "at": "2026-12-13T07:00:23.826Z"
     }
   ]
 }
