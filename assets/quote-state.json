@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-13T15:00:27.816Z",
+  "updatedAt": "2026-12-13T16:00:30.497Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Stay curious about how things work under the hood, even when the surface looks fine.",
-    "fingerprint": "1a3ef51ecaf646c7740c3f40635ecb1086218b48336e38049fc5c139db245158",
+    "text": "Protecting your focus means saying no to good ideas that arrive at the wrong time.",
+    "fingerprint": "52edb83d1636e8513585c1de330424576263b0b1b873061b06b9d9d937eb8725",
     "source": "ai",
-    "slot": 499215,
-    "at": "2026-12-13T15:00:27.816Z"
+    "slot": 499216,
+    "at": "2026-12-13T16:00:30.497Z"
   },
   "pending": [
-    {
-      "text": "Protecting your focus means saying no to good ideas that arrive at the wrong time.",
-      "fingerprint": "52edb83d1636e8513585c1de330424576263b0b1b873061b06b9d9d937eb8725",
-      "source": "ai"
-    },
     {
       "text": "Fatigue makes small problems look permanent; sleep often restores the right scale.",
       "fingerprint": "2e8675703daf81894f660855d9cb1c93cad34b5d2d2b0f9268aecd6523052ccd",
@@ -748,13 +743,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A narrow focus for forty minutes achieves more than scattered effort across four hours.",
-      "fingerprint": "20bd79414fe191b41d729854e0756c97a4e49994bc26a74a0cf0b3e4d39ed144",
-      "source": "ai",
-      "slot": 499048,
-      "at": "2026-12-06T16:00:27.566Z"
-    },
     {
       "text": "True focus is less about forcing concentration and more about removing obvious interruptions.",
       "fingerprint": "52714201c8ca873ff0245b986753c243badf308bcc760c0b62739e987595d45a",
@@ -1923,6 +1911,13 @@
       "source": "ai",
       "slot": 499215,
       "at": "2026-12-13T15:00:27.816Z"
+    },
+    {
+      "text": "Protecting your focus means saying no to good ideas that arrive at the wrong time.",
+      "fingerprint": "52edb83d1636e8513585c1de330424576263b0b1b873061b06b9d9d937eb8725",
+      "source": "ai",
+      "slot": 499216,
+      "at": "2026-12-13T16:00:30.497Z"
     }
   ],
   "used": [
@@ -4473,6 +4468,10 @@
     {
       "fingerprint": "1a3ef51ecaf646c7740c3f40635ecb1086218b48336e38049fc5c139db245158",
       "at": "2026-12-13T15:00:27.816Z"
+    },
+    {
+      "fingerprint": "52edb83d1636e8513585c1de330424576263b0b1b873061b06b9d9d937eb8725",
+      "at": "2026-12-13T16:00:30.497Z"
     }
   ]
 }
