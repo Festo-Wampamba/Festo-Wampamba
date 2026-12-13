@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-13T11:00:34.131Z",
+  "updatedAt": "2026-12-13T12:00:30.984Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Protecting an hour of focused time each morning changes what you can build in a week.",
-    "fingerprint": "84a465d3dcc1657a5d6002d2781ebf36d10421384a6ba7caf2d0cbc05e767903",
+    "text": "Every expert you admire once stared at a blank screen wondering where to begin.",
+    "fingerprint": "3ddb8dcb2c070b3789835341b5350a00ba82e1d9abe676996819aa301fa159be",
     "source": "ai",
-    "slot": 499211,
-    "at": "2026-12-13T11:00:34.131Z"
+    "slot": 499212,
+    "at": "2026-12-13T12:00:30.984Z"
   },
   "pending": [
-    {
-      "text": "Every expert you admire once stared at a blank screen wondering where to begin.",
-      "fingerprint": "3ddb8dcb2c070b3789835341b5350a00ba82e1d9abe676996819aa301fa159be",
-      "source": "ai"
-    },
     {
       "text": "Keep a simple log of what you shipped this week so you can see your own momentum clearly.",
       "fingerprint": "ad265473d23ae16f4c8d4be8dd8a754330c1a2cd9729f79cf6594388d8a48e76",
@@ -768,13 +763,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Notice how often starting the first line dissolves half the resistance you imagined.",
-      "fingerprint": "9ced463b01054f098a63f046cc8a77f6444ed86c8b222740632e19f5881554c0",
-      "source": "ai",
-      "slot": 499044,
-      "at": "2026-12-06T12:00:26.189Z"
-    },
     {
       "text": "Trust the slow accumulation of thoughtful choices even before the visible results catch up.",
       "fingerprint": "89d20ceb4df2d74b895e247ee4169a441c92a1cb0fcfe19911422db34332f1b7",
@@ -1943,6 +1931,13 @@
       "source": "ai",
       "slot": 499211,
       "at": "2026-12-13T11:00:34.131Z"
+    },
+    {
+      "text": "Every expert you admire once stared at a blank screen wondering where to begin.",
+      "fingerprint": "3ddb8dcb2c070b3789835341b5350a00ba82e1d9abe676996819aa301fa159be",
+      "source": "ai",
+      "slot": 499212,
+      "at": "2026-12-13T12:00:30.984Z"
     }
   ],
   "used": [
@@ -4477,6 +4472,10 @@
     {
       "fingerprint": "84a465d3dcc1657a5d6002d2781ebf36d10421384a6ba7caf2d0cbc05e767903",
       "at": "2026-12-13T11:00:34.131Z"
+    },
+    {
+      "fingerprint": "3ddb8dcb2c070b3789835341b5350a00ba82e1d9abe676996819aa301fa159be",
+      "at": "2026-12-13T12:00:30.984Z"
     }
   ]
 }
