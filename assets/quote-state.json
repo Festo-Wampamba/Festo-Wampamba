@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-13T14:00:26.767Z",
+  "updatedAt": "2026-12-13T15:00:27.816Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Curiosity turns an intimidating topic into a series of manageable experiments.",
-    "fingerprint": "7624862854a3db28fc1bac5492d25f8ba4ccd222d6abcdf4665ea651318cea72",
+    "text": "Stay curious about how things work under the hood, even when the surface looks fine.",
+    "fingerprint": "1a3ef51ecaf646c7740c3f40635ecb1086218b48336e38049fc5c139db245158",
     "source": "ai",
-    "slot": 499214,
-    "at": "2026-12-13T14:00:26.767Z"
+    "slot": 499215,
+    "at": "2026-12-13T15:00:27.816Z"
   },
   "pending": [
-    {
-      "text": "Stay curious about how things work under the hood, even when the surface looks fine.",
-      "fingerprint": "1a3ef51ecaf646c7740c3f40635ecb1086218b48336e38049fc5c139db245158",
-      "source": "ai"
-    },
     {
       "text": "Protecting your focus means saying no to good ideas that arrive at the wrong time.",
       "fingerprint": "52edb83d1636e8513585c1de330424576263b0b1b873061b06b9d9d937eb8725",
@@ -753,13 +748,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A focused hour with no notifications can rescue an entire day that started off track.",
-      "fingerprint": "596d80e8897c771c18e2fd300e81e3c1a21a2955860ea1868dc920e34a894bf2",
-      "source": "ai",
-      "slot": 499047,
-      "at": "2026-12-06T15:00:24.467Z"
-    },
     {
       "text": "A narrow focus for forty minutes achieves more than scattered effort across four hours.",
       "fingerprint": "20bd79414fe191b41d729854e0756c97a4e49994bc26a74a0cf0b3e4d39ed144",
@@ -1928,6 +1916,13 @@
       "source": "ai",
       "slot": 499214,
       "at": "2026-12-13T14:00:26.767Z"
+    },
+    {
+      "text": "Stay curious about how things work under the hood, even when the surface looks fine.",
+      "fingerprint": "1a3ef51ecaf646c7740c3f40635ecb1086218b48336e38049fc5c139db245158",
+      "source": "ai",
+      "slot": 499215,
+      "at": "2026-12-13T15:00:27.816Z"
     }
   ],
   "used": [
@@ -4474,6 +4469,10 @@
     {
       "fingerprint": "7624862854a3db28fc1bac5492d25f8ba4ccd222d6abcdf4665ea651318cea72",
       "at": "2026-12-13T14:00:26.767Z"
+    },
+    {
+      "fingerprint": "1a3ef51ecaf646c7740c3f40635ecb1086218b48336e38049fc5c139db245158",
+      "at": "2026-12-13T15:00:27.816Z"
     }
   ]
 }
