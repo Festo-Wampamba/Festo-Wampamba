@@ -1,55 +1,20 @@
 {
   "username": "Festo-Wampamba",
-  "updatedAt": "2026-12-11T12:18:10.888Z",
+  "updatedAt": "2026-12-13T10:15:28.015Z",
   "engine": "pacman-contribution-graph",
   "version": "5.3.1",
-  "from": "2025-12-07",
-  "to": "2026-12-11",
-  "total": 5087,
-  "active": 321,
-  "frames": 1352,
-  "duration": 270.40000000000003,
+  "from": "2025-12-14",
+  "to": "2026-12-13",
+  "total": 5141,
+  "active": 323,
+  "frames": 1031,
+  "duration": 206.20000000000002,
   "gameStats": {
-    "totalScore": 5087,
-    "steps": 1082,
-    "ghostsEaten": 10
+    "totalScore": 5130,
+    "steps": 951,
+    "ghostsEaten": 19
   },
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": "NONE"
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1862,7 +1827,17 @@
     },
     {
       "date": "2026-12-11",
-      "count": 13,
+      "count": 24,
+      "level": "SECOND_QUARTILE"
+    },
+    {
+      "date": "2026-12-12",
+      "count": 32,
+      "level": "SECOND_QUARTILE"
+    },
+    {
+      "date": "2026-12-13",
+      "count": 11,
       "level": "FIRST_QUARTILE"
     }
   ]
