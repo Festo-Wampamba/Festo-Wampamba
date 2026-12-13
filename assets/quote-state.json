@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-13T18:00:28.411Z",
+  "updatedAt": "2026-12-13T19:00:35.599Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Honor your limits today so you can bring steady energy to the work next week.",
-    "fingerprint": "717ef297a3c3d7bb07b531d79d06d3c7ec72b1f21990d66a8fe1bbb20f850189",
+    "text": "When your energy drops, shrink the scope until the next step feels clear.",
+    "fingerprint": "3e20ced81d35f998de83c01945b1b8bb4a4bf05c80e508ee7a9125c9e6aced9b",
     "source": "ai",
-    "slot": 499218,
-    "at": "2026-12-13T18:00:28.411Z"
+    "slot": 499219,
+    "at": "2026-12-13T19:00:35.599Z"
   },
   "pending": [
-    {
-      "text": "When your energy drops, shrink the scope until the next step feels clear.",
-      "fingerprint": "3e20ced81d35f998de83c01945b1b8bb4a4bf05c80e508ee7a9125c9e6aced9b",
-      "source": "ai"
-    },
     {
       "text": "Share what you are learning before you feel like an authority on the subject.",
       "fingerprint": "648e1bcbaf9b014a11b944ba12f26b92476e97b5cb8767fdb036d38007cf824f",
@@ -733,13 +728,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Your past mistakes are paid tuition; keep the wisdom and stop paying interest on the guilt.",
-      "fingerprint": "c6ce1aee79b0af029b9f61f0a479b575fe7260a1f7f2ec939778ea8b6ffd7659",
-      "source": "ai",
-      "slot": 499051,
-      "at": "2026-12-06T19:00:22.121Z"
-    },
     {
       "text": "A single thoughtful improvement shipped today beats ten grand plans waiting for ideal timing.",
       "fingerprint": "2aa32e364d3f0f2a2d09c0d6c6c67cfa5bf9b10b8b19c1903b871a005f84175d",
@@ -1908,6 +1896,13 @@
       "source": "ai",
       "slot": 499218,
       "at": "2026-12-13T18:00:28.411Z"
+    },
+    {
+      "text": "When your energy drops, shrink the scope until the next step feels clear.",
+      "fingerprint": "3e20ced81d35f998de83c01945b1b8bb4a4bf05c80e508ee7a9125c9e6aced9b",
+      "source": "ai",
+      "slot": 499219,
+      "at": "2026-12-13T19:00:35.599Z"
     }
   ],
   "used": [
@@ -4470,6 +4465,10 @@
     {
       "fingerprint": "717ef297a3c3d7bb07b531d79d06d3c7ec72b1f21990d66a8fe1bbb20f850189",
       "at": "2026-12-13T18:00:28.411Z"
+    },
+    {
+      "fingerprint": "3e20ced81d35f998de83c01945b1b8bb4a4bf05c80e508ee7a9125c9e6aced9b",
+      "at": "2026-12-13T19:00:35.599Z"
     }
   ]
 }
