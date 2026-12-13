@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-13T02:00:25.962Z",
+  "updatedAt": "2026-12-13T03:00:24.870Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "A calm pace lets you notice the subtle bugs and quiet opportunities that haste always misses.",
-    "fingerprint": "947be8fe5569e752b9946d8b00ac821eed0eda6c1709c9348f432fd23776137b",
+    "text": "Teach what you just learned while the struggle is still fresh, because that is when you are most helpful.",
+    "fingerprint": "0b294e982fe36195edc72be0f2759421b894f4557ddde73b71c42ba3df1f5395",
     "source": "ai",
-    "slot": 499202,
-    "at": "2026-12-13T02:00:25.962Z"
+    "slot": 499203,
+    "at": "2026-12-13T03:00:24.870Z"
   },
   "pending": [
-    {
-      "text": "Teach what you just learned while the struggle is still fresh, because that is when you are most helpful.",
-      "fingerprint": "0b294e982fe36195edc72be0f2759421b894f4557ddde73b71c42ba3df1f5395",
-      "source": "ai"
-    },
     {
       "text": "Seek out people who will tell you when your idea has a blind spot before the users do.",
       "fingerprint": "67209ee7e2a79831254fe592d07196fb9b7cfd732671c2ab0c0184746a5ed266",
@@ -813,13 +808,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Your environment shapes your defaults, so arrange your workspace for the habits you want.",
-      "fingerprint": "c6df08a939ae89ad72e888883ba412c3dc56fd773351df2495bac1cb08ca40c2",
-      "source": "ai",
-      "slot": 499035,
-      "at": "2026-12-06T03:00:25.666Z"
-    },
     {
       "text": "A clear scope protects a good idea from collapsing under the weight of endless extras.",
       "fingerprint": "b13a2be20570653510b49f391c03635ba6fdadda63c7778023e15edf60a3ec65",
@@ -1988,6 +1976,13 @@
       "source": "ai",
       "slot": 499202,
       "at": "2026-12-13T02:00:25.962Z"
+    },
+    {
+      "text": "Teach what you just learned while the struggle is still fresh, because that is when you are most helpful.",
+      "fingerprint": "0b294e982fe36195edc72be0f2759421b894f4557ddde73b71c42ba3df1f5395",
+      "source": "ai",
+      "slot": 499203,
+      "at": "2026-12-13T03:00:24.870Z"
     }
   ],
   "used": [
@@ -4486,6 +4481,10 @@
     {
       "fingerprint": "947be8fe5569e752b9946d8b00ac821eed0eda6c1709c9348f432fd23776137b",
       "at": "2026-12-13T02:00:25.962Z"
+    },
+    {
+      "fingerprint": "0b294e982fe36195edc72be0f2759421b894f4557ddde73b71c42ba3df1f5395",
+      "at": "2026-12-13T03:00:24.870Z"
     }
   ]
 }
