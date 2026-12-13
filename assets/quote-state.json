@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-13T16:00:30.497Z",
+  "updatedAt": "2026-12-13T17:00:24.008Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Protecting your focus means saying no to good ideas that arrive at the wrong time.",
-    "fingerprint": "52edb83d1636e8513585c1de330424576263b0b1b873061b06b9d9d937eb8725",
+    "text": "Fatigue makes small problems look permanent; sleep often restores the right scale.",
+    "fingerprint": "2e8675703daf81894f660855d9cb1c93cad34b5d2d2b0f9268aecd6523052ccd",
     "source": "ai",
-    "slot": 499216,
-    "at": "2026-12-13T16:00:30.497Z"
+    "slot": 499217,
+    "at": "2026-12-13T17:00:24.008Z"
   },
   "pending": [
-    {
-      "text": "Fatigue makes small problems look permanent; sleep often restores the right scale.",
-      "fingerprint": "2e8675703daf81894f660855d9cb1c93cad34b5d2d2b0f9268aecd6523052ccd",
-      "source": "ai"
-    },
     {
       "text": "Honor your limits today so you can bring steady energy to the work next week.",
       "fingerprint": "717ef297a3c3d7bb07b531d79d06d3c7ec72b1f21990d66a8fe1bbb20f850189",
@@ -743,13 +738,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "True focus is less about forcing concentration and more about removing obvious interruptions.",
-      "fingerprint": "52714201c8ca873ff0245b986753c243badf308bcc760c0b62739e987595d45a",
-      "source": "ai",
-      "slot": 499049,
-      "at": "2026-12-06T17:00:25.990Z"
-    },
     {
       "text": "Sharing what you learned today helps someone else skip the fog you just walked through.",
       "fingerprint": "6602d329e9d3aab8d45392c10ce92d8f4c8c2688e50ff831969348da1576e875",
@@ -1918,6 +1906,13 @@
       "source": "ai",
       "slot": 499216,
       "at": "2026-12-13T16:00:30.497Z"
+    },
+    {
+      "text": "Fatigue makes small problems look permanent; sleep often restores the right scale.",
+      "fingerprint": "2e8675703daf81894f660855d9cb1c93cad34b5d2d2b0f9268aecd6523052ccd",
+      "source": "ai",
+      "slot": 499217,
+      "at": "2026-12-13T17:00:24.008Z"
     }
   ],
   "used": [
@@ -4472,6 +4467,10 @@
     {
       "fingerprint": "52edb83d1636e8513585c1de330424576263b0b1b873061b06b9d9d937eb8725",
       "at": "2026-12-13T16:00:30.497Z"
+    },
+    {
+      "fingerprint": "2e8675703daf81894f660855d9cb1c93cad34b5d2d2b0f9268aecd6523052ccd",
+      "at": "2026-12-13T17:00:24.008Z"
     }
   ]
 }
