@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-13T00:00:30.946Z",
+  "updatedAt": "2026-12-13T01:00:25.837Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Setbacks often reveal which parts of your process were only working by luck.",
-    "fingerprint": "cf065dd0294e8b4d8afcbf0e8958d567b008fe0a8ea53d897d65939113cecebc",
+    "text": "Step away from the keyboard when you are stuck; your subconscious still works on the problem.",
+    "fingerprint": "6654cbb8a459f20fccba316d1da53fc649fc3e70d0fb714287533fb27ce30a0c",
     "source": "ai",
-    "slot": 499200,
-    "at": "2026-12-13T00:00:30.946Z"
+    "slot": 499201,
+    "at": "2026-12-13T01:00:25.837Z"
   },
   "pending": [
-    {
-      "text": "Step away from the keyboard when you are stuck; your subconscious still works on the problem.",
-      "fingerprint": "6654cbb8a459f20fccba316d1da53fc649fc3e70d0fb714287533fb27ce30a0c",
-      "source": "ai"
-    },
     {
       "text": "A calm pace lets you notice the subtle bugs and quiet opportunities that haste always misses.",
       "fingerprint": "947be8fe5569e752b9946d8b00ac821eed0eda6c1709c9348f432fd23776137b",
@@ -823,13 +818,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When motivation dips, return to the smallest version of the routine that keeps the chain alive.",
-      "fingerprint": "5dbb721185c8e6b5b59b63075cc02e76c462426a2db716dd7b29a21fe8b3b94a",
-      "source": "ai",
-      "slot": 499033,
-      "at": "2026-12-06T01:00:26.405Z"
-    },
     {
       "text": "A rested mind spots patterns in minutes that an exhausted mind misses for hours.",
       "fingerprint": "5c788ba4146f1e7317e0327b7ed0cc85c27090d822ae5817b3e3696211af8f80",
@@ -1998,6 +1986,13 @@
       "source": "ai",
       "slot": 499200,
       "at": "2026-12-13T00:00:30.946Z"
+    },
+    {
+      "text": "Step away from the keyboard when you are stuck; your subconscious still works on the problem.",
+      "fingerprint": "6654cbb8a459f20fccba316d1da53fc649fc3e70d0fb714287533fb27ce30a0c",
+      "source": "ai",
+      "slot": 499201,
+      "at": "2026-12-13T01:00:25.837Z"
     }
   ],
   "used": [
@@ -4488,6 +4483,10 @@
     {
       "fingerprint": "cf065dd0294e8b4d8afcbf0e8958d567b008fe0a8ea53d897d65939113cecebc",
       "at": "2026-12-13T00:00:30.946Z"
+    },
+    {
+      "fingerprint": "6654cbb8a459f20fccba316d1da53fc649fc3e70d0fb714287533fb27ce30a0c",
+      "at": "2026-12-13T01:00:25.837Z"
     }
   ]
 }
