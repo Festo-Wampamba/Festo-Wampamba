@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-13T21:00:36.855Z",
+  "updatedAt": "2026-12-13T22:00:26.598Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Courage in technical work often looks like asking a basic question out loud.",
-    "fingerprint": "b2c3b0aeaf8617a4e9dedd1ac752be18f62868a79b8789740cba145494c9863f",
+    "text": "Do the hardest piece of thinking while your mind is fresh, not at the end of the day.",
+    "fingerprint": "63a94de37227a3cfd1fe89f9d8e4f246a1add79035332b3824d731a0480f7919",
     "source": "ai",
-    "slot": 499221,
-    "at": "2026-12-13T21:00:36.855Z"
+    "slot": 499222,
+    "at": "2026-12-13T22:00:26.598Z"
   },
   "pending": [
-    {
-      "text": "Do the hardest piece of thinking while your mind is fresh, not at the end of the day.",
-      "fingerprint": "63a94de37227a3cfd1fe89f9d8e4f246a1add79035332b3824d731a0480f7919",
-      "source": "ai"
-    },
     {
       "text": "You can hold high standards for your work while still being patient with yourself.",
       "fingerprint": "5f3b523092d7ae092651a12f6d4b30c081d82edb1afb51d7f499ce55a1a52626",
@@ -718,13 +713,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Take pride in quiet craftsmanship even on the days when nobody sees behind the curtain.",
-      "fingerprint": "78e4bfc9b60cbfa973f8cc38597f2648745d078f3303b11ed9a56261419c37d9",
-      "source": "ai",
-      "slot": 499054,
-      "at": "2026-12-06T22:00:24.135Z"
-    },
     {
       "text": "Invest time in understanding the people you build for, not only the tools you build with.",
       "fingerprint": "f87924671f2d43271e1224329271cec84f4d6c422b72815165280818a2dbc13c",
@@ -1893,6 +1881,13 @@
       "source": "ai",
       "slot": 499221,
       "at": "2026-12-13T21:00:36.855Z"
+    },
+    {
+      "text": "Do the hardest piece of thinking while your mind is fresh, not at the end of the day.",
+      "fingerprint": "63a94de37227a3cfd1fe89f9d8e4f246a1add79035332b3824d731a0480f7919",
+      "source": "ai",
+      "slot": 499222,
+      "at": "2026-12-13T22:00:26.598Z"
     }
   ],
   "used": [
@@ -4467,6 +4462,10 @@
     {
       "fingerprint": "b2c3b0aeaf8617a4e9dedd1ac752be18f62868a79b8789740cba145494c9863f",
       "at": "2026-12-13T21:00:36.855Z"
+    },
+    {
+      "fingerprint": "63a94de37227a3cfd1fe89f9d8e4f246a1add79035332b3824d731a0480f7919",
+      "at": "2026-12-13T22:00:26.598Z"
     }
   ]
 }
