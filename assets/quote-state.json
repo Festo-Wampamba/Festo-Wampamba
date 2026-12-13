@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-13T17:00:24.008Z",
+  "updatedAt": "2026-12-13T18:00:28.411Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Fatigue makes small problems look permanent; sleep often restores the right scale.",
-    "fingerprint": "2e8675703daf81894f660855d9cb1c93cad34b5d2d2b0f9268aecd6523052ccd",
+    "text": "Honor your limits today so you can bring steady energy to the work next week.",
+    "fingerprint": "717ef297a3c3d7bb07b531d79d06d3c7ec72b1f21990d66a8fe1bbb20f850189",
     "source": "ai",
-    "slot": 499217,
-    "at": "2026-12-13T17:00:24.008Z"
+    "slot": 499218,
+    "at": "2026-12-13T18:00:28.411Z"
   },
   "pending": [
-    {
-      "text": "Honor your limits today so you can bring steady energy to the work next week.",
-      "fingerprint": "717ef297a3c3d7bb07b531d79d06d3c7ec72b1f21990d66a8fe1bbb20f850189",
-      "source": "ai"
-    },
     {
       "text": "When your energy drops, shrink the scope until the next step feels clear.",
       "fingerprint": "3e20ced81d35f998de83c01945b1b8bb4a4bf05c80e508ee7a9125c9e6aced9b",
@@ -738,13 +733,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Sharing what you learned today helps someone else skip the fog you just walked through.",
-      "fingerprint": "6602d329e9d3aab8d45392c10ce92d8f4c8c2688e50ff831969348da1576e875",
-      "source": "ai",
-      "slot": 499050,
-      "at": "2026-12-06T18:00:27.449Z"
-    },
     {
       "text": "Your past mistakes are paid tuition; keep the wisdom and stop paying interest on the guilt.",
       "fingerprint": "c6ce1aee79b0af029b9f61f0a479b575fe7260a1f7f2ec939778ea8b6ffd7659",
@@ -1913,6 +1901,13 @@
       "source": "ai",
       "slot": 499217,
       "at": "2026-12-13T17:00:24.008Z"
+    },
+    {
+      "text": "Honor your limits today so you can bring steady energy to the work next week.",
+      "fingerprint": "717ef297a3c3d7bb07b531d79d06d3c7ec72b1f21990d66a8fe1bbb20f850189",
+      "source": "ai",
+      "slot": 499218,
+      "at": "2026-12-13T18:00:28.411Z"
     }
   ],
   "used": [
@@ -4471,6 +4466,10 @@
     {
       "fingerprint": "2e8675703daf81894f660855d9cb1c93cad34b5d2d2b0f9268aecd6523052ccd",
       "at": "2026-12-13T17:00:24.008Z"
+    },
+    {
+      "fingerprint": "717ef297a3c3d7bb07b531d79d06d3c7ec72b1f21990d66a8fe1bbb20f850189",
+      "at": "2026-12-13T18:00:28.411Z"
     }
   ]
 }
