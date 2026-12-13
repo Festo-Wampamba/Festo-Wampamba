@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-13T08:00:21.909Z",
+  "updatedAt": "2026-12-13T09:00:33.069Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Protecting your mornings from other people's urgency gives your own curiosity room to breathe.",
-    "fingerprint": "e3876996a6e5a01d62c1d36cd0d55492dcb7de55acb837193550fe5d5f2e9174",
+    "text": "You do not need to match anyone else's speed to build work you are proud of.",
+    "fingerprint": "c78b935769c714d24dfb6a26a7a6b28248b3c55b080b15b19e931b298a1dc745",
     "source": "ai",
-    "slot": 499208,
-    "at": "2026-12-13T08:00:21.909Z"
+    "slot": 499209,
+    "at": "2026-12-13T09:00:33.069Z"
   },
   "pending": [
-    {
-      "text": "You do not need to match anyone else's speed to build work you are proud of.",
-      "fingerprint": "c78b935769c714d24dfb6a26a7a6b28248b3c55b080b15b19e931b298a1dc745",
-      "source": "ai"
-    },
     {
       "text": "Intentional rest means stepping away without guilt, knowing your subconscious is still sorting things out.",
       "fingerprint": "10b101774360a7e7b510830c2a18ff823996e58e3881e0861222cb6a111f235b",
@@ -783,13 +778,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A little extra care in onboarding yourself tomorrow starts with clean notes before closing today.",
-      "fingerprint": "ed37853a57f7f8c3e4cbbd9026e90be35a439d081f133439ada83216a25e845c",
-      "source": "ai",
-      "slot": 499041,
-      "at": "2026-12-06T09:00:29.759Z"
-    },
     {
       "text": "A steady twenty minutes every morning quietly outperforms occasional marathons.",
       "fingerprint": "996795db5628eb301eb752f7ea5926db0e469dbbbced3b02e6c89beab2bf2ea2",
@@ -1958,6 +1946,13 @@
       "source": "ai",
       "slot": 499208,
       "at": "2026-12-13T08:00:21.909Z"
+    },
+    {
+      "text": "You do not need to match anyone else's speed to build work you are proud of.",
+      "fingerprint": "c78b935769c714d24dfb6a26a7a6b28248b3c55b080b15b19e931b298a1dc745",
+      "source": "ai",
+      "slot": 499209,
+      "at": "2026-12-13T09:00:33.069Z"
     }
   ],
   "used": [
@@ -4480,6 +4475,10 @@
     {
       "fingerprint": "e3876996a6e5a01d62c1d36cd0d55492dcb7de55acb837193550fe5d5f2e9174",
       "at": "2026-12-13T08:00:21.909Z"
+    },
+    {
+      "fingerprint": "c78b935769c714d24dfb6a26a7a6b28248b3c55b080b15b19e931b298a1dc745",
+      "at": "2026-12-13T09:00:33.069Z"
     }
   ]
 }
