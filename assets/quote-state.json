@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-14T16:00:30.524Z",
+  "updatedAt": "2026-12-14T17:00:27.663Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "A brief pause before reacting gives you space to choose a more helpful response.",
-    "fingerprint": "cc586597233490bc7f7d051683369608877d24cafb5b9ff9d0a5ba90d59c4b78",
+    "text": "Kindness toward yourself after a setback helps you recover and try again sooner.",
+    "fingerprint": "619f89f9510712045fde19b6222c8320cabcb5447d043f1eac1ad18a9fc21e35",
     "source": "ai",
-    "slot": 499240,
-    "at": "2026-12-14T16:00:30.524Z"
+    "slot": 499241,
+    "at": "2026-12-14T17:00:27.663Z"
   },
   "pending": [
-    {
-      "text": "Kindness toward yourself after a setback helps you recover and try again sooner.",
-      "fingerprint": "619f89f9510712045fde19b6222c8320cabcb5447d043f1eac1ad18a9fc21e35",
-      "source": "ai"
-    },
     {
       "text": "A clear question is already halfway to a useful answer.",
       "fingerprint": "01e4b2a63d51b5aeb53a99eabc9abcf5be175c317f86d9e4a3baa193ebb04553",
@@ -623,13 +618,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Break intimidating work into pieces small enough that starting requires almost no debate.",
-      "fingerprint": "79044472445090d965c15b69d8b61c960a64085947caa6f7b9a2fb374328fdd9",
-      "source": "ai",
-      "slot": 499073,
-      "at": "2026-12-07T17:00:27.422Z"
-    },
     {
       "text": "Guard your focus during peak hours like a scarce resource, because it is one.",
       "fingerprint": "8a69974bea103160fb2da7f4f1c2fe42dc8705e628ec2929fc9eb4933c2865f5",
@@ -1798,6 +1786,13 @@
       "source": "ai",
       "slot": 499240,
       "at": "2026-12-14T16:00:30.524Z"
+    },
+    {
+      "text": "Kindness toward yourself after a setback helps you recover and try again sooner.",
+      "fingerprint": "619f89f9510712045fde19b6222c8320cabcb5447d043f1eac1ad18a9fc21e35",
+      "source": "ai",
+      "slot": 499241,
+      "at": "2026-12-14T17:00:27.663Z"
     }
   ],
   "used": [
@@ -4448,6 +4443,10 @@
     {
       "fingerprint": "cc586597233490bc7f7d051683369608877d24cafb5b9ff9d0a5ba90d59c4b78",
       "at": "2026-12-14T16:00:30.524Z"
+    },
+    {
+      "fingerprint": "619f89f9510712045fde19b6222c8320cabcb5447d043f1eac1ad18a9fc21e35",
+      "at": "2026-12-14T17:00:27.663Z"
     }
   ]
 }
