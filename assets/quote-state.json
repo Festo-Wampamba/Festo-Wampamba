@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-13T23:00:22.549Z",
+  "updatedAt": "2026-12-14T00:00:37.106Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "You can hold high standards for your work while still being patient with yourself.",
-    "fingerprint": "5f3b523092d7ae092651a12f6d4b30c081d82edb1afb51d7f499ce55a1a52626",
+    "text": "When you feel stuck, explain the problem out loud as if teaching a beginner.",
+    "fingerprint": "824272deda4e42dfe6574046562757b984a0380c3ea930d0fbc71a1b192a2cd9",
     "source": "ai",
-    "slot": 499223,
-    "at": "2026-12-13T23:00:22.549Z"
+    "slot": 499224,
+    "at": "2026-12-14T00:00:37.106Z"
   },
   "pending": [
-    {
-      "text": "When you feel stuck, explain the problem out loud as if teaching a beginner.",
-      "fingerprint": "824272deda4e42dfe6574046562757b984a0380c3ea930d0fbc71a1b192a2cd9",
-      "source": "ai"
-    },
     {
       "text": "Teaching a concept to someone else reveals the exact gaps in your own understanding.",
       "fingerprint": "8628d4e818d9c45eb44002713577403cfe4f4e8c9c047d0569d3fa1e66641e5d",
@@ -708,13 +703,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Give credit out loud and work through friction thoughtfully; teams remember how you handle both.",
-      "fingerprint": "20a82b1c41961e09d3e7a29170eaf922c586946a6680399397f733ed3904dcba",
-      "source": "ai",
-      "slot": 499056,
-      "at": "2026-12-07T00:00:29.059Z"
-    },
     {
       "text": "You rarely regret taking an extra minute to double-check work that other people rely on.",
       "fingerprint": "0b593f6844510298c679afb8db64866c9c3c5943a88f894c3bc3e572138a6d40",
@@ -1883,6 +1871,13 @@
       "source": "ai",
       "slot": 499223,
       "at": "2026-12-13T23:00:22.549Z"
+    },
+    {
+      "text": "When you feel stuck, explain the problem out loud as if teaching a beginner.",
+      "fingerprint": "824272deda4e42dfe6574046562757b984a0380c3ea930d0fbc71a1b192a2cd9",
+      "source": "ai",
+      "slot": 499224,
+      "at": "2026-12-14T00:00:37.106Z"
     }
   ],
   "used": [
@@ -4465,6 +4460,10 @@
     {
       "fingerprint": "5f3b523092d7ae092651a12f6d4b30c081d82edb1afb51d7f499ce55a1a52626",
       "at": "2026-12-13T23:00:22.549Z"
+    },
+    {
+      "fingerprint": "824272deda4e42dfe6574046562757b984a0380c3ea930d0fbc71a1b192a2cd9",
+      "at": "2026-12-14T00:00:37.106Z"
     }
   ]
 }
