@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-14T15:00:25.932Z",
+  "updatedAt": "2026-12-14T16:00:30.524Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "The habit of testing your assumptions will save you more time than any shortcut.",
-    "fingerprint": "3b62ff1ebf88f438624976165eee163f9a8ea5a2a8a4d13aeea14175b9897a52",
+    "text": "A brief pause before reacting gives you space to choose a more helpful response.",
+    "fingerprint": "cc586597233490bc7f7d051683369608877d24cafb5b9ff9d0a5ba90d59c4b78",
     "source": "ai",
-    "slot": 499239,
-    "at": "2026-12-14T15:00:25.932Z"
+    "slot": 499240,
+    "at": "2026-12-14T16:00:30.524Z"
   },
   "pending": [
-    {
-      "text": "A brief pause before reacting gives you space to choose a more helpful response.",
-      "fingerprint": "cc586597233490bc7f7d051683369608877d24cafb5b9ff9d0a5ba90d59c4b78",
-      "source": "ai"
-    },
     {
       "text": "Kindness toward yourself after a setback helps you recover and try again sooner.",
       "fingerprint": "619f89f9510712045fde19b6222c8320cabcb5447d043f1eac1ad18a9fc21e35",
@@ -628,13 +623,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Take a second look at the simplest explanation before building an elaborate theory.",
-      "fingerprint": "8474ffac2ab0b947fdd99b9f08495ee195380a2241217dc0f6b705b0e36703ec",
-      "source": "ai",
-      "slot": 499072,
-      "at": "2026-12-07T16:00:36.702Z"
-    },
     {
       "text": "Break intimidating work into pieces small enough that starting requires almost no debate.",
       "fingerprint": "79044472445090d965c15b69d8b61c960a64085947caa6f7b9a2fb374328fdd9",
@@ -1803,6 +1791,13 @@
       "source": "ai",
       "slot": 499239,
       "at": "2026-12-14T15:00:25.932Z"
+    },
+    {
+      "text": "A brief pause before reacting gives you space to choose a more helpful response.",
+      "fingerprint": "cc586597233490bc7f7d051683369608877d24cafb5b9ff9d0a5ba90d59c4b78",
+      "source": "ai",
+      "slot": 499240,
+      "at": "2026-12-14T16:00:30.524Z"
     }
   ],
   "used": [
@@ -4449,6 +4444,10 @@
     {
       "fingerprint": "3b62ff1ebf88f438624976165eee163f9a8ea5a2a8a4d13aeea14175b9897a52",
       "at": "2026-12-14T15:00:25.932Z"
+    },
+    {
+      "fingerprint": "cc586597233490bc7f7d051683369608877d24cafb5b9ff9d0a5ba90d59c4b78",
+      "at": "2026-12-14T16:00:30.524Z"
     }
   ]
 }
