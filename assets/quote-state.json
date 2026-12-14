@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-14T07:00:34.169Z",
+  "updatedAt": "2026-12-14T08:00:25.440Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "The best tools cannot replace a clear mental model of what you are trying to build.",
-    "fingerprint": "cd3d5412cce934b28061c1e98ca0b9e162cf537702e347220b0cc662fc78867f",
+    "text": "Mistakes made in good faith are just tuition paid toward deeper competence.",
+    "fingerprint": "38624fd65f04eb0d02686e7cf0285fbb43b5e450516900735991e299976e54ed",
     "source": "ai",
-    "slot": 499231,
-    "at": "2026-12-14T07:00:34.169Z"
+    "slot": 499232,
+    "at": "2026-12-14T08:00:25.440Z"
   },
   "pending": [
-    {
-      "text": "Mistakes made in good faith are just tuition paid toward deeper competence.",
-      "fingerprint": "38624fd65f04eb0d02686e7cf0285fbb43b5e450516900735991e299976e54ed",
-      "source": "ai"
-    },
     {
       "text": "Rest is not a reward you earn after burnout; it is the foundation that keeps your judgment steady.",
       "fingerprint": "ad42b7341c0ed333db5350ce36af7528eed8fccf1e8d9a25816b78505ff5e525",
@@ -668,13 +663,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "One clear boundary said politely prevents a dozen quiet resentments later.",
-      "fingerprint": "8e84cfcde70adb6c6a87881e5572bcae89d5a9ec7be03de9b9c7391f8b5be3e3",
-      "source": "ai",
-      "slot": 499064,
-      "at": "2026-12-07T08:00:30.314Z"
-    },
     {
       "text": "You can outgrow an old approach with appreciation for how far it carried you.",
       "fingerprint": "54fc5b9dec6b9c1601d4f0768f9cdc7759e9da020881c85e69f504f4db9486e4",
@@ -1843,6 +1831,13 @@
       "source": "ai",
       "slot": 499231,
       "at": "2026-12-14T07:00:34.169Z"
+    },
+    {
+      "text": "Mistakes made in good faith are just tuition paid toward deeper competence.",
+      "fingerprint": "38624fd65f04eb0d02686e7cf0285fbb43b5e450516900735991e299976e54ed",
+      "source": "ai",
+      "slot": 499232,
+      "at": "2026-12-14T08:00:25.440Z"
     }
   ],
   "used": [
@@ -4457,6 +4452,10 @@
     {
       "fingerprint": "cd3d5412cce934b28061c1e98ca0b9e162cf537702e347220b0cc662fc78867f",
       "at": "2026-12-14T07:00:34.169Z"
+    },
+    {
+      "fingerprint": "38624fd65f04eb0d02686e7cf0285fbb43b5e450516900735991e299976e54ed",
+      "at": "2026-12-14T08:00:25.440Z"
     }
   ]
 }
