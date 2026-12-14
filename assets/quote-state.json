@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-14T06:00:29.240Z",
+  "updatedAt": "2026-12-14T07:00:34.169Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "When you feel overwhelmed, shrink the scope until you find a piece you can finish today.",
-    "fingerprint": "33232f548eb1c894979c96d9d68d3666e148cd9a2f0c26b2e57a11db54bd34f0",
+    "text": "The best tools cannot replace a clear mental model of what you are trying to build.",
+    "fingerprint": "cd3d5412cce934b28061c1e98ca0b9e162cf537702e347220b0cc662fc78867f",
     "source": "ai",
-    "slot": 499230,
-    "at": "2026-12-14T06:00:29.240Z"
+    "slot": 499231,
+    "at": "2026-12-14T07:00:34.169Z"
   },
   "pending": [
-    {
-      "text": "The best tools cannot replace a clear mental model of what you are trying to build.",
-      "fingerprint": "cd3d5412cce934b28061c1e98ca0b9e162cf537702e347220b0cc662fc78867f",
-      "source": "ai"
-    },
     {
       "text": "Mistakes made in good faith are just tuition paid toward deeper competence.",
       "fingerprint": "38624fd65f04eb0d02686e7cf0285fbb43b5e450516900735991e299976e54ed",
@@ -673,13 +668,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Listening without preparing your rebuttal often reveals the simplest path forward.",
-      "fingerprint": "77f3a52f8f65c7e181cc3003b644120d0bf7133dbfbd003be63f2c148010f8b1",
-      "source": "ai",
-      "slot": 499063,
-      "at": "2026-12-07T07:00:28.426Z"
-    },
     {
       "text": "One clear boundary said politely prevents a dozen quiet resentments later.",
       "fingerprint": "8e84cfcde70adb6c6a87881e5572bcae89d5a9ec7be03de9b9c7391f8b5be3e3",
@@ -1848,6 +1836,13 @@
       "source": "ai",
       "slot": 499230,
       "at": "2026-12-14T06:00:29.240Z"
+    },
+    {
+      "text": "The best tools cannot replace a clear mental model of what you are trying to build.",
+      "fingerprint": "cd3d5412cce934b28061c1e98ca0b9e162cf537702e347220b0cc662fc78867f",
+      "source": "ai",
+      "slot": 499231,
+      "at": "2026-12-14T07:00:34.169Z"
     }
   ],
   "used": [
@@ -4458,6 +4453,10 @@
     {
       "fingerprint": "33232f548eb1c894979c96d9d68d3666e148cd9a2f0c26b2e57a11db54bd34f0",
       "at": "2026-12-14T06:00:29.240Z"
+    },
+    {
+      "fingerprint": "cd3d5412cce934b28061c1e98ca0b9e162cf537702e347220b0cc662fc78867f",
+      "at": "2026-12-14T07:00:34.169Z"
     }
   ]
 }
