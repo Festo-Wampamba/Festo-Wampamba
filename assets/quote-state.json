@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-14T17:00:27.663Z",
+  "updatedAt": "2026-12-14T18:00:28.025Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Kindness toward yourself after a setback helps you recover and try again sooner.",
-    "fingerprint": "619f89f9510712045fde19b6222c8320cabcb5447d043f1eac1ad18a9fc21e35",
+    "text": "A clear question is already halfway to a useful answer.",
+    "fingerprint": "01e4b2a63d51b5aeb53a99eabc9abcf5be175c317f86d9e4a3baa193ebb04553",
     "source": "ai",
-    "slot": 499241,
-    "at": "2026-12-14T17:00:27.663Z"
+    "slot": 499242,
+    "at": "2026-12-14T18:00:28.025Z"
   },
   "pending": [
-    {
-      "text": "A clear question is already halfway to a useful answer.",
-      "fingerprint": "01e4b2a63d51b5aeb53a99eabc9abcf5be175c317f86d9e4a3baa193ebb04553",
-      "source": "ai"
-    },
     {
       "text": "Simplify the process until you can repeat it even on your busiest days.",
       "fingerprint": "107486d387ab26172850f081a36239d3c8fa7027641595332b70d1c03e4497fd",
@@ -618,13 +613,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Guard your focus during peak hours like a scarce resource, because it is one.",
-      "fingerprint": "8a69974bea103160fb2da7f4f1c2fe42dc8705e628ec2929fc9eb4933c2865f5",
-      "source": "ai",
-      "slot": 499074,
-      "at": "2026-12-07T18:00:28.987Z"
-    },
     {
       "text": "Courage can be as quiet as hitting publish on work you spent weeks refining.",
       "fingerprint": "9c5400ed445bf9b164c979fb10d850bda4737fe3e4e2e5cef21995af68029ea7",
@@ -1793,6 +1781,13 @@
       "source": "ai",
       "slot": 499241,
       "at": "2026-12-14T17:00:27.663Z"
+    },
+    {
+      "text": "A clear question is already halfway to a useful answer.",
+      "fingerprint": "01e4b2a63d51b5aeb53a99eabc9abcf5be175c317f86d9e4a3baa193ebb04553",
+      "source": "ai",
+      "slot": 499242,
+      "at": "2026-12-14T18:00:28.025Z"
     }
   ],
   "used": [
@@ -4447,6 +4442,10 @@
     {
       "fingerprint": "619f89f9510712045fde19b6222c8320cabcb5447d043f1eac1ad18a9fc21e35",
       "at": "2026-12-14T17:00:27.663Z"
+    },
+    {
+      "fingerprint": "01e4b2a63d51b5aeb53a99eabc9abcf5be175c317f86d9e4a3baa193ebb04553",
+      "at": "2026-12-14T18:00:28.025Z"
     }
   ]
 }
