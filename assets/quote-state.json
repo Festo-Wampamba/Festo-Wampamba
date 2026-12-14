@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-14T12:00:31.711Z",
+  "updatedAt": "2026-12-14T13:00:29.524Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "A well-rested mind solves in twenty minutes what an exhausted mind wrestles with all evening.",
-    "fingerprint": "6a2e7fa64010d3cdf85723b2681d771637761f264b196c5b4fea7fb5285860a6",
+    "text": "The best documentation you can write is a clear record of what confused you and how you solved it.",
+    "fingerprint": "2c20e993e1c142cd4f4c97578f35ed663b019dd9f6302de2fa297caec375d7ca",
     "source": "ai",
-    "slot": 499236,
-    "at": "2026-12-14T12:00:31.711Z"
+    "slot": 499237,
+    "at": "2026-12-14T13:00:29.524Z"
   },
   "pending": [
-    {
-      "text": "The best documentation you can write is a clear record of what confused you and how you solved it.",
-      "fingerprint": "2c20e993e1c142cd4f4c97578f35ed663b019dd9f6302de2fa297caec375d7ca",
-      "source": "ai"
-    },
     {
       "text": "Curiosity keeps you growing long after external pressure stops pushing you.",
       "fingerprint": "80bb06d9f8597f8fb01e7e24945f3e73d10afa30dbeef0cc8edb93d3dd9ceec6",
@@ -643,13 +638,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Let curiosity pull you into unfamiliar tools without expecting instant mastery.",
-      "fingerprint": "317fcb3aa6d50fb8edcee87b4400d07086a804b552cbf2a3de37b3e9e2fe3fdb",
-      "source": "ai",
-      "slot": 499069,
-      "at": "2026-12-07T13:00:25.782Z"
-    },
     {
       "text": "When your desk and priorities are clear, starting stops feeling like an uphill climb.",
       "fingerprint": "84cda2ceab22762e6679343b61a8cded4275d25c8abaa88699522772a049d36e",
@@ -1818,6 +1806,13 @@
       "source": "ai",
       "slot": 499236,
       "at": "2026-12-14T12:00:31.711Z"
+    },
+    {
+      "text": "The best documentation you can write is a clear record of what confused you and how you solved it.",
+      "fingerprint": "2c20e993e1c142cd4f4c97578f35ed663b019dd9f6302de2fa297caec375d7ca",
+      "source": "ai",
+      "slot": 499237,
+      "at": "2026-12-14T13:00:29.524Z"
     }
   ],
   "used": [
@@ -4452,6 +4447,10 @@
     {
       "fingerprint": "6a2e7fa64010d3cdf85723b2681d771637761f264b196c5b4fea7fb5285860a6",
       "at": "2026-12-14T12:00:31.711Z"
+    },
+    {
+      "fingerprint": "2c20e993e1c142cd4f4c97578f35ed663b019dd9f6302de2fa297caec375d7ca",
+      "at": "2026-12-14T13:00:29.524Z"
     }
   ]
 }
