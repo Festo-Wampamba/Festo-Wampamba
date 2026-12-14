@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-14T08:00:25.440Z",
+  "updatedAt": "2026-12-14T09:00:29.820Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Mistakes made in good faith are just tuition paid toward deeper competence.",
-    "fingerprint": "38624fd65f04eb0d02686e7cf0285fbb43b5e450516900735991e299976e54ed",
+    "text": "Rest is not a reward you earn after burnout; it is the foundation that keeps your judgment steady.",
+    "fingerprint": "ad42b7341c0ed333db5350ce36af7528eed8fccf1e8d9a25816b78505ff5e525",
     "source": "ai",
-    "slot": 499232,
-    "at": "2026-12-14T08:00:25.440Z"
+    "slot": 499233,
+    "at": "2026-12-14T09:00:29.820Z"
   },
   "pending": [
-    {
-      "text": "Rest is not a reward you earn after burnout; it is the foundation that keeps your judgment steady.",
-      "fingerprint": "ad42b7341c0ed333db5350ce36af7528eed8fccf1e8d9a25816b78505ff5e525",
-      "source": "ai"
-    },
     {
       "text": "Sharing what you learned today might save someone else hours of confusion tomorrow.",
       "fingerprint": "47d281e4e5d252e312133179259edaa2b8d31d97a405cfa6ee73cff793e6c7f1",
@@ -663,13 +658,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You can outgrow an old approach with appreciation for how far it carried you.",
-      "fingerprint": "54fc5b9dec6b9c1601d4f0768f9cdc7759e9da020881c85e69f504f4db9486e4",
-      "source": "ai",
-      "slot": 499065,
-      "at": "2026-12-07T09:00:36.107Z"
-    },
     {
       "text": "A balanced week leaves room for focused work, real rest, and conversations that recharge you.",
       "fingerprint": "6a13a48d9ae28dff0963cae203417f98efbaace81b51b372a4b91048dbb2f465",
@@ -1838,6 +1826,13 @@
       "source": "ai",
       "slot": 499232,
       "at": "2026-12-14T08:00:25.440Z"
+    },
+    {
+      "text": "Rest is not a reward you earn after burnout; it is the foundation that keeps your judgment steady.",
+      "fingerprint": "ad42b7341c0ed333db5350ce36af7528eed8fccf1e8d9a25816b78505ff5e525",
+      "source": "ai",
+      "slot": 499233,
+      "at": "2026-12-14T09:00:29.820Z"
     }
   ],
   "used": [
@@ -4456,6 +4451,10 @@
     {
       "fingerprint": "38624fd65f04eb0d02686e7cf0285fbb43b5e450516900735991e299976e54ed",
       "at": "2026-12-14T08:00:25.440Z"
+    },
+    {
+      "fingerprint": "ad42b7341c0ed333db5350ce36af7528eed8fccf1e8d9a25816b78505ff5e525",
+      "at": "2026-12-14T09:00:29.820Z"
     }
   ]
 }
