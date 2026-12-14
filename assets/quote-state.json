@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-14T13:00:29.524Z",
+  "updatedAt": "2026-12-14T14:00:35.150Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "The best documentation you can write is a clear record of what confused you and how you solved it.",
-    "fingerprint": "2c20e993e1c142cd4f4c97578f35ed663b019dd9f6302de2fa297caec375d7ca",
+    "text": "Curiosity keeps you growing long after external pressure stops pushing you.",
+    "fingerprint": "80bb06d9f8597f8fb01e7e24945f3e73d10afa30dbeef0cc8edb93d3dd9ceec6",
     "source": "ai",
-    "slot": 499237,
-    "at": "2026-12-14T13:00:29.524Z"
+    "slot": 499238,
+    "at": "2026-12-14T14:00:35.150Z"
   },
   "pending": [
-    {
-      "text": "Curiosity keeps you growing long after external pressure stops pushing you.",
-      "fingerprint": "80bb06d9f8597f8fb01e7e24945f3e73d10afa30dbeef0cc8edb93d3dd9ceec6",
-      "source": "ai"
-    },
     {
       "text": "The habit of testing your assumptions will save you more time than any shortcut.",
       "fingerprint": "3b62ff1ebf88f438624976165eee163f9a8ea5a2a8a4d13aeea14175b9897a52",
@@ -638,13 +633,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When your desk and priorities are clear, starting stops feeling like an uphill climb.",
-      "fingerprint": "84cda2ceab22762e6679343b61a8cded4275d25c8abaa88699522772a049d36e",
-      "source": "ai",
-      "slot": 499070,
-      "at": "2026-12-07T14:00:26.275Z"
-    },
     {
       "text": "An uninterrupted conversation with a friend can restore perspective faster than another productivity hack.",
       "fingerprint": "7ee6d1090b7f4239e43d3a67a44542533ddc62af17a1241fcc764a432fa5fa7d",
@@ -1813,6 +1801,13 @@
       "source": "ai",
       "slot": 499237,
       "at": "2026-12-14T13:00:29.524Z"
+    },
+    {
+      "text": "Curiosity keeps you growing long after external pressure stops pushing you.",
+      "fingerprint": "80bb06d9f8597f8fb01e7e24945f3e73d10afa30dbeef0cc8edb93d3dd9ceec6",
+      "source": "ai",
+      "slot": 499238,
+      "at": "2026-12-14T14:00:35.150Z"
     }
   ],
   "used": [
@@ -4451,6 +4446,10 @@
     {
       "fingerprint": "2c20e993e1c142cd4f4c97578f35ed663b019dd9f6302de2fa297caec375d7ca",
       "at": "2026-12-14T13:00:29.524Z"
+    },
+    {
+      "fingerprint": "80bb06d9f8597f8fb01e7e24945f3e73d10afa30dbeef0cc8edb93d3dd9ceec6",
+      "at": "2026-12-14T14:00:35.150Z"
     }
   ]
 }
