@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-14T03:00:26.991Z",
+  "updatedAt": "2026-12-14T04:00:34.548Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Good documentation is a gift to every teammate who joins after the rush is over.",
-    "fingerprint": "8b5e4d49f332cb88530358b660bb53651a098d365b4fbcd5af1ad2adf46c3011",
+    "text": "Sometimes the bravest technical decision is deleting features nobody actually uses.",
+    "fingerprint": "d5fb91d3f6c0e5bf5272a85ecd71de858e1225b2381b1405d89debcfff9d10a2",
     "source": "ai",
-    "slot": 499227,
-    "at": "2026-12-14T03:00:26.991Z"
+    "slot": 499228,
+    "at": "2026-12-14T04:00:34.548Z"
   },
   "pending": [
-    {
-      "text": "Sometimes the bravest technical decision is deleting features nobody actually uses.",
-      "fingerprint": "d5fb91d3f6c0e5bf5272a85ecd71de858e1225b2381b1405d89debcfff9d10a2",
-      "source": "ai"
-    },
     {
       "text": "Letting go of a sunk cost frees your attention for something that actually works.",
       "fingerprint": "62579c1bc3c7527e5b28b93e118e4e8baccf0816ece3a60d6287119707d0fb5a",
@@ -688,13 +683,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When deciding between clever and clear, choose clear every time someone else will read it.",
-      "fingerprint": "a7bd63f1cf9611d3613333c064e9b95680c730385ea1afa24d41863fd378e1c5",
-      "source": "ai",
-      "slot": 499060,
-      "at": "2026-12-07T04:00:22.508Z"
-    },
     {
       "text": "Small repairs done promptly keep ordinary friction from hardening into permanent frustration.",
       "fingerprint": "147b49924bb3807d62f1dd53dd390374b930054d8e883992e09267f0afb59add",
@@ -1863,6 +1851,13 @@
       "source": "ai",
       "slot": 499227,
       "at": "2026-12-14T03:00:26.991Z"
+    },
+    {
+      "text": "Sometimes the bravest technical decision is deleting features nobody actually uses.",
+      "fingerprint": "d5fb91d3f6c0e5bf5272a85ecd71de858e1225b2381b1405d89debcfff9d10a2",
+      "source": "ai",
+      "slot": 499228,
+      "at": "2026-12-14T04:00:34.548Z"
     }
   ],
   "used": [
@@ -4461,6 +4456,10 @@
     {
       "fingerprint": "8b5e4d49f332cb88530358b660bb53651a098d365b4fbcd5af1ad2adf46c3011",
       "at": "2026-12-14T03:00:26.991Z"
+    },
+    {
+      "fingerprint": "d5fb91d3f6c0e5bf5272a85ecd71de858e1225b2381b1405d89debcfff9d10a2",
+      "at": "2026-12-14T04:00:34.548Z"
     }
   ]
 }
