@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-14T00:00:37.106Z",
+  "updatedAt": "2026-12-14T01:00:37.351Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "When you feel stuck, explain the problem out loud as if teaching a beginner.",
-    "fingerprint": "824272deda4e42dfe6574046562757b984a0380c3ea930d0fbc71a1b192a2cd9",
+    "text": "Teaching a concept to someone else reveals the exact gaps in your own understanding.",
+    "fingerprint": "8628d4e818d9c45eb44002713577403cfe4f4e8c9c047d0569d3fa1e66641e5d",
     "source": "ai",
-    "slot": 499224,
-    "at": "2026-12-14T00:00:37.106Z"
+    "slot": 499225,
+    "at": "2026-12-14T01:00:37.351Z"
   },
   "pending": [
-    {
-      "text": "Teaching a concept to someone else reveals the exact gaps in your own understanding.",
-      "fingerprint": "8628d4e818d9c45eb44002713577403cfe4f4e8c9c047d0569d3fa1e66641e5d",
-      "source": "ai"
-    },
     {
       "text": "Good tools matter, but clear thinking still does most of the heavy lifting.",
       "fingerprint": "11e9f538b766afb6b38f5ca896d5994f6a106e0fcbcc6fb1151e55e87facf26d",
@@ -703,13 +698,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You rarely regret taking an extra minute to double-check work that other people rely on.",
-      "fingerprint": "0b593f6844510298c679afb8db64866c9c3c5943a88f894c3bc3e572138a6d40",
-      "source": "ai",
-      "slot": 499057,
-      "at": "2026-12-07T01:00:24.706Z"
-    },
     {
       "text": "Dependability is built in the unremarkable hours when nobody is checking in.",
       "fingerprint": "0e8320b899f31a61eab5e621c0e161ef4f931bea5db1c22cb9fb771927777534",
@@ -1878,6 +1866,13 @@
       "source": "ai",
       "slot": 499224,
       "at": "2026-12-14T00:00:37.106Z"
+    },
+    {
+      "text": "Teaching a concept to someone else reveals the exact gaps in your own understanding.",
+      "fingerprint": "8628d4e818d9c45eb44002713577403cfe4f4e8c9c047d0569d3fa1e66641e5d",
+      "source": "ai",
+      "slot": 499225,
+      "at": "2026-12-14T01:00:37.351Z"
     }
   ],
   "used": [
@@ -4464,6 +4459,10 @@
     {
       "fingerprint": "824272deda4e42dfe6574046562757b984a0380c3ea930d0fbc71a1b192a2cd9",
       "at": "2026-12-14T00:00:37.106Z"
+    },
+    {
+      "fingerprint": "8628d4e818d9c45eb44002713577403cfe4f4e8c9c047d0569d3fa1e66641e5d",
+      "at": "2026-12-14T01:00:37.351Z"
     }
   ]
 }
