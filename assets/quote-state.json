@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-14T22:00:32.210Z",
+  "updatedAt": "2026-12-14T23:00:27.050Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Your attention is finite, so treat every open tab and notification as a deliberate choice, not a default.",
-    "fingerprint": "bcb5caf67fa38600e915f1b794c1efe5773a7f329a653167cef72efe83211127",
+    "text": "Your pace does not need to match anyone else's timeline to be genuinely worthwhile.",
+    "fingerprint": "a8969ef09646e7e5f08b1b20458d59ec098d77901f807ffcab862214887d4213",
     "source": "ai",
-    "slot": 499246,
-    "at": "2026-12-14T22:00:32.210Z"
+    "slot": 499247,
+    "at": "2026-12-14T23:00:27.050Z"
   },
   "pending": [
-    {
-      "text": "Your pace does not need to match anyone else's timeline to be genuinely worthwhile.",
-      "fingerprint": "a8969ef09646e7e5f08b1b20458d59ec098d77901f807ffcab862214887d4213",
-      "source": "ai"
-    },
     {
       "text": "Resilience is built in the quiet moments when you decide to debug one more time.",
       "fingerprint": "3205ccad62d24f4e29a7f923e3434f09326b9b64433a6afe9f66cf8809d2db48",
@@ -1674,13 +1669,6 @@
   ],
   "recent": [
     {
-      "text": "Staying calm while others rush lets you notice options that urgency hides.",
-      "fingerprint": "8d177746a4a4469f68a0d91bae5925f576fea30356bc860bc3a859057ce97326",
-      "source": "ai",
-      "slot": 499079,
-      "at": "2026-12-07T23:00:31.272Z"
-    },
-    {
       "text": "You can admire ambitious goals while still respecting the ordinary bricks needed to reach them.",
       "fingerprint": "250c12eda3fdc1f059b535d97d0972106aa9e3b937d1659efacd36a6b9767cde",
       "source": "ai",
@@ -2848,6 +2836,13 @@
       "source": "ai",
       "slot": 499246,
       "at": "2026-12-14T22:00:32.210Z"
+    },
+    {
+      "text": "Your pace does not need to match anyone else's timeline to be genuinely worthwhile.",
+      "fingerprint": "a8969ef09646e7e5f08b1b20458d59ec098d77901f807ffcab862214887d4213",
+      "source": "ai",
+      "slot": 499247,
+      "at": "2026-12-14T23:00:27.050Z"
     }
   ],
   "used": [
@@ -5522,6 +5517,10 @@
     {
       "fingerprint": "bcb5caf67fa38600e915f1b794c1efe5773a7f329a653167cef72efe83211127",
       "at": "2026-12-14T22:00:32.210Z"
+    },
+    {
+      "fingerprint": "a8969ef09646e7e5f08b1b20458d59ec098d77901f807ffcab862214887d4213",
+      "at": "2026-12-14T23:00:27.050Z"
     }
   ]
 }
