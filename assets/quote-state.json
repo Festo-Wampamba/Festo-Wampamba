@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-14T04:00:34.548Z",
+  "updatedAt": "2026-12-14T05:00:26.339Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Sometimes the bravest technical decision is deleting features nobody actually uses.",
-    "fingerprint": "d5fb91d3f6c0e5bf5272a85ecd71de858e1225b2381b1405d89debcfff9d10a2",
+    "text": "Letting go of a sunk cost frees your attention for something that actually works.",
+    "fingerprint": "62579c1bc3c7527e5b28b93e118e4e8baccf0816ece3a60d6287119707d0fb5a",
     "source": "ai",
-    "slot": 499228,
-    "at": "2026-12-14T04:00:34.548Z"
+    "slot": 499229,
+    "at": "2026-12-14T05:00:26.339Z"
   },
   "pending": [
-    {
-      "text": "Letting go of a sunk cost frees your attention for something that actually works.",
-      "fingerprint": "62579c1bc3c7527e5b28b93e118e4e8baccf0816ece3a60d6287119707d0fb5a",
-      "source": "ai"
-    },
     {
       "text": "When you feel overwhelmed, shrink the scope until you find a piece you can finish today.",
       "fingerprint": "33232f548eb1c894979c96d9d68d3666e148cd9a2f0c26b2e57a11db54bd34f0",
@@ -683,13 +678,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Small repairs done promptly keep ordinary friction from hardening into permanent frustration.",
-      "fingerprint": "147b49924bb3807d62f1dd53dd390374b930054d8e883992e09267f0afb59add",
-      "source": "ai",
-      "slot": 499061,
-      "at": "2026-12-07T05:00:30.556Z"
-    },
     {
       "text": "Silence between tasks gives your brain space to connect ideas that rushing keeps apart.",
       "fingerprint": "6664adda7c24d4ca1ad282f079a14802cde8c05c9058d354fbac3fdd36f3ed36",
@@ -1858,6 +1846,13 @@
       "source": "ai",
       "slot": 499228,
       "at": "2026-12-14T04:00:34.548Z"
+    },
+    {
+      "text": "Letting go of a sunk cost frees your attention for something that actually works.",
+      "fingerprint": "62579c1bc3c7527e5b28b93e118e4e8baccf0816ece3a60d6287119707d0fb5a",
+      "source": "ai",
+      "slot": 499229,
+      "at": "2026-12-14T05:00:26.339Z"
     }
   ],
   "used": [
@@ -4460,6 +4455,10 @@
     {
       "fingerprint": "d5fb91d3f6c0e5bf5272a85ecd71de858e1225b2381b1405d89debcfff9d10a2",
       "at": "2026-12-14T04:00:34.548Z"
+    },
+    {
+      "fingerprint": "62579c1bc3c7527e5b28b93e118e4e8baccf0816ece3a60d6287119707d0fb5a",
+      "at": "2026-12-14T05:00:26.339Z"
     }
   ]
 }
