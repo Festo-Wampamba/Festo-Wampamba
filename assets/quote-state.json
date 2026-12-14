@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-14T14:00:35.150Z",
+  "updatedAt": "2026-12-14T15:00:25.932Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Curiosity keeps you growing long after external pressure stops pushing you.",
-    "fingerprint": "80bb06d9f8597f8fb01e7e24945f3e73d10afa30dbeef0cc8edb93d3dd9ceec6",
+    "text": "The habit of testing your assumptions will save you more time than any shortcut.",
+    "fingerprint": "3b62ff1ebf88f438624976165eee163f9a8ea5a2a8a4d13aeea14175b9897a52",
     "source": "ai",
-    "slot": 499238,
-    "at": "2026-12-14T14:00:35.150Z"
+    "slot": 499239,
+    "at": "2026-12-14T15:00:25.932Z"
   },
   "pending": [
-    {
-      "text": "The habit of testing your assumptions will save you more time than any shortcut.",
-      "fingerprint": "3b62ff1ebf88f438624976165eee163f9a8ea5a2a8a4d13aeea14175b9897a52",
-      "source": "ai"
-    },
     {
       "text": "A brief pause before reacting gives you space to choose a more helpful response.",
       "fingerprint": "cc586597233490bc7f7d051683369608877d24cafb5b9ff9d0a5ba90d59c4b78",
@@ -633,13 +628,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "An uninterrupted conversation with a friend can restore perspective faster than another productivity hack.",
-      "fingerprint": "7ee6d1090b7f4239e43d3a67a44542533ddc62af17a1241fcc764a432fa5fa7d",
-      "source": "ai",
-      "slot": 499071,
-      "at": "2026-12-07T15:00:32.672Z"
-    },
     {
       "text": "Take a second look at the simplest explanation before building an elaborate theory.",
       "fingerprint": "8474ffac2ab0b947fdd99b9f08495ee195380a2241217dc0f6b705b0e36703ec",
@@ -1808,6 +1796,13 @@
       "source": "ai",
       "slot": 499238,
       "at": "2026-12-14T14:00:35.150Z"
+    },
+    {
+      "text": "The habit of testing your assumptions will save you more time than any shortcut.",
+      "fingerprint": "3b62ff1ebf88f438624976165eee163f9a8ea5a2a8a4d13aeea14175b9897a52",
+      "source": "ai",
+      "slot": 499239,
+      "at": "2026-12-14T15:00:25.932Z"
     }
   ],
   "used": [
@@ -4450,6 +4445,10 @@
     {
       "fingerprint": "80bb06d9f8597f8fb01e7e24945f3e73d10afa30dbeef0cc8edb93d3dd9ceec6",
       "at": "2026-12-14T14:00:35.150Z"
+    },
+    {
+      "fingerprint": "3b62ff1ebf88f438624976165eee163f9a8ea5a2a8a4d13aeea14175b9897a52",
+      "at": "2026-12-14T15:00:25.932Z"
     }
   ]
 }
