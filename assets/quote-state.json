@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-14T21:00:39.955Z",
+  "updatedAt": "2026-12-14T22:00:32.210Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Curiosity turns a frustrating error message into a trail of clues worth following.",
-    "fingerprint": "b4a2f6498fd364407e380d0b5c35eeb0c8cbb66de4f3e58ea7877f32a39bc581",
+    "text": "Your attention is finite, so treat every open tab and notification as a deliberate choice, not a default.",
+    "fingerprint": "bcb5caf67fa38600e915f1b794c1efe5773a7f329a653167cef72efe83211127",
     "source": "ai",
-    "slot": 499245,
-    "at": "2026-12-14T21:00:39.955Z"
+    "slot": 499246,
+    "at": "2026-12-14T22:00:32.210Z"
   },
   "pending": [
-    {
-      "text": "Your attention is finite, so treat every open tab and notification as a deliberate choice, not a default.",
-      "fingerprint": "bcb5caf67fa38600e915f1b794c1efe5773a7f329a653167cef72efe83211127",
-      "source": "ai"
-    },
     {
       "text": "Your pace does not need to match anyone else's timeline to be genuinely worthwhile.",
       "fingerprint": "a8969ef09646e7e5f08b1b20458d59ec098d77901f807ffcab862214887d4213",
@@ -1679,13 +1674,6 @@
   ],
   "recent": [
     {
-      "text": "Restful evenings are built by deciding when the workday is genuinely finished.",
-      "fingerprint": "69ce636c1fe9d76ec51c2660631953f3ce216ddbe61002fa7f99c2b022b21d7d",
-      "source": "ai",
-      "slot": 499078,
-      "at": "2026-12-07T22:00:23.411Z"
-    },
-    {
       "text": "Staying calm while others rush lets you notice options that urgency hides.",
       "fingerprint": "8d177746a4a4469f68a0d91bae5925f576fea30356bc860bc3a859057ce97326",
       "source": "ai",
@@ -2853,6 +2841,13 @@
       "source": "ai",
       "slot": 499245,
       "at": "2026-12-14T21:00:39.955Z"
+    },
+    {
+      "text": "Your attention is finite, so treat every open tab and notification as a deliberate choice, not a default.",
+      "fingerprint": "bcb5caf67fa38600e915f1b794c1efe5773a7f329a653167cef72efe83211127",
+      "source": "ai",
+      "slot": 499246,
+      "at": "2026-12-14T22:00:32.210Z"
     }
   ],
   "used": [
@@ -5523,6 +5518,10 @@
     {
       "fingerprint": "b4a2f6498fd364407e380d0b5c35eeb0c8cbb66de4f3e58ea7877f32a39bc581",
       "at": "2026-12-14T21:00:39.955Z"
+    },
+    {
+      "fingerprint": "bcb5caf67fa38600e915f1b794c1efe5773a7f329a653167cef72efe83211127",
+      "at": "2026-12-14T22:00:32.210Z"
     }
   ]
 }
