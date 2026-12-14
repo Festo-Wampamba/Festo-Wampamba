@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-14T01:00:37.351Z",
+  "updatedAt": "2026-12-14T02:00:30.678Z",
   "lastRefillAt": "2026-12-10T18:02:24.301Z",
   "current": {
-    "text": "Teaching a concept to someone else reveals the exact gaps in your own understanding.",
-    "fingerprint": "8628d4e818d9c45eb44002713577403cfe4f4e8c9c047d0569d3fa1e66641e5d",
+    "text": "Good tools matter, but clear thinking still does most of the heavy lifting.",
+    "fingerprint": "11e9f538b766afb6b38f5ca896d5994f6a106e0fcbcc6fb1151e55e87facf26d",
     "source": "ai",
-    "slot": 499225,
-    "at": "2026-12-14T01:00:37.351Z"
+    "slot": 499226,
+    "at": "2026-12-14T02:00:30.678Z"
   },
   "pending": [
-    {
-      "text": "Good tools matter, but clear thinking still does most of the heavy lifting.",
-      "fingerprint": "11e9f538b766afb6b38f5ca896d5994f6a106e0fcbcc6fb1151e55e87facf26d",
-      "source": "ai"
-    },
     {
       "text": "Good documentation is a gift to every teammate who joins after the rush is over.",
       "fingerprint": "8b5e4d49f332cb88530358b660bb53651a098d365b4fbcd5af1ad2adf46c3011",
@@ -698,13 +693,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Dependability is built in the unremarkable hours when nobody is checking in.",
-      "fingerprint": "0e8320b899f31a61eab5e621c0e161ef4f931bea5db1c22cb9fb771927777534",
-      "source": "ai",
-      "slot": 499058,
-      "at": "2026-12-07T02:00:23.935Z"
-    },
     {
       "text": "Confidence is a side effect of keeping small commitments to yourself day after day.",
       "fingerprint": "f624adf6af81f22044b36fa9206020706d2eec9575a1e5ef25c1efabee526e75",
@@ -1873,6 +1861,13 @@
       "source": "ai",
       "slot": 499225,
       "at": "2026-12-14T01:00:37.351Z"
+    },
+    {
+      "text": "Good tools matter, but clear thinking still does most of the heavy lifting.",
+      "fingerprint": "11e9f538b766afb6b38f5ca896d5994f6a106e0fcbcc6fb1151e55e87facf26d",
+      "source": "ai",
+      "slot": 499226,
+      "at": "2026-12-14T02:00:30.678Z"
     }
   ],
   "used": [
@@ -4463,6 +4458,10 @@
     {
       "fingerprint": "8628d4e818d9c45eb44002713577403cfe4f4e8c9c047d0569d3fa1e66641e5d",
       "at": "2026-12-14T01:00:37.351Z"
+    },
+    {
+      "fingerprint": "11e9f538b766afb6b38f5ca896d5994f6a106e0fcbcc6fb1151e55e87facf26d",
+      "at": "2026-12-14T02:00:30.678Z"
     }
   ]
 }
