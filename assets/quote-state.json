@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T00:00:28.266Z",
+  "updatedAt": "2026-12-15T01:00:24.619Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Resilience is built in the quiet moments when you decide to debug one more time.",
-    "fingerprint": "3205ccad62d24f4e29a7f923e3434f09326b9b64433a6afe9f66cf8809d2db48",
+    "text": "A sustainable pace lets you stay in the game long enough to see your skills mature.",
+    "fingerprint": "cd33b9aeb0a622c39c4ff2fe56dad0a201a2f0660f097e0e138882e23e3dbeae",
     "source": "ai",
-    "slot": 499248,
-    "at": "2026-12-15T00:00:28.266Z"
+    "slot": 499249,
+    "at": "2026-12-15T01:00:24.619Z"
   },
   "pending": [
-    {
-      "text": "A sustainable pace lets you stay in the game long enough to see your skills mature.",
-      "fingerprint": "cd33b9aeb0a622c39c4ff2fe56dad0a201a2f0660f097e0e138882e23e3dbeae",
-      "source": "ai"
-    },
     {
       "text": "Notice what drains your focus and design small boundaries to guard your attention.",
       "fingerprint": "39f6678b9b9fb2b5b9b5b3095c26e8d68b53bb84b4b6c25c4b263b1f0deaedf8",
@@ -1664,13 +1659,6 @@
   ],
   "recent": [
     {
-      "text": "Clear naming is an act of kindness toward whoever maintains your work next.",
-      "fingerprint": "dc5b0b21ec5048a4b846244329ea4e4e292fdbfb76c4798618e8b292671f3365",
-      "source": "ai",
-      "slot": 499081,
-      "at": "2026-12-08T01:00:21.949Z"
-    },
-    {
       "text": "Focus on being genuinely helpful and the right opportunities become much easier to recognize.",
       "fingerprint": "48b1fe57af343de827b8523890961dabc07753ab26fc1cddfcd9aca54f1e4bbb",
       "source": "ai",
@@ -2838,6 +2826,13 @@
       "source": "ai",
       "slot": 499248,
       "at": "2026-12-15T00:00:28.266Z"
+    },
+    {
+      "text": "A sustainable pace lets you stay in the game long enough to see your skills mature.",
+      "fingerprint": "cd33b9aeb0a622c39c4ff2fe56dad0a201a2f0660f097e0e138882e23e3dbeae",
+      "source": "ai",
+      "slot": 499249,
+      "at": "2026-12-15T01:00:24.619Z"
     }
   ],
   "used": [
@@ -5520,6 +5515,10 @@
     {
       "fingerprint": "3205ccad62d24f4e29a7f923e3434f09326b9b64433a6afe9f66cf8809d2db48",
       "at": "2026-12-15T00:00:28.266Z"
+    },
+    {
+      "fingerprint": "cd33b9aeb0a622c39c4ff2fe56dad0a201a2f0660f097e0e138882e23e3dbeae",
+      "at": "2026-12-15T01:00:24.619Z"
     }
   ]
 }
