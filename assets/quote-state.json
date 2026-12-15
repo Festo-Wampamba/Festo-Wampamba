@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T17:00:39.689Z",
+  "updatedAt": "2026-12-15T18:00:30.993Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Leaving clean notes for your teammates is a quiet form of respect for everyone's time.",
-    "fingerprint": "1dc3e52c48b35bc66c096ff739bf260569dde31ba54b1e9f1732958eb4c3d94c",
+    "text": "Let your early drafts be messy so your later revisions have something real to shape.",
+    "fingerprint": "a076a0264ed6647383a000ee176c23882e69449ee447a3828c3220f624488134",
     "source": "ai",
-    "slot": 499265,
-    "at": "2026-12-15T17:00:39.689Z"
+    "slot": 499266,
+    "at": "2026-12-15T18:00:30.993Z"
   },
   "pending": [
-    {
-      "text": "Let your early drafts be messy so your later revisions have something real to shape.",
-      "fingerprint": "a076a0264ed6647383a000ee176c23882e69449ee447a3828c3220f624488134",
-      "source": "ai"
-    },
     {
       "text": "Resilience means adjusting your approach without abandoning your long-term direction.",
       "fingerprint": "99850541e9dee1fbb67a26b138b399ac567806184c618119d9d98c9a9da09f25",
@@ -1579,13 +1574,6 @@
   ],
   "recent": [
     {
-      "text": "Take notes as if a tired version of yourself will need them six months from now.",
-      "fingerprint": "4fbead4ea7345dcd397be92f439cbec26a075da69d49d78883d783084d47f7af",
-      "source": "ai",
-      "slot": 499098,
-      "at": "2026-12-08T18:00:26.221Z"
-    },
-    {
       "text": "A fresh walk away from the screen often solves what another hour of staring cannot.",
       "fingerprint": "b2e2f34a94216f080e6b4e52db74978256b4679e0cee58553983ecaf15d7c0a2",
       "source": "ai",
@@ -2753,6 +2741,13 @@
       "source": "ai",
       "slot": 499265,
       "at": "2026-12-15T17:00:39.689Z"
+    },
+    {
+      "text": "Let your early drafts be messy so your later revisions have something real to shape.",
+      "fingerprint": "a076a0264ed6647383a000ee176c23882e69449ee447a3828c3220f624488134",
+      "source": "ai",
+      "slot": 499266,
+      "at": "2026-12-15T18:00:30.993Z"
     }
   ],
   "used": [
@@ -5503,6 +5498,10 @@
     {
       "fingerprint": "1dc3e52c48b35bc66c096ff739bf260569dde31ba54b1e9f1732958eb4c3d94c",
       "at": "2026-12-15T17:00:39.689Z"
+    },
+    {
+      "fingerprint": "a076a0264ed6647383a000ee176c23882e69449ee447a3828c3220f624488134",
+      "at": "2026-12-15T18:00:30.993Z"
     }
   ]
 }
