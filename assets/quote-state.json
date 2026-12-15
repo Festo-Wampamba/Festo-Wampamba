@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T07:00:29.366Z",
+  "updatedAt": "2026-12-15T08:00:30.485Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Discipline is choosing what matters most over what feels easiest in the moment.",
-    "fingerprint": "ffad3799f8539e1a2b06bceaedfbdacaa60de62d62608a6647615f0a237c25cb",
+    "text": "Stay curious about how things work under the hood, even when the abstraction seems fine.",
+    "fingerprint": "070a0ab10996e6657cf3d4dedd7b163d723c4040192e1d752fb0904296965487",
     "source": "ai",
-    "slot": 499255,
-    "at": "2026-12-15T07:00:29.366Z"
+    "slot": 499256,
+    "at": "2026-12-15T08:00:30.485Z"
   },
   "pending": [
-    {
-      "text": "Stay curious about how things work under the hood, even when the abstraction seems fine.",
-      "fingerprint": "070a0ab10996e6657cf3d4dedd7b163d723c4040192e1d752fb0904296965487",
-      "source": "ai"
-    },
     {
       "text": "Small, repeatable improvements to your workflow compound quietly over months and years.",
       "fingerprint": "9917a19df1a809d536b1dbb3e16f232592601447a34a79175a56a5025f9e4a30",
@@ -1629,13 +1624,6 @@
   ],
   "recent": [
     {
-      "text": "Curiosity about how things fail makes you far better at designing things that last.",
-      "fingerprint": "4cc0a988945fbf6c967c7f2f12d92f68f934664b13478cd4e55a0431be0bd389",
-      "source": "ai",
-      "slot": 499088,
-      "at": "2026-12-08T08:00:27.594Z"
-    },
-    {
       "text": "Finishing the last ten percent with care is what separates usable work from memorable work.",
       "fingerprint": "1a4953bd1a65107edafe2e0c7143eaecc2031697f6b28e77fc9ecf1085924c64",
       "source": "ai",
@@ -2803,6 +2791,13 @@
       "source": "ai",
       "slot": 499255,
       "at": "2026-12-15T07:00:29.366Z"
+    },
+    {
+      "text": "Stay curious about how things work under the hood, even when the abstraction seems fine.",
+      "fingerprint": "070a0ab10996e6657cf3d4dedd7b163d723c4040192e1d752fb0904296965487",
+      "source": "ai",
+      "slot": 499256,
+      "at": "2026-12-15T08:00:30.485Z"
     }
   ],
   "used": [
@@ -5513,6 +5508,10 @@
     {
       "fingerprint": "ffad3799f8539e1a2b06bceaedfbdacaa60de62d62608a6647615f0a237c25cb",
       "at": "2026-12-15T07:00:29.366Z"
+    },
+    {
+      "fingerprint": "070a0ab10996e6657cf3d4dedd7b163d723c4040192e1d752fb0904296965487",
+      "at": "2026-12-15T08:00:30.485Z"
     }
   ]
 }
