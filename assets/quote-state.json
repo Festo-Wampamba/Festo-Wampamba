@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T05:00:35.873Z",
+  "updatedAt": "2026-12-15T06:00:30.437Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Learning sticks better when you build something small right after reading about it.",
-    "fingerprint": "4a28a2a076677ef5c0d1c012f63e19801d3cbaff6130d50a14ab88b6d7ba1c0e",
+    "text": "Honest feedback stings briefly, then saves you weeks of heading in the wrong direction.",
+    "fingerprint": "93aaeb062917316b0ad7c909a6fcdc8a2ebb30cd506673bd59f77fd6f78309b0",
     "source": "ai",
-    "slot": 499253,
-    "at": "2026-12-15T05:00:35.873Z"
+    "slot": 499254,
+    "at": "2026-12-15T06:00:30.437Z"
   },
   "pending": [
-    {
-      "text": "Honest feedback stings briefly, then saves you weeks of heading in the wrong direction.",
-      "fingerprint": "93aaeb062917316b0ad7c909a6fcdc8a2ebb30cd506673bd59f77fd6f78309b0",
-      "source": "ai"
-    },
     {
       "text": "Discipline is choosing what matters most over what feels easiest in the moment.",
       "fingerprint": "ffad3799f8539e1a2b06bceaedfbdacaa60de62d62608a6647615f0a237c25cb",
@@ -1639,13 +1634,6 @@
   ],
   "recent": [
     {
-      "text": "Separate your identity from your first draft so improving the work never feels personal.",
-      "fingerprint": "6164eb2a47ed4d24297b093ef74bd13389094fb1560588a39eacd2aa89271a4e",
-      "source": "ai",
-      "slot": 499086,
-      "at": "2026-12-08T06:00:21.263Z"
-    },
-    {
       "text": "Calmly testing one variable at a time beats changing five things and hoping for luck.",
       "fingerprint": "e11f9342191639436c1cef91c02d4e8d8f96136e1fbd9530d6d65dc6c64a8d88",
       "source": "ai",
@@ -2813,6 +2801,13 @@
       "source": "ai",
       "slot": 499253,
       "at": "2026-12-15T05:00:35.873Z"
+    },
+    {
+      "text": "Honest feedback stings briefly, then saves you weeks of heading in the wrong direction.",
+      "fingerprint": "93aaeb062917316b0ad7c909a6fcdc8a2ebb30cd506673bd59f77fd6f78309b0",
+      "source": "ai",
+      "slot": 499254,
+      "at": "2026-12-15T06:00:30.437Z"
     }
   ],
   "used": [
@@ -5515,6 +5510,10 @@
     {
       "fingerprint": "4a28a2a076677ef5c0d1c012f63e19801d3cbaff6130d50a14ab88b6d7ba1c0e",
       "at": "2026-12-15T05:00:35.873Z"
+    },
+    {
+      "fingerprint": "93aaeb062917316b0ad7c909a6fcdc8a2ebb30cd506673bd59f77fd6f78309b0",
+      "at": "2026-12-15T06:00:30.437Z"
     }
   ]
 }
