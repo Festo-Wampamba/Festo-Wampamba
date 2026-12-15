@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T08:00:30.485Z",
+  "updatedAt": "2026-12-15T09:00:37.104Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Stay curious about how things work under the hood, even when the abstraction seems fine.",
-    "fingerprint": "070a0ab10996e6657cf3d4dedd7b163d723c4040192e1d752fb0904296965487",
+    "text": "Small, repeatable improvements to your workflow compound quietly over months and years.",
+    "fingerprint": "9917a19df1a809d536b1dbb3e16f232592601447a34a79175a56a5025f9e4a30",
     "source": "ai",
-    "slot": 499256,
-    "at": "2026-12-15T08:00:30.485Z"
+    "slot": 499257,
+    "at": "2026-12-15T09:00:37.104Z"
   },
   "pending": [
-    {
-      "text": "Small, repeatable improvements to your workflow compound quietly over months and years.",
-      "fingerprint": "9917a19df1a809d536b1dbb3e16f232592601447a34a79175a56a5025f9e4a30",
-      "source": "ai"
-    },
     {
       "text": "Notice where your energy goes each afternoon, and adjust your environment before blaming your willpower.",
       "fingerprint": "afc3dae98081c2cd8b641246806c92786a48bcaa80cf70d67c67f54463e2b7fd",
@@ -1624,13 +1619,6 @@
   ],
   "recent": [
     {
-      "text": "Finishing the last ten percent with care is what separates usable work from memorable work.",
-      "fingerprint": "1a4953bd1a65107edafe2e0c7143eaecc2031697f6b28e77fc9ecf1085924c64",
-      "source": "ai",
-      "slot": 499089,
-      "at": "2026-12-08T09:00:34.095Z"
-    },
-    {
       "text": "A realistic pace finished consistently beats an heroic pace abandoned after two weeks.",
       "fingerprint": "6d9a7698f3a8585651595676f95fe0a6a5fc988f42faf19102d67fc1f590dce0",
       "source": "ai",
@@ -2798,6 +2786,13 @@
       "source": "ai",
       "slot": 499256,
       "at": "2026-12-15T08:00:30.485Z"
+    },
+    {
+      "text": "Small, repeatable improvements to your workflow compound quietly over months and years.",
+      "fingerprint": "9917a19df1a809d536b1dbb3e16f232592601447a34a79175a56a5025f9e4a30",
+      "source": "ai",
+      "slot": 499257,
+      "at": "2026-12-15T09:00:37.104Z"
     }
   ],
   "used": [
@@ -5512,6 +5507,10 @@
     {
       "fingerprint": "070a0ab10996e6657cf3d4dedd7b163d723c4040192e1d752fb0904296965487",
       "at": "2026-12-15T08:00:30.485Z"
+    },
+    {
+      "fingerprint": "9917a19df1a809d536b1dbb3e16f232592601447a34a79175a56a5025f9e4a30",
+      "at": "2026-12-15T09:00:37.104Z"
     }
   ]
 }
