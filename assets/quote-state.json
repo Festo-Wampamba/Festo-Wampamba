@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T10:00:35.497Z",
+  "updatedAt": "2026-12-15T11:00:33.126Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Notice where your energy goes each afternoon, and adjust your environment before blaming your willpower.",
-    "fingerprint": "afc3dae98081c2cd8b641246806c92786a48bcaa80cf70d67c67f54463e2b7fd",
+    "text": "Progress rarely feels dramatic while it is happening; it looks like showing up again.",
+    "fingerprint": "8947da47a12e39e2190d7528b0127cf36dfcc1ef84c94fc4a3e066a98a3d583f",
     "source": "ai",
-    "slot": 499258,
-    "at": "2026-12-15T10:00:35.497Z"
+    "slot": 499259,
+    "at": "2026-12-15T11:00:33.126Z"
   },
   "pending": [
-    {
-      "text": "Progress rarely feels dramatic while it is happening; it looks like showing up again.",
-      "fingerprint": "8947da47a12e39e2190d7528b0127cf36dfcc1ef84c94fc4a3e066a98a3d583f",
-      "source": "ai"
-    },
     {
       "text": "Debugging a stubborn problem teaches patience that carries over into every part of your work.",
       "fingerprint": "ad7bdaa1cff1dc93c24f1593b7b9095426c8188cfb6c523fd67584816490d759",
@@ -1614,13 +1609,6 @@
   ],
   "recent": [
     {
-      "text": "Your willingness to do the unglamorous maintenance is what keeps good work alive.",
-      "fingerprint": "ee4ecd565356decd7adeba086d0017c2a147de239ab56c6b318675c9b3b766f0",
-      "source": "ai",
-      "slot": 499091,
-      "at": "2026-12-08T11:00:28.820Z"
-    },
-    {
       "text": "Curiosity turns a frustrating bug into a chance to understand how the system really works.",
       "fingerprint": "66f8b91d7851906b31392d43937e1f3e15fbad48c083bdb77652158942673a47",
       "source": "ai",
@@ -2788,6 +2776,13 @@
       "source": "ai",
       "slot": 499258,
       "at": "2026-12-15T10:00:35.497Z"
+    },
+    {
+      "text": "Progress rarely feels dramatic while it is happening; it looks like showing up again.",
+      "fingerprint": "8947da47a12e39e2190d7528b0127cf36dfcc1ef84c94fc4a3e066a98a3d583f",
+      "source": "ai",
+      "slot": 499259,
+      "at": "2026-12-15T11:00:33.126Z"
     }
   ],
   "used": [
@@ -5510,6 +5505,10 @@
     {
       "fingerprint": "afc3dae98081c2cd8b641246806c92786a48bcaa80cf70d67c67f54463e2b7fd",
       "at": "2026-12-15T10:00:35.497Z"
+    },
+    {
+      "fingerprint": "8947da47a12e39e2190d7528b0127cf36dfcc1ef84c94fc4a3e066a98a3d583f",
+      "at": "2026-12-15T11:00:33.126Z"
     }
   ]
 }
