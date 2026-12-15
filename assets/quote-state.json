@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T04:00:29.776Z",
+  "updatedAt": "2026-12-15T05:00:35.873Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Build recovery into your week the same way you build tests into your code: before things break.",
-    "fingerprint": "f5720b1739bdc218220527030b15fd31b6cf688ee458e60cfdf8bc0c299be6b2",
+    "text": "Learning sticks better when you build something small right after reading about it.",
+    "fingerprint": "4a28a2a076677ef5c0d1c012f63e19801d3cbaff6130d50a14ab88b6d7ba1c0e",
     "source": "ai",
-    "slot": 499252,
-    "at": "2026-12-15T04:00:29.776Z"
+    "slot": 499253,
+    "at": "2026-12-15T05:00:35.873Z"
   },
   "pending": [
-    {
-      "text": "Learning sticks better when you build something small right after reading about it.",
-      "fingerprint": "4a28a2a076677ef5c0d1c012f63e19801d3cbaff6130d50a14ab88b6d7ba1c0e",
-      "source": "ai"
-    },
     {
       "text": "Honest feedback stings briefly, then saves you weeks of heading in the wrong direction.",
       "fingerprint": "93aaeb062917316b0ad7c909a6fcdc8a2ebb30cd506673bd59f77fd6f78309b0",
@@ -1644,13 +1639,6 @@
   ],
   "recent": [
     {
-      "text": "An honest postmortem teaches far more than pretending a setback never happened.",
-      "fingerprint": "1f4250cafe04fea69a11db98a53c5cd7963df6e3293c550254a87de78cb279cd",
-      "source": "ai",
-      "slot": 499085,
-      "at": "2026-12-08T05:00:28.423Z"
-    },
-    {
       "text": "Separate your identity from your first draft so improving the work never feels personal.",
       "fingerprint": "6164eb2a47ed4d24297b093ef74bd13389094fb1560588a39eacd2aa89271a4e",
       "source": "ai",
@@ -2818,6 +2806,13 @@
       "source": "ai",
       "slot": 499252,
       "at": "2026-12-15T04:00:29.776Z"
+    },
+    {
+      "text": "Learning sticks better when you build something small right after reading about it.",
+      "fingerprint": "4a28a2a076677ef5c0d1c012f63e19801d3cbaff6130d50a14ab88b6d7ba1c0e",
+      "source": "ai",
+      "slot": 499253,
+      "at": "2026-12-15T05:00:35.873Z"
     }
   ],
   "used": [
@@ -5516,6 +5511,10 @@
     {
       "fingerprint": "f5720b1739bdc218220527030b15fd31b6cf688ee458e60cfdf8bc0c299be6b2",
       "at": "2026-12-15T04:00:29.776Z"
+    },
+    {
+      "fingerprint": "4a28a2a076677ef5c0d1c012f63e19801d3cbaff6130d50a14ab88b6d7ba1c0e",
+      "at": "2026-12-15T05:00:35.873Z"
     }
   ]
 }
