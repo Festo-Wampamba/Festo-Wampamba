@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T01:00:24.619Z",
+  "updatedAt": "2026-12-15T02:00:22.544Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "A sustainable pace lets you stay in the game long enough to see your skills mature.",
-    "fingerprint": "cd33b9aeb0a622c39c4ff2fe56dad0a201a2f0660f097e0e138882e23e3dbeae",
+    "text": "Notice what drains your focus and design small boundaries to guard your attention.",
+    "fingerprint": "39f6678b9b9fb2b5b9b5b3095c26e8d68b53bb84b4b6c25c4b263b1f0deaedf8",
     "source": "ai",
-    "slot": 499249,
-    "at": "2026-12-15T01:00:24.619Z"
+    "slot": 499250,
+    "at": "2026-12-15T02:00:22.544Z"
   },
   "pending": [
-    {
-      "text": "Notice what drains your focus and design small boundaries to guard your attention.",
-      "fingerprint": "39f6678b9b9fb2b5b9b5b3095c26e8d68b53bb84b4b6c25c4b263b1f0deaedf8",
-      "source": "ai"
-    },
     {
       "text": "A calm mind solves hard problems faster than a panicked rush to look busy.",
       "fingerprint": "416b185ff58575e7c4c04e3a48ad788a05ee97c528f68474702c01c88d0f4020",
@@ -1659,13 +1654,6 @@
   ],
   "recent": [
     {
-      "text": "Focus on being genuinely helpful and the right opportunities become much easier to recognize.",
-      "fingerprint": "48b1fe57af343de827b8523890961dabc07753ab26fc1cddfcd9aca54f1e4bbb",
-      "source": "ai",
-      "slot": 499082,
-      "at": "2026-12-08T02:00:24.535Z"
-    },
-    {
       "text": "A calendar reflects what you value more accurately than a wish list ever will.",
       "fingerprint": "a3dcfb91b2b206ee66574309b7d1f77245ec6cc5ce8a935f4baa45d879c89b7b",
       "source": "ai",
@@ -2833,6 +2821,13 @@
       "source": "ai",
       "slot": 499249,
       "at": "2026-12-15T01:00:24.619Z"
+    },
+    {
+      "text": "Notice what drains your focus and design small boundaries to guard your attention.",
+      "fingerprint": "39f6678b9b9fb2b5b9b5b3095c26e8d68b53bb84b4b6c25c4b263b1f0deaedf8",
+      "source": "ai",
+      "slot": 499250,
+      "at": "2026-12-15T02:00:22.544Z"
     }
   ],
   "used": [
@@ -5519,6 +5514,10 @@
     {
       "fingerprint": "cd33b9aeb0a622c39c4ff2fe56dad0a201a2f0660f097e0e138882e23e3dbeae",
       "at": "2026-12-15T01:00:24.619Z"
+    },
+    {
+      "fingerprint": "39f6678b9b9fb2b5b9b5b3095c26e8d68b53bb84b4b6c25c4b263b1f0deaedf8",
+      "at": "2026-12-15T02:00:22.544Z"
     }
   ]
 }
