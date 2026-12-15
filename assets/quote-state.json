@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T06:00:30.437Z",
+  "updatedAt": "2026-12-15T07:00:29.366Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Honest feedback stings briefly, then saves you weeks of heading in the wrong direction.",
-    "fingerprint": "93aaeb062917316b0ad7c909a6fcdc8a2ebb30cd506673bd59f77fd6f78309b0",
+    "text": "Discipline is choosing what matters most over what feels easiest in the moment.",
+    "fingerprint": "ffad3799f8539e1a2b06bceaedfbdacaa60de62d62608a6647615f0a237c25cb",
     "source": "ai",
-    "slot": 499254,
-    "at": "2026-12-15T06:00:30.437Z"
+    "slot": 499255,
+    "at": "2026-12-15T07:00:29.366Z"
   },
   "pending": [
-    {
-      "text": "Discipline is choosing what matters most over what feels easiest in the moment.",
-      "fingerprint": "ffad3799f8539e1a2b06bceaedfbdacaa60de62d62608a6647615f0a237c25cb",
-      "source": "ai"
-    },
     {
       "text": "Stay curious about how things work under the hood, even when the abstraction seems fine.",
       "fingerprint": "070a0ab10996e6657cf3d4dedd7b163d723c4040192e1d752fb0904296965487",
@@ -1634,13 +1629,6 @@
   ],
   "recent": [
     {
-      "text": "Calmly testing one variable at a time beats changing five things and hoping for luck.",
-      "fingerprint": "e11f9342191639436c1cef91c02d4e8d8f96136e1fbd9530d6d65dc6c64a8d88",
-      "source": "ai",
-      "slot": 499087,
-      "at": "2026-12-08T07:00:28.134Z"
-    },
-    {
       "text": "Curiosity about how things fail makes you far better at designing things that last.",
       "fingerprint": "4cc0a988945fbf6c967c7f2f12d92f68f934664b13478cd4e55a0431be0bd389",
       "source": "ai",
@@ -2808,6 +2796,13 @@
       "source": "ai",
       "slot": 499254,
       "at": "2026-12-15T06:00:30.437Z"
+    },
+    {
+      "text": "Discipline is choosing what matters most over what feels easiest in the moment.",
+      "fingerprint": "ffad3799f8539e1a2b06bceaedfbdacaa60de62d62608a6647615f0a237c25cb",
+      "source": "ai",
+      "slot": 499255,
+      "at": "2026-12-15T07:00:29.366Z"
     }
   ],
   "used": [
@@ -5514,6 +5509,10 @@
     {
       "fingerprint": "93aaeb062917316b0ad7c909a6fcdc8a2ebb30cd506673bd59f77fd6f78309b0",
       "at": "2026-12-15T06:00:30.437Z"
+    },
+    {
+      "fingerprint": "ffad3799f8539e1a2b06bceaedfbdacaa60de62d62608a6647615f0a237c25cb",
+      "at": "2026-12-15T07:00:29.366Z"
     }
   ]
 }
