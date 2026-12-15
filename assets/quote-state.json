@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T02:00:22.544Z",
+  "updatedAt": "2026-12-15T03:00:38.488Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Notice what drains your focus and design small boundaries to guard your attention.",
-    "fingerprint": "39f6678b9b9fb2b5b9b5b3095c26e8d68b53bb84b4b6c25c4b263b1f0deaedf8",
+    "text": "A calm mind solves hard problems faster than a panicked rush to look busy.",
+    "fingerprint": "416b185ff58575e7c4c04e3a48ad788a05ee97c528f68474702c01c88d0f4020",
     "source": "ai",
-    "slot": 499250,
-    "at": "2026-12-15T02:00:22.544Z"
+    "slot": 499251,
+    "at": "2026-12-15T03:00:38.488Z"
   },
   "pending": [
-    {
-      "text": "A calm mind solves hard problems faster than a panicked rush to look busy.",
-      "fingerprint": "416b185ff58575e7c4c04e3a48ad788a05ee97c528f68474702c01c88d0f4020",
-      "source": "ai"
-    },
     {
       "text": "Build recovery into your week the same way you build tests into your code: before things break.",
       "fingerprint": "f5720b1739bdc218220527030b15fd31b6cf688ee458e60cfdf8bc0c299be6b2",
@@ -1654,13 +1649,6 @@
   ],
   "recent": [
     {
-      "text": "A calendar reflects what you value more accurately than a wish list ever will.",
-      "fingerprint": "a3dcfb91b2b206ee66574309b7d1f77245ec6cc5ce8a935f4baa45d879c89b7b",
-      "source": "ai",
-      "slot": 499083,
-      "at": "2026-12-08T03:00:29.951Z"
-    },
-    {
       "text": "When you feel overwhelmed, shrink the horizon down to the next thirty honest minutes.",
       "fingerprint": "3d9cedc41fdf5d5a1fe4580c0faf6a19cdd6333c0a26de6e6e05f75aeea0c24c",
       "source": "ai",
@@ -2828,6 +2816,13 @@
       "source": "ai",
       "slot": 499250,
       "at": "2026-12-15T02:00:22.544Z"
+    },
+    {
+      "text": "A calm mind solves hard problems faster than a panicked rush to look busy.",
+      "fingerprint": "416b185ff58575e7c4c04e3a48ad788a05ee97c528f68474702c01c88d0f4020",
+      "source": "ai",
+      "slot": 499251,
+      "at": "2026-12-15T03:00:38.488Z"
     }
   ],
   "used": [
@@ -5518,6 +5513,10 @@
     {
       "fingerprint": "39f6678b9b9fb2b5b9b5b3095c26e8d68b53bb84b4b6c25c4b263b1f0deaedf8",
       "at": "2026-12-15T02:00:22.544Z"
+    },
+    {
+      "fingerprint": "416b185ff58575e7c4c04e3a48ad788a05ee97c528f68474702c01c88d0f4020",
+      "at": "2026-12-15T03:00:38.488Z"
     }
   ]
 }
