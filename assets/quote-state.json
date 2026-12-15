@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T19:00:27.262Z",
+  "updatedAt": "2026-12-15T20:00:39.940Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Resilience means adjusting your approach without abandoning your long-term direction.",
-    "fingerprint": "99850541e9dee1fbb67a26b138b399ac567806184c618119d9d98c9a9da09f25",
+    "text": "Teach what you just learned; nothing reveals hidden assumptions faster than a beginner's question.",
+    "fingerprint": "70dfd0dceabd15c7529fdc94feaf28de63a93bc2863c8b6a2d1b98e5f7e7d65f",
     "source": "ai",
-    "slot": 499267,
-    "at": "2026-12-15T19:00:27.262Z"
+    "slot": 499268,
+    "at": "2026-12-15T20:00:39.940Z"
   },
   "pending": [
-    {
-      "text": "Teach what you just learned; nothing reveals hidden assumptions faster than a beginner's question.",
-      "fingerprint": "70dfd0dceabd15c7529fdc94feaf28de63a93bc2863c8b6a2d1b98e5f7e7d65f",
-      "source": "ai"
-    },
     {
       "text": "Listening well is a technical skill that prevents more rework than any framework.",
       "fingerprint": "634d654d29c74e679d87b2027c4ecfb95047015b23423d04f0f3cfb157d31037",
@@ -1569,13 +1564,6 @@
   ],
   "recent": [
     {
-      "text": "Celebrate keeping a promise to yourself even when the result looks small from the outside.",
-      "fingerprint": "5758bf3389fa92824f37b8db1e1ddba34eb107d004ee01dd99bfef3aa0969949",
-      "source": "ai",
-      "slot": 499100,
-      "at": "2026-12-08T20:00:28.011Z"
-    },
-    {
       "text": "When a plan changes unexpectedly, salvage the useful parts instead of throwing away everything.",
       "fingerprint": "ee5ae3721ac7f00254571a29f953c24b281f9e13b7faddc1c0bad6d077221867",
       "source": "ai",
@@ -2743,6 +2731,13 @@
       "source": "ai",
       "slot": 499267,
       "at": "2026-12-15T19:00:27.262Z"
+    },
+    {
+      "text": "Teach what you just learned; nothing reveals hidden assumptions faster than a beginner's question.",
+      "fingerprint": "70dfd0dceabd15c7529fdc94feaf28de63a93bc2863c8b6a2d1b98e5f7e7d65f",
+      "source": "ai",
+      "slot": 499268,
+      "at": "2026-12-15T20:00:39.940Z"
     }
   ],
   "used": [
@@ -5501,6 +5496,10 @@
     {
       "fingerprint": "99850541e9dee1fbb67a26b138b399ac567806184c618119d9d98c9a9da09f25",
       "at": "2026-12-15T19:00:27.262Z"
+    },
+    {
+      "fingerprint": "70dfd0dceabd15c7529fdc94feaf28de63a93bc2863c8b6a2d1b98e5f7e7d65f",
+      "at": "2026-12-15T20:00:39.940Z"
     }
   ]
 }
