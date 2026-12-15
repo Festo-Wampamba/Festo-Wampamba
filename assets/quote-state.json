@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T03:00:38.488Z",
+  "updatedAt": "2026-12-15T04:00:29.776Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "A calm mind solves hard problems faster than a panicked rush to look busy.",
-    "fingerprint": "416b185ff58575e7c4c04e3a48ad788a05ee97c528f68474702c01c88d0f4020",
+    "text": "Build recovery into your week the same way you build tests into your code: before things break.",
+    "fingerprint": "f5720b1739bdc218220527030b15fd31b6cf688ee458e60cfdf8bc0c299be6b2",
     "source": "ai",
-    "slot": 499251,
-    "at": "2026-12-15T03:00:38.488Z"
+    "slot": 499252,
+    "at": "2026-12-15T04:00:29.776Z"
   },
   "pending": [
-    {
-      "text": "Build recovery into your week the same way you build tests into your code: before things break.",
-      "fingerprint": "f5720b1739bdc218220527030b15fd31b6cf688ee458e60cfdf8bc0c299be6b2",
-      "source": "ai"
-    },
     {
       "text": "Learning sticks better when you build something small right after reading about it.",
       "fingerprint": "4a28a2a076677ef5c0d1c012f63e19801d3cbaff6130d50a14ab88b6d7ba1c0e",
@@ -1649,13 +1644,6 @@
   ],
   "recent": [
     {
-      "text": "When you feel overwhelmed, shrink the horizon down to the next thirty honest minutes.",
-      "fingerprint": "3d9cedc41fdf5d5a1fe4580c0faf6a19cdd6333c0a26de6e6e05f75aeea0c24c",
-      "source": "ai",
-      "slot": 499084,
-      "at": "2026-12-08T04:00:23.834Z"
-    },
-    {
       "text": "An honest postmortem teaches far more than pretending a setback never happened.",
       "fingerprint": "1f4250cafe04fea69a11db98a53c5cd7963df6e3293c550254a87de78cb279cd",
       "source": "ai",
@@ -2823,6 +2811,13 @@
       "source": "ai",
       "slot": 499251,
       "at": "2026-12-15T03:00:38.488Z"
+    },
+    {
+      "text": "Build recovery into your week the same way you build tests into your code: before things break.",
+      "fingerprint": "f5720b1739bdc218220527030b15fd31b6cf688ee458e60cfdf8bc0c299be6b2",
+      "source": "ai",
+      "slot": 499252,
+      "at": "2026-12-15T04:00:29.776Z"
     }
   ],
   "used": [
@@ -5517,6 +5512,10 @@
     {
       "fingerprint": "416b185ff58575e7c4c04e3a48ad788a05ee97c528f68474702c01c88d0f4020",
       "at": "2026-12-15T03:00:38.488Z"
+    },
+    {
+      "fingerprint": "f5720b1739bdc218220527030b15fd31b6cf688ee458e60cfdf8bc0c299be6b2",
+      "at": "2026-12-15T04:00:29.776Z"
     }
   ]
 }
