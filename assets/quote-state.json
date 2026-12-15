@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T11:00:33.126Z",
+  "updatedAt": "2026-12-15T12:00:23.506Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Progress rarely feels dramatic while it is happening; it looks like showing up again.",
-    "fingerprint": "8947da47a12e39e2190d7528b0127cf36dfcc1ef84c94fc4a3e066a98a3d583f",
+    "text": "Debugging a stubborn problem teaches patience that carries over into every part of your work.",
+    "fingerprint": "ad7bdaa1cff1dc93c24f1593b7b9095426c8188cfb6c523fd67584816490d759",
     "source": "ai",
-    "slot": 499259,
-    "at": "2026-12-15T11:00:33.126Z"
+    "slot": 499260,
+    "at": "2026-12-15T12:00:23.506Z"
   },
   "pending": [
-    {
-      "text": "Debugging a stubborn problem teaches patience that carries over into every part of your work.",
-      "fingerprint": "ad7bdaa1cff1dc93c24f1593b7b9095426c8188cfb6c523fd67584816490d759",
-      "source": "ai"
-    },
     {
       "text": "Give yourself permission to close twenty browser tabs and focus on a single problem.",
       "fingerprint": "3cb0e038936318485c1dbb90b594dcfd0c7b9115eec00056afe2ce90661bcfa8",
@@ -1609,13 +1604,6 @@
   ],
   "recent": [
     {
-      "text": "Curiosity turns a frustrating bug into a chance to understand how the system really works.",
-      "fingerprint": "66f8b91d7851906b31392d43937e1f3e15fbad48c083bdb77652158942673a47",
-      "source": "ai",
-      "slot": 499092,
-      "at": "2026-12-08T12:00:32.683Z"
-    },
-    {
       "text": "Finish one small loose thread before starting a new adventure and your mind will feel lighter.",
       "fingerprint": "44d895e380413ad0ca7ab9887234079443e5865383453b29960abe3c2cb26d32",
       "source": "ai",
@@ -2783,6 +2771,13 @@
       "source": "ai",
       "slot": 499259,
       "at": "2026-12-15T11:00:33.126Z"
+    },
+    {
+      "text": "Debugging a stubborn problem teaches patience that carries over into every part of your work.",
+      "fingerprint": "ad7bdaa1cff1dc93c24f1593b7b9095426c8188cfb6c523fd67584816490d759",
+      "source": "ai",
+      "slot": 499260,
+      "at": "2026-12-15T12:00:23.506Z"
     }
   ],
   "used": [
@@ -5509,6 +5504,10 @@
     {
       "fingerprint": "8947da47a12e39e2190d7528b0127cf36dfcc1ef84c94fc4a3e066a98a3d583f",
       "at": "2026-12-15T11:00:33.126Z"
+    },
+    {
+      "fingerprint": "ad7bdaa1cff1dc93c24f1593b7b9095426c8188cfb6c523fd67584816490d759",
+      "at": "2026-12-15T12:00:23.506Z"
     }
   ]
 }
