@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T09:00:37.104Z",
+  "updatedAt": "2026-12-15T10:00:35.497Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Small, repeatable improvements to your workflow compound quietly over months and years.",
-    "fingerprint": "9917a19df1a809d536b1dbb3e16f232592601447a34a79175a56a5025f9e4a30",
+    "text": "Notice where your energy goes each afternoon, and adjust your environment before blaming your willpower.",
+    "fingerprint": "afc3dae98081c2cd8b641246806c92786a48bcaa80cf70d67c67f54463e2b7fd",
     "source": "ai",
-    "slot": 499257,
-    "at": "2026-12-15T09:00:37.104Z"
+    "slot": 499258,
+    "at": "2026-12-15T10:00:35.497Z"
   },
   "pending": [
-    {
-      "text": "Notice where your energy goes each afternoon, and adjust your environment before blaming your willpower.",
-      "fingerprint": "afc3dae98081c2cd8b641246806c92786a48bcaa80cf70d67c67f54463e2b7fd",
-      "source": "ai"
-    },
     {
       "text": "Progress rarely feels dramatic while it is happening; it looks like showing up again.",
       "fingerprint": "8947da47a12e39e2190d7528b0127cf36dfcc1ef84c94fc4a3e066a98a3d583f",
@@ -1619,13 +1614,6 @@
   ],
   "recent": [
     {
-      "text": "A realistic pace finished consistently beats an heroic pace abandoned after two weeks.",
-      "fingerprint": "6d9a7698f3a8585651595676f95fe0a6a5fc988f42faf19102d67fc1f590dce0",
-      "source": "ai",
-      "slot": 499090,
-      "at": "2026-12-08T10:00:22.833Z"
-    },
-    {
       "text": "Your willingness to do the unglamorous maintenance is what keeps good work alive.",
       "fingerprint": "ee4ecd565356decd7adeba086d0017c2a147de239ab56c6b318675c9b3b766f0",
       "source": "ai",
@@ -2793,6 +2781,13 @@
       "source": "ai",
       "slot": 499257,
       "at": "2026-12-15T09:00:37.104Z"
+    },
+    {
+      "text": "Notice where your energy goes each afternoon, and adjust your environment before blaming your willpower.",
+      "fingerprint": "afc3dae98081c2cd8b641246806c92786a48bcaa80cf70d67c67f54463e2b7fd",
+      "source": "ai",
+      "slot": 499258,
+      "at": "2026-12-15T10:00:35.497Z"
     }
   ],
   "used": [
@@ -5511,6 +5506,10 @@
     {
       "fingerprint": "9917a19df1a809d536b1dbb3e16f232592601447a34a79175a56a5025f9e4a30",
       "at": "2026-12-15T09:00:37.104Z"
+    },
+    {
+      "fingerprint": "afc3dae98081c2cd8b641246806c92786a48bcaa80cf70d67c67f54463e2b7fd",
+      "at": "2026-12-15T10:00:35.497Z"
     }
   ]
 }
