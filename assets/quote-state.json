@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T15:00:32.123Z",
+  "updatedAt": "2026-12-15T16:00:26.568Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "A fresh perspective often comes from explaining your problem out loud to a colleague.",
-    "fingerprint": "cd35c30867ac8d0e1be564ce6c00f8188834b091a3609a7fba79d7a8cddb439d",
+    "text": "Your environment shapes your habits, so make the right action the easiest one to start.",
+    "fingerprint": "b49179205840cc97ec3b93a2151178ed48667af6f880dce254ba7a21317af14a",
     "source": "ai",
-    "slot": 499263,
-    "at": "2026-12-15T15:00:32.123Z"
+    "slot": 499264,
+    "at": "2026-12-15T16:00:26.568Z"
   },
   "pending": [
-    {
-      "text": "Your environment shapes your habits, so make the right action the easiest one to start.",
-      "fingerprint": "b49179205840cc97ec3b93a2151178ed48667af6f880dce254ba7a21317af14a",
-      "source": "ai"
-    },
     {
       "text": "Leaving clean notes for your teammates is a quiet form of respect for everyone's time.",
       "fingerprint": "1dc3e52c48b35bc66c096ff739bf260569dde31ba54b1e9f1732958eb4c3d94c",
@@ -1589,13 +1584,6 @@
   ],
   "recent": [
     {
-      "text": "When two approaches look similar, choose the one that will be easiest to debug at midnight.",
-      "fingerprint": "5fe3086820f6497b2521ee0a39f52970262515adf39dabde19ea634a00ad959b",
-      "source": "ai",
-      "slot": 499096,
-      "at": "2026-12-08T16:00:29.290Z"
-    },
-    {
       "text": "Let your curiosity stay brave enough to try approaches that might only teach you what does not fit.",
       "fingerprint": "ef03b20be0e6c048b16d67d8ce99c6f1d69bb1c33958a4e03bd7d1a44ad2c20b",
       "source": "ai",
@@ -2763,6 +2751,13 @@
       "source": "ai",
       "slot": 499263,
       "at": "2026-12-15T15:00:32.123Z"
+    },
+    {
+      "text": "Your environment shapes your habits, so make the right action the easiest one to start.",
+      "fingerprint": "b49179205840cc97ec3b93a2151178ed48667af6f880dce254ba7a21317af14a",
+      "source": "ai",
+      "slot": 499264,
+      "at": "2026-12-15T16:00:26.568Z"
     }
   ],
   "used": [
@@ -5505,6 +5500,10 @@
     {
       "fingerprint": "cd35c30867ac8d0e1be564ce6c00f8188834b091a3609a7fba79d7a8cddb439d",
       "at": "2026-12-15T15:00:32.123Z"
+    },
+    {
+      "fingerprint": "b49179205840cc97ec3b93a2151178ed48667af6f880dce254ba7a21317af14a",
+      "at": "2026-12-15T16:00:26.568Z"
     }
   ]
 }
