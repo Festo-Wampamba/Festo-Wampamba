@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T14:00:30.588Z",
+  "updatedAt": "2026-12-15T15:00:32.123Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Do not confuse being busy with making meaningful progress on the things that matter.",
-    "fingerprint": "1e3ca54fa5d5076ddc09e157913366f3b00cf0ea9af04d2b44e0670a41985f26",
+    "text": "A fresh perspective often comes from explaining your problem out loud to a colleague.",
+    "fingerprint": "cd35c30867ac8d0e1be564ce6c00f8188834b091a3609a7fba79d7a8cddb439d",
     "source": "ai",
-    "slot": 499262,
-    "at": "2026-12-15T14:00:30.588Z"
+    "slot": 499263,
+    "at": "2026-12-15T15:00:32.123Z"
   },
   "pending": [
-    {
-      "text": "A fresh perspective often comes from explaining your problem out loud to a colleague.",
-      "fingerprint": "cd35c30867ac8d0e1be564ce6c00f8188834b091a3609a7fba79d7a8cddb439d",
-      "source": "ai"
-    },
     {
       "text": "Your environment shapes your habits, so make the right action the easiest one to start.",
       "fingerprint": "b49179205840cc97ec3b93a2151178ed48667af6f880dce254ba7a21317af14a",
@@ -1594,13 +1589,6 @@
   ],
   "recent": [
     {
-      "text": "A quiet hour of reading deepens your perspective in ways quick summaries rarely match.",
-      "fingerprint": "1b58292ca1d6c65a4071509555a2c414c908d9422cfef998a9e8b42501ac9980",
-      "source": "ai",
-      "slot": 499095,
-      "at": "2026-12-08T15:00:33.388Z"
-    },
-    {
       "text": "When two approaches look similar, choose the one that will be easiest to debug at midnight.",
       "fingerprint": "5fe3086820f6497b2521ee0a39f52970262515adf39dabde19ea634a00ad959b",
       "source": "ai",
@@ -2768,6 +2756,13 @@
       "source": "ai",
       "slot": 499262,
       "at": "2026-12-15T14:00:30.588Z"
+    },
+    {
+      "text": "A fresh perspective often comes from explaining your problem out loud to a colleague.",
+      "fingerprint": "cd35c30867ac8d0e1be564ce6c00f8188834b091a3609a7fba79d7a8cddb439d",
+      "source": "ai",
+      "slot": 499263,
+      "at": "2026-12-15T15:00:32.123Z"
     }
   ],
   "used": [
@@ -5506,6 +5501,10 @@
     {
       "fingerprint": "1e3ca54fa5d5076ddc09e157913366f3b00cf0ea9af04d2b44e0670a41985f26",
       "at": "2026-12-15T14:00:30.588Z"
+    },
+    {
+      "fingerprint": "cd35c30867ac8d0e1be564ce6c00f8188834b091a3609a7fba79d7a8cddb439d",
+      "at": "2026-12-15T15:00:32.123Z"
     }
   ]
 }
