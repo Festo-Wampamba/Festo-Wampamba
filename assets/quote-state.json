@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-14T23:00:27.050Z",
+  "updatedAt": "2026-12-15T00:00:28.266Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Your pace does not need to match anyone else's timeline to be genuinely worthwhile.",
-    "fingerprint": "a8969ef09646e7e5f08b1b20458d59ec098d77901f807ffcab862214887d4213",
+    "text": "Resilience is built in the quiet moments when you decide to debug one more time.",
+    "fingerprint": "3205ccad62d24f4e29a7f923e3434f09326b9b64433a6afe9f66cf8809d2db48",
     "source": "ai",
-    "slot": 499247,
-    "at": "2026-12-14T23:00:27.050Z"
+    "slot": 499248,
+    "at": "2026-12-15T00:00:28.266Z"
   },
   "pending": [
-    {
-      "text": "Resilience is built in the quiet moments when you decide to debug one more time.",
-      "fingerprint": "3205ccad62d24f4e29a7f923e3434f09326b9b64433a6afe9f66cf8809d2db48",
-      "source": "ai"
-    },
     {
       "text": "A sustainable pace lets you stay in the game long enough to see your skills mature.",
       "fingerprint": "cd33b9aeb0a622c39c4ff2fe56dad0a201a2f0660f097e0e138882e23e3dbeae",
@@ -1669,13 +1664,6 @@
   ],
   "recent": [
     {
-      "text": "You can admire ambitious goals while still respecting the ordinary bricks needed to reach them.",
-      "fingerprint": "250c12eda3fdc1f059b535d97d0972106aa9e3b937d1659efacd36a6b9767cde",
-      "source": "ai",
-      "slot": 499080,
-      "at": "2026-12-08T00:00:33.564Z"
-    },
-    {
       "text": "Clear naming is an act of kindness toward whoever maintains your work next.",
       "fingerprint": "dc5b0b21ec5048a4b846244329ea4e4e292fdbfb76c4798618e8b292671f3365",
       "source": "ai",
@@ -2843,6 +2831,13 @@
       "source": "ai",
       "slot": 499247,
       "at": "2026-12-14T23:00:27.050Z"
+    },
+    {
+      "text": "Resilience is built in the quiet moments when you decide to debug one more time.",
+      "fingerprint": "3205ccad62d24f4e29a7f923e3434f09326b9b64433a6afe9f66cf8809d2db48",
+      "source": "ai",
+      "slot": 499248,
+      "at": "2026-12-15T00:00:28.266Z"
     }
   ],
   "used": [
@@ -5521,6 +5516,10 @@
     {
       "fingerprint": "a8969ef09646e7e5f08b1b20458d59ec098d77901f807ffcab862214887d4213",
       "at": "2026-12-14T23:00:27.050Z"
+    },
+    {
+      "fingerprint": "3205ccad62d24f4e29a7f923e3434f09326b9b64433a6afe9f66cf8809d2db48",
+      "at": "2026-12-15T00:00:28.266Z"
     }
   ]
 }
