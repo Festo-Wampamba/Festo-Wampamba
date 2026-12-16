@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T05:00:30.209Z",
+  "updatedAt": "2026-12-16T06:00:25.756Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "A short walk without your phone can untangle a problem that hours of staring could not.",
-    "fingerprint": "5ab5d6fe7dbb205f6cb4f2726a61bfdd5f88f3ad27fb6df91083b1803d709c0f",
+    "text": "Rest is not a reward for finishing everything; it is how you stay capable.",
+    "fingerprint": "258172e818b687f677c9a13bba3d101855e3bcc0a7ad5b72e7decb4f5ac52dbe",
     "source": "ai",
-    "slot": 499277,
-    "at": "2026-12-16T05:00:30.209Z"
+    "slot": 499278,
+    "at": "2026-12-16T06:00:25.756Z"
   },
   "pending": [
-    {
-      "text": "Rest is not a reward for finishing everything; it is how you stay capable.",
-      "fingerprint": "258172e818b687f677c9a13bba3d101855e3bcc0a7ad5b72e7decb4f5ac52dbe",
-      "source": "ai"
-    },
     {
       "text": "Confidence grows naturally when you keep small promises to yourself day after day.",
       "fingerprint": "9661d50e0bf44439f9a5ad92f940be9f7b62b619e4c20f7599da2a0a1f327df5",
@@ -1519,13 +1514,6 @@
   ],
   "recent": [
     {
-      "text": "Every clear explanation you write makes both your own thinking and your reader's day sharper.",
-      "fingerprint": "fcc74a3038c306b763754055703111b45c29bbe24a6633f44f864e6defd9b573",
-      "source": "ai",
-      "slot": 499110,
-      "at": "2026-12-09T06:00:33.075Z"
-    },
-    {
       "text": "Clarity of purpose makes saying no feel grounded rather than defensive.",
       "fingerprint": "258d59c20be9900386bda94afcd9cec79c46a8488610173de564b8705a1cc265",
       "source": "ai",
@@ -2693,6 +2681,13 @@
       "source": "ai",
       "slot": 499277,
       "at": "2026-12-16T05:00:30.209Z"
+    },
+    {
+      "text": "Rest is not a reward for finishing everything; it is how you stay capable.",
+      "fingerprint": "258172e818b687f677c9a13bba3d101855e3bcc0a7ad5b72e7decb4f5ac52dbe",
+      "source": "ai",
+      "slot": 499278,
+      "at": "2026-12-16T06:00:25.756Z"
     }
   ],
   "used": [
@@ -5491,6 +5486,10 @@
     {
       "fingerprint": "5ab5d6fe7dbb205f6cb4f2726a61bfdd5f88f3ad27fb6df91083b1803d709c0f",
       "at": "2026-12-16T05:00:30.209Z"
+    },
+    {
+      "fingerprint": "258172e818b687f677c9a13bba3d101855e3bcc0a7ad5b72e7decb4f5ac52dbe",
+      "at": "2026-12-16T06:00:25.756Z"
     }
   ]
 }
