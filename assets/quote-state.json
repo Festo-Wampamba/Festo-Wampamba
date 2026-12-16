@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T09:00:22.950Z",
+  "updatedAt": "2026-12-16T10:00:32.224Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Consistency is kinder than intensity because it lets you build a life alongside your craft.",
-    "fingerprint": "a26405bb28d081f2b62a62aa8579113aac17b47446fadf86b762f9b35979c4ce",
+    "text": "Give yourself permission to close the laptop at the end of the day without guilt.",
+    "fingerprint": "1d6563a8df5f6c04da61ce19e5bef1d9b96269d34b29fa2fd433fa42d176280e",
     "source": "ai",
-    "slot": 499281,
-    "at": "2026-12-16T09:00:22.950Z"
+    "slot": 499282,
+    "at": "2026-12-16T10:00:32.224Z"
   },
   "pending": [
-    {
-      "text": "Give yourself permission to close the laptop at the end of the day without guilt.",
-      "fingerprint": "1d6563a8df5f6c04da61ce19e5bef1d9b96269d34b29fa2fd433fa42d176280e",
-      "source": "ai"
-    },
     {
       "text": "Curiosity turns a frustrating error into something worth understanding.",
       "fingerprint": "ccfc0751f35c7ec0333ade4bf05780fa1e84543b6c5428e658474c72faf3f4f6",
@@ -1499,13 +1494,6 @@
   ],
   "recent": [
     {
-      "text": "The next chapter does not have to repeat the last one. Simplify the path until the first step feels obvious.",
-      "fingerprint": "1ac5c27af92d4515986f7d4a1b2a32fce4a93e33295708fe9eb3334d9c7fe27c",
-      "source": "reserve",
-      "slot": 499114,
-      "at": "2026-12-09T10:00:21.223Z"
-    },
-    {
       "text": "Even a brief pause can prevent a costly shortcut. Take a breath before deciding what comes next.",
       "fingerprint": "1acb6f9a97e7462ef2229749ed3405ae8eb46b7431bd8dcb52c1fa9c0197b2c0",
       "source": "reserve",
@@ -2673,6 +2661,13 @@
       "source": "ai",
       "slot": 499281,
       "at": "2026-12-16T09:00:22.950Z"
+    },
+    {
+      "text": "Give yourself permission to close the laptop at the end of the day without guilt.",
+      "fingerprint": "1d6563a8df5f6c04da61ce19e5bef1d9b96269d34b29fa2fd433fa42d176280e",
+      "source": "ai",
+      "slot": 499282,
+      "at": "2026-12-16T10:00:32.224Z"
     }
   ],
   "used": [
@@ -5487,6 +5482,10 @@
     {
       "fingerprint": "a26405bb28d081f2b62a62aa8579113aac17b47446fadf86b762f9b35979c4ce",
       "at": "2026-12-16T09:00:22.950Z"
+    },
+    {
+      "fingerprint": "1d6563a8df5f6c04da61ce19e5bef1d9b96269d34b29fa2fd433fa42d176280e",
+      "at": "2026-12-16T10:00:32.224Z"
     }
   ]
 }
