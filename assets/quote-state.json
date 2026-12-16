@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T14:00:25.310Z",
+  "updatedAt": "2026-12-16T15:00:38.828Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Read the documentation slowly before reaching for a complicated workaround.",
-    "fingerprint": "b84fe32c95da70f2949b4f35fb19829009fd4c4f021d7bef76f20234b5362eaf",
+    "text": "Starting small is not a lack of ambition; it is how real momentum begins.",
+    "fingerprint": "193a7b0c6e85056ea1cd80fef83eb0dda806610e5fa692475b325b3d3afb2f6f",
     "source": "ai",
-    "slot": 499286,
-    "at": "2026-12-16T14:00:25.310Z"
+    "slot": 499287,
+    "at": "2026-12-16T15:00:38.828Z"
   },
   "pending": [
-    {
-      "text": "Starting small is not a lack of ambition; it is how real momentum begins.",
-      "fingerprint": "193a7b0c6e85056ea1cd80fef83eb0dda806610e5fa692475b325b3d3afb2f6f",
-      "source": "ai"
-    },
     {
       "text": "Good tools help, but clear thinking and steady execution matter far more.",
       "fingerprint": "48933f2e28a8be88cca89ade5258991ee7a1293985f7269828b55ca4f8c34ce5",
@@ -1474,13 +1469,6 @@
   ],
   "recent": [
     {
-      "text": "A slower week can still move the important work forward. Leave room to refine your work once the first shape exists.",
-      "fingerprint": "1b32f26945dad6d54ada28b6149107a6e8fae7f02db57067ed578e890de5b443",
-      "source": "reserve",
-      "slot": 499119,
-      "at": "2026-12-09T15:00:30.575Z"
-    },
-    {
       "text": "Steady curiosity often outlasts sudden bursts of urgency. Treat today's friction as useful data for a smoother system.",
       "fingerprint": "1b525167df39c58e65d0dd4e0f91e6385f75c8470d4349d4532a3e0a8be6151e",
       "source": "reserve",
@@ -2648,6 +2636,13 @@
       "source": "ai",
       "slot": 499286,
       "at": "2026-12-16T14:00:25.310Z"
+    },
+    {
+      "text": "Starting small is not a lack of ambition; it is how real momentum begins.",
+      "fingerprint": "193a7b0c6e85056ea1cd80fef83eb0dda806610e5fa692475b325b3d3afb2f6f",
+      "source": "ai",
+      "slot": 499287,
+      "at": "2026-12-16T15:00:38.828Z"
     }
   ],
   "used": [
@@ -5482,6 +5477,10 @@
     {
       "fingerprint": "b84fe32c95da70f2949b4f35fb19829009fd4c4f021d7bef76f20234b5362eaf",
       "at": "2026-12-16T14:00:25.310Z"
+    },
+    {
+      "fingerprint": "193a7b0c6e85056ea1cd80fef83eb0dda806610e5fa692475b325b3d3afb2f6f",
+      "at": "2026-12-16T15:00:38.828Z"
     }
   ]
 }
