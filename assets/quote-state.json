@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T07:00:39.507Z",
+  "updatedAt": "2026-12-16T08:00:28.031Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Confidence grows naturally when you keep small promises to yourself day after day.",
-    "fingerprint": "9661d50e0bf44439f9a5ad92f940be9f7b62b619e4c20f7599da2a0a1f327df5",
+    "text": "Resilience is not about never feeling overwhelmed; it is about knowing how to reset when you do.",
+    "fingerprint": "90e283b250cc9fdf27b17a22b9d195ff35a9d50e1953e7e518c42f33e37c94c9",
     "source": "ai",
-    "slot": 499279,
-    "at": "2026-12-16T07:00:39.507Z"
+    "slot": 499280,
+    "at": "2026-12-16T08:00:28.031Z"
   },
   "pending": [
-    {
-      "text": "Resilience is not about never feeling overwhelmed; it is about knowing how to reset when you do.",
-      "fingerprint": "90e283b250cc9fdf27b17a22b9d195ff35a9d50e1953e7e518c42f33e37c94c9",
-      "source": "ai"
-    },
     {
       "text": "Consistency is kinder than intensity because it lets you build a life alongside your craft.",
       "fingerprint": "a26405bb28d081f2b62a62aa8579113aac17b47446fadf86b762f9b35979c4ce",
@@ -1509,13 +1504,6 @@
   ],
   "recent": [
     {
-      "text": "Steady craftsmanship outlasts hype every time the spotlight moves elsewhere.",
-      "fingerprint": "b7cc4be8391c3bdc1cfec9eabba2a4344912e97ae63e16c2dbed17a0ffde7997",
-      "source": "ai",
-      "slot": 499112,
-      "at": "2026-12-09T08:00:26.524Z"
-    },
-    {
       "text": "Learning slowly still leaves you knowing more than before. Give the hardest part of the task your calmest ten minutes.",
       "fingerprint": "1ac59cae6a9619c2ae192eb90f8bf5a37acd2a78a84d7ede98936037e479834c",
       "source": "reserve",
@@ -2683,6 +2671,13 @@
       "source": "ai",
       "slot": 499279,
       "at": "2026-12-16T07:00:39.507Z"
+    },
+    {
+      "text": "Resilience is not about never feeling overwhelmed; it is about knowing how to reset when you do.",
+      "fingerprint": "90e283b250cc9fdf27b17a22b9d195ff35a9d50e1953e7e518c42f33e37c94c9",
+      "source": "ai",
+      "slot": 499280,
+      "at": "2026-12-16T08:00:28.031Z"
     }
   ],
   "used": [
@@ -5489,6 +5484,10 @@
     {
       "fingerprint": "9661d50e0bf44439f9a5ad92f940be9f7b62b619e4c20f7599da2a0a1f327df5",
       "at": "2026-12-16T07:00:39.507Z"
+    },
+    {
+      "fingerprint": "90e283b250cc9fdf27b17a22b9d195ff35a9d50e1953e7e518c42f33e37c94c9",
+      "at": "2026-12-16T08:00:28.031Z"
     }
   ]
 }
