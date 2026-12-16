@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T04:00:28.777Z",
+  "updatedAt": "2026-12-16T05:00:30.209Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Real understanding usually arrives after you build something small, break it, and fix it yourself.",
-    "fingerprint": "7f3b0087ae6b6ef8c1d20203a4bbdc1e8d4692691ea7d4b0d94584e8210566a0",
+    "text": "A short walk without your phone can untangle a problem that hours of staring could not.",
+    "fingerprint": "5ab5d6fe7dbb205f6cb4f2726a61bfdd5f88f3ad27fb6df91083b1803d709c0f",
     "source": "ai",
-    "slot": 499276,
-    "at": "2026-12-16T04:00:28.777Z"
+    "slot": 499277,
+    "at": "2026-12-16T05:00:30.209Z"
   },
   "pending": [
-    {
-      "text": "A short walk without your phone can untangle a problem that hours of staring could not.",
-      "fingerprint": "5ab5d6fe7dbb205f6cb4f2726a61bfdd5f88f3ad27fb6df91083b1803d709c0f",
-      "source": "ai"
-    },
     {
       "text": "Rest is not a reward for finishing everything; it is how you stay capable.",
       "fingerprint": "258172e818b687f677c9a13bba3d101855e3bcc0a7ad5b72e7decb4f5ac52dbe",
@@ -1524,13 +1519,6 @@
   ],
   "recent": [
     {
-      "text": "The hours you spend sharpening your craft rarely show up on the scoreboard immediately.",
-      "fingerprint": "151e8cb6efcc97b51d6b0ee53ff359a71cb4c3a35ef985cf0a2819fe1ed79a67",
-      "source": "ai",
-      "slot": 499109,
-      "at": "2026-12-09T05:00:29.358Z"
-    },
-    {
       "text": "Every clear explanation you write makes both your own thinking and your reader's day sharper.",
       "fingerprint": "fcc74a3038c306b763754055703111b45c29bbe24a6633f44f864e6defd9b573",
       "source": "ai",
@@ -2698,6 +2686,13 @@
       "source": "ai",
       "slot": 499276,
       "at": "2026-12-16T04:00:28.777Z"
+    },
+    {
+      "text": "A short walk without your phone can untangle a problem that hours of staring could not.",
+      "fingerprint": "5ab5d6fe7dbb205f6cb4f2726a61bfdd5f88f3ad27fb6df91083b1803d709c0f",
+      "source": "ai",
+      "slot": 499277,
+      "at": "2026-12-16T05:00:30.209Z"
     }
   ],
   "used": [
@@ -5492,6 +5487,10 @@
     {
       "fingerprint": "7f3b0087ae6b6ef8c1d20203a4bbdc1e8d4692691ea7d4b0d94584e8210566a0",
       "at": "2026-12-16T04:00:28.777Z"
+    },
+    {
+      "fingerprint": "5ab5d6fe7dbb205f6cb4f2726a61bfdd5f88f3ad27fb6df91083b1803d709c0f",
+      "at": "2026-12-16T05:00:30.209Z"
     }
   ]
 }
