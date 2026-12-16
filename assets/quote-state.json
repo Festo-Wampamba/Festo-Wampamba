@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T06:00:25.756Z",
+  "updatedAt": "2026-12-16T07:00:39.507Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Rest is not a reward for finishing everything; it is how you stay capable.",
-    "fingerprint": "258172e818b687f677c9a13bba3d101855e3bcc0a7ad5b72e7decb4f5ac52dbe",
+    "text": "Confidence grows naturally when you keep small promises to yourself day after day.",
+    "fingerprint": "9661d50e0bf44439f9a5ad92f940be9f7b62b619e4c20f7599da2a0a1f327df5",
     "source": "ai",
-    "slot": 499278,
-    "at": "2026-12-16T06:00:25.756Z"
+    "slot": 499279,
+    "at": "2026-12-16T07:00:39.507Z"
   },
   "pending": [
-    {
-      "text": "Confidence grows naturally when you keep small promises to yourself day after day.",
-      "fingerprint": "9661d50e0bf44439f9a5ad92f940be9f7b62b619e4c20f7599da2a0a1f327df5",
-      "source": "ai"
-    },
     {
       "text": "Resilience is not about never feeling overwhelmed; it is about knowing how to reset when you do.",
       "fingerprint": "90e283b250cc9fdf27b17a22b9d195ff35a9d50e1953e7e518c42f33e37c94c9",
@@ -1514,13 +1509,6 @@
   ],
   "recent": [
     {
-      "text": "Clarity of purpose makes saying no feel grounded rather than defensive.",
-      "fingerprint": "258d59c20be9900386bda94afcd9cec79c46a8488610173de564b8705a1cc265",
-      "source": "ai",
-      "slot": 499111,
-      "at": "2026-12-09T07:00:27.552Z"
-    },
-    {
       "text": "Steady craftsmanship outlasts hype every time the spotlight moves elsewhere.",
       "fingerprint": "b7cc4be8391c3bdc1cfec9eabba2a4344912e97ae63e16c2dbed17a0ffde7997",
       "source": "ai",
@@ -2688,6 +2676,13 @@
       "source": "ai",
       "slot": 499278,
       "at": "2026-12-16T06:00:25.756Z"
+    },
+    {
+      "text": "Confidence grows naturally when you keep small promises to yourself day after day.",
+      "fingerprint": "9661d50e0bf44439f9a5ad92f940be9f7b62b619e4c20f7599da2a0a1f327df5",
+      "source": "ai",
+      "slot": 499279,
+      "at": "2026-12-16T07:00:39.507Z"
     }
   ],
   "used": [
@@ -5490,6 +5485,10 @@
     {
       "fingerprint": "258172e818b687f677c9a13bba3d101855e3bcc0a7ad5b72e7decb4f5ac52dbe",
       "at": "2026-12-16T06:00:25.756Z"
+    },
+    {
+      "fingerprint": "9661d50e0bf44439f9a5ad92f940be9f7b62b619e4c20f7599da2a0a1f327df5",
+      "at": "2026-12-16T07:00:39.507Z"
     }
   ]
 }
