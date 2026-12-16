@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-15T23:00:29.575Z",
+  "updatedAt": "2026-12-16T00:00:30.835Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Good documentation is a kindness you leave for your future self on a busy Tuesday.",
-    "fingerprint": "ba536668adf3ea9608f53180b87db2b0bddbed547553c25797e062f023ab420c",
+    "text": "Steady progress rarely feels dramatic while you are actually making it.",
+    "fingerprint": "d4fbea29adc912302bcca0ba82e63242e4a6ba6da45249d286e885ef6bcb2770",
     "source": "ai",
-    "slot": 499271,
-    "at": "2026-12-15T23:00:29.575Z"
+    "slot": 499272,
+    "at": "2026-12-16T00:00:30.835Z"
   },
   "pending": [
-    {
-      "text": "Steady progress rarely feels dramatic while you are actually making it.",
-      "fingerprint": "d4fbea29adc912302bcca0ba82e63242e4a6ba6da45249d286e885ef6bcb2770",
-      "source": "ai"
-    },
     {
       "text": "Notice what drains your focus and design your workspace to protect your attention.",
       "fingerprint": "8f52656f84c3ce1372255fc7aa37d60e9ee52ac34e9e913117e3345af48d0cb5",
@@ -1549,13 +1544,6 @@
   ],
   "recent": [
     {
-      "text": "Start with the smallest truthful test and let real evidence guide the next change.",
-      "fingerprint": "82bc3f60fe8c2f06de4c601dd539966501fd7a63b83caa962ea1fdfeb70ff003",
-      "source": "ai",
-      "slot": 499104,
-      "at": "2026-12-09T00:00:26.055Z"
-    },
-    {
       "text": "Resilience is not refusing to feel tired; it is knowing how to reset and return.",
       "fingerprint": "e0538a93cde8839852f0c0ee34a85d4b046824e84c6589f555efacf6b9d8fb08",
       "source": "ai",
@@ -2723,6 +2711,13 @@
       "source": "ai",
       "slot": 499271,
       "at": "2026-12-15T23:00:29.575Z"
+    },
+    {
+      "text": "Steady progress rarely feels dramatic while you are actually making it.",
+      "fingerprint": "d4fbea29adc912302bcca0ba82e63242e4a6ba6da45249d286e885ef6bcb2770",
+      "source": "ai",
+      "slot": 499272,
+      "at": "2026-12-16T00:00:30.835Z"
     }
   ],
   "used": [
@@ -5497,6 +5492,10 @@
     {
       "fingerprint": "ba536668adf3ea9608f53180b87db2b0bddbed547553c25797e062f023ab420c",
       "at": "2026-12-15T23:00:29.575Z"
+    },
+    {
+      "fingerprint": "d4fbea29adc912302bcca0ba82e63242e4a6ba6da45249d286e885ef6bcb2770",
+      "at": "2026-12-16T00:00:30.835Z"
     }
   ]
 }
