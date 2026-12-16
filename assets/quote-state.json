@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T00:00:30.835Z",
+  "updatedAt": "2026-12-16T01:00:31.336Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Steady progress rarely feels dramatic while you are actually making it.",
-    "fingerprint": "d4fbea29adc912302bcca0ba82e63242e4a6ba6da45249d286e885ef6bcb2770",
+    "text": "Notice what drains your focus and design your workspace to protect your attention.",
+    "fingerprint": "8f52656f84c3ce1372255fc7aa37d60e9ee52ac34e9e913117e3345af48d0cb5",
     "source": "ai",
-    "slot": 499272,
-    "at": "2026-12-16T00:00:30.835Z"
+    "slot": 499273,
+    "at": "2026-12-16T01:00:31.336Z"
   },
   "pending": [
-    {
-      "text": "Notice what drains your focus and design your workspace to protect your attention.",
-      "fingerprint": "8f52656f84c3ce1372255fc7aa37d60e9ee52ac34e9e913117e3345af48d0cb5",
-      "source": "ai"
-    },
     {
       "text": "Consistent daily practice builds more capability than occasional bursts of intense effort.",
       "fingerprint": "9c95addbf4ce0613147b80ea3f74c0fee1487f2fa1e91a9286dbc2aa9752ae27",
@@ -1544,13 +1539,6 @@
   ],
   "recent": [
     {
-      "text": "Resilience is not refusing to feel tired; it is knowing how to reset and return.",
-      "fingerprint": "e0538a93cde8839852f0c0ee34a85d4b046824e84c6589f555efacf6b9d8fb08",
-      "source": "ai",
-      "slot": 499105,
-      "at": "2026-12-09T01:00:34.049Z"
-    },
-    {
       "text": "Build margin into your schedule so a single delay does not turn into panic.",
       "fingerprint": "b46f847900339fc63eeda1cbd12ddbb2790c11de3214aefe88930003aca993d3",
       "source": "ai",
@@ -2718,6 +2706,13 @@
       "source": "ai",
       "slot": 499272,
       "at": "2026-12-16T00:00:30.835Z"
+    },
+    {
+      "text": "Notice what drains your focus and design your workspace to protect your attention.",
+      "fingerprint": "8f52656f84c3ce1372255fc7aa37d60e9ee52ac34e9e913117e3345af48d0cb5",
+      "source": "ai",
+      "slot": 499273,
+      "at": "2026-12-16T01:00:31.336Z"
     }
   ],
   "used": [
@@ -5496,6 +5491,10 @@
     {
       "fingerprint": "d4fbea29adc912302bcca0ba82e63242e4a6ba6da45249d286e885ef6bcb2770",
       "at": "2026-12-16T00:00:30.835Z"
+    },
+    {
+      "fingerprint": "8f52656f84c3ce1372255fc7aa37d60e9ee52ac34e9e913117e3345af48d0cb5",
+      "at": "2026-12-16T01:00:31.336Z"
     }
   ]
 }
