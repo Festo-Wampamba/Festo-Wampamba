@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T15:00:38.828Z",
+  "updatedAt": "2026-12-16T16:00:30.943Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Starting small is not a lack of ambition; it is how real momentum begins.",
-    "fingerprint": "193a7b0c6e85056ea1cd80fef83eb0dda806610e5fa692475b325b3d3afb2f6f",
+    "text": "Good tools help, but clear thinking and steady execution matter far more.",
+    "fingerprint": "48933f2e28a8be88cca89ade5258991ee7a1293985f7269828b55ca4f8c34ce5",
     "source": "ai",
-    "slot": 499287,
-    "at": "2026-12-16T15:00:38.828Z"
+    "slot": 499288,
+    "at": "2026-12-16T16:00:30.943Z"
   },
   "pending": [
-    {
-      "text": "Good tools help, but clear thinking and steady execution matter far more.",
-      "fingerprint": "48933f2e28a8be88cca89ade5258991ee7a1293985f7269828b55ca4f8c34ce5",
-      "source": "ai"
-    },
     {
       "text": "Rest is not a reward for finishing everything; it is the foundation for thinking clearly tomorrow.",
       "fingerprint": "46e50ad3469ff04e235a8df89ffbc520863322a1516f5780aa807f273957e92e",
@@ -1469,13 +1464,6 @@
   ],
   "recent": [
     {
-      "text": "Steady curiosity often outlasts sudden bursts of urgency. Treat today's friction as useful data for a smoother system.",
-      "fingerprint": "1b525167df39c58e65d0dd4e0f91e6385f75c8470d4349d4532a3e0a8be6151e",
-      "source": "reserve",
-      "slot": 499120,
-      "at": "2026-12-09T16:00:25.866Z"
-    },
-    {
       "text": "You are allowed to outgrow methods that no longer fit. Finish a small loose end so the bigger work can breathe.",
       "fingerprint": "1b57d3402b0b0f7ddb4922e3abcdc0def880ad24944f5c7ac9c9c3a973307912",
       "source": "reserve",
@@ -2643,6 +2631,13 @@
       "source": "ai",
       "slot": 499287,
       "at": "2026-12-16T15:00:38.828Z"
+    },
+    {
+      "text": "Good tools help, but clear thinking and steady execution matter far more.",
+      "fingerprint": "48933f2e28a8be88cca89ade5258991ee7a1293985f7269828b55ca4f8c34ce5",
+      "source": "ai",
+      "slot": 499288,
+      "at": "2026-12-16T16:00:30.943Z"
     }
   ],
   "used": [
@@ -5481,6 +5476,10 @@
     {
       "fingerprint": "193a7b0c6e85056ea1cd80fef83eb0dda806610e5fa692475b325b3d3afb2f6f",
       "at": "2026-12-16T15:00:38.828Z"
+    },
+    {
+      "fingerprint": "48933f2e28a8be88cca89ade5258991ee7a1293985f7269828b55ca4f8c34ce5",
+      "at": "2026-12-16T16:00:30.943Z"
     }
   ]
 }
