@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T20:00:40.991Z",
+  "updatedAt": "2026-12-16T21:00:29.491Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Ending your workday on purpose helps your mind actually rest when you log off.",
-    "fingerprint": "434a041d7389c43c38e3e2231e0b52908da29a2695fd18e33a959441538157e9",
+    "text": "Forgive yourself for yesterday's distractions and start this hour with a clean slate.",
+    "fingerprint": "5536a82b354d3e01c1a772e2b2400d830ab25c1dec06ebb4dc1bfd1d9155c509",
     "source": "ai",
-    "slot": 499292,
-    "at": "2026-12-16T20:00:40.991Z"
+    "slot": 499293,
+    "at": "2026-12-16T21:00:29.491Z"
   },
   "pending": [
-    {
-      "text": "Forgive yourself for yesterday's distractions and start this hour with a clean slate.",
-      "fingerprint": "5536a82b354d3e01c1a772e2b2400d830ab25c1dec06ebb4dc1bfd1d9155c509",
-      "source": "ai"
-    },
     {
       "text": "Take breaks before you feel depleted, and your afternoon self will thank you with better code.",
       "fingerprint": "50f2628423420367541c986d6e836cfeed2c69ec73c8c9bea3e4840e1ab3bc2c",
@@ -1444,13 +1439,6 @@
   ],
   "recent": [
     {
-      "text": "You can take your goals seriously without losing your steadiness. Finish a small loose end so the bigger work can breathe.",
-      "fingerprint": "1ba748ac5830f1e8dc45bbdcd48a0a0c3a3057f7d870c65cbbd9b7a76fd06c9c",
-      "source": "reserve",
-      "slot": 499125,
-      "at": "2026-12-09T21:00:30.003Z"
-    },
-    {
       "text": "A slower week can still move the important work forward. Test the smallest working version before refining every edge.",
       "fingerprint": "1bb029677490eaad50f1ca675ed47e335c2044a187ecfdc9b720973ae9a38af5",
       "source": "reserve",
@@ -2618,6 +2606,13 @@
       "source": "ai",
       "slot": 499292,
       "at": "2026-12-16T20:00:40.991Z"
+    },
+    {
+      "text": "Forgive yourself for yesterday's distractions and start this hour with a clean slate.",
+      "fingerprint": "5536a82b354d3e01c1a772e2b2400d830ab25c1dec06ebb4dc1bfd1d9155c509",
+      "source": "ai",
+      "slot": 499293,
+      "at": "2026-12-16T21:00:29.491Z"
     }
   ],
   "used": [
@@ -5476,6 +5471,10 @@
     {
       "fingerprint": "434a041d7389c43c38e3e2231e0b52908da29a2695fd18e33a959441538157e9",
       "at": "2026-12-16T20:00:40.991Z"
+    },
+    {
+      "fingerprint": "5536a82b354d3e01c1a772e2b2400d830ab25c1dec06ebb4dc1bfd1d9155c509",
+      "at": "2026-12-16T21:00:29.491Z"
     }
   ]
 }
