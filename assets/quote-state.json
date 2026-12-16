@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T16:00:30.943Z",
+  "updatedAt": "2026-12-16T17:00:32.118Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Good tools help, but clear thinking and steady execution matter far more.",
-    "fingerprint": "48933f2e28a8be88cca89ade5258991ee7a1293985f7269828b55ca4f8c34ce5",
+    "text": "Rest is not a reward for finishing everything; it is the foundation for thinking clearly tomorrow.",
+    "fingerprint": "46e50ad3469ff04e235a8df89ffbc520863322a1516f5780aa807f273957e92e",
     "source": "ai",
-    "slot": 499288,
-    "at": "2026-12-16T16:00:30.943Z"
+    "slot": 499289,
+    "at": "2026-12-16T17:00:32.118Z"
   },
   "pending": [
-    {
-      "text": "Rest is not a reward for finishing everything; it is the foundation for thinking clearly tomorrow.",
-      "fingerprint": "46e50ad3469ff04e235a8df89ffbc520863322a1516f5780aa807f273957e92e",
-      "source": "ai"
-    },
     {
       "text": "You are allowed to outgrow methods that used to work well for you.",
       "fingerprint": "a3dcd598341829ae8ea5d7ac15504ab8dfac8ca2313daa41726f84bcbc7d691f",
@@ -1464,13 +1459,6 @@
   ],
   "recent": [
     {
-      "text": "You are allowed to outgrow methods that no longer fit. Finish a small loose end so the bigger work can breathe.",
-      "fingerprint": "1b57d3402b0b0f7ddb4922e3abcdc0def880ad24944f5c7ac9c9c3a973307912",
-      "source": "reserve",
-      "slot": 499121,
-      "at": "2026-12-09T17:00:26.510Z"
-    },
-    {
       "text": "Small promises kept can rebuild your confidence. Take the time to understand before you rush to prove yourself.",
       "fingerprint": "1b6f80b01adf0f3cc01ce5860e91b7ce5493b6961eb469538795060ed9998e21",
       "source": "reserve",
@@ -2638,6 +2626,13 @@
       "source": "ai",
       "slot": 499288,
       "at": "2026-12-16T16:00:30.943Z"
+    },
+    {
+      "text": "Rest is not a reward for finishing everything; it is the foundation for thinking clearly tomorrow.",
+      "fingerprint": "46e50ad3469ff04e235a8df89ffbc520863322a1516f5780aa807f273957e92e",
+      "source": "ai",
+      "slot": 499289,
+      "at": "2026-12-16T17:00:32.118Z"
     }
   ],
   "used": [
@@ -5480,6 +5475,10 @@
     {
       "fingerprint": "48933f2e28a8be88cca89ade5258991ee7a1293985f7269828b55ca4f8c34ce5",
       "at": "2026-12-16T16:00:30.943Z"
+    },
+    {
+      "fingerprint": "46e50ad3469ff04e235a8df89ffbc520863322a1516f5780aa807f273957e92e",
+      "at": "2026-12-16T17:00:32.118Z"
     }
   ]
 }
