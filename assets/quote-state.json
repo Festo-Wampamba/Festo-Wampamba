@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T18:00:43.835Z",
+  "updatedAt": "2026-12-16T19:00:29.775Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "You are allowed to outgrow methods that used to work well for you.",
-    "fingerprint": "a3dcd598341829ae8ea5d7ac15504ab8dfac8ca2313daa41726f84bcbc7d691f",
+    "text": "Build things that solve real annoyances in your own life; motivation follows utility.",
+    "fingerprint": "7c3f7322167709f960dae2952dc75f750de8dd35268c885779e87da6864d77f1",
     "source": "ai",
-    "slot": 499290,
-    "at": "2026-12-16T18:00:43.835Z"
+    "slot": 499291,
+    "at": "2026-12-16T19:00:29.775Z"
   },
   "pending": [
-    {
-      "text": "Build things that solve real annoyances in your own life; motivation follows utility.",
-      "fingerprint": "7c3f7322167709f960dae2952dc75f750de8dd35268c885779e87da6864d77f1",
-      "source": "ai"
-    },
     {
       "text": "Ending your workday on purpose helps your mind actually rest when you log off.",
       "fingerprint": "434a041d7389c43c38e3e2231e0b52908da29a2695fd18e33a959441538157e9",
@@ -1454,13 +1449,6 @@
   ],
   "recent": [
     {
-      "text": "Learning slowly still leaves you knowing more than before. Value dependable execution over dramatic bursts of activity.",
-      "fingerprint": "1b9fb358f34dd4ffdd045278ef0c5e58ad83dfdb1e02e8ad3e320c4caac607d1",
-      "source": "reserve",
-      "slot": 499123,
-      "at": "2026-12-09T19:00:35.563Z"
-    },
-    {
       "text": "Your worth is larger than the outcome of this attempt. Treat today's friction as useful data for a smoother system.",
       "fingerprint": "1ba3ceb431cb9951c746b9628e42d8cff058438b457b3a0d307c113cc5aeaacc",
       "source": "reserve",
@@ -2628,6 +2616,13 @@
       "source": "ai",
       "slot": 499290,
       "at": "2026-12-16T18:00:43.835Z"
+    },
+    {
+      "text": "Build things that solve real annoyances in your own life; motivation follows utility.",
+      "fingerprint": "7c3f7322167709f960dae2952dc75f750de8dd35268c885779e87da6864d77f1",
+      "source": "ai",
+      "slot": 499291,
+      "at": "2026-12-16T19:00:29.775Z"
     }
   ],
   "used": [
@@ -5478,6 +5473,10 @@
     {
       "fingerprint": "a3dcd598341829ae8ea5d7ac15504ab8dfac8ca2313daa41726f84bcbc7d691f",
       "at": "2026-12-16T18:00:43.835Z"
+    },
+    {
+      "fingerprint": "7c3f7322167709f960dae2952dc75f750de8dd35268c885779e87da6864d77f1",
+      "at": "2026-12-16T19:00:29.775Z"
     }
   ]
 }
