@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T08:00:28.031Z",
+  "updatedAt": "2026-12-16T09:00:22.950Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Resilience is not about never feeling overwhelmed; it is about knowing how to reset when you do.",
-    "fingerprint": "90e283b250cc9fdf27b17a22b9d195ff35a9d50e1953e7e518c42f33e37c94c9",
+    "text": "Consistency is kinder than intensity because it lets you build a life alongside your craft.",
+    "fingerprint": "a26405bb28d081f2b62a62aa8579113aac17b47446fadf86b762f9b35979c4ce",
     "source": "ai",
-    "slot": 499280,
-    "at": "2026-12-16T08:00:28.031Z"
+    "slot": 499281,
+    "at": "2026-12-16T09:00:22.950Z"
   },
   "pending": [
-    {
-      "text": "Consistency is kinder than intensity because it lets you build a life alongside your craft.",
-      "fingerprint": "a26405bb28d081f2b62a62aa8579113aac17b47446fadf86b762f9b35979c4ce",
-      "source": "ai"
-    },
     {
       "text": "Give yourself permission to close the laptop at the end of the day without guilt.",
       "fingerprint": "1d6563a8df5f6c04da61ce19e5bef1d9b96269d34b29fa2fd433fa42d176280e",
@@ -1504,13 +1499,6 @@
   ],
   "recent": [
     {
-      "text": "Learning slowly still leaves you knowing more than before. Give the hardest part of the task your calmest ten minutes.",
-      "fingerprint": "1ac59cae6a9619c2ae192eb90f8bf5a37acd2a78a84d7ede98936037e479834c",
-      "source": "reserve",
-      "slot": 499113,
-      "at": "2026-12-09T09:00:31.695Z"
-    },
-    {
       "text": "The next chapter does not have to repeat the last one. Simplify the path until the first step feels obvious.",
       "fingerprint": "1ac5c27af92d4515986f7d4a1b2a32fce4a93e33295708fe9eb3334d9c7fe27c",
       "source": "reserve",
@@ -2678,6 +2666,13 @@
       "source": "ai",
       "slot": 499280,
       "at": "2026-12-16T08:00:28.031Z"
+    },
+    {
+      "text": "Consistency is kinder than intensity because it lets you build a life alongside your craft.",
+      "fingerprint": "a26405bb28d081f2b62a62aa8579113aac17b47446fadf86b762f9b35979c4ce",
+      "source": "ai",
+      "slot": 499281,
+      "at": "2026-12-16T09:00:22.950Z"
     }
   ],
   "used": [
@@ -5488,6 +5483,10 @@
     {
       "fingerprint": "90e283b250cc9fdf27b17a22b9d195ff35a9d50e1953e7e518c42f33e37c94c9",
       "at": "2026-12-16T08:00:28.031Z"
+    },
+    {
+      "fingerprint": "a26405bb28d081f2b62a62aa8579113aac17b47446fadf86b762f9b35979c4ce",
+      "at": "2026-12-16T09:00:22.950Z"
     }
   ]
 }
