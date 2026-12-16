@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T03:00:21.442Z",
+  "updatedAt": "2026-12-16T04:00:28.777Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Listening carefully to a user or student is often faster than guessing what they need.",
-    "fingerprint": "8f372366ad108047509d8b193ce86111185f3ef5a021fcafcf546b304315e5ae",
+    "text": "Real understanding usually arrives after you build something small, break it, and fix it yourself.",
+    "fingerprint": "7f3b0087ae6b6ef8c1d20203a4bbdc1e8d4692691ea7d4b0d94584e8210566a0",
     "source": "ai",
-    "slot": 499275,
-    "at": "2026-12-16T03:00:21.442Z"
+    "slot": 499276,
+    "at": "2026-12-16T04:00:28.777Z"
   },
   "pending": [
-    {
-      "text": "Real understanding usually arrives after you build something small, break it, and fix it yourself.",
-      "fingerprint": "7f3b0087ae6b6ef8c1d20203a4bbdc1e8d4692691ea7d4b0d94584e8210566a0",
-      "source": "ai"
-    },
     {
       "text": "A short walk without your phone can untangle a problem that hours of staring could not.",
       "fingerprint": "5ab5d6fe7dbb205f6cb4f2726a61bfdd5f88f3ad27fb6df91083b1803d709c0f",
@@ -1529,13 +1524,6 @@
   ],
   "recent": [
     {
-      "text": "Leave a clear trail behind every experiment so you never have to re-learn the same lesson twice.",
-      "fingerprint": "580f9282de5c1d6e0f0302794e0a800b35a4058fec227904ae06ae4dc9c6c160",
-      "source": "ai",
-      "slot": 499108,
-      "at": "2026-12-09T04:00:29.396Z"
-    },
-    {
       "text": "The hours you spend sharpening your craft rarely show up on the scoreboard immediately.",
       "fingerprint": "151e8cb6efcc97b51d6b0ee53ff359a71cb4c3a35ef985cf0a2819fe1ed79a67",
       "source": "ai",
@@ -2703,6 +2691,13 @@
       "source": "ai",
       "slot": 499275,
       "at": "2026-12-16T03:00:21.442Z"
+    },
+    {
+      "text": "Real understanding usually arrives after you build something small, break it, and fix it yourself.",
+      "fingerprint": "7f3b0087ae6b6ef8c1d20203a4bbdc1e8d4692691ea7d4b0d94584e8210566a0",
+      "source": "ai",
+      "slot": 499276,
+      "at": "2026-12-16T04:00:28.777Z"
     }
   ],
   "used": [
@@ -5493,6 +5488,10 @@
     {
       "fingerprint": "8f372366ad108047509d8b193ce86111185f3ef5a021fcafcf546b304315e5ae",
       "at": "2026-12-16T03:00:21.442Z"
+    },
+    {
+      "fingerprint": "7f3b0087ae6b6ef8c1d20203a4bbdc1e8d4692691ea7d4b0d94584e8210566a0",
+      "at": "2026-12-16T04:00:28.777Z"
     }
   ]
 }
