@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T22:00:29.066Z",
+  "updatedAt": "2026-12-16T23:00:28.655Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Take breaks before you feel depleted, and your afternoon self will thank you with better code.",
-    "fingerprint": "50f2628423420367541c986d6e836cfeed2c69ec73c8c9bea3e4840e1ab3bc2c",
+    "text": "A missed deadline is feedback about estimation, not a verdict on your worth.",
+    "fingerprint": "9e17991d9580e5029439a985fe822f73882445eb9de59823e51b15c50699febd",
     "source": "ai",
-    "slot": 499294,
-    "at": "2026-12-16T22:00:29.066Z"
+    "slot": 499295,
+    "at": "2026-12-16T23:00:28.655Z"
   },
   "pending": [
-    {
-      "text": "A missed deadline is feedback about estimation, not a verdict on your worth.",
-      "fingerprint": "9e17991d9580e5029439a985fe822f73882445eb9de59823e51b15c50699febd",
-      "source": "ai"
-    },
     {
       "text": "Ask yourself what would make today feel complete, and let everything else be optional.",
       "fingerprint": "271525c07205c5c8c326a8399a028e5d753e88fd146992da1a0e7d51c8b25e56",
@@ -1434,13 +1429,6 @@
   ],
   "recent": [
     {
-      "text": "A strong foundation is often built far from the spotlight. Keep your tools simple enough that nothing blocks you from starting.",
-      "fingerprint": "1bb7a59bcf47a7120853224d9aa586a3d4ac87fc6215e69393c60fbd2d232413",
-      "source": "reserve",
-      "slot": 499127,
-      "at": "2026-12-09T23:00:24.211Z"
-    },
-    {
       "text": "A strong foundation is often built far from the spotlight. Leave room to refine your work once the first shape exists.",
       "fingerprint": "1bbf760c48debeb0165204d31edea479a2c53405c77517a326c6e107f7d027e4",
       "source": "reserve",
@@ -2608,6 +2596,13 @@
       "source": "ai",
       "slot": 499294,
       "at": "2026-12-16T22:00:29.066Z"
+    },
+    {
+      "text": "A missed deadline is feedback about estimation, not a verdict on your worth.",
+      "fingerprint": "9e17991d9580e5029439a985fe822f73882445eb9de59823e51b15c50699febd",
+      "source": "ai",
+      "slot": 499295,
+      "at": "2026-12-16T23:00:28.655Z"
     }
   ],
   "used": [
@@ -5474,6 +5469,10 @@
     {
       "fingerprint": "50f2628423420367541c986d6e836cfeed2c69ec73c8c9bea3e4840e1ab3bc2c",
       "at": "2026-12-16T22:00:29.066Z"
+    },
+    {
+      "fingerprint": "9e17991d9580e5029439a985fe822f73882445eb9de59823e51b15c50699febd",
+      "at": "2026-12-16T23:00:28.655Z"
     }
   ]
 }
