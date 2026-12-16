@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T11:00:44.426Z",
+  "updatedAt": "2026-12-16T12:00:30.666Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Curiosity turns a frustrating error into something worth understanding.",
-    "fingerprint": "ccfc0751f35c7ec0333ade4bf05780fa1e84543b6c5428e658474c72faf3f4f6",
+    "text": "Stepping away from the screen for ten minutes often solves what staring could not.",
+    "fingerprint": "2c61e54aa6c57c3143bca087aaed08ea723ec6a98dd6e2453b013edbc5570882",
     "source": "ai",
-    "slot": 499283,
-    "at": "2026-12-16T11:00:44.426Z"
+    "slot": 499284,
+    "at": "2026-12-16T12:00:30.666Z"
   },
   "pending": [
-    {
-      "text": "Stepping away from the screen for ten minutes often solves what staring could not.",
-      "fingerprint": "2c61e54aa6c57c3143bca087aaed08ea723ec6a98dd6e2453b013edbc5570882",
-      "source": "ai"
-    },
     {
       "text": "Teaching someone else is one of the fastest ways to spot gaps in your own thinking.",
       "fingerprint": "19d58643811a6d95a54f9d59b7db1c749a27fa7e643913ee50c71b7e9a7b9689",
@@ -1489,13 +1484,6 @@
   ],
   "recent": [
     {
-      "text": "Your worth is larger than the outcome of this attempt. Take one honest step now and let momentum meet you there.",
-      "fingerprint": "1af3717dda2962466d2a8b2572248d352df4abf567ef6ee44e7c766e4d451776",
-      "source": "reserve",
-      "slot": 499116,
-      "at": "2026-12-09T12:00:25.475Z"
-    },
-    {
       "text": "Real momentum grows when you finish what you already began. Spend less energy judging the beginning and more energy shaping it.",
       "fingerprint": "1b0a47b27edb8aa3560a829a8e962e35513c12e512284ef1357ddfe53ec49eff",
       "source": "reserve",
@@ -2663,6 +2651,13 @@
       "source": "ai",
       "slot": 499283,
       "at": "2026-12-16T11:00:44.426Z"
+    },
+    {
+      "text": "Stepping away from the screen for ten minutes often solves what staring could not.",
+      "fingerprint": "2c61e54aa6c57c3143bca087aaed08ea723ec6a98dd6e2453b013edbc5570882",
+      "source": "ai",
+      "slot": 499284,
+      "at": "2026-12-16T12:00:30.666Z"
     }
   ],
   "used": [
@@ -5485,6 +5480,10 @@
     {
       "fingerprint": "ccfc0751f35c7ec0333ade4bf05780fa1e84543b6c5428e658474c72faf3f4f6",
       "at": "2026-12-16T11:00:44.426Z"
+    },
+    {
+      "fingerprint": "2c61e54aa6c57c3143bca087aaed08ea723ec6a98dd6e2453b013edbc5570882",
+      "at": "2026-12-16T12:00:30.666Z"
     }
   ]
 }
