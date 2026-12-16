@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T10:00:32.224Z",
+  "updatedAt": "2026-12-16T11:00:44.426Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Give yourself permission to close the laptop at the end of the day without guilt.",
-    "fingerprint": "1d6563a8df5f6c04da61ce19e5bef1d9b96269d34b29fa2fd433fa42d176280e",
+    "text": "Curiosity turns a frustrating error into something worth understanding.",
+    "fingerprint": "ccfc0751f35c7ec0333ade4bf05780fa1e84543b6c5428e658474c72faf3f4f6",
     "source": "ai",
-    "slot": 499282,
-    "at": "2026-12-16T10:00:32.224Z"
+    "slot": 499283,
+    "at": "2026-12-16T11:00:44.426Z"
   },
   "pending": [
-    {
-      "text": "Curiosity turns a frustrating error into something worth understanding.",
-      "fingerprint": "ccfc0751f35c7ec0333ade4bf05780fa1e84543b6c5428e658474c72faf3f4f6",
-      "source": "ai"
-    },
     {
       "text": "Stepping away from the screen for ten minutes often solves what staring could not.",
       "fingerprint": "2c61e54aa6c57c3143bca087aaed08ea723ec6a98dd6e2453b013edbc5570882",
@@ -1494,13 +1489,6 @@
   ],
   "recent": [
     {
-      "text": "Even a brief pause can prevent a costly shortcut. Take a breath before deciding what comes next.",
-      "fingerprint": "1acb6f9a97e7462ef2229749ed3405ae8eb46b7431bd8dcb52c1fa9c0197b2c0",
-      "source": "reserve",
-      "slot": 499115,
-      "at": "2026-12-09T11:00:32.135Z"
-    },
-    {
       "text": "Your worth is larger than the outcome of this attempt. Take one honest step now and let momentum meet you there.",
       "fingerprint": "1af3717dda2962466d2a8b2572248d352df4abf567ef6ee44e7c766e4d451776",
       "source": "reserve",
@@ -2668,6 +2656,13 @@
       "source": "ai",
       "slot": 499282,
       "at": "2026-12-16T10:00:32.224Z"
+    },
+    {
+      "text": "Curiosity turns a frustrating error into something worth understanding.",
+      "fingerprint": "ccfc0751f35c7ec0333ade4bf05780fa1e84543b6c5428e658474c72faf3f4f6",
+      "source": "ai",
+      "slot": 499283,
+      "at": "2026-12-16T11:00:44.426Z"
     }
   ],
   "used": [
@@ -5486,6 +5481,10 @@
     {
       "fingerprint": "1d6563a8df5f6c04da61ce19e5bef1d9b96269d34b29fa2fd433fa42d176280e",
       "at": "2026-12-16T10:00:32.224Z"
+    },
+    {
+      "fingerprint": "ccfc0751f35c7ec0333ade4bf05780fa1e84543b6c5428e658474c72faf3f4f6",
+      "at": "2026-12-16T11:00:44.426Z"
     }
   ]
 }
