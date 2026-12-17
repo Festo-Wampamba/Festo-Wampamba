@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-17T21:00:27.993Z",
+  "updatedAt": "2026-12-17T22:00:35.063Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "A quiet routine anchors your day when external priorities keep shifting.",
-    "fingerprint": "3571f6931cbc59a186faea80320211a5aadacd009de95861a1b5543e09d7f622",
+    "text": "Sometimes the bravest engineering choice is deleting code you worked hard to write.",
+    "fingerprint": "dae0f8994e388ef16bb47fcdfb0f4c2b50049974b1e83cdfb175a8a4e74206ea",
     "source": "ai",
-    "slot": 499317,
-    "at": "2026-12-17T21:00:27.993Z"
+    "slot": 499318,
+    "at": "2026-12-17T22:00:35.063Z"
   },
   "pending": [
-    {
-      "text": "Sometimes the bravest engineering choice is deleting code you worked hard to write.",
-      "fingerprint": "dae0f8994e388ef16bb47fcdfb0f4c2b50049974b1e83cdfb175a8a4e74206ea",
-      "source": "ai"
-    },
     {
       "text": "Slowing down to read the error message carefully saves more time than any shortcut ever will.",
       "fingerprint": "1ae3e9b7b3eaa1ec8d4024248f6ddd56205a29169d2f46af3020832666e5e598",
@@ -1319,13 +1314,6 @@
   ],
   "recent": [
     {
-      "text": "Make room for unscheduled time; that is usually where your most original ideas finally surface.",
-      "fingerprint": "69d2cb02b905033e45d010aa2bca1b5f004abe7890d56903dc57c4d6a61ff078",
-      "source": "ai",
-      "slot": 499150,
-      "at": "2026-12-10T22:00:28.267Z"
-    },
-    {
       "text": "The most useful code review comments are the ones that teach you why, not just what.",
       "fingerprint": "6bd13ad58d7cdf7a7035aa1e2a77491dcad96a5d737d6986eb68399a86a28fda",
       "source": "ai",
@@ -2493,6 +2481,13 @@
       "source": "ai",
       "slot": 499317,
       "at": "2026-12-17T21:00:27.993Z"
+    },
+    {
+      "text": "Sometimes the bravest engineering choice is deleting code you worked hard to write.",
+      "fingerprint": "dae0f8994e388ef16bb47fcdfb0f4c2b50049974b1e83cdfb175a8a4e74206ea",
+      "source": "ai",
+      "slot": 499318,
+      "at": "2026-12-17T22:00:35.063Z"
     }
   ],
   "used": [
@@ -5451,6 +5446,10 @@
     {
       "fingerprint": "3571f6931cbc59a186faea80320211a5aadacd009de95861a1b5543e09d7f622",
       "at": "2026-12-17T21:00:27.993Z"
+    },
+    {
+      "fingerprint": "dae0f8994e388ef16bb47fcdfb0f4c2b50049974b1e83cdfb175a8a4e74206ea",
+      "at": "2026-12-17T22:00:35.063Z"
     }
   ]
 }
