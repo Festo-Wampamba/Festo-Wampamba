@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-17T02:00:33.960Z",
+  "updatedAt": "2026-12-17T03:00:31.162Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Reliability is built through dozens of small promises kept to yourself and others.",
-    "fingerprint": "18826926f252a44ed680f50e88779b1a827628b97f203ba18bb3c223694734fb",
+    "text": "Resilience is not pretending things are fine; it is deciding how to move next.",
+    "fingerprint": "215e6920666ff04b5e66e291ba06c0918c47a297e2c1e1ffeb6b33ad40f24879",
     "source": "ai",
-    "slot": 499298,
-    "at": "2026-12-17T02:00:33.960Z"
+    "slot": 499299,
+    "at": "2026-12-17T03:00:31.162Z"
   },
   "pending": [
-    {
-      "text": "Resilience is not pretending things are fine; it is deciding how to move next.",
-      "fingerprint": "215e6920666ff04b5e66e291ba06c0918c47a297e2c1e1ffeb6b33ad40f24879",
-      "source": "ai"
-    },
     {
       "text": "Accepting that you will always be a beginner at something keeps your mind flexible.",
       "fingerprint": "cd5af2ffb148dddcc56c17f557bb9bbb8fc5a67575d238a5a2088f5ae688b49b",
@@ -1414,13 +1409,6 @@
   ],
   "recent": [
     {
-      "text": "Clarity tends to arrive after you start, not before. Use this hour to make tomorrow morning noticeably lighter.",
-      "fingerprint": "1bd97068989d497d5cec11fa7fa859bf514f33374f35774aecfdfcf89792f44b",
-      "source": "reserve",
-      "slot": 499131,
-      "at": "2026-12-10T03:00:28.885Z"
-    },
-    {
       "text": "Clarity tends to arrive after you start, not before. Let the next improvement be simple enough to repeat.",
       "fingerprint": "1be0f78e487d18b3fee6120923b24062a9496b4ba196aab5448609099f46a32b",
       "source": "reserve",
@@ -2588,6 +2576,13 @@
       "source": "ai",
       "slot": 499298,
       "at": "2026-12-17T02:00:33.960Z"
+    },
+    {
+      "text": "Resilience is not pretending things are fine; it is deciding how to move next.",
+      "fingerprint": "215e6920666ff04b5e66e291ba06c0918c47a297e2c1e1ffeb6b33ad40f24879",
+      "source": "ai",
+      "slot": 499299,
+      "at": "2026-12-17T03:00:31.162Z"
     }
   ],
   "used": [
@@ -5470,6 +5465,10 @@
     {
       "fingerprint": "18826926f252a44ed680f50e88779b1a827628b97f203ba18bb3c223694734fb",
       "at": "2026-12-17T02:00:33.960Z"
+    },
+    {
+      "fingerprint": "215e6920666ff04b5e66e291ba06c0918c47a297e2c1e1ffeb6b33ad40f24879",
+      "at": "2026-12-17T03:00:31.162Z"
     }
   ]
 }
