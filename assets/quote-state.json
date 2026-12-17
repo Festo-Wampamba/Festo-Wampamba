@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-17T06:00:25.665Z",
+  "updatedAt": "2026-12-17T07:00:31.009Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "You are allowed to close the laptop at five and trust that tomorrow's mind will handle the rest.",
-    "fingerprint": "6c309265d343c0b800e01a4db433bd8525ad72b179d991e423d45bbf2a8fc326",
+    "text": "Celebrate small breakthroughs; they are the fuel that keeps long projects alive.",
+    "fingerprint": "4eee5cfd0140f87e3dd88976620f1f195a703c82f28d7b0384a543f98dfeeda8",
     "source": "ai",
-    "slot": 499302,
-    "at": "2026-12-17T06:00:25.665Z"
+    "slot": 499303,
+    "at": "2026-12-17T07:00:31.009Z"
   },
   "pending": [
-    {
-      "text": "Celebrate small breakthroughs; they are the fuel that keeps long projects alive.",
-      "fingerprint": "4eee5cfd0140f87e3dd88976620f1f195a703c82f28d7b0384a543f98dfeeda8",
-      "source": "ai"
-    },
     {
       "text": "End your workday by writing down the very next step so tomorrow starts with momentum.",
       "fingerprint": "07770fc385d72ba9b3ca4ca11961dbcdf686418b04d4a5b37ab0def7ff5ab39a",
@@ -1394,13 +1389,6 @@
   ],
   "recent": [
     {
-      "text": "An honest mistake can become a valuable teacher. Create a little evidence that the next step is possible.",
-      "fingerprint": "1c2f30ac63ff023c1cfac673f72f982946ee2c41fee3c53c7868b96787fe84a2",
-      "source": "reserve",
-      "slot": 499135,
-      "at": "2026-12-10T07:00:22.260Z"
-    },
-    {
       "text": "A modest routine can support an ambitious season. Make room for an action your future self will appreciate.",
       "fingerprint": "1c300b8b7de9140799aa1d9a3190d7e7a4b4ad88978a94f6be92f9aad036f296",
       "source": "reserve",
@@ -2568,6 +2556,13 @@
       "source": "ai",
       "slot": 499302,
       "at": "2026-12-17T06:00:25.665Z"
+    },
+    {
+      "text": "Celebrate small breakthroughs; they are the fuel that keeps long projects alive.",
+      "fingerprint": "4eee5cfd0140f87e3dd88976620f1f195a703c82f28d7b0384a543f98dfeeda8",
+      "source": "ai",
+      "slot": 499303,
+      "at": "2026-12-17T07:00:31.009Z"
     }
   ],
   "used": [
@@ -5466,6 +5461,10 @@
     {
       "fingerprint": "6c309265d343c0b800e01a4db433bd8525ad72b179d991e423d45bbf2a8fc326",
       "at": "2026-12-17T06:00:25.665Z"
+    },
+    {
+      "fingerprint": "4eee5cfd0140f87e3dd88976620f1f195a703c82f28d7b0384a543f98dfeeda8",
+      "at": "2026-12-17T07:00:31.009Z"
     }
   ]
 }
