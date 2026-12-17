@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-17T20:00:34.229Z",
+  "updatedAt": "2026-12-17T21:00:27.993Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Honest reflection turns a rough sprint into better judgment for the next one.",
-    "fingerprint": "3f6fba4119a05c1dc7f5c79fbbf549fcc3bfb001be175b434633b26ece52d34a",
+    "text": "A quiet routine anchors your day when external priorities keep shifting.",
+    "fingerprint": "3571f6931cbc59a186faea80320211a5aadacd009de95861a1b5543e09d7f622",
     "source": "ai",
-    "slot": 499316,
-    "at": "2026-12-17T20:00:34.229Z"
+    "slot": 499317,
+    "at": "2026-12-17T21:00:27.993Z"
   },
   "pending": [
-    {
-      "text": "A quiet routine anchors your day when external priorities keep shifting.",
-      "fingerprint": "3571f6931cbc59a186faea80320211a5aadacd009de95861a1b5543e09d7f622",
-      "source": "ai"
-    },
     {
       "text": "Sometimes the bravest engineering choice is deleting code you worked hard to write.",
       "fingerprint": "dae0f8994e388ef16bb47fcdfb0f4c2b50049974b1e83cdfb175a8a4e74206ea",
@@ -1324,13 +1319,6 @@
   ],
   "recent": [
     {
-      "text": "When your mind feels noisy, write down the next physical step and let the rest wait its turn.",
-      "fingerprint": "69bf1ffec85a9de8e27771ad45b322f5e5938b8e9d1270623a715c682caa2daf",
-      "source": "ai",
-      "slot": 499149,
-      "at": "2026-12-10T21:00:27.167Z"
-    },
-    {
       "text": "Make room for unscheduled time; that is usually where your most original ideas finally surface.",
       "fingerprint": "69d2cb02b905033e45d010aa2bca1b5f004abe7890d56903dc57c4d6a61ff078",
       "source": "ai",
@@ -2498,6 +2486,13 @@
       "source": "ai",
       "slot": 499316,
       "at": "2026-12-17T20:00:34.229Z"
+    },
+    {
+      "text": "A quiet routine anchors your day when external priorities keep shifting.",
+      "fingerprint": "3571f6931cbc59a186faea80320211a5aadacd009de95861a1b5543e09d7f622",
+      "source": "ai",
+      "slot": 499317,
+      "at": "2026-12-17T21:00:27.993Z"
     }
   ],
   "used": [
@@ -5452,6 +5447,10 @@
     {
       "fingerprint": "3f6fba4119a05c1dc7f5c79fbbf549fcc3bfb001be175b434633b26ece52d34a",
       "at": "2026-12-17T20:00:34.229Z"
+    },
+    {
+      "fingerprint": "3571f6931cbc59a186faea80320211a5aadacd009de95861a1b5543e09d7f622",
+      "at": "2026-12-17T21:00:27.993Z"
     }
   ]
 }
