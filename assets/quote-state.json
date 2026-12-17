@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-17T04:00:29.025Z",
+  "updatedAt": "2026-12-17T05:00:28.092Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Accepting that you will always be a beginner at something keeps your mind flexible.",
-    "fingerprint": "cd5af2ffb148dddcc56c17f557bb9bbb8fc5a67575d238a5a2088f5ae688b49b",
+    "text": "A rough draft gives you something concrete to improve instead of an empty page.",
+    "fingerprint": "ffb94eb5a9821cfd8beeb481575b6091e54c2479b5442dd46d9b0f23c3a18d24",
     "source": "ai",
-    "slot": 499300,
-    "at": "2026-12-17T04:00:29.025Z"
+    "slot": 499301,
+    "at": "2026-12-17T05:00:28.092Z"
   },
   "pending": [
-    {
-      "text": "A rough draft gives you something concrete to improve instead of an empty page.",
-      "fingerprint": "ffb94eb5a9821cfd8beeb481575b6091e54c2479b5442dd46d9b0f23c3a18d24",
-      "source": "ai"
-    },
     {
       "text": "You are allowed to close the laptop at five and trust that tomorrow's mind will handle the rest.",
       "fingerprint": "6c309265d343c0b800e01a4db433bd8525ad72b179d991e423d45bbf2a8fc326",
@@ -1404,13 +1399,6 @@
   ],
   "recent": [
     {
-      "text": "Confidence follows repeated follow-through more reliably than praise. Set down the comparison long enough to hear your own priorities.",
-      "fingerprint": "1bfd8098aff6ce78334017a7d662b48c249870ee6dd090959478b9573962544e",
-      "source": "reserve",
-      "slot": 499133,
-      "at": "2026-12-10T05:00:34.982Z"
-    },
-    {
       "text": "Your pace can be gentle and your direction can be clear. Find a pace that leaves room for both effort and living.",
       "fingerprint": "1c14630a13c3e5d573270fb77222c0463e921e36311c0370fc7e1283986b6060",
       "source": "reserve",
@@ -2578,6 +2566,13 @@
       "source": "ai",
       "slot": 499300,
       "at": "2026-12-17T04:00:29.025Z"
+    },
+    {
+      "text": "A rough draft gives you something concrete to improve instead of an empty page.",
+      "fingerprint": "ffb94eb5a9821cfd8beeb481575b6091e54c2479b5442dd46d9b0f23c3a18d24",
+      "source": "ai",
+      "slot": 499301,
+      "at": "2026-12-17T05:00:28.092Z"
     }
   ],
   "used": [
@@ -5468,6 +5463,10 @@
     {
       "fingerprint": "cd5af2ffb148dddcc56c17f557bb9bbb8fc5a67575d238a5a2088f5ae688b49b",
       "at": "2026-12-17T04:00:29.025Z"
+    },
+    {
+      "fingerprint": "ffb94eb5a9821cfd8beeb481575b6091e54c2479b5442dd46d9b0f23c3a18d24",
+      "at": "2026-12-17T05:00:28.092Z"
     }
   ]
 }
