@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-17T18:00:22.254Z",
+  "updatedAt": "2026-12-17T19:00:36.508Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Trust the slow accumulation of daily effort even when results take time to appear.",
-    "fingerprint": "3ec5a13fbb998d820b24fcf578e58993c3a622fe477627808e3031e5b7cd3ad6",
+    "text": "Protecting your attention is an act of self-respect in a world designed to fragment it.",
+    "fingerprint": "dbf0a197a0417225abf8a47fcb5f901c7b76d5a0d0db1b1a0a09c50d79085749",
     "source": "ai",
-    "slot": 499314,
-    "at": "2026-12-17T18:00:22.254Z"
+    "slot": 499315,
+    "at": "2026-12-17T19:00:36.508Z"
   },
   "pending": [
-    {
-      "text": "Protecting your attention is an act of self-respect in a world designed to fragment it.",
-      "fingerprint": "dbf0a197a0417225abf8a47fcb5f901c7b76d5a0d0db1b1a0a09c50d79085749",
-      "source": "ai"
-    },
     {
       "text": "Honest reflection turns a rough sprint into better judgment for the next one.",
       "fingerprint": "3f6fba4119a05c1dc7f5c79fbbf549fcc3bfb001be175b434633b26ece52d34a",
@@ -1334,13 +1329,6 @@
   ],
   "recent": [
     {
-      "text": "Do not confuse constant motion with meaningful progress; sometimes the wisest move is to sit and think.",
-      "fingerprint": "9418bcc089da461c554b926ddee82db17fc69bfccebacfa9e1c8f014b94e953c",
-      "source": "ai",
-      "slot": 499147,
-      "at": "2026-12-10T19:00:37.957Z"
-    },
-    {
       "text": "Discipline is mostly about making the right next choice slightly easier than the distraction.",
       "fingerprint": "fbcc12c2aa3b476871553915e982027a14961b08656ebfc3aa1563784c5a99e0",
       "source": "ai",
@@ -2508,6 +2496,13 @@
       "source": "ai",
       "slot": 499314,
       "at": "2026-12-17T18:00:22.254Z"
+    },
+    {
+      "text": "Protecting your attention is an act of self-respect in a world designed to fragment it.",
+      "fingerprint": "dbf0a197a0417225abf8a47fcb5f901c7b76d5a0d0db1b1a0a09c50d79085749",
+      "source": "ai",
+      "slot": 499315,
+      "at": "2026-12-17T19:00:36.508Z"
     }
   ],
   "used": [
@@ -5454,6 +5449,10 @@
     {
       "fingerprint": "3ec5a13fbb998d820b24fcf578e58993c3a622fe477627808e3031e5b7cd3ad6",
       "at": "2026-12-17T18:00:22.254Z"
+    },
+    {
+      "fingerprint": "dbf0a197a0417225abf8a47fcb5f901c7b76d5a0d0db1b1a0a09c50d79085749",
+      "at": "2026-12-17T19:00:36.508Z"
     }
   ]
 }
