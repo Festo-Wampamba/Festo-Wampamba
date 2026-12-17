@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-16T23:00:28.655Z",
+  "updatedAt": "2026-12-17T00:00:41.280Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "A missed deadline is feedback about estimation, not a verdict on your worth.",
-    "fingerprint": "9e17991d9580e5029439a985fe822f73882445eb9de59823e51b15c50699febd",
+    "text": "Ask yourself what would make today feel complete, and let everything else be optional.",
+    "fingerprint": "271525c07205c5c8c326a8399a028e5d753e88fd146992da1a0e7d51c8b25e56",
     "source": "ai",
-    "slot": 499295,
-    "at": "2026-12-16T23:00:28.655Z"
+    "slot": 499296,
+    "at": "2026-12-17T00:00:41.280Z"
   },
   "pending": [
-    {
-      "text": "Ask yourself what would make today feel complete, and let everything else be optional.",
-      "fingerprint": "271525c07205c5c8c326a8399a028e5d753e88fd146992da1a0e7d51c8b25e56",
-      "source": "ai"
-    },
     {
       "text": "Setbacks test your foundation, and they also show you where to reinforce it.",
       "fingerprint": "d5bd4131154764a97fc28a728941725eeb6cf0f38fb6318be83f7f5b161a5fe6",
@@ -1429,13 +1424,6 @@
   ],
   "recent": [
     {
-      "text": "A strong foundation is often built far from the spotlight. Leave room to refine your work once the first shape exists.",
-      "fingerprint": "1bbf760c48debeb0165204d31edea479a2c53405c77517a326c6e107f7d027e4",
-      "source": "reserve",
-      "slot": 499128,
-      "at": "2026-12-10T00:00:29.612Z"
-    },
-    {
       "text": "You can begin again without beginning from nothing. Choose clarity over speed whenever the two pull apart.",
       "fingerprint": "1bc5a6c0181b9e6c5edf387f3271fad7b20c6f366baab897d66ee295d21dba7c",
       "source": "reserve",
@@ -2603,6 +2591,13 @@
       "source": "ai",
       "slot": 499295,
       "at": "2026-12-16T23:00:28.655Z"
+    },
+    {
+      "text": "Ask yourself what would make today feel complete, and let everything else be optional.",
+      "fingerprint": "271525c07205c5c8c326a8399a028e5d753e88fd146992da1a0e7d51c8b25e56",
+      "source": "ai",
+      "slot": 499296,
+      "at": "2026-12-17T00:00:41.280Z"
     }
   ],
   "used": [
@@ -5473,6 +5468,10 @@
     {
       "fingerprint": "9e17991d9580e5029439a985fe822f73882445eb9de59823e51b15c50699febd",
       "at": "2026-12-16T23:00:28.655Z"
+    },
+    {
+      "fingerprint": "271525c07205c5c8c326a8399a028e5d753e88fd146992da1a0e7d51c8b25e56",
+      "at": "2026-12-17T00:00:41.280Z"
     }
   ]
 }
