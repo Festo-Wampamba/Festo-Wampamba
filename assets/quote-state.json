@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-17T03:00:31.162Z",
+  "updatedAt": "2026-12-17T04:00:29.025Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Resilience is not pretending things are fine; it is deciding how to move next.",
-    "fingerprint": "215e6920666ff04b5e66e291ba06c0918c47a297e2c1e1ffeb6b33ad40f24879",
+    "text": "Accepting that you will always be a beginner at something keeps your mind flexible.",
+    "fingerprint": "cd5af2ffb148dddcc56c17f557bb9bbb8fc5a67575d238a5a2088f5ae688b49b",
     "source": "ai",
-    "slot": 499299,
-    "at": "2026-12-17T03:00:31.162Z"
+    "slot": 499300,
+    "at": "2026-12-17T04:00:29.025Z"
   },
   "pending": [
-    {
-      "text": "Accepting that you will always be a beginner at something keeps your mind flexible.",
-      "fingerprint": "cd5af2ffb148dddcc56c17f557bb9bbb8fc5a67575d238a5a2088f5ae688b49b",
-      "source": "ai"
-    },
     {
       "text": "A rough draft gives you something concrete to improve instead of an empty page.",
       "fingerprint": "ffb94eb5a9821cfd8beeb481575b6091e54c2479b5442dd46d9b0f23c3a18d24",
@@ -1409,13 +1404,6 @@
   ],
   "recent": [
     {
-      "text": "Clarity tends to arrive after you start, not before. Let the next improvement be simple enough to repeat.",
-      "fingerprint": "1be0f78e487d18b3fee6120923b24062a9496b4ba196aab5448609099f46a32b",
-      "source": "reserve",
-      "slot": 499132,
-      "at": "2026-12-10T04:00:22.217Z"
-    },
-    {
       "text": "Confidence follows repeated follow-through more reliably than praise. Set down the comparison long enough to hear your own priorities.",
       "fingerprint": "1bfd8098aff6ce78334017a7d662b48c249870ee6dd090959478b9573962544e",
       "source": "reserve",
@@ -2583,6 +2571,13 @@
       "source": "ai",
       "slot": 499299,
       "at": "2026-12-17T03:00:31.162Z"
+    },
+    {
+      "text": "Accepting that you will always be a beginner at something keeps your mind flexible.",
+      "fingerprint": "cd5af2ffb148dddcc56c17f557bb9bbb8fc5a67575d238a5a2088f5ae688b49b",
+      "source": "ai",
+      "slot": 499300,
+      "at": "2026-12-17T04:00:29.025Z"
     }
   ],
   "used": [
@@ -5469,6 +5464,10 @@
     {
       "fingerprint": "215e6920666ff04b5e66e291ba06c0918c47a297e2c1e1ffeb6b33ad40f24879",
       "at": "2026-12-17T03:00:31.162Z"
+    },
+    {
+      "fingerprint": "cd5af2ffb148dddcc56c17f557bb9bbb8fc5a67575d238a5a2088f5ae688b49b",
+      "at": "2026-12-17T04:00:29.025Z"
     }
   ]
 }
