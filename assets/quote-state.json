@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-17T15:00:25.852Z",
+  "updatedAt": "2026-12-17T16:00:29.145Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Deep focus starts with saying no to three good ideas so you can finish one meaningful thing.",
-    "fingerprint": "61d7e1d2159533fa8ef89afa79b7ba999699103f6e4e29ad0c708d6339dfce14",
+    "text": "Ask one honest question when you feel stuck instead of pretending you already have the answer.",
+    "fingerprint": "31982e301130c555b1a9abec355b3048eac00872356c5e93995218424a5cece8",
     "source": "ai",
-    "slot": 499311,
-    "at": "2026-12-17T15:00:25.852Z"
+    "slot": 499312,
+    "at": "2026-12-17T16:00:29.145Z"
   },
   "pending": [
-    {
-      "text": "Ask one honest question when you feel stuck instead of pretending you already have the answer.",
-      "fingerprint": "31982e301130c555b1a9abec355b3048eac00872356c5e93995218424a5cece8",
-      "source": "ai"
-    },
     {
       "text": "Mistakes made in public feel heavy, yet they rarely define you as long as you fear.",
       "fingerprint": "b377f558ca1730fd1fb53797dbde2b2e764711e9deb1e354e6de24a5cc4e9b2e",
@@ -1349,13 +1344,6 @@
   ],
   "recent": [
     {
-      "text": "A clear intention grows stronger through a simple routine. Take the time to understand before you rush to prove yourself.",
-      "fingerprint": "1ca11c86b274cd4893e223c8dccb0054d55139501d657956cf9510321f98c1ad",
-      "source": "reserve",
-      "slot": 499144,
-      "at": "2026-12-10T16:00:27.805Z"
-    },
-    {
       "text": "Simple systems endure long after bursts of willpower fade. Leave one small part of the situation better than you found it.",
       "fingerprint": "1ca4d461358ac59aa455cdac732b8fa74d064727f6a4279f0c1e3a49de684bff",
       "source": "reserve",
@@ -2523,6 +2511,13 @@
       "source": "ai",
       "slot": 499311,
       "at": "2026-12-17T15:00:25.852Z"
+    },
+    {
+      "text": "Ask one honest question when you feel stuck instead of pretending you already have the answer.",
+      "fingerprint": "31982e301130c555b1a9abec355b3048eac00872356c5e93995218424a5cece8",
+      "source": "ai",
+      "slot": 499312,
+      "at": "2026-12-17T16:00:29.145Z"
     }
   ],
   "used": [
@@ -5457,6 +5452,10 @@
     {
       "fingerprint": "61d7e1d2159533fa8ef89afa79b7ba999699103f6e4e29ad0c708d6339dfce14",
       "at": "2026-12-17T15:00:25.852Z"
+    },
+    {
+      "fingerprint": "31982e301130c555b1a9abec355b3048eac00872356c5e93995218424a5cece8",
+      "at": "2026-12-17T16:00:29.145Z"
     }
   ]
 }
