@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-17T19:00:36.508Z",
+  "updatedAt": "2026-12-17T20:00:34.229Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Protecting your attention is an act of self-respect in a world designed to fragment it.",
-    "fingerprint": "dbf0a197a0417225abf8a47fcb5f901c7b76d5a0d0db1b1a0a09c50d79085749",
+    "text": "Honest reflection turns a rough sprint into better judgment for the next one.",
+    "fingerprint": "3f6fba4119a05c1dc7f5c79fbbf549fcc3bfb001be175b434633b26ece52d34a",
     "source": "ai",
-    "slot": 499315,
-    "at": "2026-12-17T19:00:36.508Z"
+    "slot": 499316,
+    "at": "2026-12-17T20:00:34.229Z"
   },
   "pending": [
-    {
-      "text": "Honest reflection turns a rough sprint into better judgment for the next one.",
-      "fingerprint": "3f6fba4119a05c1dc7f5c79fbbf549fcc3bfb001be175b434633b26ece52d34a",
-      "source": "ai"
-    },
     {
       "text": "A quiet routine anchors your day when external priorities keep shifting.",
       "fingerprint": "3571f6931cbc59a186faea80320211a5aadacd009de95861a1b5543e09d7f622",
@@ -1329,13 +1324,6 @@
   ],
   "recent": [
     {
-      "text": "Discipline is mostly about making the right next choice slightly easier than the distraction.",
-      "fingerprint": "fbcc12c2aa3b476871553915e982027a14961b08656ebfc3aa1563784c5a99e0",
-      "source": "ai",
-      "slot": 499148,
-      "at": "2026-12-10T20:00:29.201Z"
-    },
-    {
       "text": "When your mind feels noisy, write down the next physical step and let the rest wait its turn.",
       "fingerprint": "69bf1ffec85a9de8e27771ad45b322f5e5938b8e9d1270623a715c682caa2daf",
       "source": "ai",
@@ -2503,6 +2491,13 @@
       "source": "ai",
       "slot": 499315,
       "at": "2026-12-17T19:00:36.508Z"
+    },
+    {
+      "text": "Honest reflection turns a rough sprint into better judgment for the next one.",
+      "fingerprint": "3f6fba4119a05c1dc7f5c79fbbf549fcc3bfb001be175b434633b26ece52d34a",
+      "source": "ai",
+      "slot": 499316,
+      "at": "2026-12-17T20:00:34.229Z"
     }
   ],
   "used": [
@@ -5453,6 +5448,10 @@
     {
       "fingerprint": "dbf0a197a0417225abf8a47fcb5f901c7b76d5a0d0db1b1a0a09c50d79085749",
       "at": "2026-12-17T19:00:36.508Z"
+    },
+    {
+      "fingerprint": "3f6fba4119a05c1dc7f5c79fbbf549fcc3bfb001be175b434633b26ece52d34a",
+      "at": "2026-12-17T20:00:34.229Z"
     }
   ]
 }
