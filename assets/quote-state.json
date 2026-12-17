@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-17T00:00:41.280Z",
+  "updatedAt": "2026-12-17T01:00:30.714Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Ask yourself what would make today feel complete, and let everything else be optional.",
-    "fingerprint": "271525c07205c5c8c326a8399a028e5d753e88fd146992da1a0e7d51c8b25e56",
+    "text": "Setbacks test your foundation, and they also show you where to reinforce it.",
+    "fingerprint": "d5bd4131154764a97fc28a728941725eeb6cf0f38fb6318be83f7f5b161a5fe6",
     "source": "ai",
-    "slot": 499296,
-    "at": "2026-12-17T00:00:41.280Z"
+    "slot": 499297,
+    "at": "2026-12-17T01:00:30.714Z"
   },
   "pending": [
-    {
-      "text": "Setbacks test your foundation, and they also show you where to reinforce it.",
-      "fingerprint": "d5bd4131154764a97fc28a728941725eeb6cf0f38fb6318be83f7f5b161a5fe6",
-      "source": "ai"
-    },
     {
       "text": "Reliability is built through dozens of small promises kept to yourself and others.",
       "fingerprint": "18826926f252a44ed680f50e88779b1a827628b97f203ba18bb3c223694734fb",
@@ -1424,13 +1419,6 @@
   ],
   "recent": [
     {
-      "text": "You can begin again without beginning from nothing. Choose clarity over speed whenever the two pull apart.",
-      "fingerprint": "1bc5a6c0181b9e6c5edf387f3271fad7b20c6f366baab897d66ee295d21dba7c",
-      "source": "reserve",
-      "slot": 499129,
-      "at": "2026-12-10T01:00:31.129Z"
-    },
-    {
       "text": "The work you repeat is shaping the person you become. Trust the compound effect of thoughtful work done regularly.",
       "fingerprint": "1bc5b893d52e32b58dae69844868ec175f8339bcf58ea7314b540fffe6aecb74",
       "source": "reserve",
@@ -2598,6 +2586,13 @@
       "source": "ai",
       "slot": 499296,
       "at": "2026-12-17T00:00:41.280Z"
+    },
+    {
+      "text": "Setbacks test your foundation, and they also show you where to reinforce it.",
+      "fingerprint": "d5bd4131154764a97fc28a728941725eeb6cf0f38fb6318be83f7f5b161a5fe6",
+      "source": "ai",
+      "slot": 499297,
+      "at": "2026-12-17T01:00:30.714Z"
     }
   ],
   "used": [
@@ -5472,6 +5467,10 @@
     {
       "fingerprint": "271525c07205c5c8c326a8399a028e5d753e88fd146992da1a0e7d51c8b25e56",
       "at": "2026-12-17T00:00:41.280Z"
+    },
+    {
+      "fingerprint": "d5bd4131154764a97fc28a728941725eeb6cf0f38fb6318be83f7f5b161a5fe6",
+      "at": "2026-12-17T01:00:30.714Z"
     }
   ]
 }
