@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-17T11:00:29.690Z",
+  "updatedAt": "2026-12-17T12:00:31.692Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "When a plan breaks down, treat the outcome as data rather than a personal failure.",
-    "fingerprint": "222323b24d504ba87620038829b1eae2e72e87147b73c635279415231d70fb7d",
+    "text": "When a plan falls apart, treat it as new data rather than a personal failure.",
+    "fingerprint": "57a131471cde282fe8e141aff3e3481ac8cb4b1da1de9dd8095527a0aceadbf0",
     "source": "ai",
-    "slot": 499307,
-    "at": "2026-12-17T11:00:29.690Z"
+    "slot": 499308,
+    "at": "2026-12-17T12:00:31.692Z"
   },
   "pending": [
-    {
-      "text": "When a plan falls apart, treat it as new data rather than a personal failure.",
-      "fingerprint": "57a131471cde282fe8e141aff3e3481ac8cb4b1da1de9dd8095527a0aceadbf0",
-      "source": "ai"
-    },
     {
       "text": "Discipline means choosing what matters most even when the novelty wears off.",
       "fingerprint": "99b67cb9a073a82a3fc4b7ce658cb65d6a8f91fc96f6a0b6e50b858c81ffdd0b",
@@ -1369,13 +1364,6 @@
   ],
   "recent": [
     {
-      "text": "A small action can give a large intention somewhere to begin. Give yourself permission to make a thoughtful first attempt.",
-      "fingerprint": "1c790970fdb407d50a68ba70f747ce3ea5f7b533ef8527121c06c3fb49bc987c",
-      "source": "reserve",
-      "slot": 499140,
-      "at": "2026-12-10T12:00:22.018Z"
-    },
-    {
       "text": "You can respect the challenge without surrendering to it. Remember that an ordinary day can hold a meaningful choice.",
       "fingerprint": "1c8b451391215862cdcbc79b9cd5221fa7ea8d7771f3829de8e4c5dadee42fe9",
       "source": "reserve",
@@ -2543,6 +2531,13 @@
       "source": "ai",
       "slot": 499307,
       "at": "2026-12-17T11:00:29.690Z"
+    },
+    {
+      "text": "When a plan falls apart, treat it as new data rather than a personal failure.",
+      "fingerprint": "57a131471cde282fe8e141aff3e3481ac8cb4b1da1de9dd8095527a0aceadbf0",
+      "source": "ai",
+      "slot": 499308,
+      "at": "2026-12-17T12:00:31.692Z"
     }
   ],
   "used": [
@@ -5461,6 +5456,10 @@
     {
       "fingerprint": "222323b24d504ba87620038829b1eae2e72e87147b73c635279415231d70fb7d",
       "at": "2026-12-17T11:00:29.690Z"
+    },
+    {
+      "fingerprint": "57a131471cde282fe8e141aff3e3481ac8cb4b1da1de9dd8095527a0aceadbf0",
+      "at": "2026-12-17T12:00:31.692Z"
     }
   ]
 }
