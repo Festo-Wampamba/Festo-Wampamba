@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-17T14:00:33.259Z",
+  "updatedAt": "2026-12-17T15:00:25.852Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Saying no to a low-value request creates room for the work you truly care about.",
-    "fingerprint": "6b9637cbc5f89d9fae5d3e83c685b70b5a314bf21cc35e165899d590b47d8146",
+    "text": "Deep focus starts with saying no to three good ideas so you can finish one meaningful thing.",
+    "fingerprint": "61d7e1d2159533fa8ef89afa79b7ba999699103f6e4e29ad0c708d6339dfce14",
     "source": "ai",
-    "slot": 499310,
-    "at": "2026-12-17T14:00:33.259Z"
+    "slot": 499311,
+    "at": "2026-12-17T15:00:25.852Z"
   },
   "pending": [
-    {
-      "text": "Deep focus starts with saying no to three good ideas so you can finish one meaningful thing.",
-      "fingerprint": "61d7e1d2159533fa8ef89afa79b7ba999699103f6e4e29ad0c708d6339dfce14",
-      "source": "ai"
-    },
     {
       "text": "Ask one honest question when you feel stuck instead of pretending you already have the answer.",
       "fingerprint": "31982e301130c555b1a9abec355b3048eac00872356c5e93995218424a5cece8",
@@ -1354,13 +1349,6 @@
   ],
   "recent": [
     {
-      "text": "Patience gives your effort room to become visible. Set down the comparison long enough to hear your own priorities.",
-      "fingerprint": "1c95d739d09862d6a97615842bd68510151b3d9e5f6cc071950d46a7d6cc4477",
-      "source": "reserve",
-      "slot": 499143,
-      "at": "2026-12-10T15:00:36.190Z"
-    },
-    {
       "text": "A clear intention grows stronger through a simple routine. Take the time to understand before you rush to prove yourself.",
       "fingerprint": "1ca11c86b274cd4893e223c8dccb0054d55139501d657956cf9510321f98c1ad",
       "source": "reserve",
@@ -2528,6 +2516,13 @@
       "source": "ai",
       "slot": 499310,
       "at": "2026-12-17T14:00:33.259Z"
+    },
+    {
+      "text": "Deep focus starts with saying no to three good ideas so you can finish one meaningful thing.",
+      "fingerprint": "61d7e1d2159533fa8ef89afa79b7ba999699103f6e4e29ad0c708d6339dfce14",
+      "source": "ai",
+      "slot": 499311,
+      "at": "2026-12-17T15:00:25.852Z"
     }
   ],
   "used": [
@@ -5458,6 +5453,10 @@
     {
       "fingerprint": "6b9637cbc5f89d9fae5d3e83c685b70b5a314bf21cc35e165899d590b47d8146",
       "at": "2026-12-17T14:00:33.259Z"
+    },
+    {
+      "fingerprint": "61d7e1d2159533fa8ef89afa79b7ba999699103f6e4e29ad0c708d6339dfce14",
+      "at": "2026-12-17T15:00:25.852Z"
     }
   ]
 }
