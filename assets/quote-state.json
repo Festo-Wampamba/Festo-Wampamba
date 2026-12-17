@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-17T09:00:25.581Z",
+  "updatedAt": "2026-12-17T10:00:26.484Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "A quiet reset after a hard afternoon can save the rest of your week.",
-    "fingerprint": "b355b6b7e62f8abc4852877edcf41f26dfe9a8c3147c687cdccc96f184d50ad9",
+    "text": "Refining a core skill daily is more reliable than chasing every new trend.",
+    "fingerprint": "46a090f58be7aaf963a710d6fc8ea0c63e86d8d5ee7bf845a1027da064f63719",
     "source": "ai",
-    "slot": 499305,
-    "at": "2026-12-17T09:00:25.581Z"
+    "slot": 499306,
+    "at": "2026-12-17T10:00:26.484Z"
   },
   "pending": [
-    {
-      "text": "Refining a core skill daily is more reliable than chasing every new trend.",
-      "fingerprint": "46a090f58be7aaf963a710d6fc8ea0c63e86d8d5ee7bf845a1027da064f63719",
-      "source": "ai"
-    },
     {
       "text": "When a plan breaks down, treat the outcome as data rather than a personal failure.",
       "fingerprint": "222323b24d504ba87620038829b1eae2e72e87147b73c635279415231d70fb7d",
@@ -1379,13 +1374,6 @@
   ],
   "recent": [
     {
-      "text": "Good habits rarely look dramatic while they are forming. Honor the limits that keep your curiosity alive.",
-      "fingerprint": "1c565c194d8f1201cd9615344021efe2e3cf408743aada5e9ac497ffebf11889",
-      "source": "reserve",
-      "slot": 499138,
-      "at": "2026-12-10T10:00:29.913Z"
-    },
-    {
       "text": "A slower week can still move the important work forward. Create a little evidence that the next step is possible.",
       "fingerprint": "1c6132656e1d672176a91e0ab066c9d51bba8b7ce9e2d6c143971ce367d60942",
       "source": "reserve",
@@ -2553,6 +2541,13 @@
       "source": "ai",
       "slot": 499305,
       "at": "2026-12-17T09:00:25.581Z"
+    },
+    {
+      "text": "Refining a core skill daily is more reliable than chasing every new trend.",
+      "fingerprint": "46a090f58be7aaf963a710d6fc8ea0c63e86d8d5ee7bf845a1027da064f63719",
+      "source": "ai",
+      "slot": 499306,
+      "at": "2026-12-17T10:00:26.484Z"
     }
   ],
   "used": [
@@ -5463,6 +5458,10 @@
     {
       "fingerprint": "b355b6b7e62f8abc4852877edcf41f26dfe9a8c3147c687cdccc96f184d50ad9",
       "at": "2026-12-17T09:00:25.581Z"
+    },
+    {
+      "fingerprint": "46a090f58be7aaf963a710d6fc8ea0c63e86d8d5ee7bf845a1027da064f63719",
+      "at": "2026-12-17T10:00:26.484Z"
     }
   ]
 }
