@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-18T18:00:34.108Z",
+  "updatedAt": "2026-12-18T19:00:34.616Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "When a problem resists you, narrow the scope until you find something you can test today.",
-    "fingerprint": "f7be1f684daece3df955d2735857f53aa203ac5bfb72a0900dcf906fba2b569f",
+    "text": "A healthy pace lets you care about your craft without burning through your life.",
+    "fingerprint": "e7eb049c62275ab78250d4310190d8421e93ac114748b73eaec8846bea70a2f0",
     "source": "ai",
-    "slot": 499338,
-    "at": "2026-12-18T18:00:34.108Z"
+    "slot": 499339,
+    "at": "2026-12-18T19:00:34.616Z"
   },
   "pending": [
-    {
-      "text": "A healthy pace lets you care about your craft without burning through your life.",
-      "fingerprint": "e7eb049c62275ab78250d4310190d8421e93ac114748b73eaec8846bea70a2f0",
-      "source": "ai"
-    },
     {
       "text": "Slow down enough to read the full error message before guessing at a fix.",
       "fingerprint": "c7ffc25ce5d0e8b7c0c6fa479f83c8f788a460079a9411b017720a07aa55cd30",
@@ -1214,13 +1209,6 @@
   ],
   "recent": [
     {
-      "text": "Consistency beats intensity when you are trying to master a skill that takes years.",
-      "fingerprint": "7e6c18d84ca769cfdb1158c9ae067c30ac9716631b0b392baaff727d828be759",
-      "source": "ai",
-      "slot": 499171,
-      "at": "2026-12-11T19:00:31.561Z"
-    },
-    {
       "text": "You can care deeply about your craft without letting it consume every quiet hour of your evening.",
       "fingerprint": "a8ccd8c23c2bcd913c2c755b32c4f9d82778e363b63a19f4ba2936a3ce8a0f45",
       "source": "ai",
@@ -2388,6 +2376,13 @@
       "source": "ai",
       "slot": 499338,
       "at": "2026-12-18T18:00:34.108Z"
+    },
+    {
+      "text": "A healthy pace lets you care about your craft without burning through your life.",
+      "fingerprint": "e7eb049c62275ab78250d4310190d8421e93ac114748b73eaec8846bea70a2f0",
+      "source": "ai",
+      "slot": 499339,
+      "at": "2026-12-18T19:00:34.616Z"
     }
   ],
   "used": [
@@ -5430,6 +5425,10 @@
     {
       "fingerprint": "f7be1f684daece3df955d2735857f53aa203ac5bfb72a0900dcf906fba2b569f",
       "at": "2026-12-18T18:00:34.108Z"
+    },
+    {
+      "fingerprint": "e7eb049c62275ab78250d4310190d8421e93ac114748b73eaec8846bea70a2f0",
+      "at": "2026-12-18T19:00:34.616Z"
     }
   ]
 }
