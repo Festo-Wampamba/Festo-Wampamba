@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-18T22:00:42.902Z",
+  "updatedAt": "2026-12-18T23:00:33.511Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "You learn faster by shipping a modest project than by reading five more tutorials.",
-    "fingerprint": "d78ccadd264a1d1d79960687d90c3a76d2d9f977a88acf4f60febea6f3717101",
+    "text": "A notebook beside your desk can catch fleeting ideas before they derail your focus.",
+    "fingerprint": "630f984ab0d3d1eecc73afa34396d2a358d1ce151d530a701845cd2a54f83ab2",
     "source": "ai",
-    "slot": 499342,
-    "at": "2026-12-18T22:00:42.902Z"
+    "slot": 499343,
+    "at": "2026-12-18T23:00:33.511Z"
   },
   "pending": [
-    {
-      "text": "A notebook beside your desk can catch fleeting ideas before they derail your focus.",
-      "fingerprint": "630f984ab0d3d1eecc73afa34396d2a358d1ce151d530a701845cd2a54f83ab2",
-      "source": "ai"
-    },
     {
       "text": "Purpose does not have to be loud; it just needs to keep you showing up.",
       "fingerprint": "b29f317388e0fb68c1ad6e52025e5ac333b83ebc71325f173bd0b487b8cc4ddb",
@@ -1194,13 +1189,6 @@
   ],
   "recent": [
     {
-      "text": "Keep a simple log of completed tasks so you can see how much ground you actually covered.",
-      "fingerprint": "db19a4067443d7de5e14b8fec6525776fa4dddc59747b276fa265e9d74a65742",
-      "source": "ai",
-      "slot": 499175,
-      "at": "2026-12-11T23:00:29.771Z"
-    },
-    {
       "text": "When everything feels urgent, pick one thing that reduces tomorrow's friction.",
       "fingerprint": "466e2d199ec7871587af58295884b6cbbec6cf3d5cccb6dd4f459f63154d8217",
       "source": "ai",
@@ -2368,6 +2356,13 @@
       "source": "ai",
       "slot": 499342,
       "at": "2026-12-18T22:00:42.902Z"
+    },
+    {
+      "text": "A notebook beside your desk can catch fleeting ideas before they derail your focus.",
+      "fingerprint": "630f984ab0d3d1eecc73afa34396d2a358d1ce151d530a701845cd2a54f83ab2",
+      "source": "ai",
+      "slot": 499343,
+      "at": "2026-12-18T23:00:33.511Z"
     }
   ],
   "used": [
@@ -5426,6 +5421,10 @@
     {
       "fingerprint": "d78ccadd264a1d1d79960687d90c3a76d2d9f977a88acf4f60febea6f3717101",
       "at": "2026-12-18T22:00:42.902Z"
+    },
+    {
+      "fingerprint": "630f984ab0d3d1eecc73afa34396d2a358d1ce151d530a701845cd2a54f83ab2",
+      "at": "2026-12-18T23:00:33.511Z"
     }
   ]
 }
