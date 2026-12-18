@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-18T01:00:23.744Z",
+  "updatedAt": "2026-12-18T02:00:26.986Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Curiosity turns a frustrating bug into a puzzle worth understanding.",
-    "fingerprint": "35baa7c8f5d8752740ebe27f254db9c5a71c5e34d0ba1a38bfe9b08a0f09b817",
+    "text": "A willingness to look foolish for five minutes is often the price of learning something new.",
+    "fingerprint": "d6162ae640e88e9d476648b285304988dc9d3a47a333ed3b23a424f9375a1d16",
     "source": "ai",
-    "slot": 499321,
-    "at": "2026-12-18T01:00:23.744Z"
+    "slot": 499322,
+    "at": "2026-12-18T02:00:26.986Z"
   },
   "pending": [
-    {
-      "text": "A willingness to look foolish for five minutes is often the price of learning something new.",
-      "fingerprint": "d6162ae640e88e9d476648b285304988dc9d3a47a333ed3b23a424f9375a1d16",
-      "source": "ai"
-    },
     {
       "text": "Choose depth over speed whenever you are building something meant to last.",
       "fingerprint": "12451f56535540cdeac88bd32d3676825809d89140810ab047cf6c7b59a1844b",
@@ -1299,13 +1294,6 @@
   ],
   "recent": [
     {
-      "text": "Spend more time understanding the problem than defending your first solution.",
-      "fingerprint": "6999bf6c0361425caeda23f66540214133da399693b0144ffac40d41b6251738",
-      "source": "ai",
-      "slot": 499154,
-      "at": "2026-12-11T02:00:31.386Z"
-    },
-    {
       "text": "True mastery looks simple from the outside because someone practiced the basics for years.",
       "fingerprint": "f58c9c87a6baa76eca0e78114ed6fc7dd937ab0dbe54637a9bdc3eac834d8625",
       "source": "ai",
@@ -2473,6 +2461,13 @@
       "source": "ai",
       "slot": 499321,
       "at": "2026-12-18T01:00:23.744Z"
+    },
+    {
+      "text": "A willingness to look foolish for five minutes is often the price of learning something new.",
+      "fingerprint": "d6162ae640e88e9d476648b285304988dc9d3a47a333ed3b23a424f9375a1d16",
+      "source": "ai",
+      "slot": 499322,
+      "at": "2026-12-18T02:00:26.986Z"
     }
   ],
   "used": [
@@ -5447,6 +5442,10 @@
     {
       "fingerprint": "35baa7c8f5d8752740ebe27f254db9c5a71c5e34d0ba1a38bfe9b08a0f09b817",
       "at": "2026-12-18T01:00:23.744Z"
+    },
+    {
+      "fingerprint": "d6162ae640e88e9d476648b285304988dc9d3a47a333ed3b23a424f9375a1d16",
+      "at": "2026-12-18T02:00:26.986Z"
     }
   ]
 }
