@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-18T20:30:35.441Z",
+  "updatedAt": "2026-12-18T21:00:52.145Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Slow down enough to read the full error message before guessing at a fix.",
-    "fingerprint": "c7ffc25ce5d0e8b7c0c6fa479f83c8f788a460079a9411b017720a07aa55cd30",
+    "text": "Build the habit of finishing what you start, even if the final version is modest.",
+    "fingerprint": "8de6121239c2ef382848282bb601a30992ecdb67f924ecb25d0b5dfc8fdc1d3f",
     "source": "ai",
-    "slot": 499340,
-    "at": "2026-12-18T20:30:35.441Z"
+    "slot": 499341,
+    "at": "2026-12-18T21:00:52.145Z"
   },
   "pending": [
-    {
-      "text": "Build the habit of finishing what you start, even if the final version is modest.",
-      "fingerprint": "8de6121239c2ef382848282bb601a30992ecdb67f924ecb25d0b5dfc8fdc1d3f",
-      "source": "ai"
-    },
     {
       "text": "You learn faster by shipping a modest project than by reading five more tutorials.",
       "fingerprint": "d78ccadd264a1d1d79960687d90c3a76d2d9f977a88acf4f60febea6f3717101",
@@ -1204,13 +1199,6 @@
   ],
   "recent": [
     {
-      "text": "Curiosity thrives when you stop trying to look smart and start asking the simple questions.",
-      "fingerprint": "59c27019850fba7974d191fa116a9c9487952f75123817688674dfa646a08b8c",
-      "source": "ai",
-      "slot": 499173,
-      "at": "2026-12-11T21:00:29.990Z"
-    },
-    {
       "text": "Silence your phone for an hour and notice how much lighter your mental load immediately feels.",
       "fingerprint": "e7a78bd545b5e15c488bec27417e0984b9763a88cad795685dca7482e498607b",
       "source": "ai",
@@ -2378,6 +2366,13 @@
       "source": "ai",
       "slot": 499340,
       "at": "2026-12-18T20:30:35.441Z"
+    },
+    {
+      "text": "Build the habit of finishing what you start, even if the final version is modest.",
+      "fingerprint": "8de6121239c2ef382848282bb601a30992ecdb67f924ecb25d0b5dfc8fdc1d3f",
+      "source": "ai",
+      "slot": 499341,
+      "at": "2026-12-18T21:00:52.145Z"
     }
   ],
   "used": [
@@ -5428,6 +5423,10 @@
     {
       "fingerprint": "c7ffc25ce5d0e8b7c0c6fa479f83c8f788a460079a9411b017720a07aa55cd30",
       "at": "2026-12-18T20:30:35.441Z"
+    },
+    {
+      "fingerprint": "8de6121239c2ef382848282bb601a30992ecdb67f924ecb25d0b5dfc8fdc1d3f",
+      "at": "2026-12-18T21:00:52.145Z"
     }
   ]
 }
