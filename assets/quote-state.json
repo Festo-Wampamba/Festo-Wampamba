@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-18T16:00:36.653Z",
+  "updatedAt": "2026-12-18T17:00:55.307Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Deep understanding takes time, and rushing past the fundamentals always charges interest.",
-    "fingerprint": "1a4ac2a11393ad114a7bf25ac6ffbdee1795901b88bdb511e85736a6eba5f32a",
+    "text": "Resilience grows each time you recover your footing without harsh self-criticism.",
+    "fingerprint": "a859848e9001af55660c9fba34243e24f55ac4238f873405442132e304bb5532",
     "source": "ai",
-    "slot": 499336,
-    "at": "2026-12-18T16:00:36.653Z"
+    "slot": 499337,
+    "at": "2026-12-18T17:00:55.307Z"
   },
   "pending": [
-    {
-      "text": "Resilience grows each time you recover your footing without harsh self-criticism.",
-      "fingerprint": "a859848e9001af55660c9fba34243e24f55ac4238f873405442132e304bb5532",
-      "source": "ai"
-    },
     {
       "text": "When a problem resists you, narrow the scope until you find something you can test today.",
       "fingerprint": "f7be1f684daece3df955d2735857f53aa203ac5bfb72a0900dcf906fba2b569f",
@@ -1224,13 +1219,6 @@
   ],
   "recent": [
     {
-      "text": "When a concept feels foggy, try explaining it out loud in plain language until the gaps appear.",
-      "fingerprint": "3babd578a564201158de07068029b96b55d4e21b6bc8bf0ede05629c4d73df5c",
-      "source": "ai",
-      "slot": 499169,
-      "at": "2026-12-11T17:00:24.941Z"
-    },
-    {
       "text": "You do not need to feel inspired to begin; you only need a clear desk and ten honest minutes.",
       "fingerprint": "6e376f8b3f7d36776e52325aa0fc551f9214693290eb10537d20100a76849916",
       "source": "ai",
@@ -2398,6 +2386,13 @@
       "source": "ai",
       "slot": 499336,
       "at": "2026-12-18T16:00:36.653Z"
+    },
+    {
+      "text": "Resilience grows each time you recover your footing without harsh self-criticism.",
+      "fingerprint": "a859848e9001af55660c9fba34243e24f55ac4238f873405442132e304bb5532",
+      "source": "ai",
+      "slot": 499337,
+      "at": "2026-12-18T17:00:55.307Z"
     }
   ],
   "used": [
@@ -5432,6 +5427,10 @@
     {
       "fingerprint": "1a4ac2a11393ad114a7bf25ac6ffbdee1795901b88bdb511e85736a6eba5f32a",
       "at": "2026-12-18T16:00:36.653Z"
+    },
+    {
+      "fingerprint": "a859848e9001af55660c9fba34243e24f55ac4238f873405442132e304bb5532",
+      "at": "2026-12-18T17:00:55.307Z"
     }
   ]
 }
