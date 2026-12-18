@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-18T14:00:50.412Z",
+  "updatedAt": "2026-12-18T15:00:41.992Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Clear communication saves more time than any shortcut in code or planning.",
-    "fingerprint": "7c5859b8cc02f094d4269906c21f1f44008f4eb9e7713cee75ac97be0ce415d2",
+    "text": "Every time you refactor messy work, you are practicing care for your craft.",
+    "fingerprint": "579823e77cdddeea00fdb1ab48062e05c8ffb9b689ed13562b859b22cc103fbd",
     "source": "ai",
-    "slot": 499334,
-    "at": "2026-12-18T14:00:50.412Z"
+    "slot": 499335,
+    "at": "2026-12-18T15:00:41.992Z"
   },
   "pending": [
-    {
-      "text": "Every time you refactor messy work, you are practicing care for your craft.",
-      "fingerprint": "579823e77cdddeea00fdb1ab48062e05c8ffb9b689ed13562b859b22cc103fbd",
-      "source": "ai"
-    },
     {
       "text": "Deep understanding takes time, and rushing past the fundamentals always charges interest.",
       "fingerprint": "1a4ac2a11393ad114a7bf25ac6ffbdee1795901b88bdb511e85736a6eba5f32a",
@@ -1234,13 +1229,6 @@
   ],
   "recent": [
     {
-      "text": "Be patient with your learning curve; every expert once struggled with the setup steps.",
-      "fingerprint": "15f2578b8aec710ef84bb8810930d3999fd89fb3936648adf655368c6bdf0730",
-      "source": "ai",
-      "slot": 499167,
-      "at": "2026-12-11T15:00:31.519Z"
-    },
-    {
       "text": "Learning in public invites useful conversations you would never have alone.",
       "fingerprint": "bf20678f0665b75db866ee3ee075c191458e11ae9c108284724c44870527ecd2",
       "source": "ai",
@@ -2408,6 +2396,13 @@
       "source": "ai",
       "slot": 499334,
       "at": "2026-12-18T14:00:50.412Z"
+    },
+    {
+      "text": "Every time you refactor messy work, you are practicing care for your craft.",
+      "fingerprint": "579823e77cdddeea00fdb1ab48062e05c8ffb9b689ed13562b859b22cc103fbd",
+      "source": "ai",
+      "slot": 499335,
+      "at": "2026-12-18T15:00:41.992Z"
     }
   ],
   "used": [
@@ -5434,6 +5429,10 @@
     {
       "fingerprint": "7c5859b8cc02f094d4269906c21f1f44008f4eb9e7713cee75ac97be0ce415d2",
       "at": "2026-12-18T14:00:50.412Z"
+    },
+    {
+      "fingerprint": "579823e77cdddeea00fdb1ab48062e05c8ffb9b689ed13562b859b22cc103fbd",
+      "at": "2026-12-18T15:00:41.992Z"
     }
   ]
 }
