@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-18T13:00:35.341Z",
+  "updatedAt": "2026-12-18T14:00:50.412Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Purpose grows clearer when you pay attention to which problems you enjoy solving.",
-    "fingerprint": "c530aa181072ccaba307b475fcaf1c89cd09e44d16cc9f93732353f7d3d4b0d6",
+    "text": "Clear communication saves more time than any shortcut in code or planning.",
+    "fingerprint": "7c5859b8cc02f094d4269906c21f1f44008f4eb9e7713cee75ac97be0ce415d2",
     "source": "ai",
-    "slot": 499333,
-    "at": "2026-12-18T13:00:35.341Z"
+    "slot": 499334,
+    "at": "2026-12-18T14:00:50.412Z"
   },
   "pending": [
-    {
-      "text": "Clear communication saves more time than any shortcut in code or planning.",
-      "fingerprint": "7c5859b8cc02f094d4269906c21f1f44008f4eb9e7713cee75ac97be0ce415d2",
-      "source": "ai"
-    },
     {
       "text": "Every time you refactor messy work, you are practicing care for your craft.",
       "fingerprint": "579823e77cdddeea00fdb1ab48062e05c8ffb9b689ed13562b859b22cc103fbd",
@@ -1239,13 +1234,6 @@
   ],
   "recent": [
     {
-      "text": "Consistent effort beats occasional intensity almost every time over a long career.",
-      "fingerprint": "9018855863ad18334ece661582e697ee406628b2eb2c83e43b50ccdc4a985e5d",
-      "source": "ai",
-      "slot": 499166,
-      "at": "2026-12-11T14:00:24.898Z"
-    },
-    {
       "text": "Be patient with your learning curve; every expert once struggled with the setup steps.",
       "fingerprint": "15f2578b8aec710ef84bb8810930d3999fd89fb3936648adf655368c6bdf0730",
       "source": "ai",
@@ -2413,6 +2401,13 @@
       "source": "ai",
       "slot": 499333,
       "at": "2026-12-18T13:00:35.341Z"
+    },
+    {
+      "text": "Clear communication saves more time than any shortcut in code or planning.",
+      "fingerprint": "7c5859b8cc02f094d4269906c21f1f44008f4eb9e7713cee75ac97be0ce415d2",
+      "source": "ai",
+      "slot": 499334,
+      "at": "2026-12-18T14:00:50.412Z"
     }
   ],
   "used": [
@@ -5435,6 +5430,10 @@
     {
       "fingerprint": "c530aa181072ccaba307b475fcaf1c89cd09e44d16cc9f93732353f7d3d4b0d6",
       "at": "2026-12-18T13:00:35.341Z"
+    },
+    {
+      "fingerprint": "7c5859b8cc02f094d4269906c21f1f44008f4eb9e7713cee75ac97be0ce415d2",
+      "at": "2026-12-18T14:00:50.412Z"
     }
   ]
 }
