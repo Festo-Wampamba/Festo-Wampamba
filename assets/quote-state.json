@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-18T07:00:46.843Z",
+  "updatedAt": "2026-12-18T08:00:35.341Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Discipline feels sustainable when it serves your values instead of your inner critic.",
-    "fingerprint": "de5378df85f8bf098c7d79fa3728bba3b91ea9b018767d49fed309bb66b03f02",
+    "text": "Make time for hobbies that have nothing to do with screens or productivity.",
+    "fingerprint": "4bbf948b9fdd80f0bb7d22b92cb7aa0fa87799ba6dab6c67bc18263c237ee263",
     "source": "ai",
-    "slot": 499327,
-    "at": "2026-12-18T07:00:46.843Z"
+    "slot": 499328,
+    "at": "2026-12-18T08:00:35.341Z"
   },
   "pending": [
-    {
-      "text": "Make time for hobbies that have nothing to do with screens or productivity.",
-      "fingerprint": "4bbf948b9fdd80f0bb7d22b92cb7aa0fa87799ba6dab6c67bc18263c237ee263",
-      "source": "ai"
-    },
     {
       "text": "Leaving clear notes for your future self is a quiet form of professional kindness.",
       "fingerprint": "d9fdf56fd91a3bb5cccabf088e046b7483ba08ef56e1fa5546359c18de9d146a",
@@ -1269,13 +1264,6 @@
   ],
   "recent": [
     {
-      "text": "Protect your mornings for deep thinking before other people's priorities fill the day.",
-      "fingerprint": "dc756403a1db23429aebe146c7d19e8721bb9c329a275448d9b2bea9964e494f",
-      "source": "ai",
-      "slot": 499160,
-      "at": "2026-12-11T08:00:23.852Z"
-    },
-    {
       "text": "A cluttered workspace often mirrors a cluttered mind; clear one corner and see how your focus shifts.",
       "fingerprint": "1a00b39c47153664861a8eace456fc9318a3c6c71af2938e74ca43f40d68be5c",
       "source": "ai",
@@ -2443,6 +2431,13 @@
       "source": "ai",
       "slot": 499327,
       "at": "2026-12-18T07:00:46.843Z"
+    },
+    {
+      "text": "Make time for hobbies that have nothing to do with screens or productivity.",
+      "fingerprint": "4bbf948b9fdd80f0bb7d22b92cb7aa0fa87799ba6dab6c67bc18263c237ee263",
+      "source": "ai",
+      "slot": 499328,
+      "at": "2026-12-18T08:00:35.341Z"
     }
   ],
   "used": [
@@ -5441,6 +5436,10 @@
     {
       "fingerprint": "de5378df85f8bf098c7d79fa3728bba3b91ea9b018767d49fed309bb66b03f02",
       "at": "2026-12-18T07:00:46.843Z"
+    },
+    {
+      "fingerprint": "4bbf948b9fdd80f0bb7d22b92cb7aa0fa87799ba6dab6c67bc18263c237ee263",
+      "at": "2026-12-18T08:00:35.341Z"
     }
   ]
 }
