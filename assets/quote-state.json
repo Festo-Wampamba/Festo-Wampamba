@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-18T00:00:35.029Z",
+  "updatedAt": "2026-12-18T01:00:23.744Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Small, steady improvements to your daily habits compound quietly into remarkable craft over time.",
-    "fingerprint": "59fb0a983d91ce8bb8bae4558d215641329223355a6c8053fa7c88f4573ee899",
+    "text": "Curiosity turns a frustrating bug into a puzzle worth understanding.",
+    "fingerprint": "35baa7c8f5d8752740ebe27f254db9c5a71c5e34d0ba1a38bfe9b08a0f09b817",
     "source": "ai",
-    "slot": 499320,
-    "at": "2026-12-18T00:00:35.029Z"
+    "slot": 499321,
+    "at": "2026-12-18T01:00:23.744Z"
   },
   "pending": [
-    {
-      "text": "Curiosity turns a frustrating bug into a puzzle worth understanding.",
-      "fingerprint": "35baa7c8f5d8752740ebe27f254db9c5a71c5e34d0ba1a38bfe9b08a0f09b817",
-      "source": "ai"
-    },
     {
       "text": "A willingness to look foolish for five minutes is often the price of learning something new.",
       "fingerprint": "d6162ae640e88e9d476648b285304988dc9d3a47a333ed3b23a424f9375a1d16",
@@ -1304,13 +1299,6 @@
   ],
   "recent": [
     {
-      "text": "When everything feels urgent, pause for five minutes and ask what actually breaks if it waits.",
-      "fingerprint": "8fb3513ce56efaf016fe7ad33afd360679778dc6755c229a1b1856b671866479",
-      "source": "ai",
-      "slot": 499153,
-      "at": "2026-12-11T01:00:25.061Z"
-    },
-    {
       "text": "Spend more time understanding the problem than defending your first solution.",
       "fingerprint": "6999bf6c0361425caeda23f66540214133da399693b0144ffac40d41b6251738",
       "source": "ai",
@@ -2478,6 +2466,13 @@
       "source": "ai",
       "slot": 499320,
       "at": "2026-12-18T00:00:35.029Z"
+    },
+    {
+      "text": "Curiosity turns a frustrating bug into a puzzle worth understanding.",
+      "fingerprint": "35baa7c8f5d8752740ebe27f254db9c5a71c5e34d0ba1a38bfe9b08a0f09b817",
+      "source": "ai",
+      "slot": 499321,
+      "at": "2026-12-18T01:00:23.744Z"
     }
   ],
   "used": [
@@ -5448,6 +5443,10 @@
     {
       "fingerprint": "59fb0a983d91ce8bb8bae4558d215641329223355a6c8053fa7c88f4573ee899",
       "at": "2026-12-18T00:00:35.029Z"
+    },
+    {
+      "fingerprint": "35baa7c8f5d8752740ebe27f254db9c5a71c5e34d0ba1a38bfe9b08a0f09b817",
+      "at": "2026-12-18T01:00:23.744Z"
     }
   ]
 }
