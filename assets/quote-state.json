@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-18T17:00:55.307Z",
+  "updatedAt": "2026-12-18T18:00:34.108Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Resilience grows each time you recover your footing without harsh self-criticism.",
-    "fingerprint": "a859848e9001af55660c9fba34243e24f55ac4238f873405442132e304bb5532",
+    "text": "When a problem resists you, narrow the scope until you find something you can test today.",
+    "fingerprint": "f7be1f684daece3df955d2735857f53aa203ac5bfb72a0900dcf906fba2b569f",
     "source": "ai",
-    "slot": 499337,
-    "at": "2026-12-18T17:00:55.307Z"
+    "slot": 499338,
+    "at": "2026-12-18T18:00:34.108Z"
   },
   "pending": [
-    {
-      "text": "When a problem resists you, narrow the scope until you find something you can test today.",
-      "fingerprint": "f7be1f684daece3df955d2735857f53aa203ac5bfb72a0900dcf906fba2b569f",
-      "source": "ai"
-    },
     {
       "text": "A healthy pace lets you care about your craft without burning through your life.",
       "fingerprint": "e7eb049c62275ab78250d4310190d8421e93ac114748b73eaec8846bea70a2f0",
@@ -1219,13 +1214,6 @@
   ],
   "recent": [
     {
-      "text": "You do not need to feel inspired to begin; you only need a clear desk and ten honest minutes.",
-      "fingerprint": "6e376f8b3f7d36776e52325aa0fc551f9214693290eb10537d20100a76849916",
-      "source": "ai",
-      "slot": 499170,
-      "at": "2026-12-11T18:00:26.619Z"
-    },
-    {
       "text": "Consistency beats intensity when you are trying to master a skill that takes years.",
       "fingerprint": "7e6c18d84ca769cfdb1158c9ae067c30ac9716631b0b392baaff727d828be759",
       "source": "ai",
@@ -2393,6 +2381,13 @@
       "source": "ai",
       "slot": 499337,
       "at": "2026-12-18T17:00:55.307Z"
+    },
+    {
+      "text": "When a problem resists you, narrow the scope until you find something you can test today.",
+      "fingerprint": "f7be1f684daece3df955d2735857f53aa203ac5bfb72a0900dcf906fba2b569f",
+      "source": "ai",
+      "slot": 499338,
+      "at": "2026-12-18T18:00:34.108Z"
     }
   ],
   "used": [
@@ -5431,6 +5426,10 @@
     {
       "fingerprint": "a859848e9001af55660c9fba34243e24f55ac4238f873405442132e304bb5532",
       "at": "2026-12-18T17:00:55.307Z"
+    },
+    {
+      "fingerprint": "f7be1f684daece3df955d2735857f53aa203ac5bfb72a0900dcf906fba2b569f",
+      "at": "2026-12-18T18:00:34.108Z"
     }
   ]
 }
