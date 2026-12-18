@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-18T03:00:21.019Z",
+  "updatedAt": "2026-12-18T04:00:31.263Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Choose depth over speed whenever you are building something meant to last.",
-    "fingerprint": "12451f56535540cdeac88bd32d3676825809d89140810ab047cf6c7b59a1844b",
+    "text": "Listening well is an underrated technical skill that saves weeks of building the wrong thing.",
+    "fingerprint": "b41c8a1b77b202ffc880daefe76205e82fcb1bd8f463a258c871794960c66dbe",
     "source": "ai",
-    "slot": 499323,
-    "at": "2026-12-18T03:00:21.019Z"
+    "slot": 499324,
+    "at": "2026-12-18T04:00:31.263Z"
   },
   "pending": [
-    {
-      "text": "Listening well is an underrated technical skill that saves weeks of building the wrong thing.",
-      "fingerprint": "b41c8a1b77b202ffc880daefe76205e82fcb1bd8f463a258c871794960c66dbe",
-      "source": "ai"
-    },
     {
       "text": "A calm mind notices details that panic walks right past.",
       "fingerprint": "6865f14f994d134adad04dde4af0b025bc8983512ab9f78b985b7a607d3831fa",
@@ -1289,13 +1284,6 @@
   ],
   "recent": [
     {
-      "text": "Measure your growth against where you stood six months ago, not against someone else.",
-      "fingerprint": "c7d2bd39c6c710ccf4cfba556774039e6cabc9d6583f6b1e6d33326130118044",
-      "source": "ai",
-      "slot": 499156,
-      "at": "2026-12-11T04:00:24.283Z"
-    },
-    {
       "text": "Every complex system you admire was once a fragile prototype someone refused to abandon.",
       "fingerprint": "441126a3a81dd101c1765948256bd6b18ecd665ab7b0f172073a5137903c3ff8",
       "source": "ai",
@@ -2463,6 +2451,13 @@
       "source": "ai",
       "slot": 499323,
       "at": "2026-12-18T03:00:21.019Z"
+    },
+    {
+      "text": "Listening well is an underrated technical skill that saves weeks of building the wrong thing.",
+      "fingerprint": "b41c8a1b77b202ffc880daefe76205e82fcb1bd8f463a258c871794960c66dbe",
+      "source": "ai",
+      "slot": 499324,
+      "at": "2026-12-18T04:00:31.263Z"
     }
   ],
   "used": [
@@ -5445,6 +5440,10 @@
     {
       "fingerprint": "12451f56535540cdeac88bd32d3676825809d89140810ab047cf6c7b59a1844b",
       "at": "2026-12-18T03:00:21.019Z"
+    },
+    {
+      "fingerprint": "b41c8a1b77b202ffc880daefe76205e82fcb1bd8f463a258c871794960c66dbe",
+      "at": "2026-12-18T04:00:31.263Z"
     }
   ]
 }
