@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-18T11:00:43.853Z",
+  "updatedAt": "2026-12-18T12:00:28.014Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Purpose often emerges after you commit to doing useful work, not before you start.",
-    "fingerprint": "fd6eb824038f7dfe4c36e82ab7dca59eb8cdf9fb0a10fd2f9dd5945a3cabdb02",
+    "text": "Clarity arrives faster when you write down what you know and what you do not.",
+    "fingerprint": "b6723eacc1b87f254862d1a2b99e08856db5f8f1cd0f7947730bf108bdb909da",
     "source": "ai",
-    "slot": 499331,
-    "at": "2026-12-18T11:00:43.853Z"
+    "slot": 499332,
+    "at": "2026-12-18T12:00:28.014Z"
   },
   "pending": [
-    {
-      "text": "Clarity arrives faster when you write down what you know and what you do not.",
-      "fingerprint": "b6723eacc1b87f254862d1a2b99e08856db5f8f1cd0f7947730bf108bdb909da",
-      "source": "ai"
-    },
     {
       "text": "Purpose grows clearer when you pay attention to which problems you enjoy solving.",
       "fingerprint": "c530aa181072ccaba307b475fcaf1c89cd09e44d16cc9f93732353f7d3d4b0d6",
@@ -1249,13 +1244,6 @@
   ],
   "recent": [
     {
-      "text": "The clearest thinkers are rarely the loudest; they are the ones who take time to test their assumptions.",
-      "fingerprint": "e250256ed9e7565a3984040c0e1b0b0836cdcd794b4e8716d7092638bc69903b",
-      "source": "ai",
-      "slot": 499164,
-      "at": "2026-12-11T12:00:25.220Z"
-    },
-    {
       "text": "Learning in public takes courage, but sharing your honest process helps others feel less alone.",
       "fingerprint": "00877ef2db55fece30e6ddf1e7ace590c1cf28e3e824758a8f16fa3219a0a33b",
       "source": "ai",
@@ -2423,6 +2411,13 @@
       "source": "ai",
       "slot": 499331,
       "at": "2026-12-18T11:00:43.853Z"
+    },
+    {
+      "text": "Clarity arrives faster when you write down what you know and what you do not.",
+      "fingerprint": "b6723eacc1b87f254862d1a2b99e08856db5f8f1cd0f7947730bf108bdb909da",
+      "source": "ai",
+      "slot": 499332,
+      "at": "2026-12-18T12:00:28.014Z"
     }
   ],
   "used": [
@@ -5437,6 +5432,10 @@
     {
       "fingerprint": "fd6eb824038f7dfe4c36e82ab7dca59eb8cdf9fb0a10fd2f9dd5945a3cabdb02",
       "at": "2026-12-18T11:00:43.853Z"
+    },
+    {
+      "fingerprint": "b6723eacc1b87f254862d1a2b99e08856db5f8f1cd0f7947730bf108bdb909da",
+      "at": "2026-12-18T12:00:28.014Z"
     }
   ]
 }
