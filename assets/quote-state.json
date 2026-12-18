@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-18T10:00:34.674Z",
+  "updatedAt": "2026-12-18T11:00:43.853Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "When motivation fades, rely on a gentle routine that lowers the barrier to starting.",
-    "fingerprint": "88ef309b2406c6e7f28d02827f9995a3b8d6eb65e5df66d9db831b05c18de2aa",
+    "text": "Purpose often emerges after you commit to doing useful work, not before you start.",
+    "fingerprint": "fd6eb824038f7dfe4c36e82ab7dca59eb8cdf9fb0a10fd2f9dd5945a3cabdb02",
     "source": "ai",
-    "slot": 499330,
-    "at": "2026-12-18T10:00:34.674Z"
+    "slot": 499331,
+    "at": "2026-12-18T11:00:43.853Z"
   },
   "pending": [
-    {
-      "text": "Purpose often emerges after you commit to doing useful work, not before you start.",
-      "fingerprint": "fd6eb824038f7dfe4c36e82ab7dca59eb8cdf9fb0a10fd2f9dd5945a3cabdb02",
-      "source": "ai"
-    },
     {
       "text": "Clarity arrives faster when you write down what you know and what you do not.",
       "fingerprint": "b6723eacc1b87f254862d1a2b99e08856db5f8f1cd0f7947730bf108bdb909da",
@@ -1254,13 +1249,6 @@
   ],
   "recent": [
     {
-      "text": "True productivity is finishing what matters most, not checking off the longest list of trivial tasks.",
-      "fingerprint": "ae43f5b87f332256f5b58588fcb470edb7dfb79a7ab88fe7aa6e3861228b8c83",
-      "source": "ai",
-      "slot": 499163,
-      "at": "2026-12-11T11:00:35.493Z"
-    },
-    {
       "text": "The clearest thinkers are rarely the loudest; they are the ones who take time to test their assumptions.",
       "fingerprint": "e250256ed9e7565a3984040c0e1b0b0836cdcd794b4e8716d7092638bc69903b",
       "source": "ai",
@@ -2428,6 +2416,13 @@
       "source": "ai",
       "slot": 499330,
       "at": "2026-12-18T10:00:34.674Z"
+    },
+    {
+      "text": "Purpose often emerges after you commit to doing useful work, not before you start.",
+      "fingerprint": "fd6eb824038f7dfe4c36e82ab7dca59eb8cdf9fb0a10fd2f9dd5945a3cabdb02",
+      "source": "ai",
+      "slot": 499331,
+      "at": "2026-12-18T11:00:43.853Z"
     }
   ],
   "used": [
@@ -5438,6 +5433,10 @@
     {
       "fingerprint": "88ef309b2406c6e7f28d02827f9995a3b8d6eb65e5df66d9db831b05c18de2aa",
       "at": "2026-12-18T10:00:34.674Z"
+    },
+    {
+      "fingerprint": "fd6eb824038f7dfe4c36e82ab7dca59eb8cdf9fb0a10fd2f9dd5945a3cabdb02",
+      "at": "2026-12-18T11:00:43.853Z"
     }
   ]
 }
