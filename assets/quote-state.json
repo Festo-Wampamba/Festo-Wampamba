@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-18T06:00:31.186Z",
+  "updatedAt": "2026-12-18T07:00:46.843Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Courage often looks like hitting send on a draft you know is not quite perfect yet.",
-    "fingerprint": "d7aab8c1c94f0b688b2e819b2b713e68ebd4e86c1cdc8eee0bdcdfb97fb5bf39",
+    "text": "Discipline feels sustainable when it serves your values instead of your inner critic.",
+    "fingerprint": "de5378df85f8bf098c7d79fa3728bba3b91ea9b018767d49fed309bb66b03f02",
     "source": "ai",
-    "slot": 499326,
-    "at": "2026-12-18T06:00:31.186Z"
+    "slot": 499327,
+    "at": "2026-12-18T07:00:46.843Z"
   },
   "pending": [
-    {
-      "text": "Discipline feels sustainable when it serves your values instead of your inner critic.",
-      "fingerprint": "de5378df85f8bf098c7d79fa3728bba3b91ea9b018767d49fed309bb66b03f02",
-      "source": "ai"
-    },
     {
       "text": "Make time for hobbies that have nothing to do with screens or productivity.",
       "fingerprint": "4bbf948b9fdd80f0bb7d22b92cb7aa0fa87799ba6dab6c67bc18263c237ee263",
@@ -1274,13 +1269,6 @@
   ],
   "recent": [
     {
-      "text": "Good debugging starts with admitting your first assumption might be wrong.",
-      "fingerprint": "91bfceb3c6637a9db262391d86336f77e6edd3e8d81a006e7892ac36ffd02083",
-      "source": "ai",
-      "slot": 499159,
-      "at": "2026-12-11T07:00:29.679Z"
-    },
-    {
       "text": "Protect your mornings for deep thinking before other people's priorities fill the day.",
       "fingerprint": "dc756403a1db23429aebe146c7d19e8721bb9c329a275448d9b2bea9964e494f",
       "source": "ai",
@@ -2448,6 +2436,13 @@
       "source": "ai",
       "slot": 499326,
       "at": "2026-12-18T06:00:31.186Z"
+    },
+    {
+      "text": "Discipline feels sustainable when it serves your values instead of your inner critic.",
+      "fingerprint": "de5378df85f8bf098c7d79fa3728bba3b91ea9b018767d49fed309bb66b03f02",
+      "source": "ai",
+      "slot": 499327,
+      "at": "2026-12-18T07:00:46.843Z"
     }
   ],
   "used": [
@@ -5442,6 +5437,10 @@
     {
       "fingerprint": "d7aab8c1c94f0b688b2e819b2b713e68ebd4e86c1cdc8eee0bdcdfb97fb5bf39",
       "at": "2026-12-18T06:00:31.186Z"
+    },
+    {
+      "fingerprint": "de5378df85f8bf098c7d79fa3728bba3b91ea9b018767d49fed309bb66b03f02",
+      "at": "2026-12-18T07:00:46.843Z"
     }
   ]
 }
