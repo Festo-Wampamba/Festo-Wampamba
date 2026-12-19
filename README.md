@@ -5,11 +5,11 @@
 <!-- QUOTE:START -->
 <div align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499364&amp;layout=compact" />
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=light&amp;style=quiet&amp;v=499364&amp;layout=compact" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499364" />
-    <source media="(prefers-color-scheme: light)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=light&amp;style=quiet&amp;v=499364" />
-    <img src="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499364" alt="Building space for recovery directly into your calendar protects your long-term passion for technology." width="100%" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499365&amp;layout=compact" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=light&amp;style=quiet&amp;v=499365&amp;layout=compact" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499365" />
+    <source media="(prefers-color-scheme: light)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=light&amp;style=quiet&amp;v=499365" />
+    <img src="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499365" alt="Consistent small commits build more momentum than sporadic marathons fueled by panic." width="100%" />
   </picture>
   <p><a href="https://festo-contribution-journal.vercel.app/quotes/">Explore more inspiration ↗</a></p>
 </div>
@@ -158,7 +158,7 @@
 ---
 
 <!-- CALENDAR-HEADING:START -->
-## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/calendar-icon-dark.svg?v=2026-12-19" /><source media="(prefers-color-scheme: light)" srcset="./assets/calendar-icon-light.svg?v=2026-12-19" /><img src="./assets/calendar-icon-dark.svg?v=2026-12-19" alt="Calendar showing Dec 19" width="32" height="32" /></picture> Contribution Calendar
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/calendar-icon-dark.svg?v=2026-12-20" /><source media="(prefers-color-scheme: light)" srcset="./assets/calendar-icon-light.svg?v=2026-12-20" /><img src="./assets/calendar-icon-dark.svg?v=2026-12-20" alt="Calendar showing Dec 20" width="32" height="32" /></picture> Contribution Calendar
 <!-- CALENDAR-HEADING:END -->
 
 <div align="center">
