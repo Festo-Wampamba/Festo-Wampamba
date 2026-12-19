@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-19T12:00:33.926Z",
+  "updatedAt": "2026-12-19T13:00:32.376Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Your worth is not measured by how quickly you reply to messages or how full your calendar looks.",
-    "fingerprint": "bc15260b29077634442468e65cb40c006d571e9c89cb627210bb943faa37295b",
+    "text": "Steady habits reduce the friction between wanting to improve and actually doing the work.",
+    "fingerprint": "70938a6872cf93bcdd0785752e2ea900e823bd65ff3f0773413057eb73095148",
     "source": "ai",
-    "slot": 499356,
-    "at": "2026-12-19T12:00:33.926Z"
+    "slot": 499357,
+    "at": "2026-12-19T13:00:32.376Z"
   },
   "pending": [
-    {
-      "text": "Steady habits reduce the friction between wanting to improve and actually doing the work.",
-      "fingerprint": "70938a6872cf93bcdd0785752e2ea900e823bd65ff3f0773413057eb73095148",
-      "source": "ai"
-    },
     {
       "text": "Stepping away from the screen is not losing time; it is how you return with fresh eyes for the real problem.",
       "fingerprint": "ea5cd73e85ab7601324f1daa3cf18e3ea81834137e346b425bb7d9ba789d0d3f",
@@ -1123,13 +1118,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Every expert was once a beginner who kept showing up after the initial excitement faded.",
-      "fingerprint": "82b6dd557b47f9fb5b33ae265ce15103f039d57ee809abb2b51e17e622002444",
-      "source": "ai",
-      "slot": 499189,
-      "at": "2026-12-12T13:00:34.549Z"
-    },
     {
       "text": "A single focused hour without notifications can accomplish more than a scattered day.",
       "fingerprint": "70f081d139a22da55f6dd6585f0ee4e52e1c87f906e79a5ee747ddeb565d8873",
@@ -2298,6 +2286,13 @@
       "source": "ai",
       "slot": 499356,
       "at": "2026-12-19T12:00:33.926Z"
+    },
+    {
+      "text": "Steady habits reduce the friction between wanting to improve and actually doing the work.",
+      "fingerprint": "70938a6872cf93bcdd0785752e2ea900e823bd65ff3f0773413057eb73095148",
+      "source": "ai",
+      "slot": 499357,
+      "at": "2026-12-19T13:00:32.376Z"
     }
   ],
   "used": [
@@ -5412,6 +5407,10 @@
     {
       "fingerprint": "bc15260b29077634442468e65cb40c006d571e9c89cb627210bb943faa37295b",
       "at": "2026-12-19T12:00:33.926Z"
+    },
+    {
+      "fingerprint": "70938a6872cf93bcdd0785752e2ea900e823bd65ff3f0773413057eb73095148",
+      "at": "2026-12-19T13:00:32.376Z"
     }
   ]
 }
