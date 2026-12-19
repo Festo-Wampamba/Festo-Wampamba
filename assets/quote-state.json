@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-19T14:00:35.009Z",
+  "updatedAt": "2026-12-19T15:00:31.697Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Stepping away from the screen is not losing time; it is how you return with fresh eyes for the real problem.",
-    "fingerprint": "ea5cd73e85ab7601324f1daa3cf18e3ea81834137e346b425bb7d9ba789d0d3f",
+    "text": "Recovery is active work: hydrate, step outside, and let your attention settle.",
+    "fingerprint": "19a1b9b2df1cf3cc738c475884750346ca521c3393f20fb7df9a6a9eeb40c3e0",
     "source": "ai",
-    "slot": 499358,
-    "at": "2026-12-19T14:00:35.009Z"
+    "slot": 499359,
+    "at": "2026-12-19T15:00:31.697Z"
   },
   "pending": [
-    {
-      "text": "Recovery is active work: hydrate, step outside, and let your attention settle.",
-      "fingerprint": "19a1b9b2df1cf3cc738c475884750346ca521c3393f20fb7df9a6a9eeb40c3e0",
-      "source": "ai"
-    },
     {
       "text": "A short walk without headphones can untangle a problem that hours at the keyboard could not.",
       "fingerprint": "59df974cebb295e5dc92c936011ee87526c6211828001cb3f419e3c1b65db93c",
@@ -1113,13 +1108,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You do not need full confidence to take the next sensible step forward.",
-      "fingerprint": "e4da71d4a866aee3723dc2bab067cf1ef98e4e60648c3d2ddbee7508f4a28f05",
-      "source": "ai",
-      "slot": 499191,
-      "at": "2026-12-12T15:00:25.274Z"
-    },
     {
       "text": "Kindness and clarity in feedback make it possible for teams to improve without fear.",
       "fingerprint": "3891c8454e744f82c116e56c4b07496dc7deb8410ccd597696e476ee328b3ad6",
@@ -2288,6 +2276,13 @@
       "source": "ai",
       "slot": 499358,
       "at": "2026-12-19T14:00:35.009Z"
+    },
+    {
+      "text": "Recovery is active work: hydrate, step outside, and let your attention settle.",
+      "fingerprint": "19a1b9b2df1cf3cc738c475884750346ca521c3393f20fb7df9a6a9eeb40c3e0",
+      "source": "ai",
+      "slot": 499359,
+      "at": "2026-12-19T15:00:31.697Z"
     }
   ],
   "used": [
@@ -5410,6 +5405,10 @@
     {
       "fingerprint": "ea5cd73e85ab7601324f1daa3cf18e3ea81834137e346b425bb7d9ba789d0d3f",
       "at": "2026-12-19T14:00:35.009Z"
+    },
+    {
+      "fingerprint": "19a1b9b2df1cf3cc738c475884750346ca521c3393f20fb7df9a6a9eeb40c3e0",
+      "at": "2026-12-19T15:00:31.697Z"
     }
   ]
 }
