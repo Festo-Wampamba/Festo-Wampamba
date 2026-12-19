@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-19T19:00:31.552Z",
+  "updatedAt": "2026-12-19T20:00:33.568Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Allow yourself an afternoon to explore unfamiliar tools without demanding an immediate deliverable.",
-    "fingerprint": "b3033b82284cebd46a6667522ec4fa187bb0cfe2f781844975fb7099e43ce38d",
+    "text": "Building space for recovery directly into your calendar protects your long-term passion for technology.",
+    "fingerprint": "76b40fb1b2564ef17f2917451a31436b055055be045b31099a3c06f550b7b924",
     "source": "ai",
-    "slot": 499363,
-    "at": "2026-12-19T19:00:31.552Z"
+    "slot": 499364,
+    "at": "2026-12-19T20:00:33.568Z"
   },
   "pending": [
-    {
-      "text": "Building space for recovery directly into your calendar protects your long-term passion for technology.",
-      "fingerprint": "76b40fb1b2564ef17f2917451a31436b055055be045b31099a3c06f550b7b924",
-      "source": "ai"
-    },
     {
       "text": "Consistent small commits build more momentum than sporadic marathons fueled by panic.",
       "fingerprint": "3162706173475798eed58296a3f9e973c2ce788bb550bf185fc7a06ce9389c86",
@@ -1088,13 +1083,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Every complex skill is built from small habits practiced on ordinary days.",
-      "fingerprint": "e3d681ad2b8086fd520552a065c8f8651585fd636406234ac171020304a434d9",
-      "source": "ai",
-      "slot": 499196,
-      "at": "2026-12-12T20:00:29.679Z"
-    },
     {
       "text": "Calm recovery begins the moment you stop arguing with what already happened.",
       "fingerprint": "eb9052b489a964c8b05cbe23de934a740d236ad14bc2f42463f4f676d1e65330",
@@ -2263,6 +2251,13 @@
       "source": "ai",
       "slot": 499363,
       "at": "2026-12-19T19:00:31.552Z"
+    },
+    {
+      "text": "Building space for recovery directly into your calendar protects your long-term passion for technology.",
+      "fingerprint": "76b40fb1b2564ef17f2917451a31436b055055be045b31099a3c06f550b7b924",
+      "source": "ai",
+      "slot": 499364,
+      "at": "2026-12-19T20:00:33.568Z"
     }
   ],
   "used": [
@@ -5405,6 +5400,10 @@
     {
       "fingerprint": "b3033b82284cebd46a6667522ec4fa187bb0cfe2f781844975fb7099e43ce38d",
       "at": "2026-12-19T19:00:31.552Z"
+    },
+    {
+      "fingerprint": "76b40fb1b2564ef17f2917451a31436b055055be045b31099a3c06f550b7b924",
+      "at": "2026-12-19T20:00:33.568Z"
     }
   ]
 }
