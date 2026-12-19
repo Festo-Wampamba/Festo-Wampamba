@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-19T11:00:33.016Z",
+  "updatedAt": "2026-12-19T12:00:33.926Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Organize your workspace tonight so tomorrow morning starts with less mental clutter.",
-    "fingerprint": "3f07496f33aada9b6e080f6bd20c69d17ea2555d4328b994beb79de763d857e4",
+    "text": "Your worth is not measured by how quickly you reply to messages or how full your calendar looks.",
+    "fingerprint": "bc15260b29077634442468e65cb40c006d571e9c89cb627210bb943faa37295b",
     "source": "ai",
-    "slot": 499355,
-    "at": "2026-12-19T11:00:33.016Z"
+    "slot": 499356,
+    "at": "2026-12-19T12:00:33.926Z"
   },
   "pending": [
-    {
-      "text": "Your worth is not measured by how quickly you reply to messages or how full your calendar looks.",
-      "fingerprint": "bc15260b29077634442468e65cb40c006d571e9c89cb627210bb943faa37295b",
-      "source": "ai"
-    },
     {
       "text": "Steady habits reduce the friction between wanting to improve and actually doing the work.",
       "fingerprint": "70938a6872cf93bcdd0785752e2ea900e823bd65ff3f0773413057eb73095148",
@@ -1128,13 +1123,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Practice turning vague worries into concrete experiments you can actually test.",
-      "fingerprint": "d1c198261b9acbc35e55b03c66d3efa49f94bbedefbc0dfd5bdd9d978aef8d97",
-      "source": "ai",
-      "slot": 499188,
-      "at": "2026-12-12T12:00:28.723Z"
-    },
     {
       "text": "Every expert was once a beginner who kept showing up after the initial excitement faded.",
       "fingerprint": "82b6dd557b47f9fb5b33ae265ce15103f039d57ee809abb2b51e17e622002444",
@@ -2303,6 +2291,13 @@
       "source": "ai",
       "slot": 499355,
       "at": "2026-12-19T11:00:33.016Z"
+    },
+    {
+      "text": "Your worth is not measured by how quickly you reply to messages or how full your calendar looks.",
+      "fingerprint": "bc15260b29077634442468e65cb40c006d571e9c89cb627210bb943faa37295b",
+      "source": "ai",
+      "slot": 499356,
+      "at": "2026-12-19T12:00:33.926Z"
     }
   ],
   "used": [
@@ -5413,6 +5408,10 @@
     {
       "fingerprint": "3f07496f33aada9b6e080f6bd20c69d17ea2555d4328b994beb79de763d857e4",
       "at": "2026-12-19T11:00:33.016Z"
+    },
+    {
+      "fingerprint": "bc15260b29077634442468e65cb40c006d571e9c89cb627210bb943faa37295b",
+      "at": "2026-12-19T12:00:33.926Z"
     }
   ]
 }
