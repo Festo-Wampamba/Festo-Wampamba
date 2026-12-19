@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-19T21:00:34.460Z",
+  "updatedAt": "2026-12-19T22:00:30.296Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Consistent small commits build more momentum than sporadic marathons fueled by panic.",
-    "fingerprint": "3162706173475798eed58296a3f9e973c2ce788bb550bf185fc7a06ce9389c86",
+    "text": "Keep your workspace quiet enough to hear your own thoughts form completely before acting on them.",
+    "fingerprint": "fb7f9c8f1cedb6e6d3886befff2293bfd4f6559f52e2db781b20af5336fd495b",
     "source": "ai",
-    "slot": 499365,
-    "at": "2026-12-19T21:00:34.460Z"
+    "slot": 499366,
+    "at": "2026-12-19T22:00:30.296Z"
   },
   "pending": [
-    {
-      "text": "Keep your workspace quiet enough to hear your own thoughts form completely before acting on them.",
-      "fingerprint": "fb7f9c8f1cedb6e6d3886befff2293bfd4f6559f52e2db781b20af5336fd495b",
-      "source": "ai"
-    },
     {
       "text": "Give yourself permission to write a messy first draft; editing working code is always easier than facing a blank file.",
       "fingerprint": "224299d8a4a43345aeb3a07c3c95d5c97f371b3d79c058a10dee81d9a44b5cb7",
@@ -1078,13 +1073,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Honest feedback stings less when you remember it is aimed at the work, not at your worth.",
-      "fingerprint": "f7e18e482c7773209417785f9b44b56f816d9c2b45550252675197a16a58837b",
-      "source": "ai",
-      "slot": 499198,
-      "at": "2026-12-12T22:00:23.433Z"
-    },
     {
       "text": "Progress in any craft looks like trading old mistakes for slightly more interesting new ones.",
       "fingerprint": "8f4a6624eef5d98efcb4d34ac11b928432ec54d8949c70a535efdefbbabfb43b",
@@ -2253,6 +2241,13 @@
       "source": "ai",
       "slot": 499365,
       "at": "2026-12-19T21:00:34.460Z"
+    },
+    {
+      "text": "Keep your workspace quiet enough to hear your own thoughts form completely before acting on them.",
+      "fingerprint": "fb7f9c8f1cedb6e6d3886befff2293bfd4f6559f52e2db781b20af5336fd495b",
+      "source": "ai",
+      "slot": 499366,
+      "at": "2026-12-19T22:00:30.296Z"
     }
   ],
   "used": [
@@ -5403,6 +5398,10 @@
     {
       "fingerprint": "3162706173475798eed58296a3f9e973c2ce788bb550bf185fc7a06ce9389c86",
       "at": "2026-12-19T21:00:34.460Z"
+    },
+    {
+      "fingerprint": "fb7f9c8f1cedb6e6d3886befff2293bfd4f6559f52e2db781b20af5336fd495b",
+      "at": "2026-12-19T22:00:30.296Z"
     }
   ]
 }
