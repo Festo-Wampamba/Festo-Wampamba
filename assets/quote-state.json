@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-19T08:00:46.361Z",
+  "updatedAt": "2026-12-19T09:00:30.732Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Celebrate finishing the unglamorous maintenance work that keeps everything else running.",
-    "fingerprint": "7d74dee79916663889a11b7fc574486402934eca19e2edb27a8a98a417302fdb",
+    "text": "Every complex skill is built from small, unglamorous repetitions that nobody else sees.",
+    "fingerprint": "558482dd319513b7d120bda046e1a91ceb9494263457eb76ef7882cf7cf043c6",
     "source": "ai",
-    "slot": 499352,
-    "at": "2026-12-19T08:00:46.361Z"
+    "slot": 499353,
+    "at": "2026-12-19T09:00:30.732Z"
   },
   "pending": [
-    {
-      "text": "Every complex skill is built from small, unglamorous repetitions that nobody else sees.",
-      "fingerprint": "558482dd319513b7d120bda046e1a91ceb9494263457eb76ef7882cf7cf043c6",
-      "source": "ai"
-    },
     {
       "text": "Do not let the fear of an imperfect start keep you from gathering real-world feedback.",
       "fingerprint": "3db84ddeceb02920b4eebfcd438e0929faa89f3c31b2c66500503fc7516d0a14",
@@ -1143,13 +1138,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Practical progress favors the person who ships something honest and learns from it.",
-      "fingerprint": "cd6cd8e147273ac77693c963704e62f3a72adb757a0c18895a7f65de24e61ed3",
-      "source": "ai",
-      "slot": 499185,
-      "at": "2026-12-12T09:00:31.400Z"
-    },
     {
       "text": "Calmness under pressure is usually just preparation meeting a familiar pattern.",
       "fingerprint": "7089747b89ab3967ff309927ee9ca8035bdb85fd1e01da95d77c2a1f8ee55bc4",
@@ -2318,6 +2306,13 @@
       "source": "ai",
       "slot": 499352,
       "at": "2026-12-19T08:00:46.361Z"
+    },
+    {
+      "text": "Every complex skill is built from small, unglamorous repetitions that nobody else sees.",
+      "fingerprint": "558482dd319513b7d120bda046e1a91ceb9494263457eb76ef7882cf7cf043c6",
+      "source": "ai",
+      "slot": 499353,
+      "at": "2026-12-19T09:00:30.732Z"
     }
   ],
   "used": [
@@ -5416,6 +5411,10 @@
     {
       "fingerprint": "7d74dee79916663889a11b7fc574486402934eca19e2edb27a8a98a417302fdb",
       "at": "2026-12-19T08:00:46.361Z"
+    },
+    {
+      "fingerprint": "558482dd319513b7d120bda046e1a91ceb9494263457eb76ef7882cf7cf043c6",
+      "at": "2026-12-19T09:00:30.732Z"
     }
   ]
 }
