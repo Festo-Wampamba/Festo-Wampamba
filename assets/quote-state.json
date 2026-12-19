@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-18T23:00:33.511Z",
+  "updatedAt": "2026-12-19T00:00:31.608Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "A notebook beside your desk can catch fleeting ideas before they derail your focus.",
-    "fingerprint": "630f984ab0d3d1eecc73afa34396d2a358d1ce151d530a701845cd2a54f83ab2",
+    "text": "Purpose does not have to be loud; it just needs to keep you showing up.",
+    "fingerprint": "b29f317388e0fb68c1ad6e52025e5ac333b83ebc71325f173bd0b487b8cc4ddb",
     "source": "ai",
-    "slot": 499343,
-    "at": "2026-12-18T23:00:33.511Z"
+    "slot": 499344,
+    "at": "2026-12-19T00:00:31.608Z"
   },
   "pending": [
-    {
-      "text": "Purpose does not have to be loud; it just needs to keep you showing up.",
-      "fingerprint": "b29f317388e0fb68c1ad6e52025e5ac333b83ebc71325f173bd0b487b8cc4ddb",
-      "source": "ai"
-    },
     {
       "text": "When energy is low, choose a maintenance task that still moves the project forward.",
       "fingerprint": "563c4df3c25360ac22fafc1e3e964f67c403d80279c41d37d09db2280926ebbf",
@@ -1189,13 +1184,6 @@
   ],
   "recent": [
     {
-      "text": "When everything feels urgent, pick one thing that reduces tomorrow's friction.",
-      "fingerprint": "466e2d199ec7871587af58295884b6cbbec6cf3d5cccb6dd4f459f63154d8217",
-      "source": "ai",
-      "slot": 499176,
-      "at": "2026-12-12T00:00:25.137Z"
-    },
-    {
       "text": "Courage in engineering often means admitting you do not know yet and starting the research anyway.",
       "fingerprint": "ac1a88016329e392969e1e47eabbca46be33ca2b83cdd5f5623e0df1a1136c93",
       "source": "ai",
@@ -2363,6 +2351,13 @@
       "source": "ai",
       "slot": 499343,
       "at": "2026-12-18T23:00:33.511Z"
+    },
+    {
+      "text": "Purpose does not have to be loud; it just needs to keep you showing up.",
+      "fingerprint": "b29f317388e0fb68c1ad6e52025e5ac333b83ebc71325f173bd0b487b8cc4ddb",
+      "source": "ai",
+      "slot": 499344,
+      "at": "2026-12-19T00:00:31.608Z"
     }
   ],
   "used": [
@@ -5425,6 +5420,10 @@
     {
       "fingerprint": "630f984ab0d3d1eecc73afa34396d2a358d1ce151d530a701845cd2a54f83ab2",
       "at": "2026-12-18T23:00:33.511Z"
+    },
+    {
+      "fingerprint": "b29f317388e0fb68c1ad6e52025e5ac333b83ebc71325f173bd0b487b8cc4ddb",
+      "at": "2026-12-19T00:00:31.608Z"
     }
   ]
 }
