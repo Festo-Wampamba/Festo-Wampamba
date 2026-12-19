@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-19T22:00:30.296Z",
+  "updatedAt": "2026-12-19T23:00:31.876Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Keep your workspace quiet enough to hear your own thoughts form completely before acting on them.",
-    "fingerprint": "fb7f9c8f1cedb6e6d3886befff2293bfd4f6559f52e2db781b20af5336fd495b",
+    "text": "Give yourself permission to write a messy first draft; editing working code is always easier than facing a blank file.",
+    "fingerprint": "224299d8a4a43345aeb3a07c3c95d5c97f371b3d79c058a10dee81d9a44b5cb7",
     "source": "ai",
-    "slot": 499366,
-    "at": "2026-12-19T22:00:30.296Z"
+    "slot": 499367,
+    "at": "2026-12-19T23:00:31.876Z"
   },
   "pending": [
-    {
-      "text": "Give yourself permission to write a messy first draft; editing working code is always easier than facing a blank file.",
-      "fingerprint": "224299d8a4a43345aeb3a07c3c95d5c97f371b3d79c058a10dee81d9a44b5cb7",
-      "source": "ai"
-    },
     {
       "text": "Building one durable habit creates a sturdier foundation than relying on unpredictable bursts of inspiration.",
       "fingerprint": "ca574c9f238771fe338cb79cf3d9c5ab101e006e95322a05db3084d0a94825e8",
@@ -1073,13 +1068,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Progress in any craft looks like trading old mistakes for slightly more interesting new ones.",
-      "fingerprint": "8f4a6624eef5d98efcb4d34ac11b928432ec54d8949c70a535efdefbbabfb43b",
-      "source": "ai",
-      "slot": 499199,
-      "at": "2026-12-12T23:00:28.519Z"
-    },
     {
       "text": "Setbacks often reveal which parts of your process were only working by luck.",
       "fingerprint": "cf065dd0294e8b4d8afcbf0e8958d567b008fe0a8ea53d897d65939113cecebc",
@@ -2248,6 +2236,13 @@
       "source": "ai",
       "slot": 499366,
       "at": "2026-12-19T22:00:30.296Z"
+    },
+    {
+      "text": "Give yourself permission to write a messy first draft; editing working code is always easier than facing a blank file.",
+      "fingerprint": "224299d8a4a43345aeb3a07c3c95d5c97f371b3d79c058a10dee81d9a44b5cb7",
+      "source": "ai",
+      "slot": 499367,
+      "at": "2026-12-19T23:00:31.876Z"
     }
   ],
   "used": [
@@ -5402,6 +5397,10 @@
     {
       "fingerprint": "fb7f9c8f1cedb6e6d3886befff2293bfd4f6559f52e2db781b20af5336fd495b",
       "at": "2026-12-19T22:00:30.296Z"
+    },
+    {
+      "fingerprint": "224299d8a4a43345aeb3a07c3c95d5c97f371b3d79c058a10dee81d9a44b5cb7",
+      "at": "2026-12-19T23:00:31.876Z"
     }
   ]
 }
