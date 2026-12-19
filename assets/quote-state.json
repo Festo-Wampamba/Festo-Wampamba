@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-19T07:00:33.869Z",
+  "updatedAt": "2026-12-19T08:00:46.361Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Welcome constructive critique early, while changes are still cheap and easy to make.",
-    "fingerprint": "3f8d1cca0e086386e35242d65e888cda3cf9e523c0d19969e5cf96c706ebe57a",
+    "text": "Celebrate finishing the unglamorous maintenance work that keeps everything else running.",
+    "fingerprint": "7d74dee79916663889a11b7fc574486402934eca19e2edb27a8a98a417302fdb",
     "source": "ai",
-    "slot": 499351,
-    "at": "2026-12-19T07:00:33.869Z"
+    "slot": 499352,
+    "at": "2026-12-19T08:00:46.361Z"
   },
   "pending": [
-    {
-      "text": "Celebrate finishing the unglamorous maintenance work that keeps everything else running.",
-      "fingerprint": "7d74dee79916663889a11b7fc574486402934eca19e2edb27a8a98a417302fdb",
-      "source": "ai"
-    },
     {
       "text": "Every complex skill is built from small, unglamorous repetitions that nobody else sees.",
       "fingerprint": "558482dd319513b7d120bda046e1a91ceb9494263457eb76ef7882cf7cf043c6",
@@ -1148,13 +1143,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Learning in public feels vulnerable, yet it attracts the exact peers who can help you grow.",
-      "fingerprint": "2066a7c9a1f775e5295b3f269fc862245a22166d51da784562b9f768f38c07e2",
-      "source": "ai",
-      "slot": 499184,
-      "at": "2026-12-12T08:00:28.596Z"
-    },
     {
       "text": "Practical progress favors the person who ships something honest and learns from it.",
       "fingerprint": "cd6cd8e147273ac77693c963704e62f3a72adb757a0c18895a7f65de24e61ed3",
@@ -2323,6 +2311,13 @@
       "source": "ai",
       "slot": 499351,
       "at": "2026-12-19T07:00:33.869Z"
+    },
+    {
+      "text": "Celebrate finishing the unglamorous maintenance work that keeps everything else running.",
+      "fingerprint": "7d74dee79916663889a11b7fc574486402934eca19e2edb27a8a98a417302fdb",
+      "source": "ai",
+      "slot": 499352,
+      "at": "2026-12-19T08:00:46.361Z"
     }
   ],
   "used": [
@@ -5417,6 +5412,10 @@
     {
       "fingerprint": "3f8d1cca0e086386e35242d65e888cda3cf9e523c0d19969e5cf96c706ebe57a",
       "at": "2026-12-19T07:00:33.869Z"
+    },
+    {
+      "fingerprint": "7d74dee79916663889a11b7fc574486402934eca19e2edb27a8a98a417302fdb",
+      "at": "2026-12-19T08:00:46.361Z"
     }
   ]
 }
