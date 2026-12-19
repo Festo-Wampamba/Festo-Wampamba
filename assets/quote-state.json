@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-19T02:00:33.497Z",
+  "updatedAt": "2026-12-19T03:00:34.607Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Progress often hides in the unglamorous work of cleaning up and simplifying.",
-    "fingerprint": "e91c13f434bb3a92e326482e5921f9e7d979877d28ebd555f126c4d0fe539d15",
+    "text": "Rest is not a reward for finishing everything; it is how you stay sharp enough to solve hard problems.",
+    "fingerprint": "d777c67cd148340814cac00029ef0bb9e89067e943296ab92b9d87dc3c1cd8f7",
     "source": "ai",
-    "slot": 499346,
-    "at": "2026-12-19T02:00:33.497Z"
+    "slot": 499347,
+    "at": "2026-12-19T03:00:34.607Z"
   },
   "pending": [
-    {
-      "text": "Rest is not a reward for finishing everything; it is how you stay sharp enough to solve hard problems.",
-      "fingerprint": "d777c67cd148340814cac00029ef0bb9e89067e943296ab92b9d87dc3c1cd8f7",
-      "source": "ai"
-    },
     {
       "text": "Growth feels awkward because you are practicing something before it feels natural.",
       "fingerprint": "4dd9bf2fe4706c6c9fb9451d7cf41cd2f680175db1851fea9c416729dfd22bbf",
@@ -1173,13 +1168,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Good engineering and good living both rely on knowing what to leave out of the current iteration.",
-      "fingerprint": "7c31423bbf4bc1a936842368649203790cb60a9fd51ca31a6c435397fbeb045c",
-      "source": "ai",
-      "slot": 499179,
-      "at": "2026-12-12T03:00:27.403Z"
-    },
     {
       "text": "Write down what you learned today so your future self has a clearer path to follow.",
       "fingerprint": "1dd3e56c0e13e3a2f4254f82b1ee2d2b70dfa66564d8bf6c905ea3d17117ae6b",
@@ -2348,6 +2336,13 @@
       "source": "ai",
       "slot": 499346,
       "at": "2026-12-19T02:00:33.497Z"
+    },
+    {
+      "text": "Rest is not a reward for finishing everything; it is how you stay sharp enough to solve hard problems.",
+      "fingerprint": "d777c67cd148340814cac00029ef0bb9e89067e943296ab92b9d87dc3c1cd8f7",
+      "source": "ai",
+      "slot": 499347,
+      "at": "2026-12-19T03:00:34.607Z"
     }
   ],
   "used": [
@@ -5422,6 +5417,10 @@
     {
       "fingerprint": "e91c13f434bb3a92e326482e5921f9e7d979877d28ebd555f126c4d0fe539d15",
       "at": "2026-12-19T02:00:33.497Z"
+    },
+    {
+      "fingerprint": "d777c67cd148340814cac00029ef0bb9e89067e943296ab92b9d87dc3c1cd8f7",
+      "at": "2026-12-19T03:00:34.607Z"
     }
   ]
 }
