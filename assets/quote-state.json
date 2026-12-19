@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-19T15:00:31.697Z",
+  "updatedAt": "2026-12-19T16:00:25.802Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Recovery is active work: hydrate, step outside, and let your attention settle.",
-    "fingerprint": "19a1b9b2df1cf3cc738c475884750346ca521c3393f20fb7df9a6a9eeb40c3e0",
+    "text": "A short walk without headphones can untangle a problem that hours at the keyboard could not.",
+    "fingerprint": "59df974cebb295e5dc92c936011ee87526c6211828001cb3f419e3c1b65db93c",
     "source": "ai",
-    "slot": 499359,
-    "at": "2026-12-19T15:00:31.697Z"
+    "slot": 499360,
+    "at": "2026-12-19T16:00:25.802Z"
   },
   "pending": [
-    {
-      "text": "A short walk without headphones can untangle a problem that hours at the keyboard could not.",
-      "fingerprint": "59df974cebb295e5dc92c936011ee87526c6211828001cb3f419e3c1b65db93c",
-      "source": "ai"
-    },
     {
       "text": "Purpose becomes clearer when you pay attention to which problems you enjoy solving.",
       "fingerprint": "d63346037dad5939967cf0af6a548f0faeb77c449fc619c258b3a90495d75012",
@@ -1108,13 +1103,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Kindness and clarity in feedback make it possible for teams to improve without fear.",
-      "fingerprint": "3891c8454e744f82c116e56c4b07496dc7deb8410ccd597696e476ee328b3ad6",
-      "source": "ai",
-      "slot": 499192,
-      "at": "2026-12-12T16:00:30.247Z"
-    },
     {
       "text": "Share credit generously and take responsibility quietly; people remember how you work.",
       "fingerprint": "3571c1054410deabf33139f298197dcc96fa6666671068e3a7a1c3e69a7be83e",
@@ -2283,6 +2271,13 @@
       "source": "ai",
       "slot": 499359,
       "at": "2026-12-19T15:00:31.697Z"
+    },
+    {
+      "text": "A short walk without headphones can untangle a problem that hours at the keyboard could not.",
+      "fingerprint": "59df974cebb295e5dc92c936011ee87526c6211828001cb3f419e3c1b65db93c",
+      "source": "ai",
+      "slot": 499360,
+      "at": "2026-12-19T16:00:25.802Z"
     }
   ],
   "used": [
@@ -5409,6 +5404,10 @@
     {
       "fingerprint": "19a1b9b2df1cf3cc738c475884750346ca521c3393f20fb7df9a6a9eeb40c3e0",
       "at": "2026-12-19T15:00:31.697Z"
+    },
+    {
+      "fingerprint": "59df974cebb295e5dc92c936011ee87526c6211828001cb3f419e3c1b65db93c",
+      "at": "2026-12-19T16:00:25.802Z"
     }
   ]
 }
