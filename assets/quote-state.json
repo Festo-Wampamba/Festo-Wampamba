@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-19T00:00:31.608Z",
+  "updatedAt": "2026-12-19T01:00:30.695Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Purpose does not have to be loud; it just needs to keep you showing up.",
-    "fingerprint": "b29f317388e0fb68c1ad6e52025e5ac333b83ebc71325f173bd0b487b8cc4ddb",
+    "text": "When energy is low, choose a maintenance task that still moves the project forward.",
+    "fingerprint": "563c4df3c25360ac22fafc1e3e964f67c403d80279c41d37d09db2280926ebbf",
     "source": "ai",
-    "slot": 499344,
-    "at": "2026-12-19T00:00:31.608Z"
+    "slot": 499345,
+    "at": "2026-12-19T01:00:30.695Z"
   },
   "pending": [
-    {
-      "text": "When energy is low, choose a maintenance task that still moves the project forward.",
-      "fingerprint": "563c4df3c25360ac22fafc1e3e964f67c403d80279c41d37d09db2280926ebbf",
-      "source": "ai"
-    },
     {
       "text": "Progress often hides in the unglamorous work of cleaning up and simplifying.",
       "fingerprint": "e91c13f434bb3a92e326482e5921f9e7d979877d28ebd555f126c4d0fe539d15",
@@ -1184,13 +1179,6 @@
   ],
   "recent": [
     {
-      "text": "Courage in engineering often means admitting you do not know yet and starting the research anyway.",
-      "fingerprint": "ac1a88016329e392969e1e47eabbca46be33ca2b83cdd5f5623e0df1a1136c93",
-      "source": "ai",
-      "slot": 499177,
-      "at": "2026-12-12T01:00:28.194Z"
-    },
-    {
       "text": "Courage in daily work often means admitting you do not know yet and asking for a second pair of eyes.",
       "fingerprint": "c630f7bde1bd82b0cf32ce8a854b424283c6961aec365c0baaa4c7b6221694ed",
       "source": "ai",
@@ -2358,6 +2346,13 @@
       "source": "ai",
       "slot": 499344,
       "at": "2026-12-19T00:00:31.608Z"
+    },
+    {
+      "text": "When energy is low, choose a maintenance task that still moves the project forward.",
+      "fingerprint": "563c4df3c25360ac22fafc1e3e964f67c403d80279c41d37d09db2280926ebbf",
+      "source": "ai",
+      "slot": 499345,
+      "at": "2026-12-19T01:00:30.695Z"
     }
   ],
   "used": [
@@ -5424,6 +5419,10 @@
     {
       "fingerprint": "b29f317388e0fb68c1ad6e52025e5ac333b83ebc71325f173bd0b487b8cc4ddb",
       "at": "2026-12-19T00:00:31.608Z"
+    },
+    {
+      "fingerprint": "563c4df3c25360ac22fafc1e3e964f67c403d80279c41d37d09db2280926ebbf",
+      "at": "2026-12-19T01:00:30.695Z"
     }
   ]
 }
