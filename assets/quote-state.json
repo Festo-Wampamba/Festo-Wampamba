@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-20T03:00:34.066Z",
+  "updatedAt": "2026-12-20T04:00:25.970Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Give yourself permission to build a clunky first draft before you polish it into something elegant.",
-    "fingerprint": "881273ba5e1ea2d9377c9a8977d9463ebe876e04ff14f3184b1e059d1defc44b",
+    "text": "An incremental improvement made every single morning soon compounds into profound capability.",
+    "fingerprint": "2731446a202974b3a72941edab4245b9e7c850178c01e669966bde4443d5d0f5",
     "source": "ai",
-    "slot": 499371,
-    "at": "2026-12-20T03:00:34.066Z"
+    "slot": 499372,
+    "at": "2026-12-20T04:00:25.970Z"
   },
   "pending": [
-    {
-      "text": "An incremental improvement made every single morning soon compounds into profound capability.",
-      "fingerprint": "2731446a202974b3a72941edab4245b9e7c850178c01e669966bde4443d5d0f5",
-      "source": "ai"
-    },
     {
       "text": "Every system you admire was built by fallible people who iterated past their initial clumsy drafts.",
       "fingerprint": "d0e05dc4e0966632c67360f673101b731a08903fa66f5988474bdf0c6b1068a5",
@@ -1048,13 +1043,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Seek out people who will tell you when your idea has a blind spot before the users do.",
-      "fingerprint": "67209ee7e2a79831254fe592d07196fb9b7cfd732671c2ab0c0184746a5ed266",
-      "source": "ai",
-      "slot": 499204,
-      "at": "2026-12-13T04:00:28.442Z"
-    },
     {
       "text": "Ask the simple question in the room; half the people there are quietly hoping someone will.",
       "fingerprint": "b077d7f850f98ff3428f6bbe5a13a03d0bbb24da2354e05b701e802e0ca30e0e",
@@ -2223,6 +2211,13 @@
       "source": "ai",
       "slot": 499371,
       "at": "2026-12-20T03:00:34.066Z"
+    },
+    {
+      "text": "An incremental improvement made every single morning soon compounds into profound capability.",
+      "fingerprint": "2731446a202974b3a72941edab4245b9e7c850178c01e669966bde4443d5d0f5",
+      "source": "ai",
+      "slot": 499372,
+      "at": "2026-12-20T04:00:25.970Z"
     }
   ],
   "used": [
@@ -5397,6 +5392,10 @@
     {
       "fingerprint": "881273ba5e1ea2d9377c9a8977d9463ebe876e04ff14f3184b1e059d1defc44b",
       "at": "2026-12-20T03:00:34.066Z"
+    },
+    {
+      "fingerprint": "2731446a202974b3a72941edab4245b9e7c850178c01e669966bde4443d5d0f5",
+      "at": "2026-12-20T04:00:25.970Z"
     }
   ]
 }
