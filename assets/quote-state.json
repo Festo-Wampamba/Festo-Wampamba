@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-20T07:00:45.482Z",
+  "updatedAt": "2026-12-20T08:00:41.485Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Protect thirty quiet minutes each morning before incoming requests decide your priorities.",
-    "fingerprint": "c774ac0ebe267407338487b10935baf52238e2985e139731204ce09121356205",
+    "text": "A small refactor completed with care builds momentum that carries through the rest of your daily workload.",
+    "fingerprint": "38ca6fb25eb1f5bb49164c163f7f12aeeac3437da1b86f76bb2efa8fedb0f4c5",
     "source": "ai",
-    "slot": 499375,
-    "at": "2026-12-20T07:00:45.482Z"
+    "slot": 499376,
+    "at": "2026-12-20T08:00:41.485Z"
   },
   "pending": [
-    {
-      "text": "A small refactor completed with care builds momentum that carries through the rest of your daily workload.",
-      "fingerprint": "38ca6fb25eb1f5bb49164c163f7f12aeeac3437da1b86f76bb2efa8fedb0f4c5",
-      "source": "ai"
-    },
     {
       "text": "A prototype in hand teaches you more about the real requirements than a dozen speculative meetings.",
       "fingerprint": "fbbb93725e743d59556d745075d6c1df15e74f4f8f7ed94b45fc79dcaa784df5",
@@ -1028,13 +1023,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Protecting your mornings from other people's urgency gives your own curiosity room to breathe.",
-      "fingerprint": "e3876996a6e5a01d62c1d36cd0d55492dcb7de55acb837193550fe5d5f2e9174",
-      "source": "ai",
-      "slot": 499208,
-      "at": "2026-12-13T08:00:21.909Z"
-    },
     {
       "text": "You do not need to match anyone else's speed to build work you are proud of.",
       "fingerprint": "c78b935769c714d24dfb6a26a7a6b28248b3c55b080b15b19e931b298a1dc745",
@@ -2203,6 +2191,13 @@
       "source": "ai",
       "slot": 499375,
       "at": "2026-12-20T07:00:45.482Z"
+    },
+    {
+      "text": "A small refactor completed with care builds momentum that carries through the rest of your daily workload.",
+      "fingerprint": "38ca6fb25eb1f5bb49164c163f7f12aeeac3437da1b86f76bb2efa8fedb0f4c5",
+      "source": "ai",
+      "slot": 499376,
+      "at": "2026-12-20T08:00:41.485Z"
     }
   ],
   "used": [
@@ -5393,6 +5388,10 @@
     {
       "fingerprint": "c774ac0ebe267407338487b10935baf52238e2985e139731204ce09121356205",
       "at": "2026-12-20T07:00:45.482Z"
+    },
+    {
+      "fingerprint": "38ca6fb25eb1f5bb49164c163f7f12aeeac3437da1b86f76bb2efa8fedb0f4c5",
+      "at": "2026-12-20T08:00:41.485Z"
     }
   ]
 }
