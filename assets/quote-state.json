@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-20T21:00:36.364Z",
+  "updatedAt": "2026-12-20T22:00:33.329Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Steady emotional recovery after a stressful deployment is what keeps a long engineering career viable.",
-    "fingerprint": "77d65e8c6ff6fbaed4fc647509f636658484b9e613e3a2f619ff3370017d071a",
+    "text": "When communication breaks down, assume positive intent and seek shared language first.",
+    "fingerprint": "18c08f3e97ccc75448f4f3c13a9758a84bde03e71971a2efab28aee0b4810095",
     "source": "ai",
-    "slot": 499389,
-    "at": "2026-12-20T21:00:36.364Z"
+    "slot": 499390,
+    "at": "2026-12-20T22:00:33.329Z"
   },
   "pending": [
-    {
-      "text": "When communication breaks down, assume positive intent and seek shared language first.",
-      "fingerprint": "18c08f3e97ccc75448f4f3c13a9758a84bde03e71971a2efab28aee0b4810095",
-      "source": "ai"
-    },
     {
       "text": "Focus on craft over speed; velocity is a natural byproduct of clarity and careful practice.",
       "fingerprint": "a82688a0a6a79e5ee04ed76b607f70161d2f735a027ec775c2e9b8e81a7a8cf9",
@@ -958,13 +953,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Do the hardest piece of thinking while your mind is fresh, not at the end of the day.",
-      "fingerprint": "63a94de37227a3cfd1fe89f9d8e4f246a1add79035332b3824d731a0480f7919",
-      "source": "ai",
-      "slot": 499222,
-      "at": "2026-12-13T22:00:26.598Z"
-    },
     {
       "text": "You can hold high standards for your work while still being patient with yourself.",
       "fingerprint": "5f3b523092d7ae092651a12f6d4b30c081d82edb1afb51d7f499ce55a1a52626",
@@ -2133,6 +2121,13 @@
       "source": "ai",
       "slot": 499389,
       "at": "2026-12-20T21:00:36.364Z"
+    },
+    {
+      "text": "When communication breaks down, assume positive intent and seek shared language first.",
+      "fingerprint": "18c08f3e97ccc75448f4f3c13a9758a84bde03e71971a2efab28aee0b4810095",
+      "source": "ai",
+      "slot": 499390,
+      "at": "2026-12-20T22:00:33.329Z"
     }
   ],
   "used": [
@@ -5379,6 +5374,10 @@
     {
       "fingerprint": "77d65e8c6ff6fbaed4fc647509f636658484b9e613e3a2f619ff3370017d071a",
       "at": "2026-12-20T21:00:36.364Z"
+    },
+    {
+      "fingerprint": "18c08f3e97ccc75448f4f3c13a9758a84bde03e71971a2efab28aee0b4810095",
+      "at": "2026-12-20T22:00:33.329Z"
     }
   ]
 }
