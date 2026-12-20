@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-20T01:00:33.271Z",
+  "updatedAt": "2026-12-20T02:00:28.417Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "When a problem feels impossibly complex, isolate the smallest working slice and build outward from there.",
-    "fingerprint": "ff770f9657bc9578c49cd517b8f0d73eb6e110a857044e7f1637cf071bc1d5df",
+    "text": "A clear workspace signals to your brain that it is safe to settle in and do meaningful work.",
+    "fingerprint": "e3d54a55fd81adefe3584989fc9c565d52a46490aa797de4a55b4de4daf17998",
     "source": "ai",
-    "slot": 499369,
-    "at": "2026-12-20T01:00:33.271Z"
+    "slot": 499370,
+    "at": "2026-12-20T02:00:28.417Z"
   },
   "pending": [
-    {
-      "text": "A clear workspace signals to your brain that it is safe to settle in and do meaningful work.",
-      "fingerprint": "e3d54a55fd81adefe3584989fc9c565d52a46490aa797de4a55b4de4daf17998",
-      "source": "ai"
-    },
     {
       "text": "Give yourself permission to build a clunky first draft before you polish it into something elegant.",
       "fingerprint": "881273ba5e1ea2d9377c9a8977d9463ebe876e04ff14f3184b1e059d1defc44b",
@@ -1058,13 +1053,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A calm pace lets you notice the subtle bugs and quiet opportunities that haste always misses.",
-      "fingerprint": "947be8fe5569e752b9946d8b00ac821eed0eda6c1709c9348f432fd23776137b",
-      "source": "ai",
-      "slot": 499202,
-      "at": "2026-12-13T02:00:25.962Z"
-    },
     {
       "text": "Teach what you just learned while the struggle is still fresh, because that is when you are most helpful.",
       "fingerprint": "0b294e982fe36195edc72be0f2759421b894f4557ddde73b71c42ba3df1f5395",
@@ -2233,6 +2221,13 @@
       "source": "ai",
       "slot": 499369,
       "at": "2026-12-20T01:00:33.271Z"
+    },
+    {
+      "text": "A clear workspace signals to your brain that it is safe to settle in and do meaningful work.",
+      "fingerprint": "e3d54a55fd81adefe3584989fc9c565d52a46490aa797de4a55b4de4daf17998",
+      "source": "ai",
+      "slot": 499370,
+      "at": "2026-12-20T02:00:28.417Z"
     }
   ],
   "used": [
@@ -5399,6 +5394,10 @@
     {
       "fingerprint": "ff770f9657bc9578c49cd517b8f0d73eb6e110a857044e7f1637cf071bc1d5df",
       "at": "2026-12-20T01:00:33.271Z"
+    },
+    {
+      "fingerprint": "e3d54a55fd81adefe3584989fc9c565d52a46490aa797de4a55b4de4daf17998",
+      "at": "2026-12-20T02:00:28.417Z"
     }
   ]
 }
