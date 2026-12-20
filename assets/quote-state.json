@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-20T05:00:26.253Z",
+  "updatedAt": "2026-12-20T06:00:26.298Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Every system you admire was built by fallible people who iterated past their initial clumsy drafts.",
-    "fingerprint": "d0e05dc4e0966632c67360f673101b731a08903fa66f5988474bdf0c6b1068a5",
+    "text": "Energy management matters more than time tracking when the work requires sustained creative focus.",
+    "fingerprint": "6500db5816ed8dea172e5c0f8cedbbda58e4455966091111e8d15b9209dc2dbd",
     "source": "ai",
-    "slot": 499373,
-    "at": "2026-12-20T05:00:26.253Z"
+    "slot": 499374,
+    "at": "2026-12-20T06:00:26.298Z"
   },
   "pending": [
-    {
-      "text": "Energy management matters more than time tracking when the work requires sustained creative focus.",
-      "fingerprint": "6500db5816ed8dea172e5c0f8cedbbda58e4455966091111e8d15b9209dc2dbd",
-      "source": "ai"
-    },
     {
       "text": "Protect thirty quiet minutes each morning before incoming requests decide your priorities.",
       "fingerprint": "c774ac0ebe267407338487b10935baf52238e2985e139731204ce09121356205",
@@ -1038,13 +1033,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Give yourself permission to be a beginner again whenever you step into a new domain.",
-      "fingerprint": "a1373cd0e4ae66a4bb6cc7257cab1af16de42111732c9371dbbdb7e6987ca49b",
-      "source": "ai",
-      "slot": 499206,
-      "at": "2026-12-13T06:00:36.316Z"
-    },
     {
       "text": "Listening closely to a teammate's perspective is one of the fastest ways to sharpen your own thinking.",
       "fingerprint": "695233b3e894a2bc37c7e338a0ebaea70df6c09b3506a0dce98396f8c63937a8",
@@ -2213,6 +2201,13 @@
       "source": "ai",
       "slot": 499373,
       "at": "2026-12-20T05:00:26.253Z"
+    },
+    {
+      "text": "Energy management matters more than time tracking when the work requires sustained creative focus.",
+      "fingerprint": "6500db5816ed8dea172e5c0f8cedbbda58e4455966091111e8d15b9209dc2dbd",
+      "source": "ai",
+      "slot": 499374,
+      "at": "2026-12-20T06:00:26.298Z"
     }
   ],
   "used": [
@@ -5395,6 +5390,10 @@
     {
       "fingerprint": "d0e05dc4e0966632c67360f673101b731a08903fa66f5988474bdf0c6b1068a5",
       "at": "2026-12-20T05:00:26.253Z"
+    },
+    {
+      "fingerprint": "6500db5816ed8dea172e5c0f8cedbbda58e4455966091111e8d15b9209dc2dbd",
+      "at": "2026-12-20T06:00:26.298Z"
     }
   ]
 }
