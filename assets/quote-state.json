@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-20T04:00:25.970Z",
+  "updatedAt": "2026-12-20T05:00:26.253Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "An incremental improvement made every single morning soon compounds into profound capability.",
-    "fingerprint": "2731446a202974b3a72941edab4245b9e7c850178c01e669966bde4443d5d0f5",
+    "text": "Every system you admire was built by fallible people who iterated past their initial clumsy drafts.",
+    "fingerprint": "d0e05dc4e0966632c67360f673101b731a08903fa66f5988474bdf0c6b1068a5",
     "source": "ai",
-    "slot": 499372,
-    "at": "2026-12-20T04:00:25.970Z"
+    "slot": 499373,
+    "at": "2026-12-20T05:00:26.253Z"
   },
   "pending": [
-    {
-      "text": "Every system you admire was built by fallible people who iterated past their initial clumsy drafts.",
-      "fingerprint": "d0e05dc4e0966632c67360f673101b731a08903fa66f5988474bdf0c6b1068a5",
-      "source": "ai"
-    },
     {
       "text": "Energy management matters more than time tracking when the work requires sustained creative focus.",
       "fingerprint": "6500db5816ed8dea172e5c0f8cedbbda58e4455966091111e8d15b9209dc2dbd",
@@ -1043,13 +1038,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Ask the simple question in the room; half the people there are quietly hoping someone will.",
-      "fingerprint": "b077d7f850f98ff3428f6bbe5a13a03d0bbb24da2354e05b701e802e0ca30e0e",
-      "source": "ai",
-      "slot": 499205,
-      "at": "2026-12-13T05:00:26.861Z"
-    },
     {
       "text": "Give yourself permission to be a beginner again whenever you step into a new domain.",
       "fingerprint": "a1373cd0e4ae66a4bb6cc7257cab1af16de42111732c9371dbbdb7e6987ca49b",
@@ -2218,6 +2206,13 @@
       "source": "ai",
       "slot": 499372,
       "at": "2026-12-20T04:00:25.970Z"
+    },
+    {
+      "text": "Every system you admire was built by fallible people who iterated past their initial clumsy drafts.",
+      "fingerprint": "d0e05dc4e0966632c67360f673101b731a08903fa66f5988474bdf0c6b1068a5",
+      "source": "ai",
+      "slot": 499373,
+      "at": "2026-12-20T05:00:26.253Z"
     }
   ],
   "used": [
@@ -5396,6 +5391,10 @@
     {
       "fingerprint": "2731446a202974b3a72941edab4245b9e7c850178c01e669966bde4443d5d0f5",
       "at": "2026-12-20T04:00:25.970Z"
+    },
+    {
+      "fingerprint": "d0e05dc4e0966632c67360f673101b731a08903fa66f5988474bdf0c6b1068a5",
+      "at": "2026-12-20T05:00:26.253Z"
     }
   ]
 }
