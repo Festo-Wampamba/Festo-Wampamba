@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-20T14:00:33.519Z",
+  "updatedAt": "2026-12-20T15:00:30.137Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Grace under pressure is simply remembering that systems are fixable and panicking helps nobody.",
-    "fingerprint": "f12e77fe18dea738453913af8c027b11811364764d5ae0652a1b9f1e68a3104d",
+    "text": "Celebrate silent maintenance that prevents catastrophes just as much as flashy new feature rollouts.",
+    "fingerprint": "39f9e57552be9d97f40bdbe3c1d4144b1e6bd0f61355e48927ef836d47878e61",
     "source": "ai",
-    "slot": 499382,
-    "at": "2026-12-20T14:00:33.519Z"
+    "slot": 499383,
+    "at": "2026-12-20T15:00:30.137Z"
   },
   "pending": [
-    {
-      "text": "Celebrate silent maintenance that prevents catastrophes just as much as flashy new feature rollouts.",
-      "fingerprint": "39f9e57552be9d97f40bdbe3c1d4144b1e6bd0f61355e48927ef836d47878e61",
-      "source": "ai"
-    },
     {
       "text": "Curiosity about why a legacy system was designed that way saves you from repeating historical missteps.",
       "fingerprint": "f2061a725545a8a58e1396d3155c911e0712ed280791874cc19c35d1c90d6ce6",
@@ -993,13 +988,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Stay curious about how things work under the hood, even when the surface looks fine.",
-      "fingerprint": "1a3ef51ecaf646c7740c3f40635ecb1086218b48336e38049fc5c139db245158",
-      "source": "ai",
-      "slot": 499215,
-      "at": "2026-12-13T15:00:27.816Z"
-    },
     {
       "text": "Protecting your focus means saying no to good ideas that arrive at the wrong time.",
       "fingerprint": "52edb83d1636e8513585c1de330424576263b0b1b873061b06b9d9d937eb8725",
@@ -2168,6 +2156,13 @@
       "source": "ai",
       "slot": 499382,
       "at": "2026-12-20T14:00:33.519Z"
+    },
+    {
+      "text": "Celebrate silent maintenance that prevents catastrophes just as much as flashy new feature rollouts.",
+      "fingerprint": "39f9e57552be9d97f40bdbe3c1d4144b1e6bd0f61355e48927ef836d47878e61",
+      "source": "ai",
+      "slot": 499383,
+      "at": "2026-12-20T15:00:30.137Z"
     }
   ],
   "used": [
@@ -5386,6 +5381,10 @@
     {
       "fingerprint": "f12e77fe18dea738453913af8c027b11811364764d5ae0652a1b9f1e68a3104d",
       "at": "2026-12-20T14:00:33.519Z"
+    },
+    {
+      "fingerprint": "39f9e57552be9d97f40bdbe3c1d4144b1e6bd0f61355e48927ef836d47878e61",
+      "at": "2026-12-20T15:00:30.137Z"
     }
   ]
 }
