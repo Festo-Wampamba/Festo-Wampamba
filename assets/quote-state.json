@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-20T15:00:30.137Z",
+  "updatedAt": "2026-12-20T16:00:26.918Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Celebrate silent maintenance that prevents catastrophes just as much as flashy new feature rollouts.",
-    "fingerprint": "39f9e57552be9d97f40bdbe3c1d4144b1e6bd0f61355e48927ef836d47878e61",
+    "text": "Curiosity about why a legacy system was designed that way saves you from repeating historical missteps.",
+    "fingerprint": "f2061a725545a8a58e1396d3155c911e0712ed280791874cc19c35d1c90d6ce6",
     "source": "ai",
-    "slot": 499383,
-    "at": "2026-12-20T15:00:30.137Z"
+    "slot": 499384,
+    "at": "2026-12-20T16:00:26.918Z"
   },
   "pending": [
-    {
-      "text": "Curiosity about why a legacy system was designed that way saves you from repeating historical missteps.",
-      "fingerprint": "f2061a725545a8a58e1396d3155c911e0712ed280791874cc19c35d1c90d6ce6",
-      "source": "ai"
-    },
     {
       "text": "Refactoring old assumptions creates space for simpler, more durable architectures to emerge.",
       "fingerprint": "fe1472b3c47ed61253efb147781307aef7c170ebc1507e0606fd05a88b8618a5",
@@ -988,13 +983,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Protecting your focus means saying no to good ideas that arrive at the wrong time.",
-      "fingerprint": "52edb83d1636e8513585c1de330424576263b0b1b873061b06b9d9d937eb8725",
-      "source": "ai",
-      "slot": 499216,
-      "at": "2026-12-13T16:00:30.497Z"
-    },
     {
       "text": "Fatigue makes small problems look permanent; sleep often restores the right scale.",
       "fingerprint": "2e8675703daf81894f660855d9cb1c93cad34b5d2d2b0f9268aecd6523052ccd",
@@ -2163,6 +2151,13 @@
       "source": "ai",
       "slot": 499383,
       "at": "2026-12-20T15:00:30.137Z"
+    },
+    {
+      "text": "Curiosity about why a legacy system was designed that way saves you from repeating historical missteps.",
+      "fingerprint": "f2061a725545a8a58e1396d3155c911e0712ed280791874cc19c35d1c90d6ce6",
+      "source": "ai",
+      "slot": 499384,
+      "at": "2026-12-20T16:00:26.918Z"
     }
   ],
   "used": [
@@ -5385,6 +5380,10 @@
     {
       "fingerprint": "39f9e57552be9d97f40bdbe3c1d4144b1e6bd0f61355e48927ef836d47878e61",
       "at": "2026-12-20T15:00:30.137Z"
+    },
+    {
+      "fingerprint": "f2061a725545a8a58e1396d3155c911e0712ed280791874cc19c35d1c90d6ce6",
+      "at": "2026-12-20T16:00:26.918Z"
     }
   ]
 }
