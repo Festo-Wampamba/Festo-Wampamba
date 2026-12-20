@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-20T20:00:31.399Z",
+  "updatedAt": "2026-12-20T21:00:36.364Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Remember that today is just one deployment in a lifelong journey of building things that matter.",
-    "fingerprint": "85feed2c352475d8778ae46fb7bf7f25579e1b55e0fa7e0651bbfe273c796a77",
+    "text": "Steady emotional recovery after a stressful deployment is what keeps a long engineering career viable.",
+    "fingerprint": "77d65e8c6ff6fbaed4fc647509f636658484b9e613e3a2f619ff3370017d071a",
     "source": "ai",
-    "slot": 499388,
-    "at": "2026-12-20T20:00:31.399Z"
+    "slot": 499389,
+    "at": "2026-12-20T21:00:36.364Z"
   },
   "pending": [
-    {
-      "text": "Steady emotional recovery after a stressful deployment is what keeps a long engineering career viable.",
-      "fingerprint": "77d65e8c6ff6fbaed4fc647509f636658484b9e613e3a2f619ff3370017d071a",
-      "source": "ai"
-    },
     {
       "text": "When communication breaks down, assume positive intent and seek shared language first.",
       "fingerprint": "18c08f3e97ccc75448f4f3c13a9758a84bde03e71971a2efab28aee0b4810095",
@@ -963,13 +958,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Courage in technical work often looks like asking a basic question out loud.",
-      "fingerprint": "b2c3b0aeaf8617a4e9dedd1ac752be18f62868a79b8789740cba145494c9863f",
-      "source": "ai",
-      "slot": 499221,
-      "at": "2026-12-13T21:00:36.855Z"
-    },
     {
       "text": "Do the hardest piece of thinking while your mind is fresh, not at the end of the day.",
       "fingerprint": "63a94de37227a3cfd1fe89f9d8e4f246a1add79035332b3824d731a0480f7919",
@@ -2138,6 +2126,13 @@
       "source": "ai",
       "slot": 499388,
       "at": "2026-12-20T20:00:31.399Z"
+    },
+    {
+      "text": "Steady emotional recovery after a stressful deployment is what keeps a long engineering career viable.",
+      "fingerprint": "77d65e8c6ff6fbaed4fc647509f636658484b9e613e3a2f619ff3370017d071a",
+      "source": "ai",
+      "slot": 499389,
+      "at": "2026-12-20T21:00:36.364Z"
     }
   ],
   "used": [
@@ -5380,6 +5375,10 @@
     {
       "fingerprint": "85feed2c352475d8778ae46fb7bf7f25579e1b55e0fa7e0651bbfe273c796a77",
       "at": "2026-12-20T20:00:31.399Z"
+    },
+    {
+      "fingerprint": "77d65e8c6ff6fbaed4fc647509f636658484b9e613e3a2f619ff3370017d071a",
+      "at": "2026-12-20T21:00:36.364Z"
     }
   ]
 }
