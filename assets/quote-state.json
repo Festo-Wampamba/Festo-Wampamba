@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-20T11:00:28.582Z",
+  "updatedAt": "2026-12-20T12:00:37.130Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Celebrate how much faster you recover from mistakes now compared to when you first started writing code.",
-    "fingerprint": "200cca33f5624814f99b542aac8674d3f1049f204c20d6853f356f1a71fc3d85",
+    "text": "True craft lies in caring about the subtle seams and error paths that ordinary users might never see.",
+    "fingerprint": "2a7d3f5f01372c11eeae29318c9e12af38fb8cd4d724e28415d6ac7a28dcd0ce",
     "source": "ai",
-    "slot": 499379,
-    "at": "2026-12-20T11:00:28.582Z"
+    "slot": 499380,
+    "at": "2026-12-20T12:00:37.130Z"
   },
   "pending": [
-    {
-      "text": "True craft lies in caring about the subtle seams and error paths that ordinary users might never see.",
-      "fingerprint": "2a7d3f5f01372c11eeae29318c9e12af38fb8cd4d724e28415d6ac7a28dcd0ce",
-      "source": "ai"
-    },
     {
       "text": "Technical depth grows when you refuse to copy answers you cannot yet explain to a peer.",
       "fingerprint": "eb294ff35dc9f692960812328982f83678460c78242c20b9e23de3becc2565e5",
@@ -1008,13 +1003,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Every expert you admire once stared at a blank screen wondering where to begin.",
-      "fingerprint": "3ddb8dcb2c070b3789835341b5350a00ba82e1d9abe676996819aa301fa159be",
-      "source": "ai",
-      "slot": 499212,
-      "at": "2026-12-13T12:00:30.984Z"
-    },
     {
       "text": "Keep a simple log of what you shipped this week so you can see your own momentum clearly.",
       "fingerprint": "ad265473d23ae16f4c8d4be8dd8a754330c1a2cd9729f79cf6594388d8a48e76",
@@ -2183,6 +2171,13 @@
       "source": "ai",
       "slot": 499379,
       "at": "2026-12-20T11:00:28.582Z"
+    },
+    {
+      "text": "True craft lies in caring about the subtle seams and error paths that ordinary users might never see.",
+      "fingerprint": "2a7d3f5f01372c11eeae29318c9e12af38fb8cd4d724e28415d6ac7a28dcd0ce",
+      "source": "ai",
+      "slot": 499380,
+      "at": "2026-12-20T12:00:37.130Z"
     }
   ],
   "used": [
@@ -5389,6 +5384,10 @@
     {
       "fingerprint": "200cca33f5624814f99b542aac8674d3f1049f204c20d6853f356f1a71fc3d85",
       "at": "2026-12-20T11:00:28.582Z"
+    },
+    {
+      "fingerprint": "2a7d3f5f01372c11eeae29318c9e12af38fb8cd4d724e28415d6ac7a28dcd0ce",
+      "at": "2026-12-20T12:00:37.130Z"
     }
   ]
 }
