@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-20T17:17:41.713Z",
+  "updatedAt": "2026-12-20T18:00:28.285Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Refactoring old assumptions creates space for simpler, more durable architectures to emerge.",
-    "fingerprint": "fe1472b3c47ed61253efb147781307aef7c170ebc1507e0606fd05a88b8618a5",
+    "text": "True confidence is knowing you can sit with an unfamiliar error and patiently work it out.",
+    "fingerprint": "3199f8867fcfb47f1adba68c8806b578c5c1bd6eb111f47480fe27a6f11071a7",
     "source": "ai",
-    "slot": 499385,
-    "at": "2026-12-20T17:17:41.713Z"
+    "slot": 499386,
+    "at": "2026-12-20T18:00:28.285Z"
   },
   "pending": [
-    {
-      "text": "True confidence is knowing you can sit with an unfamiliar error and patiently work it out.",
-      "fingerprint": "3199f8867fcfb47f1adba68c8806b578c5c1bd6eb111f47480fe27a6f11071a7",
-      "source": "ai"
-    },
     {
       "text": "Stay curious about fundamentals; fashion shifts rapidly while core principles remain anchor points.",
       "fingerprint": "3d826cedbd768ee3abbcf6cff131f2be42bba32d7f7aadda9ae5ac76152bde2e",
@@ -978,13 +973,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Honor your limits today so you can bring steady energy to the work next week.",
-      "fingerprint": "717ef297a3c3d7bb07b531d79d06d3c7ec72b1f21990d66a8fe1bbb20f850189",
-      "source": "ai",
-      "slot": 499218,
-      "at": "2026-12-13T18:00:28.411Z"
-    },
     {
       "text": "When your energy drops, shrink the scope until the next step feels clear.",
       "fingerprint": "3e20ced81d35f998de83c01945b1b8bb4a4bf05c80e508ee7a9125c9e6aced9b",
@@ -2153,6 +2141,13 @@
       "source": "ai",
       "slot": 499385,
       "at": "2026-12-20T17:17:41.713Z"
+    },
+    {
+      "text": "True confidence is knowing you can sit with an unfamiliar error and patiently work it out.",
+      "fingerprint": "3199f8867fcfb47f1adba68c8806b578c5c1bd6eb111f47480fe27a6f11071a7",
+      "source": "ai",
+      "slot": 499386,
+      "at": "2026-12-20T18:00:28.285Z"
     }
   ],
   "used": [
@@ -5383,6 +5378,10 @@
     {
       "fingerprint": "fe1472b3c47ed61253efb147781307aef7c170ebc1507e0606fd05a88b8618a5",
       "at": "2026-12-20T17:17:41.713Z"
+    },
+    {
+      "fingerprint": "3199f8867fcfb47f1adba68c8806b578c5c1bd6eb111f47480fe27a6f11071a7",
+      "at": "2026-12-20T18:00:28.285Z"
     }
   ]
 }
