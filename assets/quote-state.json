@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-19T23:00:31.876Z",
+  "updatedAt": "2026-12-20T00:00:27.008Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Give yourself permission to write a messy first draft; editing working code is always easier than facing a blank file.",
-    "fingerprint": "224299d8a4a43345aeb3a07c3c95d5c97f371b3d79c058a10dee81d9a44b5cb7",
+    "text": "Building one durable habit creates a sturdier foundation than relying on unpredictable bursts of inspiration.",
+    "fingerprint": "ca574c9f238771fe338cb79cf3d9c5ab101e006e95322a05db3084d0a94825e8",
     "source": "ai",
-    "slot": 499367,
-    "at": "2026-12-19T23:00:31.876Z"
+    "slot": 499368,
+    "at": "2026-12-20T00:00:27.008Z"
   },
   "pending": [
-    {
-      "text": "Building one durable habit creates a sturdier foundation than relying on unpredictable bursts of inspiration.",
-      "fingerprint": "ca574c9f238771fe338cb79cf3d9c5ab101e006e95322a05db3084d0a94825e8",
-      "source": "ai"
-    },
     {
       "text": "When a problem feels impossibly complex, isolate the smallest working slice and build outward from there.",
       "fingerprint": "ff770f9657bc9578c49cd517b8f0d73eb6e110a857044e7f1637cf071bc1d5df",
@@ -1068,13 +1063,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Setbacks often reveal which parts of your process were only working by luck.",
-      "fingerprint": "cf065dd0294e8b4d8afcbf0e8958d567b008fe0a8ea53d897d65939113cecebc",
-      "source": "ai",
-      "slot": 499200,
-      "at": "2026-12-13T00:00:30.946Z"
-    },
     {
       "text": "Step away from the keyboard when you are stuck; your subconscious still works on the problem.",
       "fingerprint": "6654cbb8a459f20fccba316d1da53fc649fc3e70d0fb714287533fb27ce30a0c",
@@ -2243,6 +2231,13 @@
       "source": "ai",
       "slot": 499367,
       "at": "2026-12-19T23:00:31.876Z"
+    },
+    {
+      "text": "Building one durable habit creates a sturdier foundation than relying on unpredictable bursts of inspiration.",
+      "fingerprint": "ca574c9f238771fe338cb79cf3d9c5ab101e006e95322a05db3084d0a94825e8",
+      "source": "ai",
+      "slot": 499368,
+      "at": "2026-12-20T00:00:27.008Z"
     }
   ],
   "used": [
@@ -5401,6 +5396,10 @@
     {
       "fingerprint": "224299d8a4a43345aeb3a07c3c95d5c97f371b3d79c058a10dee81d9a44b5cb7",
       "at": "2026-12-19T23:00:31.876Z"
+    },
+    {
+      "fingerprint": "ca574c9f238771fe338cb79cf3d9c5ab101e006e95322a05db3084d0a94825e8",
+      "at": "2026-12-20T00:00:27.008Z"
     }
   ]
 }
