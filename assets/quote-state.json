@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-20T22:00:33.329Z",
+  "updatedAt": "2026-12-20T23:00:38.403Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "When communication breaks down, assume positive intent and seek shared language first.",
-    "fingerprint": "18c08f3e97ccc75448f4f3c13a9758a84bde03e71971a2efab28aee0b4810095",
+    "text": "Focus on craft over speed; velocity is a natural byproduct of clarity and careful practice.",
+    "fingerprint": "a82688a0a6a79e5ee04ed76b607f70161d2f735a027ec775c2e9b8e81a7a8cf9",
     "source": "ai",
-    "slot": 499390,
-    "at": "2026-12-20T22:00:33.329Z"
+    "slot": 499391,
+    "at": "2026-12-20T23:00:38.403Z"
   },
   "pending": [
-    {
-      "text": "Focus on craft over speed; velocity is a natural byproduct of clarity and careful practice.",
-      "fingerprint": "a82688a0a6a79e5ee04ed76b607f70161d2f735a027ec775c2e9b8e81a7a8cf9",
-      "source": "ai"
-    },
     {
       "text": "Break intimidating tasks into units so modest that beginning them requires almost no emotional friction.",
       "fingerprint": "cd70c0d16ad01974060415271c5fece11650e63cd4234cac83579eb2051db4e3",
@@ -953,13 +948,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You can hold high standards for your work while still being patient with yourself.",
-      "fingerprint": "5f3b523092d7ae092651a12f6d4b30c081d82edb1afb51d7f499ce55a1a52626",
-      "source": "ai",
-      "slot": 499223,
-      "at": "2026-12-13T23:00:22.549Z"
-    },
     {
       "text": "When you feel stuck, explain the problem out loud as if teaching a beginner.",
       "fingerprint": "824272deda4e42dfe6574046562757b984a0380c3ea930d0fbc71a1b192a2cd9",
@@ -2128,6 +2116,13 @@
       "source": "ai",
       "slot": 499390,
       "at": "2026-12-20T22:00:33.329Z"
+    },
+    {
+      "text": "Focus on craft over speed; velocity is a natural byproduct of clarity and careful practice.",
+      "fingerprint": "a82688a0a6a79e5ee04ed76b607f70161d2f735a027ec775c2e9b8e81a7a8cf9",
+      "source": "ai",
+      "slot": 499391,
+      "at": "2026-12-20T23:00:38.403Z"
     }
   ],
   "used": [
@@ -5378,6 +5373,10 @@
     {
       "fingerprint": "18c08f3e97ccc75448f4f3c13a9758a84bde03e71971a2efab28aee0b4810095",
       "at": "2026-12-20T22:00:33.329Z"
+    },
+    {
+      "fingerprint": "a82688a0a6a79e5ee04ed76b607f70161d2f735a027ec775c2e9b8e81a7a8cf9",
+      "at": "2026-12-20T23:00:38.403Z"
     }
   ]
 }
