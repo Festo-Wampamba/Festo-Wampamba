@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-20T08:00:41.485Z",
+  "updatedAt": "2026-12-20T09:00:33.431Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "A small refactor completed with care builds momentum that carries through the rest of your daily workload.",
-    "fingerprint": "38ca6fb25eb1f5bb49164c163f7f12aeeac3437da1b86f76bb2efa8fedb0f4c5",
+    "text": "A prototype in hand teaches you more about the real requirements than a dozen speculative meetings.",
+    "fingerprint": "fbbb93725e743d59556d745075d6c1df15e74f4f8f7ed94b45fc79dcaa784df5",
     "source": "ai",
-    "slot": 499376,
-    "at": "2026-12-20T08:00:41.485Z"
+    "slot": 499377,
+    "at": "2026-12-20T09:00:33.431Z"
   },
   "pending": [
-    {
-      "text": "A prototype in hand teaches you more about the real requirements than a dozen speculative meetings.",
-      "fingerprint": "fbbb93725e743d59556d745075d6c1df15e74f4f8f7ed94b45fc79dcaa784df5",
-      "source": "ai"
-    },
     {
       "text": "An afternoon spent understanding why an approach failed is just as valuable as one spent shipping features.",
       "fingerprint": "6ab515da493b5f17830333627cdac6a657848785868f9eace94271f1a20563a8",
@@ -1023,13 +1018,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You do not need to match anyone else's speed to build work you are proud of.",
-      "fingerprint": "c78b935769c714d24dfb6a26a7a6b28248b3c55b080b15b19e931b298a1dc745",
-      "source": "ai",
-      "slot": 499209,
-      "at": "2026-12-13T09:00:33.069Z"
-    },
     {
       "text": "Intentional rest means stepping away without guilt, knowing your subconscious is still sorting things out.",
       "fingerprint": "10b101774360a7e7b510830c2a18ff823996e58e3881e0861222cb6a111f235b",
@@ -2198,6 +2186,13 @@
       "source": "ai",
       "slot": 499376,
       "at": "2026-12-20T08:00:41.485Z"
+    },
+    {
+      "text": "A prototype in hand teaches you more about the real requirements than a dozen speculative meetings.",
+      "fingerprint": "fbbb93725e743d59556d745075d6c1df15e74f4f8f7ed94b45fc79dcaa784df5",
+      "source": "ai",
+      "slot": 499377,
+      "at": "2026-12-20T09:00:33.431Z"
     }
   ],
   "used": [
@@ -5392,6 +5387,10 @@
     {
       "fingerprint": "38ca6fb25eb1f5bb49164c163f7f12aeeac3437da1b86f76bb2efa8fedb0f4c5",
       "at": "2026-12-20T08:00:41.485Z"
+    },
+    {
+      "fingerprint": "fbbb93725e743d59556d745075d6c1df15e74f4f8f7ed94b45fc79dcaa784df5",
+      "at": "2026-12-20T09:00:33.431Z"
     }
   ]
 }
