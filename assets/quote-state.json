@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T13:00:45.538Z",
+  "updatedAt": "2026-12-21T14:00:28.248Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Learning deeply requires you to sit with confusion longer than feels emotionally comfortable.",
-    "fingerprint": "f5d33138197b25796f2d1afd8dc6399c75f3997287388fb6f34b1d457c119ee0",
+    "text": "Notice where your energy naturally flows during problem-solving; that pattern often points to your real strengths.",
+    "fingerprint": "631f7a5ac06e270a86f192f0ca08fb15b627c34656b81bfdc9f0754664171656",
     "source": "ai",
-    "slot": 499405,
-    "at": "2026-12-21T13:00:45.538Z"
+    "slot": 499406,
+    "at": "2026-12-21T14:00:28.248Z"
   },
   "pending": [
-    {
-      "text": "Notice where your energy naturally flows during problem-solving; that pattern often points to your real strengths.",
-      "fingerprint": "631f7a5ac06e270a86f192f0ca08fb15b627c34656b81bfdc9f0754664171656",
-      "source": "ai"
-    },
     {
       "text": "Learning to say no to marginal enhancements keeps your core architecture lean, robust, and legible.",
       "fingerprint": "85aae7fbaba15ad4613522851e87d3703d4c2c68b0932642c9b7a19e82c02915",
@@ -878,13 +873,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Curiosity keeps you growing long after external pressure stops pushing you.",
-      "fingerprint": "80bb06d9f8597f8fb01e7e24945f3e73d10afa30dbeef0cc8edb93d3dd9ceec6",
-      "source": "ai",
-      "slot": 499238,
-      "at": "2026-12-14T14:00:35.150Z"
-    },
     {
       "text": "The habit of testing your assumptions will save you more time than any shortcut.",
       "fingerprint": "3b62ff1ebf88f438624976165eee163f9a8ea5a2a8a4d13aeea14175b9897a52",
@@ -2053,6 +2041,13 @@
       "source": "ai",
       "slot": 499405,
       "at": "2026-12-21T13:00:45.538Z"
+    },
+    {
+      "text": "Notice where your energy naturally flows during problem-solving; that pattern often points to your real strengths.",
+      "fingerprint": "631f7a5ac06e270a86f192f0ca08fb15b627c34656b81bfdc9f0754664171656",
+      "source": "ai",
+      "slot": 499406,
+      "at": "2026-12-21T14:00:28.248Z"
     }
   ],
   "used": [
@@ -5363,6 +5358,10 @@
     {
       "fingerprint": "f5d33138197b25796f2d1afd8dc6399c75f3997287388fb6f34b1d457c119ee0",
       "at": "2026-12-21T13:00:45.538Z"
+    },
+    {
+      "fingerprint": "631f7a5ac06e270a86f192f0ca08fb15b627c34656b81bfdc9f0754664171656",
+      "at": "2026-12-21T14:00:28.248Z"
     }
   ]
 }
