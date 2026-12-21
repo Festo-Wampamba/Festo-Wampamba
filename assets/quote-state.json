@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T06:00:29.813Z",
+  "updatedAt": "2026-12-21T07:00:25.911Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Learning to say no to unnecessary complexity is what separates sustainable architectures from fragile ones.",
-    "fingerprint": "4a7df801fe64bf53f20117d33288486628d25d3d06d723a863bd30de4b73807b",
+    "text": "A disciplined engineer is simply someone who learned to respect constraints instead of fighting them.",
+    "fingerprint": "95fa64c2bcd895c8cf5ce242cc2b07b44c02491014a33ae0a93c62b469444d8e",
     "source": "ai",
-    "slot": 499398,
-    "at": "2026-12-21T06:00:29.813Z"
+    "slot": 499399,
+    "at": "2026-12-21T07:00:25.911Z"
   },
   "pending": [
-    {
-      "text": "A disciplined engineer is simply someone who learned to respect constraints instead of fighting them.",
-      "fingerprint": "95fa64c2bcd895c8cf5ce242cc2b07b44c02491014a33ae0a93c62b469444d8e",
-      "source": "ai"
-    },
     {
       "text": "Sharing your early struggles helps newer engineers realize that confusion is an ordinary part of the craft.",
       "fingerprint": "7accf06ecfc96165c8ab7040fa7bcf7f7a05b44fb3fd406335271fe782a1a24a",
@@ -913,13 +908,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "The best tools cannot replace a clear mental model of what you are trying to build.",
-      "fingerprint": "cd3d5412cce934b28061c1e98ca0b9e162cf537702e347220b0cc662fc78867f",
-      "source": "ai",
-      "slot": 499231,
-      "at": "2026-12-14T07:00:34.169Z"
-    },
     {
       "text": "Mistakes made in good faith are just tuition paid toward deeper competence.",
       "fingerprint": "38624fd65f04eb0d02686e7cf0285fbb43b5e450516900735991e299976e54ed",
@@ -2088,6 +2076,13 @@
       "source": "ai",
       "slot": 499398,
       "at": "2026-12-21T06:00:29.813Z"
+    },
+    {
+      "text": "A disciplined engineer is simply someone who learned to respect constraints instead of fighting them.",
+      "fingerprint": "95fa64c2bcd895c8cf5ce242cc2b07b44c02491014a33ae0a93c62b469444d8e",
+      "source": "ai",
+      "slot": 499399,
+      "at": "2026-12-21T07:00:25.911Z"
     }
   ],
   "used": [
@@ -5370,6 +5365,10 @@
     {
       "fingerprint": "4a7df801fe64bf53f20117d33288486628d25d3d06d723a863bd30de4b73807b",
       "at": "2026-12-21T06:00:29.813Z"
+    },
+    {
+      "fingerprint": "95fa64c2bcd895c8cf5ce242cc2b07b44c02491014a33ae0a93c62b469444d8e",
+      "at": "2026-12-21T07:00:25.911Z"
     }
   ]
 }
