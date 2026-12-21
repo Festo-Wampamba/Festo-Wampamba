@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-20T23:00:38.403Z",
+  "updatedAt": "2026-12-21T00:00:36.892Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Focus on craft over speed; velocity is a natural byproduct of clarity and careful practice.",
-    "fingerprint": "a82688a0a6a79e5ee04ed76b607f70161d2f735a027ec775c2e9b8e81a7a8cf9",
+    "text": "Break intimidating tasks into units so modest that beginning them requires almost no emotional friction.",
+    "fingerprint": "cd70c0d16ad01974060415271c5fece11650e63cd4234cac83579eb2051db4e3",
     "source": "ai",
-    "slot": 499391,
-    "at": "2026-12-20T23:00:38.403Z"
+    "slot": 499392,
+    "at": "2026-12-21T00:00:36.892Z"
   },
   "pending": [
-    {
-      "text": "Break intimidating tasks into units so modest that beginning them requires almost no emotional friction.",
-      "fingerprint": "cd70c0d16ad01974060415271c5fece11650e63cd4234cac83579eb2051db4e3",
-      "source": "ai"
-    },
     {
       "text": "Balance ambition with daily maintenance; strong foundations let you build much higher.",
       "fingerprint": "640c904110aa5cb750374a690badb25a60a1828c49c927b5eab1065841023c5a",
@@ -948,13 +943,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When you feel stuck, explain the problem out loud as if teaching a beginner.",
-      "fingerprint": "824272deda4e42dfe6574046562757b984a0380c3ea930d0fbc71a1b192a2cd9",
-      "source": "ai",
-      "slot": 499224,
-      "at": "2026-12-14T00:00:37.106Z"
-    },
     {
       "text": "Teaching a concept to someone else reveals the exact gaps in your own understanding.",
       "fingerprint": "8628d4e818d9c45eb44002713577403cfe4f4e8c9c047d0569d3fa1e66641e5d",
@@ -2123,6 +2111,13 @@
       "source": "ai",
       "slot": 499391,
       "at": "2026-12-20T23:00:38.403Z"
+    },
+    {
+      "text": "Break intimidating tasks into units so modest that beginning them requires almost no emotional friction.",
+      "fingerprint": "cd70c0d16ad01974060415271c5fece11650e63cd4234cac83579eb2051db4e3",
+      "source": "ai",
+      "slot": 499392,
+      "at": "2026-12-21T00:00:36.892Z"
     }
   ],
   "used": [
@@ -5377,6 +5372,10 @@
     {
       "fingerprint": "a82688a0a6a79e5ee04ed76b607f70161d2f735a027ec775c2e9b8e81a7a8cf9",
       "at": "2026-12-20T23:00:38.403Z"
+    },
+    {
+      "fingerprint": "cd70c0d16ad01974060415271c5fece11650e63cd4234cac83579eb2051db4e3",
+      "at": "2026-12-21T00:00:36.892Z"
     }
   ]
 }
