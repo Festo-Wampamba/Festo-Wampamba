@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T07:00:25.911Z",
+  "updatedAt": "2026-12-21T08:00:34.836Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "A disciplined engineer is simply someone who learned to respect constraints instead of fighting them.",
-    "fingerprint": "95fa64c2bcd895c8cf5ce242cc2b07b44c02491014a33ae0a93c62b469444d8e",
+    "text": "Sharing your early struggles helps newer engineers realize that confusion is an ordinary part of the craft.",
+    "fingerprint": "7accf06ecfc96165c8ab7040fa7bcf7f7a05b44fb3fd406335271fe782a1a24a",
     "source": "ai",
-    "slot": 499399,
-    "at": "2026-12-21T07:00:25.911Z"
+    "slot": 499400,
+    "at": "2026-12-21T08:00:34.836Z"
   },
   "pending": [
-    {
-      "text": "Sharing your early struggles helps newer engineers realize that confusion is an ordinary part of the craft.",
-      "fingerprint": "7accf06ecfc96165c8ab7040fa7bcf7f7a05b44fb3fd406335271fe782a1a24a",
-      "source": "ai"
-    },
     {
       "text": "Direct feedback stings for a moment, but running the wrong direction for months costs far more energy.",
       "fingerprint": "4b7a276617fd9c3b804f19f28a54a85362df70edf812f26f96be82d266c3f371",
@@ -908,13 +903,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Mistakes made in good faith are just tuition paid toward deeper competence.",
-      "fingerprint": "38624fd65f04eb0d02686e7cf0285fbb43b5e450516900735991e299976e54ed",
-      "source": "ai",
-      "slot": 499232,
-      "at": "2026-12-14T08:00:25.440Z"
-    },
     {
       "text": "Rest is not a reward you earn after burnout; it is the foundation that keeps your judgment steady.",
       "fingerprint": "ad42b7341c0ed333db5350ce36af7528eed8fccf1e8d9a25816b78505ff5e525",
@@ -2083,6 +2071,13 @@
       "source": "ai",
       "slot": 499399,
       "at": "2026-12-21T07:00:25.911Z"
+    },
+    {
+      "text": "Sharing your early struggles helps newer engineers realize that confusion is an ordinary part of the craft.",
+      "fingerprint": "7accf06ecfc96165c8ab7040fa7bcf7f7a05b44fb3fd406335271fe782a1a24a",
+      "source": "ai",
+      "slot": 499400,
+      "at": "2026-12-21T08:00:34.836Z"
     }
   ],
   "used": [
@@ -5369,6 +5364,10 @@
     {
       "fingerprint": "95fa64c2bcd895c8cf5ce242cc2b07b44c02491014a33ae0a93c62b469444d8e",
       "at": "2026-12-21T07:00:25.911Z"
+    },
+    {
+      "fingerprint": "7accf06ecfc96165c8ab7040fa7bcf7f7a05b44fb3fd406335271fe782a1a24a",
+      "at": "2026-12-21T08:00:34.836Z"
     }
   ]
 }
