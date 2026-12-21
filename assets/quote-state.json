@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T11:00:34.527Z",
+  "updatedAt": "2026-12-21T12:00:27.800Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Solid tools rarely replace the fundamental habit of understanding what your data is actually doing.",
-    "fingerprint": "31bfbb779c163f944d4b37cd38a51ff0660f2d76c05f1ba415b02f8b455411df",
+    "text": "Protecting your evenings from work messages ensures you return with fresh insight and emotional resilience.",
+    "fingerprint": "849d317320c7743c601acd599995f47a029677092a43d7ea201770eb497433a4",
     "source": "ai",
-    "slot": 499403,
-    "at": "2026-12-21T11:00:34.527Z"
+    "slot": 499404,
+    "at": "2026-12-21T12:00:27.800Z"
   },
   "pending": [
-    {
-      "text": "Protecting your evenings from work messages ensures you return with fresh insight and emotional resilience.",
-      "fingerprint": "849d317320c7743c601acd599995f47a029677092a43d7ea201770eb497433a4",
-      "source": "ai"
-    },
     {
       "text": "Learning deeply requires you to sit with confusion longer than feels emotionally comfortable.",
       "fingerprint": "f5d33138197b25796f2d1afd8dc6399c75f3997287388fb6f34b1d457c119ee0",
@@ -888,13 +883,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A well-rested mind solves in twenty minutes what an exhausted mind wrestles with all evening.",
-      "fingerprint": "6a2e7fa64010d3cdf85723b2681d771637761f264b196c5b4fea7fb5285860a6",
-      "source": "ai",
-      "slot": 499236,
-      "at": "2026-12-14T12:00:31.711Z"
-    },
     {
       "text": "The best documentation you can write is a clear record of what confused you and how you solved it.",
       "fingerprint": "2c20e993e1c142cd4f4c97578f35ed663b019dd9f6302de2fa297caec375d7ca",
@@ -2063,6 +2051,13 @@
       "source": "ai",
       "slot": 499403,
       "at": "2026-12-21T11:00:34.527Z"
+    },
+    {
+      "text": "Protecting your evenings from work messages ensures you return with fresh insight and emotional resilience.",
+      "fingerprint": "849d317320c7743c601acd599995f47a029677092a43d7ea201770eb497433a4",
+      "source": "ai",
+      "slot": 499404,
+      "at": "2026-12-21T12:00:27.800Z"
     }
   ],
   "used": [
@@ -5365,6 +5360,10 @@
     {
       "fingerprint": "31bfbb779c163f944d4b37cd38a51ff0660f2d76c05f1ba415b02f8b455411df",
       "at": "2026-12-21T11:00:34.527Z"
+    },
+    {
+      "fingerprint": "849d317320c7743c601acd599995f47a029677092a43d7ea201770eb497433a4",
+      "at": "2026-12-21T12:00:27.800Z"
     }
   ]
 }
