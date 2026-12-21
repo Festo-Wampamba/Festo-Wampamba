@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T12:00:27.800Z",
+  "updatedAt": "2026-12-21T13:00:45.538Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Protecting your evenings from work messages ensures you return with fresh insight and emotional resilience.",
-    "fingerprint": "849d317320c7743c601acd599995f47a029677092a43d7ea201770eb497433a4",
+    "text": "Learning deeply requires you to sit with confusion longer than feels emotionally comfortable.",
+    "fingerprint": "f5d33138197b25796f2d1afd8dc6399c75f3997287388fb6f34b1d457c119ee0",
     "source": "ai",
-    "slot": 499404,
-    "at": "2026-12-21T12:00:27.800Z"
+    "slot": 499405,
+    "at": "2026-12-21T13:00:45.538Z"
   },
   "pending": [
-    {
-      "text": "Learning deeply requires you to sit with confusion longer than feels emotionally comfortable.",
-      "fingerprint": "f5d33138197b25796f2d1afd8dc6399c75f3997287388fb6f34b1d457c119ee0",
-      "source": "ai"
-    },
     {
       "text": "Notice where your energy naturally flows during problem-solving; that pattern often points to your real strengths.",
       "fingerprint": "631f7a5ac06e270a86f192f0ca08fb15b627c34656b81bfdc9f0754664171656",
@@ -883,13 +878,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "The best documentation you can write is a clear record of what confused you and how you solved it.",
-      "fingerprint": "2c20e993e1c142cd4f4c97578f35ed663b019dd9f6302de2fa297caec375d7ca",
-      "source": "ai",
-      "slot": 499237,
-      "at": "2026-12-14T13:00:29.524Z"
-    },
     {
       "text": "Curiosity keeps you growing long after external pressure stops pushing you.",
       "fingerprint": "80bb06d9f8597f8fb01e7e24945f3e73d10afa30dbeef0cc8edb93d3dd9ceec6",
@@ -2058,6 +2046,13 @@
       "source": "ai",
       "slot": 499404,
       "at": "2026-12-21T12:00:27.800Z"
+    },
+    {
+      "text": "Learning deeply requires you to sit with confusion longer than feels emotionally comfortable.",
+      "fingerprint": "f5d33138197b25796f2d1afd8dc6399c75f3997287388fb6f34b1d457c119ee0",
+      "source": "ai",
+      "slot": 499405,
+      "at": "2026-12-21T13:00:45.538Z"
     }
   ],
   "used": [
@@ -5364,6 +5359,10 @@
     {
       "fingerprint": "849d317320c7743c601acd599995f47a029677092a43d7ea201770eb497433a4",
       "at": "2026-12-21T12:00:27.800Z"
+    },
+    {
+      "fingerprint": "f5d33138197b25796f2d1afd8dc6399c75f3997287388fb6f34b1d457c119ee0",
+      "at": "2026-12-21T13:00:45.538Z"
     }
   ]
 }
