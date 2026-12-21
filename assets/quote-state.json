@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T19:00:27.609Z",
+  "updatedAt": "2026-12-21T20:00:35.162Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Treat edge cases as invitations to understand the boundaries of your problem domain more thoroughly.",
-    "fingerprint": "1ea1ba6b801c8e89cc40728fa825aa3d1db5fb0cdf4c8491ce4b3385bf9a16e0",
+    "text": "An organized workspace reduces the tiny subconscious friction that drains your motivation before you even begin.",
+    "fingerprint": "a206c2b2d3a5399ba40a1399efcd39f0a47ed76a6652b43cf1f78d3709212857",
     "source": "ai",
-    "slot": 499411,
-    "at": "2026-12-21T19:00:27.609Z"
+    "slot": 499412,
+    "at": "2026-12-21T20:00:35.162Z"
   },
   "pending": [
-    {
-      "text": "An organized workspace reduces the tiny subconscious friction that drains your motivation before you even begin.",
-      "fingerprint": "a206c2b2d3a5399ba40a1399efcd39f0a47ed76a6652b43cf1f78d3709212857",
-      "source": "ai"
-    },
     {
       "text": "True confidence is knowing you have the capacity to learn whatever new situation presents itself.",
       "fingerprint": "a4f16b1e0afd8549f73c6b0a4ff298a57ab1158e8f0da5b3ab403d5159498aaa",
@@ -848,13 +843,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Even when a release goes sideways, your ability to respond calmly remains yours.",
-      "fingerprint": "15b836f3881a0513ad3eee7d2e8ed263a710647a99b1b8f52c7510edeb3a5224",
-      "source": "ai",
-      "slot": 499244,
-      "at": "2026-12-14T20:00:36.851Z"
-    },
     {
       "text": "Curiosity turns a frustrating error message into a trail of clues worth following.",
       "fingerprint": "b4a2f6498fd364407e380d0b5c35eeb0c8cbb66de4f3e58ea7877f32a39bc581",
@@ -2023,6 +2011,13 @@
       "source": "ai",
       "slot": 499411,
       "at": "2026-12-21T19:00:27.609Z"
+    },
+    {
+      "text": "An organized workspace reduces the tiny subconscious friction that drains your motivation before you even begin.",
+      "fingerprint": "a206c2b2d3a5399ba40a1399efcd39f0a47ed76a6652b43cf1f78d3709212857",
+      "source": "ai",
+      "slot": 499412,
+      "at": "2026-12-21T20:00:35.162Z"
     }
   ],
   "used": [
@@ -5357,6 +5352,10 @@
     {
       "fingerprint": "1ea1ba6b801c8e89cc40728fa825aa3d1db5fb0cdf4c8491ce4b3385bf9a16e0",
       "at": "2026-12-21T19:00:27.609Z"
+    },
+    {
+      "fingerprint": "a206c2b2d3a5399ba40a1399efcd39f0a47ed76a6652b43cf1f78d3709212857",
+      "at": "2026-12-21T20:00:35.162Z"
     }
   ]
 }
