@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T10:00:43.430Z",
+  "updatedAt": "2026-12-21T11:00:34.527Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Curiosity transforms an intimidating error log from a roadblock into an interesting puzzle waiting to be unraveled.",
-    "fingerprint": "2d0012d003d85ee9ceec307b2ceb4bd2388298ef73c1b9896aa792208ef0261d",
+    "text": "Solid tools rarely replace the fundamental habit of understanding what your data is actually doing.",
+    "fingerprint": "31bfbb779c163f944d4b37cd38a51ff0660f2d76c05f1ba415b02f8b455411df",
     "source": "ai",
-    "slot": 499402,
-    "at": "2026-12-21T10:00:43.430Z"
+    "slot": 499403,
+    "at": "2026-12-21T11:00:34.527Z"
   },
   "pending": [
-    {
-      "text": "Solid tools rarely replace the fundamental habit of understanding what your data is actually doing.",
-      "fingerprint": "31bfbb779c163f944d4b37cd38a51ff0660f2d76c05f1ba415b02f8b455411df",
-      "source": "ai"
-    },
     {
       "text": "Protecting your evenings from work messages ensures you return with fresh insight and emotional resilience.",
       "fingerprint": "849d317320c7743c601acd599995f47a029677092a43d7ea201770eb497433a4",
@@ -893,13 +888,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You can pause a project without abandoning the reason you started it.",
-      "fingerprint": "15d3f3de3b763f9ac0edb557ef11882138383425b214ff8040c5a378965309de",
-      "source": "ai",
-      "slot": 499235,
-      "at": "2026-12-14T11:00:23.542Z"
-    },
     {
       "text": "A well-rested mind solves in twenty minutes what an exhausted mind wrestles with all evening.",
       "fingerprint": "6a2e7fa64010d3cdf85723b2681d771637761f264b196c5b4fea7fb5285860a6",
@@ -2068,6 +2056,13 @@
       "source": "ai",
       "slot": 499402,
       "at": "2026-12-21T10:00:43.430Z"
+    },
+    {
+      "text": "Solid tools rarely replace the fundamental habit of understanding what your data is actually doing.",
+      "fingerprint": "31bfbb779c163f944d4b37cd38a51ff0660f2d76c05f1ba415b02f8b455411df",
+      "source": "ai",
+      "slot": 499403,
+      "at": "2026-12-21T11:00:34.527Z"
     }
   ],
   "used": [
@@ -5366,6 +5361,10 @@
     {
       "fingerprint": "2d0012d003d85ee9ceec307b2ceb4bd2388298ef73c1b9896aa792208ef0261d",
       "at": "2026-12-21T10:00:43.430Z"
+    },
+    {
+      "fingerprint": "31bfbb779c163f944d4b37cd38a51ff0660f2d76c05f1ba415b02f8b455411df",
+      "at": "2026-12-21T11:00:34.527Z"
     }
   ]
 }
