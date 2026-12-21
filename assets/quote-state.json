@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T18:00:37.047Z",
+  "updatedAt": "2026-12-21T19:00:27.609Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "The most durable motivation is built on humble curiosity rather than an urge to impress an audience.",
-    "fingerprint": "c16a60fd7d1abb0a619464c75c238123528f93a3f0cd938805e39f99b6066bf0",
+    "text": "Treat edge cases as invitations to understand the boundaries of your problem domain more thoroughly.",
+    "fingerprint": "1ea1ba6b801c8e89cc40728fa825aa3d1db5fb0cdf4c8491ce4b3385bf9a16e0",
     "source": "ai",
-    "slot": 499410,
-    "at": "2026-12-21T18:00:37.047Z"
+    "slot": 499411,
+    "at": "2026-12-21T19:00:27.609Z"
   },
   "pending": [
-    {
-      "text": "Treat edge cases as invitations to understand the boundaries of your problem domain more thoroughly.",
-      "fingerprint": "1ea1ba6b801c8e89cc40728fa825aa3d1db5fb0cdf4c8491ce4b3385bf9a16e0",
-      "source": "ai"
-    },
     {
       "text": "An organized workspace reduces the tiny subconscious friction that drains your motivation before you even begin.",
       "fingerprint": "a206c2b2d3a5399ba40a1399efcd39f0a47ed76a6652b43cf1f78d3709212857",
@@ -853,13 +848,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Simplify the process until you can repeat it even on your busiest days.",
-      "fingerprint": "107486d387ab26172850f081a36239d3c8fa7027641595332b70d1c03e4497fd",
-      "source": "ai",
-      "slot": 499243,
-      "at": "2026-12-14T19:00:30.005Z"
-    },
     {
       "text": "Even when a release goes sideways, your ability to respond calmly remains yours.",
       "fingerprint": "15b836f3881a0513ad3eee7d2e8ed263a710647a99b1b8f52c7510edeb3a5224",
@@ -2028,6 +2016,13 @@
       "source": "ai",
       "slot": 499410,
       "at": "2026-12-21T18:00:37.047Z"
+    },
+    {
+      "text": "Treat edge cases as invitations to understand the boundaries of your problem domain more thoroughly.",
+      "fingerprint": "1ea1ba6b801c8e89cc40728fa825aa3d1db5fb0cdf4c8491ce4b3385bf9a16e0",
+      "source": "ai",
+      "slot": 499411,
+      "at": "2026-12-21T19:00:27.609Z"
     }
   ],
   "used": [
@@ -5358,6 +5353,10 @@
     {
       "fingerprint": "c16a60fd7d1abb0a619464c75c238123528f93a3f0cd938805e39f99b6066bf0",
       "at": "2026-12-21T18:00:37.047Z"
+    },
+    {
+      "fingerprint": "1ea1ba6b801c8e89cc40728fa825aa3d1db5fb0cdf4c8491ce4b3385bf9a16e0",
+      "at": "2026-12-21T19:00:27.609Z"
     }
   ]
 }
