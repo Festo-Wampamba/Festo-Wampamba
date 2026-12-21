@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T00:00:36.892Z",
+  "updatedAt": "2026-12-21T01:00:29.911Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Break intimidating tasks into units so modest that beginning them requires almost no emotional friction.",
-    "fingerprint": "cd70c0d16ad01974060415271c5fece11650e63cd4234cac83579eb2051db4e3",
+    "text": "Balance ambition with daily maintenance; strong foundations let you build much higher.",
+    "fingerprint": "640c904110aa5cb750374a690badb25a60a1828c49c927b5eab1065841023c5a",
     "source": "ai",
-    "slot": 499392,
-    "at": "2026-12-21T00:00:36.892Z"
+    "slot": 499393,
+    "at": "2026-12-21T01:00:29.911Z"
   },
   "pending": [
-    {
-      "text": "Balance ambition with daily maintenance; strong foundations let you build much higher.",
-      "fingerprint": "640c904110aa5cb750374a690badb25a60a1828c49c927b5eab1065841023c5a",
-      "source": "ai"
-    },
     {
       "text": "A healthy boundary around your evening keeps tomorrow morning fresh and ready for creation.",
       "fingerprint": "d542e6b372d6f409a9051e6e8a479d7a6fae3c19d303f75e60e11971eaa66477",
@@ -943,13 +938,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Teaching a concept to someone else reveals the exact gaps in your own understanding.",
-      "fingerprint": "8628d4e818d9c45eb44002713577403cfe4f4e8c9c047d0569d3fa1e66641e5d",
-      "source": "ai",
-      "slot": 499225,
-      "at": "2026-12-14T01:00:37.351Z"
-    },
     {
       "text": "Good tools matter, but clear thinking still does most of the heavy lifting.",
       "fingerprint": "11e9f538b766afb6b38f5ca896d5994f6a106e0fcbcc6fb1151e55e87facf26d",
@@ -2118,6 +2106,13 @@
       "source": "ai",
       "slot": 499392,
       "at": "2026-12-21T00:00:36.892Z"
+    },
+    {
+      "text": "Balance ambition with daily maintenance; strong foundations let you build much higher.",
+      "fingerprint": "640c904110aa5cb750374a690badb25a60a1828c49c927b5eab1065841023c5a",
+      "source": "ai",
+      "slot": 499393,
+      "at": "2026-12-21T01:00:29.911Z"
     }
   ],
   "used": [
@@ -5376,6 +5371,10 @@
     {
       "fingerprint": "cd70c0d16ad01974060415271c5fece11650e63cd4234cac83579eb2051db4e3",
       "at": "2026-12-21T00:00:36.892Z"
+    },
+    {
+      "fingerprint": "640c904110aa5cb750374a690badb25a60a1828c49c927b5eab1065841023c5a",
+      "at": "2026-12-21T01:00:29.911Z"
     }
   ]
 }
