@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T21:00:26.288Z",
+  "updatedAt": "2026-12-21T22:00:25.516Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "True confidence is knowing you have the capacity to learn whatever new situation presents itself.",
-    "fingerprint": "a4f16b1e0afd8549f73c6b0a4ff298a57ab1158e8f0da5b3ab403d5159498aaa",
+    "text": "Notice the urge to rush when things go sideways, then deliberately slow down your troubleshooting rhythm.",
+    "fingerprint": "7e947940e3732b897fb2e2370bca592a3f9d9891988e55bc4ca560ad8f029585",
     "source": "ai",
-    "slot": 499413,
-    "at": "2026-12-21T21:00:26.288Z"
+    "slot": 499414,
+    "at": "2026-12-21T22:00:25.516Z"
   },
   "pending": [
-    {
-      "text": "Notice the urge to rush when things go sideways, then deliberately slow down your troubleshooting rhythm.",
-      "fingerprint": "7e947940e3732b897fb2e2370bca592a3f9d9891988e55bc4ca560ad8f029585",
-      "source": "ai"
-    },
     {
       "text": "Protect your attention from constant context switching; fragmented hours yield fragmented thinking.",
       "fingerprint": "b072c6ec4cfe3dd758ae55bc39b79f1c4606f2749fbc5b695d9bbd6af5beeff1",
@@ -838,13 +833,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Your attention is finite, so treat every open tab and notification as a deliberate choice, not a default.",
-      "fingerprint": "bcb5caf67fa38600e915f1b794c1efe5773a7f329a653167cef72efe83211127",
-      "source": "ai",
-      "slot": 499246,
-      "at": "2026-12-14T22:00:32.210Z"
-    },
     {
       "text": "Your pace does not need to match anyone else's timeline to be genuinely worthwhile.",
       "fingerprint": "a8969ef09646e7e5f08b1b20458d59ec098d77901f807ffcab862214887d4213",
@@ -2013,6 +2001,13 @@
       "source": "ai",
       "slot": 499413,
       "at": "2026-12-21T21:00:26.288Z"
+    },
+    {
+      "text": "Notice the urge to rush when things go sideways, then deliberately slow down your troubleshooting rhythm.",
+      "fingerprint": "7e947940e3732b897fb2e2370bca592a3f9d9891988e55bc4ca560ad8f029585",
+      "source": "ai",
+      "slot": 499414,
+      "at": "2026-12-21T22:00:25.516Z"
     }
   ],
   "used": [
@@ -5355,6 +5350,10 @@
     {
       "fingerprint": "a4f16b1e0afd8549f73c6b0a4ff298a57ab1158e8f0da5b3ab403d5159498aaa",
       "at": "2026-12-21T21:00:26.288Z"
+    },
+    {
+      "fingerprint": "7e947940e3732b897fb2e2370bca592a3f9d9891988e55bc4ca560ad8f029585",
+      "at": "2026-12-21T22:00:25.516Z"
     }
   ]
 }
