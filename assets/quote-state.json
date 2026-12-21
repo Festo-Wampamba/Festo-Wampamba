@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T16:00:26.386Z",
+  "updatedAt": "2026-12-21T17:00:31.889Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Clarity of thought rarely emerges from exhaustion; prioritize eight hours of sleep as your primary tool.",
-    "fingerprint": "c4d4c16b9534e9a2a4ac8960499b0378c3ff6001a015cdeb94915abc9f86ea9f",
+    "text": "Meaningful collaboration begins with the willingness to listen without immediately preparing your rebuttal.",
+    "fingerprint": "338f2355dca56987a52369bd49a1444e2257bb12414d82e180e6fbcfdd4fe422",
     "source": "ai",
-    "slot": 499408,
-    "at": "2026-12-21T16:00:26.386Z"
+    "slot": 499409,
+    "at": "2026-12-21T17:00:31.889Z"
   },
   "pending": [
-    {
-      "text": "Meaningful collaboration begins with the willingness to listen without immediately preparing your rebuttal.",
-      "fingerprint": "338f2355dca56987a52369bd49a1444e2257bb12414d82e180e6fbcfdd4fe422",
-      "source": "ai"
-    },
     {
       "text": "The most durable motivation is built on humble curiosity rather than an urge to impress an audience.",
       "fingerprint": "c16a60fd7d1abb0a619464c75c238123528f93a3f0cd938805e39f99b6066bf0",
@@ -863,13 +858,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Kindness toward yourself after a setback helps you recover and try again sooner.",
-      "fingerprint": "619f89f9510712045fde19b6222c8320cabcb5447d043f1eac1ad18a9fc21e35",
-      "source": "ai",
-      "slot": 499241,
-      "at": "2026-12-14T17:00:27.663Z"
-    },
     {
       "text": "A clear question is already halfway to a useful answer.",
       "fingerprint": "01e4b2a63d51b5aeb53a99eabc9abcf5be175c317f86d9e4a3baa193ebb04553",
@@ -2038,6 +2026,13 @@
       "source": "ai",
       "slot": 499408,
       "at": "2026-12-21T16:00:26.386Z"
+    },
+    {
+      "text": "Meaningful collaboration begins with the willingness to listen without immediately preparing your rebuttal.",
+      "fingerprint": "338f2355dca56987a52369bd49a1444e2257bb12414d82e180e6fbcfdd4fe422",
+      "source": "ai",
+      "slot": 499409,
+      "at": "2026-12-21T17:00:31.889Z"
     }
   ],
   "used": [
@@ -5360,6 +5355,10 @@
     {
       "fingerprint": "c4d4c16b9534e9a2a4ac8960499b0378c3ff6001a015cdeb94915abc9f86ea9f",
       "at": "2026-12-21T16:00:26.386Z"
+    },
+    {
+      "fingerprint": "338f2355dca56987a52369bd49a1444e2257bb12414d82e180e6fbcfdd4fe422",
+      "at": "2026-12-21T17:00:31.889Z"
     }
   ]
 }
