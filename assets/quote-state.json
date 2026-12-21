@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T08:00:34.836Z",
+  "updatedAt": "2026-12-21T09:00:28.534Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Sharing your early struggles helps newer engineers realize that confusion is an ordinary part of the craft.",
-    "fingerprint": "7accf06ecfc96165c8ab7040fa7bcf7f7a05b44fb3fd406335271fe782a1a24a",
+    "text": "Direct feedback stings for a moment, but running the wrong direction for months costs far more energy.",
+    "fingerprint": "4b7a276617fd9c3b804f19f28a54a85362df70edf812f26f96be82d266c3f371",
     "source": "ai",
-    "slot": 499400,
-    "at": "2026-12-21T08:00:34.836Z"
+    "slot": 499401,
+    "at": "2026-12-21T09:00:28.534Z"
   },
   "pending": [
-    {
-      "text": "Direct feedback stings for a moment, but running the wrong direction for months costs far more energy.",
-      "fingerprint": "4b7a276617fd9c3b804f19f28a54a85362df70edf812f26f96be82d266c3f371",
-      "source": "ai"
-    },
     {
       "text": "Curiosity transforms an intimidating error log from a roadblock into an interesting puzzle waiting to be unraveled.",
       "fingerprint": "2d0012d003d85ee9ceec307b2ceb4bd2388298ef73c1b9896aa792208ef0261d",
@@ -903,13 +898,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Rest is not a reward you earn after burnout; it is the foundation that keeps your judgment steady.",
-      "fingerprint": "ad42b7341c0ed333db5350ce36af7528eed8fccf1e8d9a25816b78505ff5e525",
-      "source": "ai",
-      "slot": 499233,
-      "at": "2026-12-14T09:00:29.820Z"
-    },
     {
       "text": "Sharing what you learned today might save someone else hours of confusion tomorrow.",
       "fingerprint": "47d281e4e5d252e312133179259edaa2b8d31d97a405cfa6ee73cff793e6c7f1",
@@ -2078,6 +2066,13 @@
       "source": "ai",
       "slot": 499400,
       "at": "2026-12-21T08:00:34.836Z"
+    },
+    {
+      "text": "Direct feedback stings for a moment, but running the wrong direction for months costs far more energy.",
+      "fingerprint": "4b7a276617fd9c3b804f19f28a54a85362df70edf812f26f96be82d266c3f371",
+      "source": "ai",
+      "slot": 499401,
+      "at": "2026-12-21T09:00:28.534Z"
     }
   ],
   "used": [
@@ -5368,6 +5363,10 @@
     {
       "fingerprint": "7accf06ecfc96165c8ab7040fa7bcf7f7a05b44fb3fd406335271fe782a1a24a",
       "at": "2026-12-21T08:00:34.836Z"
+    },
+    {
+      "fingerprint": "4b7a276617fd9c3b804f19f28a54a85362df70edf812f26f96be82d266c3f371",
+      "at": "2026-12-21T09:00:28.534Z"
     }
   ]
 }
