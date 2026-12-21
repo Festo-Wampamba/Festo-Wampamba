@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T02:00:25.942Z",
+  "updatedAt": "2026-12-21T03:30:24.636Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "A healthy boundary around your evening keeps tomorrow morning fresh and ready for creation.",
-    "fingerprint": "d542e6b372d6f409a9051e6e8a479d7a6fae3c19d303f75e60e11971eaa66477",
+    "text": "You do not need to master the whole stack this afternoon; solid mastery of one small piece creates genuine traction.",
+    "fingerprint": "4b368bdc8589a43dea35357b8780fe7cbbaaec9e43c2cf77bef5a02b1c0a42bd",
     "source": "ai",
-    "slot": 499394,
-    "at": "2026-12-21T02:00:25.942Z"
+    "slot": 499395,
+    "at": "2026-12-21T03:30:24.636Z"
   },
   "pending": [
-    {
-      "text": "You do not need to master the whole stack this afternoon; solid mastery of one small piece creates genuine traction.",
-      "fingerprint": "4b368bdc8589a43dea35357b8780fe7cbbaaec9e43c2cf77bef5a02b1c0a42bd",
-      "source": "ai"
-    },
     {
       "text": "Track your small breakthroughs; memory tends to erase how far you have traveled over the past year.",
       "fingerprint": "a6bccf010351cf5769234c91843da910bb2fd25be6b871478c4231be34dc5a39",
@@ -933,13 +928,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Good documentation is a gift to every teammate who joins after the rush is over.",
-      "fingerprint": "8b5e4d49f332cb88530358b660bb53651a098d365b4fbcd5af1ad2adf46c3011",
-      "source": "ai",
-      "slot": 499227,
-      "at": "2026-12-14T03:00:26.991Z"
-    },
     {
       "text": "Sometimes the bravest technical decision is deleting features nobody actually uses.",
       "fingerprint": "d5fb91d3f6c0e5bf5272a85ecd71de858e1225b2381b1405d89debcfff9d10a2",
@@ -2108,6 +2096,13 @@
       "source": "ai",
       "slot": 499394,
       "at": "2026-12-21T02:00:25.942Z"
+    },
+    {
+      "text": "You do not need to master the whole stack this afternoon; solid mastery of one small piece creates genuine traction.",
+      "fingerprint": "4b368bdc8589a43dea35357b8780fe7cbbaaec9e43c2cf77bef5a02b1c0a42bd",
+      "source": "ai",
+      "slot": 499395,
+      "at": "2026-12-21T03:30:24.636Z"
     }
   ],
   "used": [
@@ -5374,6 +5369,10 @@
     {
       "fingerprint": "d542e6b372d6f409a9051e6e8a479d7a6fae3c19d303f75e60e11971eaa66477",
       "at": "2026-12-21T02:00:25.942Z"
+    },
+    {
+      "fingerprint": "4b368bdc8589a43dea35357b8780fe7cbbaaec9e43c2cf77bef5a02b1c0a42bd",
+      "at": "2026-12-21T03:30:24.636Z"
     }
   ]
 }
