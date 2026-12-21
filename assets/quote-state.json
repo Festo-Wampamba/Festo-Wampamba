@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T20:00:35.162Z",
+  "updatedAt": "2026-12-21T21:00:26.288Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "An organized workspace reduces the tiny subconscious friction that drains your motivation before you even begin.",
-    "fingerprint": "a206c2b2d3a5399ba40a1399efcd39f0a47ed76a6652b43cf1f78d3709212857",
+    "text": "True confidence is knowing you have the capacity to learn whatever new situation presents itself.",
+    "fingerprint": "a4f16b1e0afd8549f73c6b0a4ff298a57ab1158e8f0da5b3ab403d5159498aaa",
     "source": "ai",
-    "slot": 499412,
-    "at": "2026-12-21T20:00:35.162Z"
+    "slot": 499413,
+    "at": "2026-12-21T21:00:26.288Z"
   },
   "pending": [
-    {
-      "text": "True confidence is knowing you have the capacity to learn whatever new situation presents itself.",
-      "fingerprint": "a4f16b1e0afd8549f73c6b0a4ff298a57ab1158e8f0da5b3ab403d5159498aaa",
-      "source": "ai"
-    },
     {
       "text": "Notice the urge to rush when things go sideways, then deliberately slow down your troubleshooting rhythm.",
       "fingerprint": "7e947940e3732b897fb2e2370bca592a3f9d9891988e55bc4ca560ad8f029585",
@@ -843,13 +838,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Curiosity turns a frustrating error message into a trail of clues worth following.",
-      "fingerprint": "b4a2f6498fd364407e380d0b5c35eeb0c8cbb66de4f3e58ea7877f32a39bc581",
-      "source": "ai",
-      "slot": 499245,
-      "at": "2026-12-14T21:00:39.955Z"
-    },
     {
       "text": "Your attention is finite, so treat every open tab and notification as a deliberate choice, not a default.",
       "fingerprint": "bcb5caf67fa38600e915f1b794c1efe5773a7f329a653167cef72efe83211127",
@@ -2018,6 +2006,13 @@
       "source": "ai",
       "slot": 499412,
       "at": "2026-12-21T20:00:35.162Z"
+    },
+    {
+      "text": "True confidence is knowing you have the capacity to learn whatever new situation presents itself.",
+      "fingerprint": "a4f16b1e0afd8549f73c6b0a4ff298a57ab1158e8f0da5b3ab403d5159498aaa",
+      "source": "ai",
+      "slot": 499413,
+      "at": "2026-12-21T21:00:26.288Z"
     }
   ],
   "used": [
@@ -5356,6 +5351,10 @@
     {
       "fingerprint": "a206c2b2d3a5399ba40a1399efcd39f0a47ed76a6652b43cf1f78d3709212857",
       "at": "2026-12-21T20:00:35.162Z"
+    },
+    {
+      "fingerprint": "a4f16b1e0afd8549f73c6b0a4ff298a57ab1158e8f0da5b3ab403d5159498aaa",
+      "at": "2026-12-21T21:00:26.288Z"
     }
   ]
 }
