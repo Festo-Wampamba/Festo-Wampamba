@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T09:00:28.534Z",
+  "updatedAt": "2026-12-21T10:00:43.430Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Direct feedback stings for a moment, but running the wrong direction for months costs far more energy.",
-    "fingerprint": "4b7a276617fd9c3b804f19f28a54a85362df70edf812f26f96be82d266c3f371",
+    "text": "Curiosity transforms an intimidating error log from a roadblock into an interesting puzzle waiting to be unraveled.",
+    "fingerprint": "2d0012d003d85ee9ceec307b2ceb4bd2388298ef73c1b9896aa792208ef0261d",
     "source": "ai",
-    "slot": 499401,
-    "at": "2026-12-21T09:00:28.534Z"
+    "slot": 499402,
+    "at": "2026-12-21T10:00:43.430Z"
   },
   "pending": [
-    {
-      "text": "Curiosity transforms an intimidating error log from a roadblock into an interesting puzzle waiting to be unraveled.",
-      "fingerprint": "2d0012d003d85ee9ceec307b2ceb4bd2388298ef73c1b9896aa792208ef0261d",
-      "source": "ai"
-    },
     {
       "text": "Solid tools rarely replace the fundamental habit of understanding what your data is actually doing.",
       "fingerprint": "31bfbb779c163f944d4b37cd38a51ff0660f2d76c05f1ba415b02f8b455411df",
@@ -898,13 +893,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Sharing what you learned today might save someone else hours of confusion tomorrow.",
-      "fingerprint": "47d281e4e5d252e312133179259edaa2b8d31d97a405cfa6ee73cff793e6c7f1",
-      "source": "ai",
-      "slot": 499234,
-      "at": "2026-12-14T10:00:31.409Z"
-    },
     {
       "text": "You can pause a project without abandoning the reason you started it.",
       "fingerprint": "15d3f3de3b763f9ac0edb557ef11882138383425b214ff8040c5a378965309de",
@@ -2073,6 +2061,13 @@
       "source": "ai",
       "slot": 499401,
       "at": "2026-12-21T09:00:28.534Z"
+    },
+    {
+      "text": "Curiosity transforms an intimidating error log from a roadblock into an interesting puzzle waiting to be unraveled.",
+      "fingerprint": "2d0012d003d85ee9ceec307b2ceb4bd2388298ef73c1b9896aa792208ef0261d",
+      "source": "ai",
+      "slot": 499402,
+      "at": "2026-12-21T10:00:43.430Z"
     }
   ],
   "used": [
@@ -5367,6 +5362,10 @@
     {
       "fingerprint": "4b7a276617fd9c3b804f19f28a54a85362df70edf812f26f96be82d266c3f371",
       "at": "2026-12-21T09:00:28.534Z"
+    },
+    {
+      "fingerprint": "2d0012d003d85ee9ceec307b2ceb4bd2388298ef73c1b9896aa792208ef0261d",
+      "at": "2026-12-21T10:00:43.430Z"
     }
   ]
 }
