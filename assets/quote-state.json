@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T04:00:32.647Z",
+  "updatedAt": "2026-12-21T05:00:26.168Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Track your small breakthroughs; memory tends to erase how far you have traveled over the past year.",
-    "fingerprint": "a6bccf010351cf5769234c91843da910bb2fd25be6b871478c4231be34dc5a39",
+    "text": "Deep concentration requires defending quiet hours before the urgent demands of the day start competing for them.",
+    "fingerprint": "2b11f443882e01d320134dbd4d5b30e73fbef792721eaab2ac9f3d3cd5f0dd51",
     "source": "ai",
-    "slot": 499396,
-    "at": "2026-12-21T04:00:32.647Z"
+    "slot": 499397,
+    "at": "2026-12-21T05:00:26.168Z"
   },
   "pending": [
-    {
-      "text": "Deep concentration requires defending quiet hours before the urgent demands of the day start competing for them.",
-      "fingerprint": "2b11f443882e01d320134dbd4d5b30e73fbef792721eaab2ac9f3d3cd5f0dd51",
-      "source": "ai"
-    },
     {
       "text": "Learning to say no to unnecessary complexity is what separates sustainable architectures from fragile ones.",
       "fingerprint": "4a7df801fe64bf53f20117d33288486628d25d3d06d723a863bd30de4b73807b",
@@ -923,13 +918,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Letting go of a sunk cost frees your attention for something that actually works.",
-      "fingerprint": "62579c1bc3c7527e5b28b93e118e4e8baccf0816ece3a60d6287119707d0fb5a",
-      "source": "ai",
-      "slot": 499229,
-      "at": "2026-12-14T05:00:26.339Z"
-    },
     {
       "text": "When you feel overwhelmed, shrink the scope until you find a piece you can finish today.",
       "fingerprint": "33232f548eb1c894979c96d9d68d3666e148cd9a2f0c26b2e57a11db54bd34f0",
@@ -2098,6 +2086,13 @@
       "source": "ai",
       "slot": 499396,
       "at": "2026-12-21T04:00:32.647Z"
+    },
+    {
+      "text": "Deep concentration requires defending quiet hours before the urgent demands of the day start competing for them.",
+      "fingerprint": "2b11f443882e01d320134dbd4d5b30e73fbef792721eaab2ac9f3d3cd5f0dd51",
+      "source": "ai",
+      "slot": 499397,
+      "at": "2026-12-21T05:00:26.168Z"
     }
   ],
   "used": [
@@ -5372,6 +5367,10 @@
     {
       "fingerprint": "a6bccf010351cf5769234c91843da910bb2fd25be6b871478c4231be34dc5a39",
       "at": "2026-12-21T04:00:32.647Z"
+    },
+    {
+      "fingerprint": "2b11f443882e01d320134dbd4d5b30e73fbef792721eaab2ac9f3d3cd5f0dd51",
+      "at": "2026-12-21T05:00:26.168Z"
     }
   ]
 }
