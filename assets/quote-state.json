@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T05:00:26.168Z",
+  "updatedAt": "2026-12-21T06:00:29.813Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Deep concentration requires defending quiet hours before the urgent demands of the day start competing for them.",
-    "fingerprint": "2b11f443882e01d320134dbd4d5b30e73fbef792721eaab2ac9f3d3cd5f0dd51",
+    "text": "Learning to say no to unnecessary complexity is what separates sustainable architectures from fragile ones.",
+    "fingerprint": "4a7df801fe64bf53f20117d33288486628d25d3d06d723a863bd30de4b73807b",
     "source": "ai",
-    "slot": 499397,
-    "at": "2026-12-21T05:00:26.168Z"
+    "slot": 499398,
+    "at": "2026-12-21T06:00:29.813Z"
   },
   "pending": [
-    {
-      "text": "Learning to say no to unnecessary complexity is what separates sustainable architectures from fragile ones.",
-      "fingerprint": "4a7df801fe64bf53f20117d33288486628d25d3d06d723a863bd30de4b73807b",
-      "source": "ai"
-    },
     {
       "text": "A disciplined engineer is simply someone who learned to respect constraints instead of fighting them.",
       "fingerprint": "95fa64c2bcd895c8cf5ce242cc2b07b44c02491014a33ae0a93c62b469444d8e",
@@ -918,13 +913,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When you feel overwhelmed, shrink the scope until you find a piece you can finish today.",
-      "fingerprint": "33232f548eb1c894979c96d9d68d3666e148cd9a2f0c26b2e57a11db54bd34f0",
-      "source": "ai",
-      "slot": 499230,
-      "at": "2026-12-14T06:00:29.240Z"
-    },
     {
       "text": "The best tools cannot replace a clear mental model of what you are trying to build.",
       "fingerprint": "cd3d5412cce934b28061c1e98ca0b9e162cf537702e347220b0cc662fc78867f",
@@ -2093,6 +2081,13 @@
       "source": "ai",
       "slot": 499397,
       "at": "2026-12-21T05:00:26.168Z"
+    },
+    {
+      "text": "Learning to say no to unnecessary complexity is what separates sustainable architectures from fragile ones.",
+      "fingerprint": "4a7df801fe64bf53f20117d33288486628d25d3d06d723a863bd30de4b73807b",
+      "source": "ai",
+      "slot": 499398,
+      "at": "2026-12-21T06:00:29.813Z"
     }
   ],
   "used": [
@@ -5371,6 +5366,10 @@
     {
       "fingerprint": "2b11f443882e01d320134dbd4d5b30e73fbef792721eaab2ac9f3d3cd5f0dd51",
       "at": "2026-12-21T05:00:26.168Z"
+    },
+    {
+      "fingerprint": "4a7df801fe64bf53f20117d33288486628d25d3d06d723a863bd30de4b73807b",
+      "at": "2026-12-21T06:00:29.813Z"
     }
   ]
 }
