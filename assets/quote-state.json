@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-21T17:00:31.889Z",
+  "updatedAt": "2026-12-21T18:00:37.047Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Meaningful collaboration begins with the willingness to listen without immediately preparing your rebuttal.",
-    "fingerprint": "338f2355dca56987a52369bd49a1444e2257bb12414d82e180e6fbcfdd4fe422",
+    "text": "The most durable motivation is built on humble curiosity rather than an urge to impress an audience.",
+    "fingerprint": "c16a60fd7d1abb0a619464c75c238123528f93a3f0cd938805e39f99b6066bf0",
     "source": "ai",
-    "slot": 499409,
-    "at": "2026-12-21T17:00:31.889Z"
+    "slot": 499410,
+    "at": "2026-12-21T18:00:37.047Z"
   },
   "pending": [
-    {
-      "text": "The most durable motivation is built on humble curiosity rather than an urge to impress an audience.",
-      "fingerprint": "c16a60fd7d1abb0a619464c75c238123528f93a3f0cd938805e39f99b6066bf0",
-      "source": "ai"
-    },
     {
       "text": "Treat edge cases as invitations to understand the boundaries of your problem domain more thoroughly.",
       "fingerprint": "1ea1ba6b801c8e89cc40728fa825aa3d1db5fb0cdf4c8491ce4b3385bf9a16e0",
@@ -858,13 +853,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A clear question is already halfway to a useful answer.",
-      "fingerprint": "01e4b2a63d51b5aeb53a99eabc9abcf5be175c317f86d9e4a3baa193ebb04553",
-      "source": "ai",
-      "slot": 499242,
-      "at": "2026-12-14T18:00:28.025Z"
-    },
     {
       "text": "Simplify the process until you can repeat it even on your busiest days.",
       "fingerprint": "107486d387ab26172850f081a36239d3c8fa7027641595332b70d1c03e4497fd",
@@ -2033,6 +2021,13 @@
       "source": "ai",
       "slot": 499409,
       "at": "2026-12-21T17:00:31.889Z"
+    },
+    {
+      "text": "The most durable motivation is built on humble curiosity rather than an urge to impress an audience.",
+      "fingerprint": "c16a60fd7d1abb0a619464c75c238123528f93a3f0cd938805e39f99b6066bf0",
+      "source": "ai",
+      "slot": 499410,
+      "at": "2026-12-21T18:00:37.047Z"
     }
   ],
   "used": [
@@ -5359,6 +5354,10 @@
     {
       "fingerprint": "338f2355dca56987a52369bd49a1444e2257bb12414d82e180e6fbcfdd4fe422",
       "at": "2026-12-21T17:00:31.889Z"
+    },
+    {
+      "fingerprint": "c16a60fd7d1abb0a619464c75c238123528f93a3f0cd938805e39f99b6066bf0",
+      "at": "2026-12-21T18:00:37.047Z"
     }
   ]
 }
