@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T17:00:28.000Z",
+  "updatedAt": "2026-12-22T18:00:51.552Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "A disciplined routine removes the daily exhaustion of deciding whether you feel like working.",
-    "fingerprint": "41af643deafee0746bad708c16a8cc7fb8e0c953c88b921025a70f028ca5b12b",
+    "text": "Honor the boundary between your work and your personal peace so both can stay sustainable long term.",
+    "fingerprint": "c78b7954f157e1e600e9182de6803ab8450eee43fd6662bd3ef150b1d2c678a2",
     "source": "ai",
-    "slot": 499433,
-    "at": "2026-12-22T17:00:28.000Z"
+    "slot": 499434,
+    "at": "2026-12-22T18:00:51.552Z"
   },
   "pending": [
-    {
-      "text": "Honor the boundary between your work and your personal peace so both can stay sustainable long term.",
-      "fingerprint": "c78b7954f157e1e600e9182de6803ab8450eee43fd6662bd3ef150b1d2c678a2",
-      "source": "ai"
-    },
     {
       "text": "Solid technical depth is built from hundreds of afternoons spent carefully reading standard libraries.",
       "fingerprint": "ce1aa908e69680a02b5b5181db819bec9e504f7fc6ada1649f28c7c31161cae2",
@@ -738,13 +733,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Let your early drafts be messy so your later revisions have something real to shape.",
-      "fingerprint": "a076a0264ed6647383a000ee176c23882e69449ee447a3828c3220f624488134",
-      "source": "ai",
-      "slot": 499266,
-      "at": "2026-12-15T18:00:30.993Z"
-    },
     {
       "text": "Resilience means adjusting your approach without abandoning your long-term direction.",
       "fingerprint": "99850541e9dee1fbb67a26b138b399ac567806184c618119d9d98c9a9da09f25",
@@ -1913,6 +1901,13 @@
       "source": "ai",
       "slot": 499433,
       "at": "2026-12-22T17:00:28.000Z"
+    },
+    {
+      "text": "Honor the boundary between your work and your personal peace so both can stay sustainable long term.",
+      "fingerprint": "c78b7954f157e1e600e9182de6803ab8450eee43fd6662bd3ef150b1d2c678a2",
+      "source": "ai",
+      "slot": 499434,
+      "at": "2026-12-22T18:00:51.552Z"
     }
   ],
   "used": [
@@ -5335,6 +5330,10 @@
     {
       "fingerprint": "41af643deafee0746bad708c16a8cc7fb8e0c953c88b921025a70f028ca5b12b",
       "at": "2026-12-22T17:00:28.000Z"
+    },
+    {
+      "fingerprint": "c78b7954f157e1e600e9182de6803ab8450eee43fd6662bd3ef150b1d2c678a2",
+      "at": "2026-12-22T18:00:51.552Z"
     }
   ]
 }
