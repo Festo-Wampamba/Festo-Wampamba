@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T16:00:30.378Z",
+  "updatedAt": "2026-12-22T17:00:28.000Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Write notes for your future self while the context is fresh; kindness to tomorrow starts with clarity today.",
-    "fingerprint": "d62eb21efa4fc7d62afb0a21d4b584f11f82af24dba888b7583ef63c57ca5958",
+    "text": "A disciplined routine removes the daily exhaustion of deciding whether you feel like working.",
+    "fingerprint": "41af643deafee0746bad708c16a8cc7fb8e0c953c88b921025a70f028ca5b12b",
     "source": "ai",
-    "slot": 499432,
-    "at": "2026-12-22T16:00:30.378Z"
+    "slot": 499433,
+    "at": "2026-12-22T17:00:28.000Z"
   },
   "pending": [
-    {
-      "text": "A disciplined routine removes the daily exhaustion of deciding whether you feel like working.",
-      "fingerprint": "41af643deafee0746bad708c16a8cc7fb8e0c953c88b921025a70f028ca5b12b",
-      "source": "ai"
-    },
     {
       "text": "Honor the boundary between your work and your personal peace so both can stay sustainable long term.",
       "fingerprint": "c78b7954f157e1e600e9182de6803ab8450eee43fd6662bd3ef150b1d2c678a2",
@@ -743,13 +738,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Leaving clean notes for your teammates is a quiet form of respect for everyone's time.",
-      "fingerprint": "1dc3e52c48b35bc66c096ff739bf260569dde31ba54b1e9f1732958eb4c3d94c",
-      "source": "ai",
-      "slot": 499265,
-      "at": "2026-12-15T17:00:39.689Z"
-    },
     {
       "text": "Let your early drafts be messy so your later revisions have something real to shape.",
       "fingerprint": "a076a0264ed6647383a000ee176c23882e69449ee447a3828c3220f624488134",
@@ -1918,6 +1906,13 @@
       "source": "ai",
       "slot": 499432,
       "at": "2026-12-22T16:00:30.378Z"
+    },
+    {
+      "text": "A disciplined routine removes the daily exhaustion of deciding whether you feel like working.",
+      "fingerprint": "41af643deafee0746bad708c16a8cc7fb8e0c953c88b921025a70f028ca5b12b",
+      "source": "ai",
+      "slot": 499433,
+      "at": "2026-12-22T17:00:28.000Z"
     }
   ],
   "used": [
@@ -5336,6 +5331,10 @@
     {
       "fingerprint": "d62eb21efa4fc7d62afb0a21d4b584f11f82af24dba888b7583ef63c57ca5958",
       "at": "2026-12-22T16:00:30.378Z"
+    },
+    {
+      "fingerprint": "41af643deafee0746bad708c16a8cc7fb8e0c953c88b921025a70f028ca5b12b",
+      "at": "2026-12-22T17:00:28.000Z"
     }
   ]
 }
