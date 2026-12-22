@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T21:00:36.614Z",
+  "updatedAt": "2026-12-22T22:00:36.492Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Read source code with the same generous curiosity you bring to an engaging book on an open weekend.",
-    "fingerprint": "3ebfc85c5ac489c3720770566b481a5a81f3b9ad43e90d91ecd6064ce42f47a8",
+    "text": "True confidence in technical work is knowing you can handle confusion until understanding arrives.",
+    "fingerprint": "a7369f30bbd982fdb2262bb67d8a770bffd5497545d7bc6eefce405515d0a550",
     "source": "ai",
-    "slot": 499437,
-    "at": "2026-12-22T21:00:36.614Z"
+    "slot": 499438,
+    "at": "2026-12-22T22:00:36.492Z"
   },
   "pending": [
-    {
-      "text": "True confidence in technical work is knowing you can handle confusion until understanding arrives.",
-      "fingerprint": "a7369f30bbd982fdb2262bb67d8a770bffd5497545d7bc6eefce405515d0a550",
-      "source": "ai"
-    },
     {
       "text": "Stepping away from a stubborn bug is often the exact intervention required to see the missing conditional.",
       "fingerprint": "7b8f1d31091d6bb74fe8f365a17a6c9a3b89c90075eb1c806302fe411b4ebaf4",
@@ -718,13 +713,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Documenting why a decision was made is just as valuable as the decision itself.",
-      "fingerprint": "da059484afb21e75c383e1605e8ca59551e03ae227000f29ad01569c30dd6593",
-      "source": "ai",
-      "slot": 499270,
-      "at": "2026-12-15T22:00:25.677Z"
-    },
     {
       "text": "Good documentation is a kindness you leave for your future self on a busy Tuesday.",
       "fingerprint": "ba536668adf3ea9608f53180b87db2b0bddbed547553c25797e062f023ab420c",
@@ -1893,6 +1881,13 @@
       "source": "ai",
       "slot": 499437,
       "at": "2026-12-22T21:00:36.614Z"
+    },
+    {
+      "text": "True confidence in technical work is knowing you can handle confusion until understanding arrives.",
+      "fingerprint": "a7369f30bbd982fdb2262bb67d8a770bffd5497545d7bc6eefce405515d0a550",
+      "source": "ai",
+      "slot": 499438,
+      "at": "2026-12-22T22:00:36.492Z"
     }
   ],
   "used": [
@@ -5331,6 +5326,10 @@
     {
       "fingerprint": "3ebfc85c5ac489c3720770566b481a5a81f3b9ad43e90d91ecd6064ce42f47a8",
       "at": "2026-12-22T21:00:36.614Z"
+    },
+    {
+      "fingerprint": "a7369f30bbd982fdb2262bb67d8a770bffd5497545d7bc6eefce405515d0a550",
+      "at": "2026-12-22T22:00:36.492Z"
     }
   ]
 }
