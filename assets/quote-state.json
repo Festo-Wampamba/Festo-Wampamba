@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T12:00:36.132Z",
+  "updatedAt": "2026-12-22T13:00:33.452Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Let go of perfectionism; robust systems tolerate imperfection and still deliver dependable value.",
-    "fingerprint": "9a234176aaa3e6009426b97fe5f22d2fc557e5499245149fc3a3f6fa666dd730",
+    "text": "Trust the gradual accumulation of tiny insights; they quietly form the foundation of seasoned mastery.",
+    "fingerprint": "664b72650e5e814279d3a160a2503881a40acccebcf6675d1b1e295f8a435ada",
     "source": "ai",
-    "slot": 499428,
-    "at": "2026-12-22T12:00:36.132Z"
+    "slot": 499429,
+    "at": "2026-12-22T13:00:33.452Z"
   },
   "pending": [
-    {
-      "text": "Trust the gradual accumulation of tiny insights; they quietly form the foundation of seasoned mastery.",
-      "fingerprint": "664b72650e5e814279d3a160a2503881a40acccebcf6675d1b1e295f8a435ada",
-      "source": "ai"
-    },
     {
       "text": "A boundary around your evenings preserves the enthusiasm required to remain an effective mentor and builder.",
       "fingerprint": "50b9494879523efcb41a0c38eea48dceb42b378bd100342d855c2a5487004834",
@@ -763,13 +758,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Give yourself permission to close twenty browser tabs and focus on a single problem.",
-      "fingerprint": "3cb0e038936318485c1dbb90b594dcfd0c7b9115eec00056afe2ce90661bcfa8",
-      "source": "ai",
-      "slot": 499261,
-      "at": "2026-12-15T13:00:36.945Z"
-    },
     {
       "text": "Do not confuse being busy with making meaningful progress on the things that matter.",
       "fingerprint": "1e3ca54fa5d5076ddc09e157913366f3b00cf0ea9af04d2b44e0670a41985f26",
@@ -1938,6 +1926,13 @@
       "source": "ai",
       "slot": 499428,
       "at": "2026-12-22T12:00:36.132Z"
+    },
+    {
+      "text": "Trust the gradual accumulation of tiny insights; they quietly form the foundation of seasoned mastery.",
+      "fingerprint": "664b72650e5e814279d3a160a2503881a40acccebcf6675d1b1e295f8a435ada",
+      "source": "ai",
+      "slot": 499429,
+      "at": "2026-12-22T13:00:33.452Z"
     }
   ],
   "used": [
@@ -5340,6 +5335,10 @@
     {
       "fingerprint": "9a234176aaa3e6009426b97fe5f22d2fc557e5499245149fc3a3f6fa666dd730",
       "at": "2026-12-22T12:00:36.132Z"
+    },
+    {
+      "fingerprint": "664b72650e5e814279d3a160a2503881a40acccebcf6675d1b1e295f8a435ada",
+      "at": "2026-12-22T13:00:33.452Z"
     }
   ]
 }
