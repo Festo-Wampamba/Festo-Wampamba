@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T10:00:29.833Z",
+  "updatedAt": "2026-12-22T11:00:31.657Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "When a problem feels impossibly heavy, divide it until the first piece looks almost trivial.",
-    "fingerprint": "c319c060d88fefcac1ef899fd1b6c9295341724334a23ccc4d81b9fd6b4220fb",
+    "text": "Track your daily effort by the focus you brought to the task rather than the sheer volume of output generated.",
+    "fingerprint": "f19472f0c88da5dd61abc46a575de1b5a6c7172d97fef420ca8a6e08d1aebe48",
     "source": "ai",
-    "slot": 499426,
-    "at": "2026-12-22T10:00:29.833Z"
+    "slot": 499427,
+    "at": "2026-12-22T11:00:31.657Z"
   },
   "pending": [
-    {
-      "text": "Track your daily effort by the focus you brought to the task rather than the sheer volume of output generated.",
-      "fingerprint": "f19472f0c88da5dd61abc46a575de1b5a6c7172d97fef420ca8a6e08d1aebe48",
-      "source": "ai"
-    },
     {
       "text": "Let go of perfectionism; robust systems tolerate imperfection and still deliver dependable value.",
       "fingerprint": "9a234176aaa3e6009426b97fe5f22d2fc557e5499245149fc3a3f6fa666dd730",
@@ -773,13 +768,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Progress rarely feels dramatic while it is happening; it looks like showing up again.",
-      "fingerprint": "8947da47a12e39e2190d7528b0127cf36dfcc1ef84c94fc4a3e066a98a3d583f",
-      "source": "ai",
-      "slot": 499259,
-      "at": "2026-12-15T11:00:33.126Z"
-    },
     {
       "text": "Debugging a stubborn problem teaches patience that carries over into every part of your work.",
       "fingerprint": "ad7bdaa1cff1dc93c24f1593b7b9095426c8188cfb6c523fd67584816490d759",
@@ -1948,6 +1936,13 @@
       "source": "ai",
       "slot": 499426,
       "at": "2026-12-22T10:00:29.833Z"
+    },
+    {
+      "text": "Track your daily effort by the focus you brought to the task rather than the sheer volume of output generated.",
+      "fingerprint": "f19472f0c88da5dd61abc46a575de1b5a6c7172d97fef420ca8a6e08d1aebe48",
+      "source": "ai",
+      "slot": 499427,
+      "at": "2026-12-22T11:00:31.657Z"
     }
   ],
   "used": [
@@ -5342,6 +5337,10 @@
     {
       "fingerprint": "c319c060d88fefcac1ef899fd1b6c9295341724334a23ccc4d81b9fd6b4220fb",
       "at": "2026-12-22T10:00:29.833Z"
+    },
+    {
+      "fingerprint": "f19472f0c88da5dd61abc46a575de1b5a6c7172d97fef420ca8a6e08d1aebe48",
+      "at": "2026-12-22T11:00:31.657Z"
     }
   ]
 }
