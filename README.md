@@ -5,11 +5,11 @@
 <!-- QUOTE:START -->
 <div align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499436&amp;layout=compact" />
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=light&amp;style=quiet&amp;v=499436&amp;layout=compact" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499436" />
-    <source media="(prefers-color-scheme: light)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=light&amp;style=quiet&amp;v=499436" />
-    <img src="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499436" alt="When your energy is running low, choose low-stakes administrative tidy tasks instead of complex logic." width="100%" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499437&amp;layout=compact" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=light&amp;style=quiet&amp;v=499437&amp;layout=compact" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499437" />
+    <source media="(prefers-color-scheme: light)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=light&amp;style=quiet&amp;v=499437" />
+    <img src="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499437" alt="Read source code with the same generous curiosity you bring to an engaging book on an open weekend." width="100%" />
   </picture>
   <p><a href="https://festo-contribution-journal.vercel.app/quotes/">Explore more inspiration ↗</a></p>
 </div>
@@ -158,7 +158,7 @@
 ---
 
 <!-- CALENDAR-HEADING:START -->
-## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/calendar-icon-dark.svg?v=2026-12-22" /><source media="(prefers-color-scheme: light)" srcset="./assets/calendar-icon-light.svg?v=2026-12-22" /><img src="./assets/calendar-icon-dark.svg?v=2026-12-22" alt="Calendar showing Dec 22" width="32" height="32" /></picture> Contribution Calendar
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/calendar-icon-dark.svg?v=2026-12-23" /><source media="(prefers-color-scheme: light)" srcset="./assets/calendar-icon-light.svg?v=2026-12-23" /><img src="./assets/calendar-icon-dark.svg?v=2026-12-23" alt="Calendar showing Dec 23" width="32" height="32" /></picture> Contribution Calendar
 <!-- CALENDAR-HEADING:END -->
 
 <div align="center">

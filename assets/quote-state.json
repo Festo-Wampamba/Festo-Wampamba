@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T20:00:25.587Z",
+  "updatedAt": "2026-12-22T21:00:36.614Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "When your energy is running low, choose low-stakes administrative tidy tasks instead of complex logic.",
-    "fingerprint": "8abf16d8a3f499351d9f91d76edf4002d24ea1dd7a4835555e8cd2f2da1ee46c",
+    "text": "Read source code with the same generous curiosity you bring to an engaging book on an open weekend.",
+    "fingerprint": "3ebfc85c5ac489c3720770566b481a5a81f3b9ad43e90d91ecd6064ce42f47a8",
     "source": "ai",
-    "slot": 499436,
-    "at": "2026-12-22T20:00:25.587Z"
+    "slot": 499437,
+    "at": "2026-12-22T21:00:36.614Z"
   },
   "pending": [
-    {
-      "text": "Read source code with the same generous curiosity you bring to an engaging book on an open weekend.",
-      "fingerprint": "3ebfc85c5ac489c3720770566b481a5a81f3b9ad43e90d91ecd6064ce42f47a8",
-      "source": "ai"
-    },
     {
       "text": "True confidence in technical work is knowing you can handle confusion until understanding arrives.",
       "fingerprint": "a7369f30bbd982fdb2262bb67d8a770bffd5497545d7bc6eefce405515d0a550",
@@ -723,13 +718,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Listening well is a technical skill that prevents more rework than any framework.",
-      "fingerprint": "634d654d29c74e679d87b2027c4ecfb95047015b23423d04f0f3cfb157d31037",
-      "source": "ai",
-      "slot": 499269,
-      "at": "2026-12-15T21:00:24.030Z"
-    },
     {
       "text": "Documenting why a decision was made is just as valuable as the decision itself.",
       "fingerprint": "da059484afb21e75c383e1605e8ca59551e03ae227000f29ad01569c30dd6593",
@@ -1898,6 +1886,13 @@
       "source": "ai",
       "slot": 499436,
       "at": "2026-12-22T20:00:25.587Z"
+    },
+    {
+      "text": "Read source code with the same generous curiosity you bring to an engaging book on an open weekend.",
+      "fingerprint": "3ebfc85c5ac489c3720770566b481a5a81f3b9ad43e90d91ecd6064ce42f47a8",
+      "source": "ai",
+      "slot": 499437,
+      "at": "2026-12-22T21:00:36.614Z"
     }
   ],
   "used": [
@@ -5332,6 +5327,10 @@
     {
       "fingerprint": "8abf16d8a3f499351d9f91d76edf4002d24ea1dd7a4835555e8cd2f2da1ee46c",
       "at": "2026-12-22T20:00:25.587Z"
+    },
+    {
+      "fingerprint": "3ebfc85c5ac489c3720770566b481a5a81f3b9ad43e90d91ecd6064ce42f47a8",
+      "at": "2026-12-22T21:00:36.614Z"
     }
   ]
 }
