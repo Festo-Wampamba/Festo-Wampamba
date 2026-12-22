@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T03:00:35.131Z",
+  "updatedAt": "2026-12-22T04:00:24.852Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Growth in technical leadership often looks like listening patiently while someone explains a messy outage.",
-    "fingerprint": "8729492a64066045d1720a3e4c2df13faad6691c759ab49f33cfea9dcaf755cc",
+    "text": "True focus is not just choosing what to work on; it is intentionally choosing what you are going to ignore.",
+    "fingerprint": "292dd64d71d74c29963afc48e29a32b52b2a9c795a4f001d273debc3421d280d",
     "source": "ai",
-    "slot": 499419,
-    "at": "2026-12-22T03:00:35.131Z"
+    "slot": 499420,
+    "at": "2026-12-22T04:00:24.852Z"
   },
   "pending": [
-    {
-      "text": "True focus is not just choosing what to work on; it is intentionally choosing what you are going to ignore.",
-      "fingerprint": "292dd64d71d74c29963afc48e29a32b52b2a9c795a4f001d273debc3421d280d",
-      "source": "ai"
-    },
     {
       "text": "Resting without guilt is an essential discipline that fuels your highest quality creative and analytical work.",
       "fingerprint": "3aa4c6baf9a1b1fa5ead058939a24a95c4a54cc111572d7763b1244f8b4caabd",
@@ -808,13 +803,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Build recovery into your week the same way you build tests into your code: before things break.",
-      "fingerprint": "f5720b1739bdc218220527030b15fd31b6cf688ee458e60cfdf8bc0c299be6b2",
-      "source": "ai",
-      "slot": 499252,
-      "at": "2026-12-15T04:00:29.776Z"
-    },
     {
       "text": "Learning sticks better when you build something small right after reading about it.",
       "fingerprint": "4a28a2a076677ef5c0d1c012f63e19801d3cbaff6130d50a14ab88b6d7ba1c0e",
@@ -1983,6 +1971,13 @@
       "source": "ai",
       "slot": 499419,
       "at": "2026-12-22T03:00:35.131Z"
+    },
+    {
+      "text": "True focus is not just choosing what to work on; it is intentionally choosing what you are going to ignore.",
+      "fingerprint": "292dd64d71d74c29963afc48e29a32b52b2a9c795a4f001d273debc3421d280d",
+      "source": "ai",
+      "slot": 499420,
+      "at": "2026-12-22T04:00:24.852Z"
     }
   ],
   "used": [
@@ -5349,6 +5344,10 @@
     {
       "fingerprint": "8729492a64066045d1720a3e4c2df13faad6691c759ab49f33cfea9dcaf755cc",
       "at": "2026-12-22T03:00:35.131Z"
+    },
+    {
+      "fingerprint": "292dd64d71d74c29963afc48e29a32b52b2a9c795a4f001d273debc3421d280d",
+      "at": "2026-12-22T04:00:24.852Z"
     }
   ]
 }
