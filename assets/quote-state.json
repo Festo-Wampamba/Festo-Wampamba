@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T04:00:24.852Z",
+  "updatedAt": "2026-12-22T05:00:32.690Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "True focus is not just choosing what to work on; it is intentionally choosing what you are going to ignore.",
-    "fingerprint": "292dd64d71d74c29963afc48e29a32b52b2a9c795a4f001d273debc3421d280d",
+    "text": "Resting without guilt is an essential discipline that fuels your highest quality creative and analytical work.",
+    "fingerprint": "3aa4c6baf9a1b1fa5ead058939a24a95c4a54cc111572d7763b1244f8b4caabd",
     "source": "ai",
-    "slot": 499420,
-    "at": "2026-12-22T04:00:24.852Z"
+    "slot": 499421,
+    "at": "2026-12-22T05:00:32.690Z"
   },
   "pending": [
-    {
-      "text": "Resting without guilt is an essential discipline that fuels your highest quality creative and analytical work.",
-      "fingerprint": "3aa4c6baf9a1b1fa5ead058939a24a95c4a54cc111572d7763b1244f8b4caabd",
-      "source": "ai"
-    },
     {
       "text": "Resilience is not ignoring strain, but recognizing your limits and resetting before you snap.",
       "fingerprint": "41e89bae3daad6452157576a8e859cce39dfaff0dbdbf694d39966902e6fe55f",
@@ -803,13 +798,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Learning sticks better when you build something small right after reading about it.",
-      "fingerprint": "4a28a2a076677ef5c0d1c012f63e19801d3cbaff6130d50a14ab88b6d7ba1c0e",
-      "source": "ai",
-      "slot": 499253,
-      "at": "2026-12-15T05:00:35.873Z"
-    },
     {
       "text": "Honest feedback stings briefly, then saves you weeks of heading in the wrong direction.",
       "fingerprint": "93aaeb062917316b0ad7c909a6fcdc8a2ebb30cd506673bd59f77fd6f78309b0",
@@ -1978,6 +1966,13 @@
       "source": "ai",
       "slot": 499420,
       "at": "2026-12-22T04:00:24.852Z"
+    },
+    {
+      "text": "Resting without guilt is an essential discipline that fuels your highest quality creative and analytical work.",
+      "fingerprint": "3aa4c6baf9a1b1fa5ead058939a24a95c4a54cc111572d7763b1244f8b4caabd",
+      "source": "ai",
+      "slot": 499421,
+      "at": "2026-12-22T05:00:32.690Z"
     }
   ],
   "used": [
@@ -5348,6 +5343,10 @@
     {
       "fingerprint": "292dd64d71d74c29963afc48e29a32b52b2a9c795a4f001d273debc3421d280d",
       "at": "2026-12-22T04:00:24.852Z"
+    },
+    {
+      "fingerprint": "3aa4c6baf9a1b1fa5ead058939a24a95c4a54cc111572d7763b1244f8b4caabd",
+      "at": "2026-12-22T05:00:32.690Z"
     }
   ]
 }
