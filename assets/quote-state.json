@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T18:00:51.552Z",
+  "updatedAt": "2026-12-22T19:00:33.975Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Honor the boundary between your work and your personal peace so both can stay sustainable long term.",
-    "fingerprint": "c78b7954f157e1e600e9182de6803ab8450eee43fd6662bd3ef150b1d2c678a2",
+    "text": "Solid technical depth is built from hundreds of afternoons spent carefully reading standard libraries.",
+    "fingerprint": "ce1aa908e69680a02b5b5181db819bec9e504f7fc6ada1649f28c7c31161cae2",
     "source": "ai",
-    "slot": 499434,
-    "at": "2026-12-22T18:00:51.552Z"
+    "slot": 499435,
+    "at": "2026-12-22T19:00:33.975Z"
   },
   "pending": [
-    {
-      "text": "Solid technical depth is built from hundreds of afternoons spent carefully reading standard libraries.",
-      "fingerprint": "ce1aa908e69680a02b5b5181db819bec9e504f7fc6ada1649f28c7c31161cae2",
-      "source": "ai"
-    },
     {
       "text": "When your energy is running low, choose low-stakes administrative tidy tasks instead of complex logic.",
       "fingerprint": "8abf16d8a3f499351d9f91d76edf4002d24ea1dd7a4835555e8cd2f2da1ee46c",
@@ -733,13 +728,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Resilience means adjusting your approach without abandoning your long-term direction.",
-      "fingerprint": "99850541e9dee1fbb67a26b138b399ac567806184c618119d9d98c9a9da09f25",
-      "source": "ai",
-      "slot": 499267,
-      "at": "2026-12-15T19:00:27.262Z"
-    },
     {
       "text": "Teach what you just learned; nothing reveals hidden assumptions faster than a beginner's question.",
       "fingerprint": "70dfd0dceabd15c7529fdc94feaf28de63a93bc2863c8b6a2d1b98e5f7e7d65f",
@@ -1908,6 +1896,13 @@
       "source": "ai",
       "slot": 499434,
       "at": "2026-12-22T18:00:51.552Z"
+    },
+    {
+      "text": "Solid technical depth is built from hundreds of afternoons spent carefully reading standard libraries.",
+      "fingerprint": "ce1aa908e69680a02b5b5181db819bec9e504f7fc6ada1649f28c7c31161cae2",
+      "source": "ai",
+      "slot": 499435,
+      "at": "2026-12-22T19:00:33.975Z"
     }
   ],
   "used": [
@@ -5334,6 +5329,10 @@
     {
       "fingerprint": "c78b7954f157e1e600e9182de6803ab8450eee43fd6662bd3ef150b1d2c678a2",
       "at": "2026-12-22T18:00:51.552Z"
+    },
+    {
+      "fingerprint": "ce1aa908e69680a02b5b5181db819bec9e504f7fc6ada1649f28c7c31161cae2",
+      "at": "2026-12-22T19:00:33.975Z"
     }
   ]
 }
