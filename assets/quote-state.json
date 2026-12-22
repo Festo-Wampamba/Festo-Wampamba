@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T11:00:31.657Z",
+  "updatedAt": "2026-12-22T12:00:36.132Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Track your daily effort by the focus you brought to the task rather than the sheer volume of output generated.",
-    "fingerprint": "f19472f0c88da5dd61abc46a575de1b5a6c7172d97fef420ca8a6e08d1aebe48",
+    "text": "Let go of perfectionism; robust systems tolerate imperfection and still deliver dependable value.",
+    "fingerprint": "9a234176aaa3e6009426b97fe5f22d2fc557e5499245149fc3a3f6fa666dd730",
     "source": "ai",
-    "slot": 499427,
-    "at": "2026-12-22T11:00:31.657Z"
+    "slot": 499428,
+    "at": "2026-12-22T12:00:36.132Z"
   },
   "pending": [
-    {
-      "text": "Let go of perfectionism; robust systems tolerate imperfection and still deliver dependable value.",
-      "fingerprint": "9a234176aaa3e6009426b97fe5f22d2fc557e5499245149fc3a3f6fa666dd730",
-      "source": "ai"
-    },
     {
       "text": "Trust the gradual accumulation of tiny insights; they quietly form the foundation of seasoned mastery.",
       "fingerprint": "664b72650e5e814279d3a160a2503881a40acccebcf6675d1b1e295f8a435ada",
@@ -768,13 +763,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Debugging a stubborn problem teaches patience that carries over into every part of your work.",
-      "fingerprint": "ad7bdaa1cff1dc93c24f1593b7b9095426c8188cfb6c523fd67584816490d759",
-      "source": "ai",
-      "slot": 499260,
-      "at": "2026-12-15T12:00:23.506Z"
-    },
     {
       "text": "Give yourself permission to close twenty browser tabs and focus on a single problem.",
       "fingerprint": "3cb0e038936318485c1dbb90b594dcfd0c7b9115eec00056afe2ce90661bcfa8",
@@ -1943,6 +1931,13 @@
       "source": "ai",
       "slot": 499427,
       "at": "2026-12-22T11:00:31.657Z"
+    },
+    {
+      "text": "Let go of perfectionism; robust systems tolerate imperfection and still deliver dependable value.",
+      "fingerprint": "9a234176aaa3e6009426b97fe5f22d2fc557e5499245149fc3a3f6fa666dd730",
+      "source": "ai",
+      "slot": 499428,
+      "at": "2026-12-22T12:00:36.132Z"
     }
   ],
   "used": [
@@ -5341,6 +5336,10 @@
     {
       "fingerprint": "f19472f0c88da5dd61abc46a575de1b5a6c7172d97fef420ca8a6e08d1aebe48",
       "at": "2026-12-22T11:00:31.657Z"
+    },
+    {
+      "fingerprint": "9a234176aaa3e6009426b97fe5f22d2fc557e5499245149fc3a3f6fa666dd730",
+      "at": "2026-12-22T12:00:36.132Z"
     }
   ]
 }
