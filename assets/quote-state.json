@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T15:00:32.513Z",
+  "updatedAt": "2026-12-22T16:00:30.378Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Restoring service calmly matters far more than assigning immediate responsibility for the disruption.",
-    "fingerprint": "072f117e29ba920aaf4c25516d8bd6b35fb02dfb9a01366f8097d32fa2442719",
+    "text": "Write notes for your future self while the context is fresh; kindness to tomorrow starts with clarity today.",
+    "fingerprint": "d62eb21efa4fc7d62afb0a21d4b584f11f82af24dba888b7583ef63c57ca5958",
     "source": "ai",
-    "slot": 499431,
-    "at": "2026-12-22T15:00:32.513Z"
+    "slot": 499432,
+    "at": "2026-12-22T16:00:30.378Z"
   },
   "pending": [
-    {
-      "text": "Write notes for your future self while the context is fresh; kindness to tomorrow starts with clarity today.",
-      "fingerprint": "d62eb21efa4fc7d62afb0a21d4b584f11f82af24dba888b7583ef63c57ca5958",
-      "source": "ai"
-    },
     {
       "text": "A disciplined routine removes the daily exhaustion of deciding whether you feel like working.",
       "fingerprint": "41af643deafee0746bad708c16a8cc7fb8e0c953c88b921025a70f028ca5b12b",
@@ -748,13 +743,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Your environment shapes your habits, so make the right action the easiest one to start.",
-      "fingerprint": "b49179205840cc97ec3b93a2151178ed48667af6f880dce254ba7a21317af14a",
-      "source": "ai",
-      "slot": 499264,
-      "at": "2026-12-15T16:00:26.568Z"
-    },
     {
       "text": "Leaving clean notes for your teammates is a quiet form of respect for everyone's time.",
       "fingerprint": "1dc3e52c48b35bc66c096ff739bf260569dde31ba54b1e9f1732958eb4c3d94c",
@@ -1923,6 +1911,13 @@
       "source": "ai",
       "slot": 499431,
       "at": "2026-12-22T15:00:32.513Z"
+    },
+    {
+      "text": "Write notes for your future self while the context is fresh; kindness to tomorrow starts with clarity today.",
+      "fingerprint": "d62eb21efa4fc7d62afb0a21d4b584f11f82af24dba888b7583ef63c57ca5958",
+      "source": "ai",
+      "slot": 499432,
+      "at": "2026-12-22T16:00:30.378Z"
     }
   ],
   "used": [
@@ -5337,6 +5332,10 @@
     {
       "fingerprint": "072f117e29ba920aaf4c25516d8bd6b35fb02dfb9a01366f8097d32fa2442719",
       "at": "2026-12-22T15:00:32.513Z"
+    },
+    {
+      "fingerprint": "d62eb21efa4fc7d62afb0a21d4b584f11f82af24dba888b7583ef63c57ca5958",
+      "at": "2026-12-22T16:00:30.378Z"
     }
   ]
 }
