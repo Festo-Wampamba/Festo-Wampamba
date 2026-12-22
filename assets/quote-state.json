@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T00:00:29.372Z",
+  "updatedAt": "2026-12-22T01:00:24.686Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Momentum returns the moment you trade grand plans for a single concrete sentence or commit.",
-    "fingerprint": "e90f731cbe66ca1d70da72389ff074a0762b2cd55a43213d27a5e52440ff8e55",
+    "text": "Look for the bottleneck in your day and remove friction rather than trying to push harder.",
+    "fingerprint": "b5ce6d2146303ec37e7397ce1947450e6c8f8f48cdfd8d0a893ce37040192448",
     "source": "ai",
-    "slot": 499416,
-    "at": "2026-12-22T00:00:29.372Z"
+    "slot": 499417,
+    "at": "2026-12-22T01:00:24.686Z"
   },
   "pending": [
-    {
-      "text": "Look for the bottleneck in your day and remove friction rather than trying to push harder.",
-      "fingerprint": "b5ce6d2146303ec37e7397ce1947450e6c8f8f48cdfd8d0a893ce37040192448",
-      "source": "ai"
-    },
     {
       "text": "Embrace constraints as creative partners; they force you toward the cleanest possible solution.",
       "fingerprint": "4bbbfcdb64cbecefbf06d918f312f15615ca003d7fa6b78b9a724b664d369ad5",
@@ -823,13 +818,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A sustainable pace lets you stay in the game long enough to see your skills mature.",
-      "fingerprint": "cd33b9aeb0a622c39c4ff2fe56dad0a201a2f0660f097e0e138882e23e3dbeae",
-      "source": "ai",
-      "slot": 499249,
-      "at": "2026-12-15T01:00:24.619Z"
-    },
     {
       "text": "Notice what drains your focus and design small boundaries to guard your attention.",
       "fingerprint": "39f6678b9b9fb2b5b9b5b3095c26e8d68b53bb84b4b6c25c4b263b1f0deaedf8",
@@ -1998,6 +1986,13 @@
       "source": "ai",
       "slot": 499416,
       "at": "2026-12-22T00:00:29.372Z"
+    },
+    {
+      "text": "Look for the bottleneck in your day and remove friction rather than trying to push harder.",
+      "fingerprint": "b5ce6d2146303ec37e7397ce1947450e6c8f8f48cdfd8d0a893ce37040192448",
+      "source": "ai",
+      "slot": 499417,
+      "at": "2026-12-22T01:00:24.686Z"
     }
   ],
   "used": [
@@ -5352,6 +5347,10 @@
     {
       "fingerprint": "e90f731cbe66ca1d70da72389ff074a0762b2cd55a43213d27a5e52440ff8e55",
       "at": "2026-12-22T00:00:29.372Z"
+    },
+    {
+      "fingerprint": "b5ce6d2146303ec37e7397ce1947450e6c8f8f48cdfd8d0a893ce37040192448",
+      "at": "2026-12-22T01:00:24.686Z"
     }
   ]
 }
