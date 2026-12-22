@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T06:00:24.984Z",
+  "updatedAt": "2026-12-22T07:00:30.066Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Resilience is not ignoring strain, but recognizing your limits and resetting before you snap.",
-    "fingerprint": "41e89bae3daad6452157576a8e859cce39dfaff0dbdbf694d39966902e6fe55f",
+    "text": "A steady pace sustained across ordinary weeks will always outlast frantic bursts of overexertion.",
+    "fingerprint": "933c2346bf0e53a1f1ad42fc837e09bc2ac7fd5836f58eaefa8aab795983707b",
     "source": "ai",
-    "slot": 499422,
-    "at": "2026-12-22T06:00:24.984Z"
+    "slot": 499423,
+    "at": "2026-12-22T07:00:30.066Z"
   },
   "pending": [
-    {
-      "text": "A steady pace sustained across ordinary weeks will always outlast frantic bursts of overexertion.",
-      "fingerprint": "933c2346bf0e53a1f1ad42fc837e09bc2ac7fd5836f58eaefa8aab795983707b",
-      "source": "ai"
-    },
     {
       "text": "Taking ten quiet breaths between back-to-back calls resets your nervous system for the next conversation.",
       "fingerprint": "69dcb56192ab17327660987fcff91b65419e2cc835cd03fe48bdc34e4a26feb2",
@@ -793,13 +788,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Discipline is choosing what matters most over what feels easiest in the moment.",
-      "fingerprint": "ffad3799f8539e1a2b06bceaedfbdacaa60de62d62608a6647615f0a237c25cb",
-      "source": "ai",
-      "slot": 499255,
-      "at": "2026-12-15T07:00:29.366Z"
-    },
     {
       "text": "Stay curious about how things work under the hood, even when the abstraction seems fine.",
       "fingerprint": "070a0ab10996e6657cf3d4dedd7b163d723c4040192e1d752fb0904296965487",
@@ -1968,6 +1956,13 @@
       "source": "ai",
       "slot": 499422,
       "at": "2026-12-22T06:00:24.984Z"
+    },
+    {
+      "text": "A steady pace sustained across ordinary weeks will always outlast frantic bursts of overexertion.",
+      "fingerprint": "933c2346bf0e53a1f1ad42fc837e09bc2ac7fd5836f58eaefa8aab795983707b",
+      "source": "ai",
+      "slot": 499423,
+      "at": "2026-12-22T07:00:30.066Z"
     }
   ],
   "used": [
@@ -5346,6 +5341,10 @@
     {
       "fingerprint": "41e89bae3daad6452157576a8e859cce39dfaff0dbdbf694d39966902e6fe55f",
       "at": "2026-12-22T06:00:24.984Z"
+    },
+    {
+      "fingerprint": "933c2346bf0e53a1f1ad42fc837e09bc2ac7fd5836f58eaefa8aab795983707b",
+      "at": "2026-12-22T07:00:30.066Z"
     }
   ]
 }
