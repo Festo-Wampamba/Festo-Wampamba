@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T08:00:45.452Z",
+  "updatedAt": "2026-12-22T09:00:26.413Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Taking ten quiet breaths between back-to-back calls resets your nervous system for the next conversation.",
-    "fingerprint": "69dcb56192ab17327660987fcff91b65419e2cc835cd03fe48bdc34e4a26feb2",
+    "text": "You do not need to rewrite everything; refining one fragile edge still moves the whole project.",
+    "fingerprint": "ea4e4bcc74a417e7cdf30f28b03527010fee0d07688bb2eb7d632df920145da9",
     "source": "ai",
-    "slot": 499424,
-    "at": "2026-12-22T08:00:45.452Z"
+    "slot": 499425,
+    "at": "2026-12-22T09:00:26.413Z"
   },
   "pending": [
-    {
-      "text": "You do not need to rewrite everything; refining one fragile edge still moves the whole project.",
-      "fingerprint": "ea4e4bcc74a417e7cdf30f28b03527010fee0d07688bb2eb7d632df920145da9",
-      "source": "ai"
-    },
     {
       "text": "When a problem feels impossibly heavy, divide it until the first piece looks almost trivial.",
       "fingerprint": "c319c060d88fefcac1ef899fd1b6c9295341724334a23ccc4d81b9fd6b4220fb",
@@ -783,13 +778,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Small, repeatable improvements to your workflow compound quietly over months and years.",
-      "fingerprint": "9917a19df1a809d536b1dbb3e16f232592601447a34a79175a56a5025f9e4a30",
-      "source": "ai",
-      "slot": 499257,
-      "at": "2026-12-15T09:00:37.104Z"
-    },
     {
       "text": "Notice where your energy goes each afternoon, and adjust your environment before blaming your willpower.",
       "fingerprint": "afc3dae98081c2cd8b641246806c92786a48bcaa80cf70d67c67f54463e2b7fd",
@@ -1958,6 +1946,13 @@
       "source": "ai",
       "slot": 499424,
       "at": "2026-12-22T08:00:45.452Z"
+    },
+    {
+      "text": "You do not need to rewrite everything; refining one fragile edge still moves the whole project.",
+      "fingerprint": "ea4e4bcc74a417e7cdf30f28b03527010fee0d07688bb2eb7d632df920145da9",
+      "source": "ai",
+      "slot": 499425,
+      "at": "2026-12-22T09:00:26.413Z"
     }
   ],
   "used": [
@@ -5344,6 +5339,10 @@
     {
       "fingerprint": "69dcb56192ab17327660987fcff91b65419e2cc835cd03fe48bdc34e4a26feb2",
       "at": "2026-12-22T08:00:45.452Z"
+    },
+    {
+      "fingerprint": "ea4e4bcc74a417e7cdf30f28b03527010fee0d07688bb2eb7d632df920145da9",
+      "at": "2026-12-22T09:00:26.413Z"
     }
   ]
 }
