@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T05:00:32.690Z",
+  "updatedAt": "2026-12-22T06:00:24.984Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Resting without guilt is an essential discipline that fuels your highest quality creative and analytical work.",
-    "fingerprint": "3aa4c6baf9a1b1fa5ead058939a24a95c4a54cc111572d7763b1244f8b4caabd",
+    "text": "Resilience is not ignoring strain, but recognizing your limits and resetting before you snap.",
+    "fingerprint": "41e89bae3daad6452157576a8e859cce39dfaff0dbdbf694d39966902e6fe55f",
     "source": "ai",
-    "slot": 499421,
-    "at": "2026-12-22T05:00:32.690Z"
+    "slot": 499422,
+    "at": "2026-12-22T06:00:24.984Z"
   },
   "pending": [
-    {
-      "text": "Resilience is not ignoring strain, but recognizing your limits and resetting before you snap.",
-      "fingerprint": "41e89bae3daad6452157576a8e859cce39dfaff0dbdbf694d39966902e6fe55f",
-      "source": "ai"
-    },
     {
       "text": "A steady pace sustained across ordinary weeks will always outlast frantic bursts of overexertion.",
       "fingerprint": "933c2346bf0e53a1f1ad42fc837e09bc2ac7fd5836f58eaefa8aab795983707b",
@@ -798,13 +793,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Honest feedback stings briefly, then saves you weeks of heading in the wrong direction.",
-      "fingerprint": "93aaeb062917316b0ad7c909a6fcdc8a2ebb30cd506673bd59f77fd6f78309b0",
-      "source": "ai",
-      "slot": 499254,
-      "at": "2026-12-15T06:00:30.437Z"
-    },
     {
       "text": "Discipline is choosing what matters most over what feels easiest in the moment.",
       "fingerprint": "ffad3799f8539e1a2b06bceaedfbdacaa60de62d62608a6647615f0a237c25cb",
@@ -1973,6 +1961,13 @@
       "source": "ai",
       "slot": 499421,
       "at": "2026-12-22T05:00:32.690Z"
+    },
+    {
+      "text": "Resilience is not ignoring strain, but recognizing your limits and resetting before you snap.",
+      "fingerprint": "41e89bae3daad6452157576a8e859cce39dfaff0dbdbf694d39966902e6fe55f",
+      "source": "ai",
+      "slot": 499422,
+      "at": "2026-12-22T06:00:24.984Z"
     }
   ],
   "used": [
@@ -5347,6 +5342,10 @@
     {
       "fingerprint": "3aa4c6baf9a1b1fa5ead058939a24a95c4a54cc111572d7763b1244f8b4caabd",
       "at": "2026-12-22T05:00:32.690Z"
+    },
+    {
+      "fingerprint": "41e89bae3daad6452157576a8e859cce39dfaff0dbdbf694d39966902e6fe55f",
+      "at": "2026-12-22T06:00:24.984Z"
     }
   ]
 }
