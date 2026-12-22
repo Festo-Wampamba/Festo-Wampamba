@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T02:00:28.647Z",
+  "updatedAt": "2026-12-22T03:00:35.131Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Embrace constraints as creative partners; they force you toward the cleanest possible solution.",
-    "fingerprint": "4bbbfcdb64cbecefbf06d918f312f15615ca003d7fa6b78b9a724b664d369ad5",
+    "text": "Growth in technical leadership often looks like listening patiently while someone explains a messy outage.",
+    "fingerprint": "8729492a64066045d1720a3e4c2df13faad6691c759ab49f33cfea9dcaf755cc",
     "source": "ai",
-    "slot": 499418,
-    "at": "2026-12-22T02:00:28.647Z"
+    "slot": 499419,
+    "at": "2026-12-22T03:00:35.131Z"
   },
   "pending": [
-    {
-      "text": "Growth in technical leadership often looks like listening patiently while someone explains a messy outage.",
-      "fingerprint": "8729492a64066045d1720a3e4c2df13faad6691c759ab49f33cfea9dcaf755cc",
-      "source": "ai"
-    },
     {
       "text": "True focus is not just choosing what to work on; it is intentionally choosing what you are going to ignore.",
       "fingerprint": "292dd64d71d74c29963afc48e29a32b52b2a9c795a4f001d273debc3421d280d",
@@ -813,13 +808,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A calm mind solves hard problems faster than a panicked rush to look busy.",
-      "fingerprint": "416b185ff58575e7c4c04e3a48ad788a05ee97c528f68474702c01c88d0f4020",
-      "source": "ai",
-      "slot": 499251,
-      "at": "2026-12-15T03:00:38.488Z"
-    },
     {
       "text": "Build recovery into your week the same way you build tests into your code: before things break.",
       "fingerprint": "f5720b1739bdc218220527030b15fd31b6cf688ee458e60cfdf8bc0c299be6b2",
@@ -1988,6 +1976,13 @@
       "source": "ai",
       "slot": 499418,
       "at": "2026-12-22T02:00:28.647Z"
+    },
+    {
+      "text": "Growth in technical leadership often looks like listening patiently while someone explains a messy outage.",
+      "fingerprint": "8729492a64066045d1720a3e4c2df13faad6691c759ab49f33cfea9dcaf755cc",
+      "source": "ai",
+      "slot": 499419,
+      "at": "2026-12-22T03:00:35.131Z"
     }
   ],
   "used": [
@@ -5350,6 +5345,10 @@
     {
       "fingerprint": "4bbbfcdb64cbecefbf06d918f312f15615ca003d7fa6b78b9a724b664d369ad5",
       "at": "2026-12-22T02:00:28.647Z"
+    },
+    {
+      "fingerprint": "8729492a64066045d1720a3e4c2df13faad6691c759ab49f33cfea9dcaf755cc",
+      "at": "2026-12-22T03:00:35.131Z"
     }
   ]
 }
