@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-23T17:00:26.453Z",
+  "updatedAt": "2026-12-23T18:00:41.259Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Your attention is your most precious asset; invest it deliberately rather than by default.",
-    "fingerprint": "1f7256aac488ce1f6d541d58769a87413ddab72757fc7d4a00f48eccc40c9e6e",
+    "text": "Focus on the inputs you direct daily; the long-term outcomes will take care of themselves.",
+    "fingerprint": "9c248a6656dc09b9c82b024d6f83f8d3d01122b3620c062df8e7f8b21bec2e3d",
     "source": "ai",
-    "slot": 499457,
-    "at": "2026-12-23T17:00:26.453Z"
+    "slot": 499458,
+    "at": "2026-12-23T18:00:41.259Z"
   },
   "pending": [
-    {
-      "text": "Focus on the inputs you direct daily; the long-term outcomes will take care of themselves.",
-      "fingerprint": "9c248a6656dc09b9c82b024d6f83f8d3d01122b3620c062df8e7f8b21bec2e3d",
-      "source": "ai"
-    },
     {
       "text": "Share what you learned this month so others do not have to struggle through the same dark corners.",
       "fingerprint": "05b48d36353d2e37eeb51ffc3f8468a5a13159ca6f803521586877c8137be2ea",
@@ -618,13 +613,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You are allowed to outgrow methods that used to work well for you.",
-      "fingerprint": "a3dcd598341829ae8ea5d7ac15504ab8dfac8ca2313daa41726f84bcbc7d691f",
-      "source": "ai",
-      "slot": 499290,
-      "at": "2026-12-16T18:00:43.835Z"
-    },
     {
       "text": "Build things that solve real annoyances in your own life; motivation follows utility.",
       "fingerprint": "7c3f7322167709f960dae2952dc75f750de8dd35268c885779e87da6864d77f1",
@@ -1793,6 +1781,13 @@
       "source": "ai",
       "slot": 499457,
       "at": "2026-12-23T17:00:26.453Z"
+    },
+    {
+      "text": "Focus on the inputs you direct daily; the long-term outcomes will take care of themselves.",
+      "fingerprint": "9c248a6656dc09b9c82b024d6f83f8d3d01122b3620c062df8e7f8b21bec2e3d",
+      "source": "ai",
+      "slot": 499458,
+      "at": "2026-12-23T18:00:41.259Z"
     }
   ],
   "used": [
@@ -5311,6 +5306,10 @@
     {
       "fingerprint": "1f7256aac488ce1f6d541d58769a87413ddab72757fc7d4a00f48eccc40c9e6e",
       "at": "2026-12-23T17:00:26.453Z"
+    },
+    {
+      "fingerprint": "9c248a6656dc09b9c82b024d6f83f8d3d01122b3620c062df8e7f8b21bec2e3d",
+      "at": "2026-12-23T18:00:41.259Z"
     }
   ]
 }
