@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-23T08:00:30.137Z",
+  "updatedAt": "2026-12-23T09:00:43.891Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Trust the gradual accumulation of daily habits even when visible results take time to appear.",
-    "fingerprint": "418f85636b9b02060f001aebcd2269279451cf643ac1aab54ca3333c99638389",
+    "text": "Consistent sleep is not a reward for finished work; it is the fuel required to begin well.",
+    "fingerprint": "2cb459d9d2a108a27f892c606f4415dcd4b0ecbfed5a7c9a79950abf1a045435",
     "source": "ai",
-    "slot": 499448,
-    "at": "2026-12-23T08:00:30.137Z"
+    "slot": 499449,
+    "at": "2026-12-23T09:00:43.891Z"
   },
   "pending": [
-    {
-      "text": "Consistent sleep is not a reward for finished work; it is the fuel required to begin well.",
-      "fingerprint": "2cb459d9d2a108a27f892c606f4415dcd4b0ecbfed5a7c9a79950abf1a045435",
-      "source": "ai"
-    },
     {
       "text": "It takes courage to admit a chosen technical path is not working and gracefully pivot to a simpler alternative.",
       "fingerprint": "07a5e4adc7abf18dd0512ceabadbd8fc25ed6f8beebc8f81422b54e113700d4c",
@@ -663,13 +658,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Consistency is kinder than intensity because it lets you build a life alongside your craft.",
-      "fingerprint": "a26405bb28d081f2b62a62aa8579113aac17b47446fadf86b762f9b35979c4ce",
-      "source": "ai",
-      "slot": 499281,
-      "at": "2026-12-16T09:00:22.950Z"
-    },
     {
       "text": "Give yourself permission to close the laptop at the end of the day without guilt.",
       "fingerprint": "1d6563a8df5f6c04da61ce19e5bef1d9b96269d34b29fa2fd433fa42d176280e",
@@ -1838,6 +1826,13 @@
       "source": "ai",
       "slot": 499448,
       "at": "2026-12-23T08:00:30.137Z"
+    },
+    {
+      "text": "Consistent sleep is not a reward for finished work; it is the fuel required to begin well.",
+      "fingerprint": "2cb459d9d2a108a27f892c606f4415dcd4b0ecbfed5a7c9a79950abf1a045435",
+      "source": "ai",
+      "slot": 499449,
+      "at": "2026-12-23T09:00:43.891Z"
     }
   ],
   "used": [
@@ -5320,6 +5315,10 @@
     {
       "fingerprint": "418f85636b9b02060f001aebcd2269279451cf643ac1aab54ca3333c99638389",
       "at": "2026-12-23T08:00:30.137Z"
+    },
+    {
+      "fingerprint": "2cb459d9d2a108a27f892c606f4415dcd4b0ecbfed5a7c9a79950abf1a045435",
+      "at": "2026-12-23T09:00:43.891Z"
     }
   ]
 }
