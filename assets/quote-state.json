@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-23T19:00:32.366Z",
+  "updatedAt": "2026-12-23T20:00:33.254Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Share what you learned this month so others do not have to struggle through the same dark corners.",
-    "fingerprint": "05b48d36353d2e37eeb51ffc3f8468a5a13159ca6f803521586877c8137be2ea",
+    "text": "A thoughtful bug report that saves a peer hours of toil is an act of quiet technical stewardship.",
+    "fingerprint": "0c7762160d8e160ee0e98ce24e2bd9ee59292b74af94e3df684ae1b81fa95bbd",
     "source": "ai",
-    "slot": 499459,
-    "at": "2026-12-23T19:00:32.366Z"
+    "slot": 499460,
+    "at": "2026-12-23T20:00:33.254Z"
   },
   "pending": [
-    {
-      "text": "A thoughtful bug report that saves a peer hours of toil is an act of quiet technical stewardship.",
-      "fingerprint": "0c7762160d8e160ee0e98ce24e2bd9ee59292b74af94e3df684ae1b81fa95bbd",
-      "source": "ai"
-    },
     {
       "text": "Your attention is your most finite resource; invest it with the same deliberation you bring to system design.",
       "fingerprint": "23a825ce89d9ffd4a8448ea40e7f08a46ffcb51004bdddc41e9f61b84936c28d",
@@ -608,13 +603,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Ending your workday on purpose helps your mind actually rest when you log off.",
-      "fingerprint": "434a041d7389c43c38e3e2231e0b52908da29a2695fd18e33a959441538157e9",
-      "source": "ai",
-      "slot": 499292,
-      "at": "2026-12-16T20:00:40.991Z"
-    },
     {
       "text": "Forgive yourself for yesterday's distractions and start this hour with a clean slate.",
       "fingerprint": "5536a82b354d3e01c1a772e2b2400d830ab25c1dec06ebb4dc1bfd1d9155c509",
@@ -1783,6 +1771,13 @@
       "source": "ai",
       "slot": 499459,
       "at": "2026-12-23T19:00:32.366Z"
+    },
+    {
+      "text": "A thoughtful bug report that saves a peer hours of toil is an act of quiet technical stewardship.",
+      "fingerprint": "0c7762160d8e160ee0e98ce24e2bd9ee59292b74af94e3df684ae1b81fa95bbd",
+      "source": "ai",
+      "slot": 499460,
+      "at": "2026-12-23T20:00:33.254Z"
     }
   ],
   "used": [
@@ -5309,6 +5304,10 @@
     {
       "fingerprint": "05b48d36353d2e37eeb51ffc3f8468a5a13159ca6f803521586877c8137be2ea",
       "at": "2026-12-23T19:00:32.366Z"
+    },
+    {
+      "fingerprint": "0c7762160d8e160ee0e98ce24e2bd9ee59292b74af94e3df684ae1b81fa95bbd",
+      "at": "2026-12-23T20:00:33.254Z"
     }
   ]
 }
