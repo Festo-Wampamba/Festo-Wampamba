@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-23T11:00:54.063Z",
+  "updatedAt": "2026-12-23T12:00:33.820Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Leave clean notes for your future self; memory fades faster than any system you construct.",
-    "fingerprint": "e6c98375e976d1e5707e299f73a157ab418869a9ec38e8274b591bc7bd4c2c1a",
+    "text": "Your best work happens when your tools serve the problem instead of becoming the problem.",
+    "fingerprint": "ccd42055ce7074de5c556d57e31ab8f1e17ffe404323c4c58f837c6daa44bd15",
     "source": "ai",
-    "slot": 499451,
-    "at": "2026-12-23T11:00:54.063Z"
+    "slot": 499452,
+    "at": "2026-12-23T12:00:33.820Z"
   },
   "pending": [
-    {
-      "text": "Your best work happens when your tools serve the problem instead of becoming the problem.",
-      "fingerprint": "ccd42055ce7074de5c556d57e31ab8f1e17ffe404323c4c58f837c6daa44bd15",
-      "source": "ai"
-    },
     {
       "text": "Question the clever solution when a simpler, more readable alternative is readily available.",
       "fingerprint": "e10a3ee0f937be2ab2a48e7dea314f6cc3a19771cbce3af97c6c03896ab2f8e2",
@@ -648,13 +643,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Stepping away from the screen for ten minutes often solves what staring could not.",
-      "fingerprint": "2c61e54aa6c57c3143bca087aaed08ea723ec6a98dd6e2453b013edbc5570882",
-      "source": "ai",
-      "slot": 499284,
-      "at": "2026-12-16T12:00:30.666Z"
-    },
     {
       "text": "Teaching someone else is one of the fastest ways to spot gaps in your own thinking.",
       "fingerprint": "19d58643811a6d95a54f9d59b7db1c749a27fa7e643913ee50c71b7e9a7b9689",
@@ -1823,6 +1811,13 @@
       "source": "ai",
       "slot": 499451,
       "at": "2026-12-23T11:00:54.063Z"
+    },
+    {
+      "text": "Your best work happens when your tools serve the problem instead of becoming the problem.",
+      "fingerprint": "ccd42055ce7074de5c556d57e31ab8f1e17ffe404323c4c58f837c6daa44bd15",
+      "source": "ai",
+      "slot": 499452,
+      "at": "2026-12-23T12:00:33.820Z"
     }
   ],
   "used": [
@@ -5317,6 +5312,10 @@
     {
       "fingerprint": "e6c98375e976d1e5707e299f73a157ab418869a9ec38e8274b591bc7bd4c2c1a",
       "at": "2026-12-23T11:00:54.063Z"
+    },
+    {
+      "fingerprint": "ccd42055ce7074de5c556d57e31ab8f1e17ffe404323c4c58f837c6daa44bd15",
+      "at": "2026-12-23T12:00:33.820Z"
     }
   ]
 }
