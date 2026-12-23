@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-23T21:00:25.031Z",
+  "updatedAt": "2026-12-23T22:00:27.650Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Your attention is your most finite resource; invest it with the same deliberation you bring to system design.",
-    "fingerprint": "23a825ce89d9ffd4a8448ea40e7f08a46ffcb51004bdddc41e9f61b84936c28d",
+    "text": "Take pride in steady craftsmanship even when the final output looks deceptively simple to others.",
+    "fingerprint": "cefb14af565c3e458752a6149250d0796ee0d7ad4c5d690607295ee4d1236751",
     "source": "ai",
-    "slot": 499461,
-    "at": "2026-12-23T21:00:25.031Z"
+    "slot": 499462,
+    "at": "2026-12-23T22:00:27.650Z"
   },
   "pending": [
-    {
-      "text": "Take pride in steady craftsmanship even when the final output looks deceptively simple to others.",
-      "fingerprint": "cefb14af565c3e458752a6149250d0796ee0d7ad4c5d690607295ee4d1236751",
-      "source": "ai"
-    },
     {
       "text": "Mute notifications during your most demanding tasks to protect the quiet space your mind needs for deep analysis.",
       "fingerprint": "18df3c07a7d27cd37897b2af81604d7872c3136f82690011192bed04f28d3c6c",
@@ -598,13 +593,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Take breaks before you feel depleted, and your afternoon self will thank you with better code.",
-      "fingerprint": "50f2628423420367541c986d6e836cfeed2c69ec73c8c9bea3e4840e1ab3bc2c",
-      "source": "ai",
-      "slot": 499294,
-      "at": "2026-12-16T22:00:29.066Z"
-    },
     {
       "text": "A missed deadline is feedback about estimation, not a verdict on your worth.",
       "fingerprint": "9e17991d9580e5029439a985fe822f73882445eb9de59823e51b15c50699febd",
@@ -1773,6 +1761,13 @@
       "source": "ai",
       "slot": 499461,
       "at": "2026-12-23T21:00:25.031Z"
+    },
+    {
+      "text": "Take pride in steady craftsmanship even when the final output looks deceptively simple to others.",
+      "fingerprint": "cefb14af565c3e458752a6149250d0796ee0d7ad4c5d690607295ee4d1236751",
+      "source": "ai",
+      "slot": 499462,
+      "at": "2026-12-23T22:00:27.650Z"
     }
   ],
   "used": [
@@ -5307,6 +5302,10 @@
     {
       "fingerprint": "23a825ce89d9ffd4a8448ea40e7f08a46ffcb51004bdddc41e9f61b84936c28d",
       "at": "2026-12-23T21:00:25.031Z"
+    },
+    {
+      "fingerprint": "cefb14af565c3e458752a6149250d0796ee0d7ad4c5d690607295ee4d1236751",
+      "at": "2026-12-23T22:00:27.650Z"
     }
   ]
 }
