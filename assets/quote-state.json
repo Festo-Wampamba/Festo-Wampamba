@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-23T18:00:41.259Z",
+  "updatedAt": "2026-12-23T19:00:32.366Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Focus on the inputs you direct daily; the long-term outcomes will take care of themselves.",
-    "fingerprint": "9c248a6656dc09b9c82b024d6f83f8d3d01122b3620c062df8e7f8b21bec2e3d",
+    "text": "Share what you learned this month so others do not have to struggle through the same dark corners.",
+    "fingerprint": "05b48d36353d2e37eeb51ffc3f8468a5a13159ca6f803521586877c8137be2ea",
     "source": "ai",
-    "slot": 499458,
-    "at": "2026-12-23T18:00:41.259Z"
+    "slot": 499459,
+    "at": "2026-12-23T19:00:32.366Z"
   },
   "pending": [
-    {
-      "text": "Share what you learned this month so others do not have to struggle through the same dark corners.",
-      "fingerprint": "05b48d36353d2e37eeb51ffc3f8468a5a13159ca6f803521586877c8137be2ea",
-      "source": "ai"
-    },
     {
       "text": "A thoughtful bug report that saves a peer hours of toil is an act of quiet technical stewardship.",
       "fingerprint": "0c7762160d8e160ee0e98ce24e2bd9ee59292b74af94e3df684ae1b81fa95bbd",
@@ -613,13 +608,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Build things that solve real annoyances in your own life; motivation follows utility.",
-      "fingerprint": "7c3f7322167709f960dae2952dc75f750de8dd35268c885779e87da6864d77f1",
-      "source": "ai",
-      "slot": 499291,
-      "at": "2026-12-16T19:00:29.775Z"
-    },
     {
       "text": "Ending your workday on purpose helps your mind actually rest when you log off.",
       "fingerprint": "434a041d7389c43c38e3e2231e0b52908da29a2695fd18e33a959441538157e9",
@@ -1788,6 +1776,13 @@
       "source": "ai",
       "slot": 499458,
       "at": "2026-12-23T18:00:41.259Z"
+    },
+    {
+      "text": "Share what you learned this month so others do not have to struggle through the same dark corners.",
+      "fingerprint": "05b48d36353d2e37eeb51ffc3f8468a5a13159ca6f803521586877c8137be2ea",
+      "source": "ai",
+      "slot": 499459,
+      "at": "2026-12-23T19:00:32.366Z"
     }
   ],
   "used": [
@@ -5310,6 +5305,10 @@
     {
       "fingerprint": "9c248a6656dc09b9c82b024d6f83f8d3d01122b3620c062df8e7f8b21bec2e3d",
       "at": "2026-12-23T18:00:41.259Z"
+    },
+    {
+      "fingerprint": "05b48d36353d2e37eeb51ffc3f8468a5a13159ca6f803521586877c8137be2ea",
+      "at": "2026-12-23T19:00:32.366Z"
     }
   ]
 }
