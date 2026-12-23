@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-23T06:00:34.722Z",
+  "updatedAt": "2026-12-23T07:00:27.337Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Honest self-reflection without harsh judgment makes skill acquisition steady and enjoyable.",
-    "fingerprint": "6d0c2f445993d6e650bed51a9de2609adcb7bf5efa7c95b0eb2cac334a89dc18",
+    "text": "A sturdy craft is built from hundreds of afternoons where nobody applauded your quiet effort.",
+    "fingerprint": "29383ef9f008f7b3174a3fdfc952c1d71742cadb467a8c08fbd31b5e66812d44",
     "source": "ai",
-    "slot": 499446,
-    "at": "2026-12-23T06:00:34.722Z"
+    "slot": 499447,
+    "at": "2026-12-23T07:00:27.337Z"
   },
   "pending": [
-    {
-      "text": "A sturdy craft is built from hundreds of afternoons where nobody applauded your quiet effort.",
-      "fingerprint": "29383ef9f008f7b3174a3fdfc952c1d71742cadb467a8c08fbd31b5e66812d44",
-      "source": "ai"
-    },
     {
       "text": "Trust the gradual accumulation of daily habits even when visible results take time to appear.",
       "fingerprint": "418f85636b9b02060f001aebcd2269279451cf643ac1aab54ca3333c99638389",
@@ -673,13 +668,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Confidence grows naturally when you keep small promises to yourself day after day.",
-      "fingerprint": "9661d50e0bf44439f9a5ad92f940be9f7b62b619e4c20f7599da2a0a1f327df5",
-      "source": "ai",
-      "slot": 499279,
-      "at": "2026-12-16T07:00:39.507Z"
-    },
     {
       "text": "Resilience is not about never feeling overwhelmed; it is about knowing how to reset when you do.",
       "fingerprint": "90e283b250cc9fdf27b17a22b9d195ff35a9d50e1953e7e518c42f33e37c94c9",
@@ -1848,6 +1836,13 @@
       "source": "ai",
       "slot": 499446,
       "at": "2026-12-23T06:00:34.722Z"
+    },
+    {
+      "text": "A sturdy craft is built from hundreds of afternoons where nobody applauded your quiet effort.",
+      "fingerprint": "29383ef9f008f7b3174a3fdfc952c1d71742cadb467a8c08fbd31b5e66812d44",
+      "source": "ai",
+      "slot": 499447,
+      "at": "2026-12-23T07:00:27.337Z"
     }
   ],
   "used": [
@@ -5322,6 +5317,10 @@
     {
       "fingerprint": "6d0c2f445993d6e650bed51a9de2609adcb7bf5efa7c95b0eb2cac334a89dc18",
       "at": "2026-12-23T06:00:34.722Z"
+    },
+    {
+      "fingerprint": "29383ef9f008f7b3174a3fdfc952c1d71742cadb467a8c08fbd31b5e66812d44",
+      "at": "2026-12-23T07:00:27.337Z"
     }
   ]
 }
