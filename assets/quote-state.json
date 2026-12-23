@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-22T23:00:32.365Z",
+  "updatedAt": "2026-12-23T00:00:52.758Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Stepping away from a stubborn bug is often the exact intervention required to see the missing conditional.",
-    "fingerprint": "7b8f1d31091d6bb74fe8f365a17a6c9a3b89c90075eb1c806302fe411b4ebaf4",
+    "text": "Choose tools for their reliability and ergonomics rather than their temporary popularity.",
+    "fingerprint": "c9bcaad27a7512e3a1af3a6ddc6163eb4ea5262385cd2f794ff87ef2c1d192ca",
     "source": "ai",
-    "slot": 499439,
-    "at": "2026-12-22T23:00:32.365Z"
+    "slot": 499440,
+    "at": "2026-12-23T00:00:52.758Z"
   },
   "pending": [
-    {
-      "text": "Choose tools for their reliability and ergonomics rather than their temporary popularity.",
-      "fingerprint": "c9bcaad27a7512e3a1af3a6ddc6163eb4ea5262385cd2f794ff87ef2c1d192ca",
-      "source": "ai"
-    },
     {
       "text": "A humble attitude makes every teammate a potential teacher regardless of their formal title.",
       "fingerprint": "9bba387e79d965b953f5ee61bc0a823034e82bd63bc4c7de0fbb3ce8041487fe",
@@ -708,13 +703,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Steady progress rarely feels dramatic while you are actually making it.",
-      "fingerprint": "d4fbea29adc912302bcca0ba82e63242e4a6ba6da45249d286e885ef6bcb2770",
-      "source": "ai",
-      "slot": 499272,
-      "at": "2026-12-16T00:00:30.835Z"
-    },
     {
       "text": "Notice what drains your focus and design your workspace to protect your attention.",
       "fingerprint": "8f52656f84c3ce1372255fc7aa37d60e9ee52ac34e9e913117e3345af48d0cb5",
@@ -1883,6 +1871,13 @@
       "source": "ai",
       "slot": 499439,
       "at": "2026-12-22T23:00:32.365Z"
+    },
+    {
+      "text": "Choose tools for their reliability and ergonomics rather than their temporary popularity.",
+      "fingerprint": "c9bcaad27a7512e3a1af3a6ddc6163eb4ea5262385cd2f794ff87ef2c1d192ca",
+      "source": "ai",
+      "slot": 499440,
+      "at": "2026-12-23T00:00:52.758Z"
     }
   ],
   "used": [
@@ -5329,6 +5324,10 @@
     {
       "fingerprint": "7b8f1d31091d6bb74fe8f365a17a6c9a3b89c90075eb1c806302fe411b4ebaf4",
       "at": "2026-12-22T23:00:32.365Z"
+    },
+    {
+      "fingerprint": "c9bcaad27a7512e3a1af3a6ddc6163eb4ea5262385cd2f794ff87ef2c1d192ca",
+      "at": "2026-12-23T00:00:52.758Z"
     }
   ]
 }
