@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-23T13:00:53.148Z",
+  "updatedAt": "2026-12-23T14:00:27.237Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Question the clever solution when a simpler, more readable alternative is readily available.",
-    "fingerprint": "e10a3ee0f937be2ab2a48e7dea314f6cc3a19771cbce3af97c6c03896ab2f8e2",
+    "text": "Curiosity without structured follow-through creates drift, but structure without curiosity creates burnout.",
+    "fingerprint": "33362d20c52b5d80d8f74ace3976d074d191a16d2551c904f4224d9dee515848",
     "source": "ai",
-    "slot": 499453,
-    "at": "2026-12-23T13:00:53.148Z"
+    "slot": 499454,
+    "at": "2026-12-23T14:00:27.237Z"
   },
   "pending": [
-    {
-      "text": "Curiosity without structured follow-through creates drift, but structure without curiosity creates burnout.",
-      "fingerprint": "33362d20c52b5d80d8f74ace3976d074d191a16d2551c904f4224d9dee515848",
-      "source": "ai"
-    },
     {
       "text": "Small refactors done consistently keep complex architectures manageable over years of steady change.",
       "fingerprint": "ebf1c40a92b67ffb31cf45ca1b86b881e522c17e74ce4bbb5037bfd2c2a03e42",
@@ -638,13 +633,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Read the documentation slowly before reaching for a complicated workaround.",
-      "fingerprint": "b84fe32c95da70f2949b4f35fb19829009fd4c4f021d7bef76f20234b5362eaf",
-      "source": "ai",
-      "slot": 499286,
-      "at": "2026-12-16T14:00:25.310Z"
-    },
     {
       "text": "Starting small is not a lack of ambition; it is how real momentum begins.",
       "fingerprint": "193a7b0c6e85056ea1cd80fef83eb0dda806610e5fa692475b325b3d3afb2f6f",
@@ -1813,6 +1801,13 @@
       "source": "ai",
       "slot": 499453,
       "at": "2026-12-23T13:00:53.148Z"
+    },
+    {
+      "text": "Curiosity without structured follow-through creates drift, but structure without curiosity creates burnout.",
+      "fingerprint": "33362d20c52b5d80d8f74ace3976d074d191a16d2551c904f4224d9dee515848",
+      "source": "ai",
+      "slot": 499454,
+      "at": "2026-12-23T14:00:27.237Z"
     }
   ],
   "used": [
@@ -5315,6 +5310,10 @@
     {
       "fingerprint": "e10a3ee0f937be2ab2a48e7dea314f6cc3a19771cbce3af97c6c03896ab2f8e2",
       "at": "2026-12-23T13:00:53.148Z"
+    },
+    {
+      "fingerprint": "33362d20c52b5d80d8f74ace3976d074d191a16d2551c904f4224d9dee515848",
+      "at": "2026-12-23T14:00:27.237Z"
     }
   ]
 }
