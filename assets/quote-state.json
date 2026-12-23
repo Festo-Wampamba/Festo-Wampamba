@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-23T02:00:34.557Z",
+  "updatedAt": "2026-12-23T03:00:30.293Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Meaningful progress rarely feels dramatic while it happens; it looks like steady focus on unremarkable details.",
-    "fingerprint": "c99cdc9a1882b4ecfcdb700b9a7221686d4b2d970554b0114abd723a0ef5b1e2",
+    "text": "Solid engineering is less about heroics and more about the quiet discipline of doing basic things thoroughly.",
+    "fingerprint": "d3fe286ce0071bf5ff6e0a88d5f6ae4a2df7d4cfb7c2470d8782c78ad27d7bd6",
     "source": "ai",
-    "slot": 499442,
-    "at": "2026-12-23T02:00:34.557Z"
+    "slot": 499443,
+    "at": "2026-12-23T03:00:30.293Z"
   },
   "pending": [
-    {
-      "text": "Solid engineering is less about heroics and more about the quiet discipline of doing basic things thoroughly.",
-      "fingerprint": "d3fe286ce0071bf5ff6e0a88d5f6ae4a2df7d4cfb7c2470d8782c78ad27d7bd6",
-      "source": "ai"
-    },
     {
       "text": "A calm engineer on an incident call lowers the collective heart rate of everyone trying to resolve it.",
       "fingerprint": "cabe027e3fb1b07da884c17872933150a42b54db8fdc60f93d6cf0fe84550074",
@@ -693,13 +688,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Listening carefully to a user or student is often faster than guessing what they need.",
-      "fingerprint": "8f372366ad108047509d8b193ce86111185f3ef5a021fcafcf546b304315e5ae",
-      "source": "ai",
-      "slot": 499275,
-      "at": "2026-12-16T03:00:21.442Z"
-    },
     {
       "text": "Real understanding usually arrives after you build something small, break it, and fix it yourself.",
       "fingerprint": "7f3b0087ae6b6ef8c1d20203a4bbdc1e8d4692691ea7d4b0d94584e8210566a0",
@@ -1868,6 +1856,13 @@
       "source": "ai",
       "slot": 499442,
       "at": "2026-12-23T02:00:34.557Z"
+    },
+    {
+      "text": "Solid engineering is less about heroics and more about the quiet discipline of doing basic things thoroughly.",
+      "fingerprint": "d3fe286ce0071bf5ff6e0a88d5f6ae4a2df7d4cfb7c2470d8782c78ad27d7bd6",
+      "source": "ai",
+      "slot": 499443,
+      "at": "2026-12-23T03:00:30.293Z"
     }
   ],
   "used": [
@@ -5326,6 +5321,10 @@
     {
       "fingerprint": "c99cdc9a1882b4ecfcdb700b9a7221686d4b2d970554b0114abd723a0ef5b1e2",
       "at": "2026-12-23T02:00:34.557Z"
+    },
+    {
+      "fingerprint": "d3fe286ce0071bf5ff6e0a88d5f6ae4a2df7d4cfb7c2470d8782c78ad27d7bd6",
+      "at": "2026-12-23T03:00:30.293Z"
     }
   ]
 }
