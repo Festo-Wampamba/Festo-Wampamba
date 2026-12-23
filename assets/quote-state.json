@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-23T22:00:27.650Z",
+  "updatedAt": "2026-12-23T23:00:33.378Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Take pride in steady craftsmanship even when the final output looks deceptively simple to others.",
-    "fingerprint": "cefb14af565c3e458752a6149250d0796ee0d7ad4c5d690607295ee4d1236751",
+    "text": "Mute notifications during your most demanding tasks to protect the quiet space your mind needs for deep analysis.",
+    "fingerprint": "18df3c07a7d27cd37897b2af81604d7872c3136f82690011192bed04f28d3c6c",
     "source": "ai",
-    "slot": 499462,
-    "at": "2026-12-23T22:00:27.650Z"
+    "slot": 499463,
+    "at": "2026-12-23T23:00:33.378Z"
   },
   "pending": [
-    {
-      "text": "Mute notifications during your most demanding tasks to protect the quiet space your mind needs for deep analysis.",
-      "fingerprint": "18df3c07a7d27cd37897b2af81604d7872c3136f82690011192bed04f28d3c6c",
-      "source": "ai"
-    },
     {
       "text": "Your value as a thinker does not diminish during seasons when you are simply absorbing instead of producing.",
       "fingerprint": "b0e48933ad023d45fb3d841f7e90077bc64c7e838dca73d6124654c626e11b52",
@@ -593,13 +588,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A missed deadline is feedback about estimation, not a verdict on your worth.",
-      "fingerprint": "9e17991d9580e5029439a985fe822f73882445eb9de59823e51b15c50699febd",
-      "source": "ai",
-      "slot": 499295,
-      "at": "2026-12-16T23:00:28.655Z"
-    },
     {
       "text": "Ask yourself what would make today feel complete, and let everything else be optional.",
       "fingerprint": "271525c07205c5c8c326a8399a028e5d753e88fd146992da1a0e7d51c8b25e56",
@@ -1768,6 +1756,13 @@
       "source": "ai",
       "slot": 499462,
       "at": "2026-12-23T22:00:27.650Z"
+    },
+    {
+      "text": "Mute notifications during your most demanding tasks to protect the quiet space your mind needs for deep analysis.",
+      "fingerprint": "18df3c07a7d27cd37897b2af81604d7872c3136f82690011192bed04f28d3c6c",
+      "source": "ai",
+      "slot": 499463,
+      "at": "2026-12-23T23:00:33.378Z"
     }
   ],
   "used": [
@@ -5306,6 +5301,10 @@
     {
       "fingerprint": "cefb14af565c3e458752a6149250d0796ee0d7ad4c5d690607295ee4d1236751",
       "at": "2026-12-23T22:00:27.650Z"
+    },
+    {
+      "fingerprint": "18df3c07a7d27cd37897b2af81604d7872c3136f82690011192bed04f28d3c6c",
+      "at": "2026-12-23T23:00:33.378Z"
     }
   ]
 }
