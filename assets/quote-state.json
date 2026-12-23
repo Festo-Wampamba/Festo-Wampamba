@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-23T04:00:34.038Z",
+  "updatedAt": "2026-12-23T05:00:33.858Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "A calm engineer on an incident call lowers the collective heart rate of everyone trying to resolve it.",
-    "fingerprint": "cabe027e3fb1b07da884c17872933150a42b54db8fdc60f93d6cf0fe84550074",
+    "text": "A calm morning routine sets an emotional anchor that helps you navigate turbulent technical changes later.",
+    "fingerprint": "fd26418d12fc4a123dd3fad917eaaab4575908db07aad0113ed12a34e97a9227",
     "source": "ai",
-    "slot": 499444,
-    "at": "2026-12-23T04:00:34.038Z"
+    "slot": 499445,
+    "at": "2026-12-23T05:00:33.858Z"
   },
   "pending": [
-    {
-      "text": "A calm morning routine sets an emotional anchor that helps you navigate turbulent technical changes later.",
-      "fingerprint": "fd26418d12fc4a123dd3fad917eaaab4575908db07aad0113ed12a34e97a9227",
-      "source": "ai"
-    },
     {
       "text": "Honest self-reflection without harsh judgment makes skill acquisition steady and enjoyable.",
       "fingerprint": "6d0c2f445993d6e650bed51a9de2609adcb7bf5efa7c95b0eb2cac334a89dc18",
@@ -683,13 +678,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A short walk without your phone can untangle a problem that hours of staring could not.",
-      "fingerprint": "5ab5d6fe7dbb205f6cb4f2726a61bfdd5f88f3ad27fb6df91083b1803d709c0f",
-      "source": "ai",
-      "slot": 499277,
-      "at": "2026-12-16T05:00:30.209Z"
-    },
     {
       "text": "Rest is not a reward for finishing everything; it is how you stay capable.",
       "fingerprint": "258172e818b687f677c9a13bba3d101855e3bcc0a7ad5b72e7decb4f5ac52dbe",
@@ -1858,6 +1846,13 @@
       "source": "ai",
       "slot": 499444,
       "at": "2026-12-23T04:00:34.038Z"
+    },
+    {
+      "text": "A calm morning routine sets an emotional anchor that helps you navigate turbulent technical changes later.",
+      "fingerprint": "fd26418d12fc4a123dd3fad917eaaab4575908db07aad0113ed12a34e97a9227",
+      "source": "ai",
+      "slot": 499445,
+      "at": "2026-12-23T05:00:33.858Z"
     }
   ],
   "used": [
@@ -5324,6 +5319,10 @@
     {
       "fingerprint": "cabe027e3fb1b07da884c17872933150a42b54db8fdc60f93d6cf0fe84550074",
       "at": "2026-12-23T04:00:34.038Z"
+    },
+    {
+      "fingerprint": "fd26418d12fc4a123dd3fad917eaaab4575908db07aad0113ed12a34e97a9227",
+      "at": "2026-12-23T05:00:33.858Z"
     }
   ]
 }
