@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-23T12:00:33.820Z",
+  "updatedAt": "2026-12-23T13:00:53.148Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Your best work happens when your tools serve the problem instead of becoming the problem.",
-    "fingerprint": "ccd42055ce7074de5c556d57e31ab8f1e17ffe404323c4c58f837c6daa44bd15",
+    "text": "Question the clever solution when a simpler, more readable alternative is readily available.",
+    "fingerprint": "e10a3ee0f937be2ab2a48e7dea314f6cc3a19771cbce3af97c6c03896ab2f8e2",
     "source": "ai",
-    "slot": 499452,
-    "at": "2026-12-23T12:00:33.820Z"
+    "slot": 499453,
+    "at": "2026-12-23T13:00:53.148Z"
   },
   "pending": [
-    {
-      "text": "Question the clever solution when a simpler, more readable alternative is readily available.",
-      "fingerprint": "e10a3ee0f937be2ab2a48e7dea314f6cc3a19771cbce3af97c6c03896ab2f8e2",
-      "source": "ai"
-    },
     {
       "text": "Curiosity without structured follow-through creates drift, but structure without curiosity creates burnout.",
       "fingerprint": "33362d20c52b5d80d8f74ace3976d074d191a16d2551c904f4224d9dee515848",
@@ -643,13 +638,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Teaching someone else is one of the fastest ways to spot gaps in your own thinking.",
-      "fingerprint": "19d58643811a6d95a54f9d59b7db1c749a27fa7e643913ee50c71b7e9a7b9689",
-      "source": "ai",
-      "slot": 499285,
-      "at": "2026-12-16T13:00:32.973Z"
-    },
     {
       "text": "Read the documentation slowly before reaching for a complicated workaround.",
       "fingerprint": "b84fe32c95da70f2949b4f35fb19829009fd4c4f021d7bef76f20234b5362eaf",
@@ -1818,6 +1806,13 @@
       "source": "ai",
       "slot": 499452,
       "at": "2026-12-23T12:00:33.820Z"
+    },
+    {
+      "text": "Question the clever solution when a simpler, more readable alternative is readily available.",
+      "fingerprint": "e10a3ee0f937be2ab2a48e7dea314f6cc3a19771cbce3af97c6c03896ab2f8e2",
+      "source": "ai",
+      "slot": 499453,
+      "at": "2026-12-23T13:00:53.148Z"
     }
   ],
   "used": [
@@ -5316,6 +5311,10 @@
     {
       "fingerprint": "ccd42055ce7074de5c556d57e31ab8f1e17ffe404323c4c58f837c6daa44bd15",
       "at": "2026-12-23T12:00:33.820Z"
+    },
+    {
+      "fingerprint": "e10a3ee0f937be2ab2a48e7dea314f6cc3a19771cbce3af97c6c03896ab2f8e2",
+      "at": "2026-12-23T13:00:53.148Z"
     }
   ]
 }
