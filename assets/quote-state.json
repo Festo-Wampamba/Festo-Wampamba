@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-23T09:00:43.891Z",
+  "updatedAt": "2026-12-23T10:00:27.639Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Consistent sleep is not a reward for finished work; it is the fuel required to begin well.",
-    "fingerprint": "2cb459d9d2a108a27f892c606f4415dcd4b0ecbfed5a7c9a79950abf1a045435",
+    "text": "It takes courage to admit a chosen technical path is not working and gracefully pivot to a simpler alternative.",
+    "fingerprint": "07a5e4adc7abf18dd0512ceabadbd8fc25ed6f8beebc8f81422b54e113700d4c",
     "source": "ai",
-    "slot": 499449,
-    "at": "2026-12-23T09:00:43.891Z"
+    "slot": 499450,
+    "at": "2026-12-23T10:00:27.639Z"
   },
   "pending": [
-    {
-      "text": "It takes courage to admit a chosen technical path is not working and gracefully pivot to a simpler alternative.",
-      "fingerprint": "07a5e4adc7abf18dd0512ceabadbd8fc25ed6f8beebc8f81422b54e113700d4c",
-      "source": "ai"
-    },
     {
       "text": "Leave clean notes for your future self; memory fades faster than any system you construct.",
       "fingerprint": "e6c98375e976d1e5707e299f73a157ab418869a9ec38e8274b591bc7bd4c2c1a",
@@ -658,13 +653,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Give yourself permission to close the laptop at the end of the day without guilt.",
-      "fingerprint": "1d6563a8df5f6c04da61ce19e5bef1d9b96269d34b29fa2fd433fa42d176280e",
-      "source": "ai",
-      "slot": 499282,
-      "at": "2026-12-16T10:00:32.224Z"
-    },
     {
       "text": "Curiosity turns a frustrating error into something worth understanding.",
       "fingerprint": "ccfc0751f35c7ec0333ade4bf05780fa1e84543b6c5428e658474c72faf3f4f6",
@@ -1833,6 +1821,13 @@
       "source": "ai",
       "slot": 499449,
       "at": "2026-12-23T09:00:43.891Z"
+    },
+    {
+      "text": "It takes courage to admit a chosen technical path is not working and gracefully pivot to a simpler alternative.",
+      "fingerprint": "07a5e4adc7abf18dd0512ceabadbd8fc25ed6f8beebc8f81422b54e113700d4c",
+      "source": "ai",
+      "slot": 499450,
+      "at": "2026-12-23T10:00:27.639Z"
     }
   ],
   "used": [
@@ -5319,6 +5314,10 @@
     {
       "fingerprint": "2cb459d9d2a108a27f892c606f4415dcd4b0ecbfed5a7c9a79950abf1a045435",
       "at": "2026-12-23T09:00:43.891Z"
+    },
+    {
+      "fingerprint": "07a5e4adc7abf18dd0512ceabadbd8fc25ed6f8beebc8f81422b54e113700d4c",
+      "at": "2026-12-23T10:00:27.639Z"
     }
   ]
 }
