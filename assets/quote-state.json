@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-23T03:00:30.293Z",
+  "updatedAt": "2026-12-23T04:00:34.038Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Solid engineering is less about heroics and more about the quiet discipline of doing basic things thoroughly.",
-    "fingerprint": "d3fe286ce0071bf5ff6e0a88d5f6ae4a2df7d4cfb7c2470d8782c78ad27d7bd6",
+    "text": "A calm engineer on an incident call lowers the collective heart rate of everyone trying to resolve it.",
+    "fingerprint": "cabe027e3fb1b07da884c17872933150a42b54db8fdc60f93d6cf0fe84550074",
     "source": "ai",
-    "slot": 499443,
-    "at": "2026-12-23T03:00:30.293Z"
+    "slot": 499444,
+    "at": "2026-12-23T04:00:34.038Z"
   },
   "pending": [
-    {
-      "text": "A calm engineer on an incident call lowers the collective heart rate of everyone trying to resolve it.",
-      "fingerprint": "cabe027e3fb1b07da884c17872933150a42b54db8fdc60f93d6cf0fe84550074",
-      "source": "ai"
-    },
     {
       "text": "A calm morning routine sets an emotional anchor that helps you navigate turbulent technical changes later.",
       "fingerprint": "fd26418d12fc4a123dd3fad917eaaab4575908db07aad0113ed12a34e97a9227",
@@ -688,13 +683,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Real understanding usually arrives after you build something small, break it, and fix it yourself.",
-      "fingerprint": "7f3b0087ae6b6ef8c1d20203a4bbdc1e8d4692691ea7d4b0d94584e8210566a0",
-      "source": "ai",
-      "slot": 499276,
-      "at": "2026-12-16T04:00:28.777Z"
-    },
     {
       "text": "A short walk without your phone can untangle a problem that hours of staring could not.",
       "fingerprint": "5ab5d6fe7dbb205f6cb4f2726a61bfdd5f88f3ad27fb6df91083b1803d709c0f",
@@ -1863,6 +1851,13 @@
       "source": "ai",
       "slot": 499443,
       "at": "2026-12-23T03:00:30.293Z"
+    },
+    {
+      "text": "A calm engineer on an incident call lowers the collective heart rate of everyone trying to resolve it.",
+      "fingerprint": "cabe027e3fb1b07da884c17872933150a42b54db8fdc60f93d6cf0fe84550074",
+      "source": "ai",
+      "slot": 499444,
+      "at": "2026-12-23T04:00:34.038Z"
     }
   ],
   "used": [
@@ -5325,6 +5320,10 @@
     {
       "fingerprint": "d3fe286ce0071bf5ff6e0a88d5f6ae4a2df7d4cfb7c2470d8782c78ad27d7bd6",
       "at": "2026-12-23T03:00:30.293Z"
+    },
+    {
+      "fingerprint": "cabe027e3fb1b07da884c17872933150a42b54db8fdc60f93d6cf0fe84550074",
+      "at": "2026-12-23T04:00:34.038Z"
     }
   ]
 }
