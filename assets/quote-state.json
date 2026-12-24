@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T03:00:26.833Z",
+  "updatedAt": "2026-12-24T04:00:27.428Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Focus on shaping stable routines that hold up when unexpected operational fires inevitably emerge.",
-    "fingerprint": "daee1f65153606a886ed23ab253a7b006a5325ca7dc097d96a4b33b644c20b1e",
+    "text": "The quietest victories often involve deleting unnecessary complexity before it causes harm.",
+    "fingerprint": "c7ce3075f4c132c6b2d69788088fd94a04938d5f1f2fa42f4af7f028f9590cca",
     "source": "ai",
-    "slot": 499467,
-    "at": "2026-12-24T03:00:26.833Z"
+    "slot": 499468,
+    "at": "2026-12-24T04:00:27.428Z"
   },
   "pending": [
-    {
-      "text": "The quietest victories often involve deleting unnecessary complexity before it causes harm.",
-      "fingerprint": "c7ce3075f4c132c6b2d69788088fd94a04938d5f1f2fa42f4af7f028f9590cca",
-      "source": "ai"
-    },
     {
       "text": "When a system breaks in unexpected ways, treat your investigation as detective work rather than personal defeat.",
       "fingerprint": "ca6241ce5127f07dc1d1dd375fbb5de38f45ad4f97a62e79df578ae28c12225b",
@@ -568,13 +563,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Accepting that you will always be a beginner at something keeps your mind flexible.",
-      "fingerprint": "cd5af2ffb148dddcc56c17f557bb9bbb8fc5a67575d238a5a2088f5ae688b49b",
-      "source": "ai",
-      "slot": 499300,
-      "at": "2026-12-17T04:00:29.025Z"
-    },
     {
       "text": "A rough draft gives you something concrete to improve instead of an empty page.",
       "fingerprint": "ffb94eb5a9821cfd8beeb481575b6091e54c2479b5442dd46d9b0f23c3a18d24",
@@ -1743,6 +1731,13 @@
       "source": "ai",
       "slot": 499467,
       "at": "2026-12-24T03:00:26.833Z"
+    },
+    {
+      "text": "The quietest victories often involve deleting unnecessary complexity before it causes harm.",
+      "fingerprint": "c7ce3075f4c132c6b2d69788088fd94a04938d5f1f2fa42f4af7f028f9590cca",
+      "source": "ai",
+      "slot": 499468,
+      "at": "2026-12-24T04:00:27.428Z"
     }
   ],
   "used": [
@@ -5301,6 +5296,10 @@
     {
       "fingerprint": "daee1f65153606a886ed23ab253a7b006a5325ca7dc097d96a4b33b644c20b1e",
       "at": "2026-12-24T03:00:26.833Z"
+    },
+    {
+      "fingerprint": "c7ce3075f4c132c6b2d69788088fd94a04938d5f1f2fa42f4af7f028f9590cca",
+      "at": "2026-12-24T04:00:27.428Z"
     }
   ]
 }
