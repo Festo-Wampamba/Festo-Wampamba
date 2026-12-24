@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T17:00:26.433Z",
+  "updatedAt": "2026-12-24T18:00:25.514Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "The courage to ask for clarification early prevents weeks of building the wrong foundation.",
-    "fingerprint": "de7948658015bc105503ac046054520c7882bff0fe12efdf1d1720b29d11cb32",
+    "text": "Resisting the urge to rewrite functional code frees you to address real customer pain points today.",
+    "fingerprint": "71fe3c3bf9424aaefb2fb4ab693b5fdec475c4ddf9c90c7580ffa9592ed950ea",
     "source": "ai",
-    "slot": 499481,
-    "at": "2026-12-24T17:00:26.433Z"
+    "slot": 499482,
+    "at": "2026-12-24T18:00:25.514Z"
   },
   "pending": [
-    {
-      "text": "Resisting the urge to rewrite functional code frees you to address real customer pain points today.",
-      "fingerprint": "71fe3c3bf9424aaefb2fb4ab693b5fdec475c4ddf9c90c7580ffa9592ed950ea",
-      "source": "ai"
-    },
     {
       "text": "Quiet observation of a system in production teaches subtleties that fast-paced feature work can easily obscure.",
       "fingerprint": "74baddcff96ab777de072433779fad81a2e02bf1fe04d724986b12142fe7d22f",
@@ -498,13 +493,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Trust the slow accumulation of daily effort even when results take time to appear.",
-      "fingerprint": "3ec5a13fbb998d820b24fcf578e58993c3a622fe477627808e3031e5b7cd3ad6",
-      "source": "ai",
-      "slot": 499314,
-      "at": "2026-12-17T18:00:22.254Z"
-    },
     {
       "text": "Protecting your attention is an act of self-respect in a world designed to fragment it.",
       "fingerprint": "dbf0a197a0417225abf8a47fcb5f901c7b76d5a0d0db1b1a0a09c50d79085749",
@@ -1673,6 +1661,13 @@
       "source": "ai",
       "slot": 499481,
       "at": "2026-12-24T17:00:26.433Z"
+    },
+    {
+      "text": "Resisting the urge to rewrite functional code frees you to address real customer pain points today.",
+      "fingerprint": "71fe3c3bf9424aaefb2fb4ab693b5fdec475c4ddf9c90c7580ffa9592ed950ea",
+      "source": "ai",
+      "slot": 499482,
+      "at": "2026-12-24T18:00:25.514Z"
     }
   ],
   "used": [
@@ -5287,6 +5282,10 @@
     {
       "fingerprint": "de7948658015bc105503ac046054520c7882bff0fe12efdf1d1720b29d11cb32",
       "at": "2026-12-24T17:00:26.433Z"
+    },
+    {
+      "fingerprint": "71fe3c3bf9424aaefb2fb4ab693b5fdec475c4ddf9c90c7580ffa9592ed950ea",
+      "at": "2026-12-24T18:00:25.514Z"
     }
   ]
 }
