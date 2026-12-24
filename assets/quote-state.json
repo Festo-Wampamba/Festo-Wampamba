@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T21:00:32.592Z",
+  "updatedAt": "2026-12-24T22:00:34.789Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "When a problem resists your effort, zoom out and question the premise you were most certain about.",
-    "fingerprint": "7e8a0938506d6036989134e3c05823a2e32e8cddcef39633e41cacfc12c2e264",
+    "text": "Leaving the desk while still curious makes opening your workspace tomorrow feel inviting instead of overwhelming.",
+    "fingerprint": "b0f8b7c745a5d29a3bf7b3197f9dd686576fc7d24465fc9f80a6511ef1cdae8d",
     "source": "ai",
-    "slot": 499485,
-    "at": "2026-12-24T21:00:32.592Z"
+    "slot": 499486,
+    "at": "2026-12-24T22:00:34.789Z"
   },
   "pending": [
-    {
-      "text": "Leaving the desk while still curious makes opening your workspace tomorrow feel inviting instead of overwhelming.",
-      "fingerprint": "b0f8b7c745a5d29a3bf7b3197f9dd686576fc7d24465fc9f80a6511ef1cdae8d",
-      "source": "ai"
-    },
     {
       "text": "Resist the urge to optimize early; clear structure must always precede speed tuning.",
       "fingerprint": "b4d7afdb82bf6db8a86f311107fc153d679baa43f7fffbfa3bbbceb01b78cea9",
@@ -478,13 +473,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Sometimes the bravest engineering choice is deleting code you worked hard to write.",
-      "fingerprint": "dae0f8994e388ef16bb47fcdfb0f4c2b50049974b1e83cdfb175a8a4e74206ea",
-      "source": "ai",
-      "slot": 499318,
-      "at": "2026-12-17T22:00:35.063Z"
-    },
     {
       "text": "Slowing down to read the error message carefully saves more time than any shortcut ever will.",
       "fingerprint": "1ae3e9b7b3eaa1ec8d4024248f6ddd56205a29169d2f46af3020832666e5e598",
@@ -1653,6 +1641,13 @@
       "source": "ai",
       "slot": 499485,
       "at": "2026-12-24T21:00:32.592Z"
+    },
+    {
+      "text": "Leaving the desk while still curious makes opening your workspace tomorrow feel inviting instead of overwhelming.",
+      "fingerprint": "b0f8b7c745a5d29a3bf7b3197f9dd686576fc7d24465fc9f80a6511ef1cdae8d",
+      "source": "ai",
+      "slot": 499486,
+      "at": "2026-12-24T22:00:34.789Z"
     }
   ],
   "used": [
@@ -5283,6 +5278,10 @@
     {
       "fingerprint": "7e8a0938506d6036989134e3c05823a2e32e8cddcef39633e41cacfc12c2e264",
       "at": "2026-12-24T21:00:32.592Z"
+    },
+    {
+      "fingerprint": "b0f8b7c745a5d29a3bf7b3197f9dd686576fc7d24465fc9f80a6511ef1cdae8d",
+      "at": "2026-12-24T22:00:34.789Z"
     }
   ]
 }
