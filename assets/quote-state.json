@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T07:00:34.143Z",
+  "updatedAt": "2026-12-24T08:00:33.354Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Approach legacy systems with respect; they carry context and constraints that are not immediately obvious.",
-    "fingerprint": "1a1532823d5242dd1d3d9e2f916a89d00bfffe996ad0dccbff109507479d75f6",
+    "text": "Real mastery shows up as the patience to read the entire error trace before attempting a hasty fix.",
+    "fingerprint": "064456a389dda5bfd3f6c01c50a1064176943b990d384549069788f9e61a63e4",
     "source": "ai",
-    "slot": 499471,
-    "at": "2026-12-24T07:00:34.143Z"
+    "slot": 499472,
+    "at": "2026-12-24T08:00:33.354Z"
   },
   "pending": [
-    {
-      "text": "Real mastery shows up as the patience to read the entire error trace before attempting a hasty fix.",
-      "fingerprint": "064456a389dda5bfd3f6c01c50a1064176943b990d384549069788f9e61a63e4",
-      "source": "ai"
-    },
     {
       "text": "Deep understanding is rarely fast; allow concepts the necessary weeks to settle into intuition.",
       "fingerprint": "40da24cd80300330d86388abb682deac787a776eae0484047d193aaf03fbcccf",
@@ -548,13 +543,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "End your workday by writing down the very next step so tomorrow starts with momentum.",
-      "fingerprint": "07770fc385d72ba9b3ca4ca11961dbcdf686418b04d4a5b37ab0def7ff5ab39a",
-      "source": "ai",
-      "slot": 499304,
-      "at": "2026-12-17T08:00:28.952Z"
-    },
     {
       "text": "A quiet reset after a hard afternoon can save the rest of your week.",
       "fingerprint": "b355b6b7e62f8abc4852877edcf41f26dfe9a8c3147c687cdccc96f184d50ad9",
@@ -1723,6 +1711,13 @@
       "source": "ai",
       "slot": 499471,
       "at": "2026-12-24T07:00:34.143Z"
+    },
+    {
+      "text": "Real mastery shows up as the patience to read the entire error trace before attempting a hasty fix.",
+      "fingerprint": "064456a389dda5bfd3f6c01c50a1064176943b990d384549069788f9e61a63e4",
+      "source": "ai",
+      "slot": 499472,
+      "at": "2026-12-24T08:00:33.354Z"
     }
   ],
   "used": [
@@ -5297,6 +5292,10 @@
     {
       "fingerprint": "1a1532823d5242dd1d3d9e2f916a89d00bfffe996ad0dccbff109507479d75f6",
       "at": "2026-12-24T07:00:34.143Z"
+    },
+    {
+      "fingerprint": "064456a389dda5bfd3f6c01c50a1064176943b990d384549069788f9e61a63e4",
+      "at": "2026-12-24T08:00:33.354Z"
     }
   ]
 }
