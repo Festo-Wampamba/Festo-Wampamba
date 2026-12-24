@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T05:00:33.730Z",
+  "updatedAt": "2026-12-24T06:00:30.128Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "When a system breaks in unexpected ways, treat your investigation as detective work rather than personal defeat.",
-    "fingerprint": "ca6241ce5127f07dc1d1dd375fbb5de38f45ad4f97a62e79df578ae28c12225b",
+    "text": "Taking a deliberate lunch away from screens restores the mental bandwidth needed for difficult afternoon decisions.",
+    "fingerprint": "35ac6b39daff0c4d1df163c6dbcf5d391aff8f4d85d4b495418e7e3f7184ffd2",
     "source": "ai",
-    "slot": 499469,
-    "at": "2026-12-24T05:00:33.730Z"
+    "slot": 499470,
+    "at": "2026-12-24T06:00:30.128Z"
   },
   "pending": [
-    {
-      "text": "Taking a deliberate lunch away from screens restores the mental bandwidth needed for difficult afternoon decisions.",
-      "fingerprint": "35ac6b39daff0c4d1df163c6dbcf5d391aff8f4d85d4b495418e7e3f7184ffd2",
-      "source": "ai"
-    },
     {
       "text": "Approach legacy systems with respect; they carry context and constraints that are not immediately obvious.",
       "fingerprint": "1a1532823d5242dd1d3d9e2f916a89d00bfffe996ad0dccbff109507479d75f6",
@@ -558,13 +553,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You are allowed to close the laptop at five and trust that tomorrow's mind will handle the rest.",
-      "fingerprint": "6c309265d343c0b800e01a4db433bd8525ad72b179d991e423d45bbf2a8fc326",
-      "source": "ai",
-      "slot": 499302,
-      "at": "2026-12-17T06:00:25.665Z"
-    },
     {
       "text": "Celebrate small breakthroughs; they are the fuel that keeps long projects alive.",
       "fingerprint": "4eee5cfd0140f87e3dd88976620f1f195a703c82f28d7b0384a543f98dfeeda8",
@@ -1733,6 +1721,13 @@
       "source": "ai",
       "slot": 499469,
       "at": "2026-12-24T05:00:33.730Z"
+    },
+    {
+      "text": "Taking a deliberate lunch away from screens restores the mental bandwidth needed for difficult afternoon decisions.",
+      "fingerprint": "35ac6b39daff0c4d1df163c6dbcf5d391aff8f4d85d4b495418e7e3f7184ffd2",
+      "source": "ai",
+      "slot": 499470,
+      "at": "2026-12-24T06:00:30.128Z"
     }
   ],
   "used": [
@@ -5299,6 +5294,10 @@
     {
       "fingerprint": "ca6241ce5127f07dc1d1dd375fbb5de38f45ad4f97a62e79df578ae28c12225b",
       "at": "2026-12-24T05:00:33.730Z"
+    },
+    {
+      "fingerprint": "35ac6b39daff0c4d1df163c6dbcf5d391aff8f4d85d4b495418e7e3f7184ffd2",
+      "at": "2026-12-24T06:00:30.128Z"
     }
   ]
 }
