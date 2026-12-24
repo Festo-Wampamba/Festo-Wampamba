@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T18:00:25.514Z",
+  "updatedAt": "2026-12-24T19:00:34.181Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Resisting the urge to rewrite functional code frees you to address real customer pain points today.",
-    "fingerprint": "71fe3c3bf9424aaefb2fb4ab693b5fdec475c4ddf9c90c7580ffa9592ed950ea",
+    "text": "Quiet observation of a system in production teaches subtleties that fast-paced feature work can easily obscure.",
+    "fingerprint": "74baddcff96ab777de072433779fad81a2e02bf1fe04d724986b12142fe7d22f",
     "source": "ai",
-    "slot": 499482,
-    "at": "2026-12-24T18:00:25.514Z"
+    "slot": 499483,
+    "at": "2026-12-24T19:00:34.181Z"
   },
   "pending": [
-    {
-      "text": "Quiet observation of a system in production teaches subtleties that fast-paced feature work can easily obscure.",
-      "fingerprint": "74baddcff96ab777de072433779fad81a2e02bf1fe04d724986b12142fe7d22f",
-      "source": "ai"
-    },
     {
       "text": "Every expert you admire was once baffled by the exact concepts you are currently working hard to understand.",
       "fingerprint": "d2b5e16f82ab9398160456b20c24666cb14f25e49ae41ffbafa865e7cbb8f345",
@@ -493,13 +488,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Protecting your attention is an act of self-respect in a world designed to fragment it.",
-      "fingerprint": "dbf0a197a0417225abf8a47fcb5f901c7b76d5a0d0db1b1a0a09c50d79085749",
-      "source": "ai",
-      "slot": 499315,
-      "at": "2026-12-17T19:00:36.508Z"
-    },
     {
       "text": "Honest reflection turns a rough sprint into better judgment for the next one.",
       "fingerprint": "3f6fba4119a05c1dc7f5c79fbbf549fcc3bfb001be175b434633b26ece52d34a",
@@ -1668,6 +1656,13 @@
       "source": "ai",
       "slot": 499482,
       "at": "2026-12-24T18:00:25.514Z"
+    },
+    {
+      "text": "Quiet observation of a system in production teaches subtleties that fast-paced feature work can easily obscure.",
+      "fingerprint": "74baddcff96ab777de072433779fad81a2e02bf1fe04d724986b12142fe7d22f",
+      "source": "ai",
+      "slot": 499483,
+      "at": "2026-12-24T19:00:34.181Z"
     }
   ],
   "used": [
@@ -5286,6 +5281,10 @@
     {
       "fingerprint": "71fe3c3bf9424aaefb2fb4ab693b5fdec475c4ddf9c90c7580ffa9592ed950ea",
       "at": "2026-12-24T18:00:25.514Z"
+    },
+    {
+      "fingerprint": "74baddcff96ab777de072433779fad81a2e02bf1fe04d724986b12142fe7d22f",
+      "at": "2026-12-24T19:00:34.181Z"
     }
   ]
 }
