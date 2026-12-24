@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-23T23:00:33.378Z",
+  "updatedAt": "2026-12-24T00:00:30.570Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Mute notifications during your most demanding tasks to protect the quiet space your mind needs for deep analysis.",
-    "fingerprint": "18df3c07a7d27cd37897b2af81604d7872c3136f82690011192bed04f28d3c6c",
+    "text": "Your value as a thinker does not diminish during seasons when you are simply absorbing instead of producing.",
+    "fingerprint": "b0e48933ad023d45fb3d841f7e90077bc64c7e838dca73d6124654c626e11b52",
     "source": "ai",
-    "slot": 499463,
-    "at": "2026-12-23T23:00:33.378Z"
+    "slot": 499464,
+    "at": "2026-12-24T00:00:30.570Z"
   },
   "pending": [
-    {
-      "text": "Your value as a thinker does not diminish during seasons when you are simply absorbing instead of producing.",
-      "fingerprint": "b0e48933ad023d45fb3d841f7e90077bc64c7e838dca73d6124654c626e11b52",
-      "source": "ai"
-    },
     {
       "text": "Guarding an uninterrupted hour each morning allows you to finish your core work before meetings fragment your day.",
       "fingerprint": "38dea4ce0719174ea064bcbde4daba830f206e80a157dbcac96dd7322e10139e",
@@ -588,13 +583,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Ask yourself what would make today feel complete, and let everything else be optional.",
-      "fingerprint": "271525c07205c5c8c326a8399a028e5d753e88fd146992da1a0e7d51c8b25e56",
-      "source": "ai",
-      "slot": 499296,
-      "at": "2026-12-17T00:00:41.280Z"
-    },
     {
       "text": "Setbacks test your foundation, and they also show you where to reinforce it.",
       "fingerprint": "d5bd4131154764a97fc28a728941725eeb6cf0f38fb6318be83f7f5b161a5fe6",
@@ -1763,6 +1751,13 @@
       "source": "ai",
       "slot": 499463,
       "at": "2026-12-23T23:00:33.378Z"
+    },
+    {
+      "text": "Your value as a thinker does not diminish during seasons when you are simply absorbing instead of producing.",
+      "fingerprint": "b0e48933ad023d45fb3d841f7e90077bc64c7e838dca73d6124654c626e11b52",
+      "source": "ai",
+      "slot": 499464,
+      "at": "2026-12-24T00:00:30.570Z"
     }
   ],
   "used": [
@@ -5305,6 +5300,10 @@
     {
       "fingerprint": "18df3c07a7d27cd37897b2af81604d7872c3136f82690011192bed04f28d3c6c",
       "at": "2026-12-23T23:00:33.378Z"
+    },
+    {
+      "fingerprint": "b0e48933ad023d45fb3d841f7e90077bc64c7e838dca73d6124654c626e11b52",
+      "at": "2026-12-24T00:00:30.570Z"
     }
   ]
 }
