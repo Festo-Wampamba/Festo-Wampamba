@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T02:00:43.414Z",
+  "updatedAt": "2026-12-24T03:00:26.833Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Good tools matter, but clear mental models matter substantially more when things break in production.",
-    "fingerprint": "36efea19741fd9662bd8aabd18955eff39c5b40bbcaf225522cd105647bf9cf9",
+    "text": "Focus on shaping stable routines that hold up when unexpected operational fires inevitably emerge.",
+    "fingerprint": "daee1f65153606a886ed23ab253a7b006a5325ca7dc097d96a4b33b644c20b1e",
     "source": "ai",
-    "slot": 499466,
-    "at": "2026-12-24T02:00:43.414Z"
+    "slot": 499467,
+    "at": "2026-12-24T03:00:26.833Z"
   },
   "pending": [
-    {
-      "text": "Focus on shaping stable routines that hold up when unexpected operational fires inevitably emerge.",
-      "fingerprint": "daee1f65153606a886ed23ab253a7b006a5325ca7dc097d96a4b33b644c20b1e",
-      "source": "ai"
-    },
     {
       "text": "The quietest victories often involve deleting unnecessary complexity before it causes harm.",
       "fingerprint": "c7ce3075f4c132c6b2d69788088fd94a04938d5f1f2fa42f4af7f028f9590cca",
@@ -573,13 +568,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Resilience is not pretending things are fine; it is deciding how to move next.",
-      "fingerprint": "215e6920666ff04b5e66e291ba06c0918c47a297e2c1e1ffeb6b33ad40f24879",
-      "source": "ai",
-      "slot": 499299,
-      "at": "2026-12-17T03:00:31.162Z"
-    },
     {
       "text": "Accepting that you will always be a beginner at something keeps your mind flexible.",
       "fingerprint": "cd5af2ffb148dddcc56c17f557bb9bbb8fc5a67575d238a5a2088f5ae688b49b",
@@ -1748,6 +1736,13 @@
       "source": "ai",
       "slot": 499466,
       "at": "2026-12-24T02:00:43.414Z"
+    },
+    {
+      "text": "Focus on shaping stable routines that hold up when unexpected operational fires inevitably emerge.",
+      "fingerprint": "daee1f65153606a886ed23ab253a7b006a5325ca7dc097d96a4b33b644c20b1e",
+      "source": "ai",
+      "slot": 499467,
+      "at": "2026-12-24T03:00:26.833Z"
     }
   ],
   "used": [
@@ -5302,6 +5297,10 @@
     {
       "fingerprint": "36efea19741fd9662bd8aabd18955eff39c5b40bbcaf225522cd105647bf9cf9",
       "at": "2026-12-24T02:00:43.414Z"
+    },
+    {
+      "fingerprint": "daee1f65153606a886ed23ab253a7b006a5325ca7dc097d96a4b33b644c20b1e",
+      "at": "2026-12-24T03:00:26.833Z"
     }
   ]
 }
