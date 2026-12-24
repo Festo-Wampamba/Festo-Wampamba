@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T06:00:30.128Z",
+  "updatedAt": "2026-12-24T07:00:34.143Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Taking a deliberate lunch away from screens restores the mental bandwidth needed for difficult afternoon decisions.",
-    "fingerprint": "35ac6b39daff0c4d1df163c6dbcf5d391aff8f4d85d4b495418e7e3f7184ffd2",
+    "text": "Approach legacy systems with respect; they carry context and constraints that are not immediately obvious.",
+    "fingerprint": "1a1532823d5242dd1d3d9e2f916a89d00bfffe996ad0dccbff109507479d75f6",
     "source": "ai",
-    "slot": 499470,
-    "at": "2026-12-24T06:00:30.128Z"
+    "slot": 499471,
+    "at": "2026-12-24T07:00:34.143Z"
   },
   "pending": [
-    {
-      "text": "Approach legacy systems with respect; they carry context and constraints that are not immediately obvious.",
-      "fingerprint": "1a1532823d5242dd1d3d9e2f916a89d00bfffe996ad0dccbff109507479d75f6",
-      "source": "ai"
-    },
     {
       "text": "Real mastery shows up as the patience to read the entire error trace before attempting a hasty fix.",
       "fingerprint": "064456a389dda5bfd3f6c01c50a1064176943b990d384549069788f9e61a63e4",
@@ -553,13 +548,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Celebrate small breakthroughs; they are the fuel that keeps long projects alive.",
-      "fingerprint": "4eee5cfd0140f87e3dd88976620f1f195a703c82f28d7b0384a543f98dfeeda8",
-      "source": "ai",
-      "slot": 499303,
-      "at": "2026-12-17T07:00:31.009Z"
-    },
     {
       "text": "End your workday by writing down the very next step so tomorrow starts with momentum.",
       "fingerprint": "07770fc385d72ba9b3ca4ca11961dbcdf686418b04d4a5b37ab0def7ff5ab39a",
@@ -1728,6 +1716,13 @@
       "source": "ai",
       "slot": 499470,
       "at": "2026-12-24T06:00:30.128Z"
+    },
+    {
+      "text": "Approach legacy systems with respect; they carry context and constraints that are not immediately obvious.",
+      "fingerprint": "1a1532823d5242dd1d3d9e2f916a89d00bfffe996ad0dccbff109507479d75f6",
+      "source": "ai",
+      "slot": 499471,
+      "at": "2026-12-24T07:00:34.143Z"
     }
   ],
   "used": [
@@ -5298,6 +5293,10 @@
     {
       "fingerprint": "35ac6b39daff0c4d1df163c6dbcf5d391aff8f4d85d4b495418e7e3f7184ffd2",
       "at": "2026-12-24T06:00:30.128Z"
+    },
+    {
+      "fingerprint": "1a1532823d5242dd1d3d9e2f916a89d00bfffe996ad0dccbff109507479d75f6",
+      "at": "2026-12-24T07:00:34.143Z"
     }
   ]
 }
