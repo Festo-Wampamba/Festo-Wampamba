@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T22:00:34.789Z",
+  "updatedAt": "2026-12-24T23:00:26.766Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Leaving the desk while still curious makes opening your workspace tomorrow feel inviting instead of overwhelming.",
-    "fingerprint": "b0f8b7c745a5d29a3bf7b3197f9dd686576fc7d24465fc9f80a6511ef1cdae8d",
+    "text": "Resist the urge to optimize early; clear structure must always precede speed tuning.",
+    "fingerprint": "b4d7afdb82bf6db8a86f311107fc153d679baa43f7fffbfa3bbbceb01b78cea9",
     "source": "ai",
-    "slot": 499486,
-    "at": "2026-12-24T22:00:34.789Z"
+    "slot": 499487,
+    "at": "2026-12-24T23:00:26.766Z"
   },
   "pending": [
-    {
-      "text": "Resist the urge to optimize early; clear structure must always precede speed tuning.",
-      "fingerprint": "b4d7afdb82bf6db8a86f311107fc153d679baa43f7fffbfa3bbbceb01b78cea9",
-      "source": "ai"
-    },
     {
       "text": "When fatigue sets in, the kindest thing you can do for your codebase is to close the editor for the night.",
       "fingerprint": "4412ed98197b00d4692a9c4588b1c8717e239135db9562a6b2f01d46b17eb0b8",
@@ -473,13 +468,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Slowing down to read the error message carefully saves more time than any shortcut ever will.",
-      "fingerprint": "1ae3e9b7b3eaa1ec8d4024248f6ddd56205a29169d2f46af3020832666e5e598",
-      "source": "ai",
-      "slot": 499319,
-      "at": "2026-12-17T23:00:56.389Z"
-    },
     {
       "text": "Small, steady improvements to your daily habits compound quietly into remarkable craft over time.",
       "fingerprint": "59fb0a983d91ce8bb8bae4558d215641329223355a6c8053fa7c88f4573ee899",
@@ -1648,6 +1636,13 @@
       "source": "ai",
       "slot": 499486,
       "at": "2026-12-24T22:00:34.789Z"
+    },
+    {
+      "text": "Resist the urge to optimize early; clear structure must always precede speed tuning.",
+      "fingerprint": "b4d7afdb82bf6db8a86f311107fc153d679baa43f7fffbfa3bbbceb01b78cea9",
+      "source": "ai",
+      "slot": 499487,
+      "at": "2026-12-24T23:00:26.766Z"
     }
   ],
   "used": [
@@ -5282,6 +5277,10 @@
     {
       "fingerprint": "b0f8b7c745a5d29a3bf7b3197f9dd686576fc7d24465fc9f80a6511ef1cdae8d",
       "at": "2026-12-24T22:00:34.789Z"
+    },
+    {
+      "fingerprint": "b4d7afdb82bf6db8a86f311107fc153d679baa43f7fffbfa3bbbceb01b78cea9",
+      "at": "2026-12-24T23:00:26.766Z"
     }
   ]
 }
