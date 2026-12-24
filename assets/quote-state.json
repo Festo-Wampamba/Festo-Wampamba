@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T13:00:34.789Z",
+  "updatedAt": "2026-12-24T14:00:47.339Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "When overwhelmed by an expansive project, isolate the smallest transaction that can actually succeed.",
-    "fingerprint": "e1bb19f2e0f4ae7218b52677446499a53ab906c48e8be7c29cdb583efec53107",
+    "text": "Mistakes made in production sting, but they also highlight where your monitoring and safeguards were thin.",
+    "fingerprint": "c86b15deba2f18154d89ec45074f5028c95bb5963f4e714cd1b6abd4ff8501e5",
     "source": "ai",
-    "slot": 499477,
-    "at": "2026-12-24T13:00:34.789Z"
+    "slot": 499478,
+    "at": "2026-12-24T14:00:47.339Z"
   },
   "pending": [
-    {
-      "text": "Mistakes made in production sting, but they also highlight where your monitoring and safeguards were thin.",
-      "fingerprint": "c86b15deba2f18154d89ec45074f5028c95bb5963f4e714cd1b6abd4ff8501e5",
-      "source": "ai"
-    },
     {
       "text": "Honest self-assessment is not self-criticism; it simply aligns your effort with actual reality.",
       "fingerprint": "9fa6f87125e4675c6fa8f371803f80d92c50949743ac960949def1892b89f02b",
@@ -518,13 +513,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Saying no to a low-value request creates room for the work you truly care about.",
-      "fingerprint": "6b9637cbc5f89d9fae5d3e83c685b70b5a314bf21cc35e165899d590b47d8146",
-      "source": "ai",
-      "slot": 499310,
-      "at": "2026-12-17T14:00:33.259Z"
-    },
     {
       "text": "Deep focus starts with saying no to three good ideas so you can finish one meaningful thing.",
       "fingerprint": "61d7e1d2159533fa8ef89afa79b7ba999699103f6e4e29ad0c708d6339dfce14",
@@ -1693,6 +1681,13 @@
       "source": "ai",
       "slot": 499477,
       "at": "2026-12-24T13:00:34.789Z"
+    },
+    {
+      "text": "Mistakes made in production sting, but they also highlight where your monitoring and safeguards were thin.",
+      "fingerprint": "c86b15deba2f18154d89ec45074f5028c95bb5963f4e714cd1b6abd4ff8501e5",
+      "source": "ai",
+      "slot": 499478,
+      "at": "2026-12-24T14:00:47.339Z"
     }
   ],
   "used": [
@@ -5291,6 +5286,10 @@
     {
       "fingerprint": "e1bb19f2e0f4ae7218b52677446499a53ab906c48e8be7c29cdb583efec53107",
       "at": "2026-12-24T13:00:34.789Z"
+    },
+    {
+      "fingerprint": "c86b15deba2f18154d89ec45074f5028c95bb5963f4e714cd1b6abd4ff8501e5",
+      "at": "2026-12-24T14:00:47.339Z"
     }
   ]
 }
