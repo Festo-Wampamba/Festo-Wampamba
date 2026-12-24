@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T20:00:34.243Z",
+  "updatedAt": "2026-12-24T21:00:32.592Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Every expert you admire was once baffled by the exact concepts you are currently working hard to understand.",
-    "fingerprint": "d2b5e16f82ab9398160456b20c24666cb14f25e49ae41ffbafa865e7cbb8f345",
+    "text": "When a problem resists your effort, zoom out and question the premise you were most certain about.",
+    "fingerprint": "7e8a0938506d6036989134e3c05823a2e32e8cddcef39633e41cacfc12c2e264",
     "source": "ai",
-    "slot": 499484,
-    "at": "2026-12-24T20:00:34.243Z"
+    "slot": 499485,
+    "at": "2026-12-24T21:00:32.592Z"
   },
   "pending": [
-    {
-      "text": "When a problem resists your effort, zoom out and question the premise you were most certain about.",
-      "fingerprint": "7e8a0938506d6036989134e3c05823a2e32e8cddcef39633e41cacfc12c2e264",
-      "source": "ai"
-    },
     {
       "text": "Leaving the desk while still curious makes opening your workspace tomorrow feel inviting instead of overwhelming.",
       "fingerprint": "b0f8b7c745a5d29a3bf7b3197f9dd686576fc7d24465fc9f80a6511ef1cdae8d",
@@ -483,13 +478,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A quiet routine anchors your day when external priorities keep shifting.",
-      "fingerprint": "3571f6931cbc59a186faea80320211a5aadacd009de95861a1b5543e09d7f622",
-      "source": "ai",
-      "slot": 499317,
-      "at": "2026-12-17T21:00:27.993Z"
-    },
     {
       "text": "Sometimes the bravest engineering choice is deleting code you worked hard to write.",
       "fingerprint": "dae0f8994e388ef16bb47fcdfb0f4c2b50049974b1e83cdfb175a8a4e74206ea",
@@ -1658,6 +1646,13 @@
       "source": "ai",
       "slot": 499484,
       "at": "2026-12-24T20:00:34.243Z"
+    },
+    {
+      "text": "When a problem resists your effort, zoom out and question the premise you were most certain about.",
+      "fingerprint": "7e8a0938506d6036989134e3c05823a2e32e8cddcef39633e41cacfc12c2e264",
+      "source": "ai",
+      "slot": 499485,
+      "at": "2026-12-24T21:00:32.592Z"
     }
   ],
   "used": [
@@ -5284,6 +5279,10 @@
     {
       "fingerprint": "d2b5e16f82ab9398160456b20c24666cb14f25e49ae41ffbafa865e7cbb8f345",
       "at": "2026-12-24T20:00:34.243Z"
+    },
+    {
+      "fingerprint": "7e8a0938506d6036989134e3c05823a2e32e8cddcef39633e41cacfc12c2e264",
+      "at": "2026-12-24T21:00:32.592Z"
     }
   ]
 }
