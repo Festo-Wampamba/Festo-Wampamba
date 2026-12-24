@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T14:00:47.339Z",
+  "updatedAt": "2026-12-24T15:00:33.102Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Mistakes made in production sting, but they also highlight where your monitoring and safeguards were thin.",
-    "fingerprint": "c86b15deba2f18154d89ec45074f5028c95bb5963f4e714cd1b6abd4ff8501e5",
+    "text": "Honest self-assessment is not self-criticism; it simply aligns your effort with actual reality.",
+    "fingerprint": "9fa6f87125e4675c6fa8f371803f80d92c50949743ac960949def1892b89f02b",
     "source": "ai",
-    "slot": 499478,
-    "at": "2026-12-24T14:00:47.339Z"
+    "slot": 499479,
+    "at": "2026-12-24T15:00:33.102Z"
   },
   "pending": [
-    {
-      "text": "Honest self-assessment is not self-criticism; it simply aligns your effort with actual reality.",
-      "fingerprint": "9fa6f87125e4675c6fa8f371803f80d92c50949743ac960949def1892b89f02b",
-      "source": "ai"
-    },
     {
       "text": "Progress in programming is rarely dramatic; it gathers through steady, uncelebrated days at the terminal.",
       "fingerprint": "d222545bbc0cbc6270bceac44f5f8bb3e2756d71e83a52597f722fd093df4df1",
@@ -513,13 +508,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Deep focus starts with saying no to three good ideas so you can finish one meaningful thing.",
-      "fingerprint": "61d7e1d2159533fa8ef89afa79b7ba999699103f6e4e29ad0c708d6339dfce14",
-      "source": "ai",
-      "slot": 499311,
-      "at": "2026-12-17T15:00:25.852Z"
-    },
     {
       "text": "Ask one honest question when you feel stuck instead of pretending you already have the answer.",
       "fingerprint": "31982e301130c555b1a9abec355b3048eac00872356c5e93995218424a5cece8",
@@ -1688,6 +1676,13 @@
       "source": "ai",
       "slot": 499478,
       "at": "2026-12-24T14:00:47.339Z"
+    },
+    {
+      "text": "Honest self-assessment is not self-criticism; it simply aligns your effort with actual reality.",
+      "fingerprint": "9fa6f87125e4675c6fa8f371803f80d92c50949743ac960949def1892b89f02b",
+      "source": "ai",
+      "slot": 499479,
+      "at": "2026-12-24T15:00:33.102Z"
     }
   ],
   "used": [
@@ -5290,6 +5285,10 @@
     {
       "fingerprint": "c86b15deba2f18154d89ec45074f5028c95bb5963f4e714cd1b6abd4ff8501e5",
       "at": "2026-12-24T14:00:47.339Z"
+    },
+    {
+      "fingerprint": "9fa6f87125e4675c6fa8f371803f80d92c50949743ac960949def1892b89f02b",
+      "at": "2026-12-24T15:00:33.102Z"
     }
   ]
 }
