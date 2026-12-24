@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T16:00:46.337Z",
+  "updatedAt": "2026-12-24T17:00:26.433Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Progress in programming is rarely dramatic; it gathers through steady, uncelebrated days at the terminal.",
-    "fingerprint": "d222545bbc0cbc6270bceac44f5f8bb3e2756d71e83a52597f722fd093df4df1",
+    "text": "The courage to ask for clarification early prevents weeks of building the wrong foundation.",
+    "fingerprint": "de7948658015bc105503ac046054520c7882bff0fe12efdf1d1720b29d11cb32",
     "source": "ai",
-    "slot": 499480,
-    "at": "2026-12-24T16:00:46.337Z"
+    "slot": 499481,
+    "at": "2026-12-24T17:00:26.433Z"
   },
   "pending": [
-    {
-      "text": "The courage to ask for clarification early prevents weeks of building the wrong foundation.",
-      "fingerprint": "de7948658015bc105503ac046054520c7882bff0fe12efdf1d1720b29d11cb32",
-      "source": "ai"
-    },
     {
       "text": "Resisting the urge to rewrite functional code frees you to address real customer pain points today.",
       "fingerprint": "71fe3c3bf9424aaefb2fb4ab693b5fdec475c4ddf9c90c7580ffa9592ed950ea",
@@ -503,13 +498,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Mistakes made in public feel heavy, yet they rarely define you as long as you fear.",
-      "fingerprint": "b377f558ca1730fd1fb53797dbde2b2e764711e9deb1e354e6de24a5cc4e9b2e",
-      "source": "ai",
-      "slot": 499313,
-      "at": "2026-12-17T17:00:51.764Z"
-    },
     {
       "text": "Trust the slow accumulation of daily effort even when results take time to appear.",
       "fingerprint": "3ec5a13fbb998d820b24fcf578e58993c3a622fe477627808e3031e5b7cd3ad6",
@@ -1678,6 +1666,13 @@
       "source": "ai",
       "slot": 499480,
       "at": "2026-12-24T16:00:46.337Z"
+    },
+    {
+      "text": "The courage to ask for clarification early prevents weeks of building the wrong foundation.",
+      "fingerprint": "de7948658015bc105503ac046054520c7882bff0fe12efdf1d1720b29d11cb32",
+      "source": "ai",
+      "slot": 499481,
+      "at": "2026-12-24T17:00:26.433Z"
     }
   ],
   "used": [
@@ -5288,6 +5283,10 @@
     {
       "fingerprint": "d222545bbc0cbc6270bceac44f5f8bb3e2756d71e83a52597f722fd093df4df1",
       "at": "2026-12-24T16:00:46.337Z"
+    },
+    {
+      "fingerprint": "de7948658015bc105503ac046054520c7882bff0fe12efdf1d1720b29d11cb32",
+      "at": "2026-12-24T17:00:26.433Z"
     }
   ]
 }
