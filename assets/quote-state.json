@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T09:00:27.187Z",
+  "updatedAt": "2026-12-24T10:00:36.191Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Deep understanding is rarely fast; allow concepts the necessary weeks to settle into intuition.",
-    "fingerprint": "40da24cd80300330d86388abb682deac787a776eae0484047d193aaf03fbcccf",
+    "text": "Ask the uncomfortable question during planning so you do not have to untangle the mess during delivery.",
+    "fingerprint": "051cbead9f53395cae42bed28600bef27bef2c49184eb07acdef90e7a3c35577",
     "source": "ai",
-    "slot": 499473,
-    "at": "2026-12-24T09:00:27.187Z"
+    "slot": 499474,
+    "at": "2026-12-24T10:00:36.191Z"
   },
   "pending": [
-    {
-      "text": "Ask the uncomfortable question during planning so you do not have to untangle the mess during delivery.",
-      "fingerprint": "051cbead9f53395cae42bed28600bef27bef2c49184eb07acdef90e7a3c35577",
-      "source": "ai"
-    },
     {
       "text": "Celebrate the quiet days where nothing caught fire because your earlier preparation did its job.",
       "fingerprint": "7a48b831cbb7d4a11424f74fa0718856d59ea05a33fc61e412de4a19cd983856",
@@ -538,13 +533,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Refining a core skill daily is more reliable than chasing every new trend.",
-      "fingerprint": "46a090f58be7aaf963a710d6fc8ea0c63e86d8d5ee7bf845a1027da064f63719",
-      "source": "ai",
-      "slot": 499306,
-      "at": "2026-12-17T10:00:26.484Z"
-    },
     {
       "text": "When a plan breaks down, treat the outcome as data rather than a personal failure.",
       "fingerprint": "222323b24d504ba87620038829b1eae2e72e87147b73c635279415231d70fb7d",
@@ -1713,6 +1701,13 @@
       "source": "ai",
       "slot": 499473,
       "at": "2026-12-24T09:00:27.187Z"
+    },
+    {
+      "text": "Ask the uncomfortable question during planning so you do not have to untangle the mess during delivery.",
+      "fingerprint": "051cbead9f53395cae42bed28600bef27bef2c49184eb07acdef90e7a3c35577",
+      "source": "ai",
+      "slot": 499474,
+      "at": "2026-12-24T10:00:36.191Z"
     }
   ],
   "used": [
@@ -5295,6 +5290,10 @@
     {
       "fingerprint": "40da24cd80300330d86388abb682deac787a776eae0484047d193aaf03fbcccf",
       "at": "2026-12-24T09:00:27.187Z"
+    },
+    {
+      "fingerprint": "051cbead9f53395cae42bed28600bef27bef2c49184eb07acdef90e7a3c35577",
+      "at": "2026-12-24T10:00:36.191Z"
     }
   ]
 }
