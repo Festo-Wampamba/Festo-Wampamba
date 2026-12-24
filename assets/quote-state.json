@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T10:00:36.191Z",
+  "updatedAt": "2026-12-24T11:00:34.773Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Ask the uncomfortable question during planning so you do not have to untangle the mess during delivery.",
-    "fingerprint": "051cbead9f53395cae42bed28600bef27bef2c49184eb07acdef90e7a3c35577",
+    "text": "Celebrate the quiet days where nothing caught fire because your earlier preparation did its job.",
+    "fingerprint": "7a48b831cbb7d4a11424f74fa0718856d59ea05a33fc61e412de4a19cd983856",
     "source": "ai",
-    "slot": 499474,
-    "at": "2026-12-24T10:00:36.191Z"
+    "slot": 499475,
+    "at": "2026-12-24T11:00:34.773Z"
   },
   "pending": [
-    {
-      "text": "Celebrate the quiet days where nothing caught fire because your earlier preparation did its job.",
-      "fingerprint": "7a48b831cbb7d4a11424f74fa0718856d59ea05a33fc61e412de4a19cd983856",
-      "source": "ai"
-    },
     {
       "text": "Great mentorship is mostly offering calm perspective when someone feels lost in details.",
       "fingerprint": "fe572179daf1dd3d27cb87086246f44a6d4ee71fb1d31e1be7481849edb04acc",
@@ -533,13 +528,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When a plan breaks down, treat the outcome as data rather than a personal failure.",
-      "fingerprint": "222323b24d504ba87620038829b1eae2e72e87147b73c635279415231d70fb7d",
-      "source": "ai",
-      "slot": 499307,
-      "at": "2026-12-17T11:00:29.690Z"
-    },
     {
       "text": "When a plan falls apart, treat it as new data rather than a personal failure.",
       "fingerprint": "57a131471cde282fe8e141aff3e3481ac8cb4b1da1de9dd8095527a0aceadbf0",
@@ -1708,6 +1696,13 @@
       "source": "ai",
       "slot": 499474,
       "at": "2026-12-24T10:00:36.191Z"
+    },
+    {
+      "text": "Celebrate the quiet days where nothing caught fire because your earlier preparation did its job.",
+      "fingerprint": "7a48b831cbb7d4a11424f74fa0718856d59ea05a33fc61e412de4a19cd983856",
+      "source": "ai",
+      "slot": 499475,
+      "at": "2026-12-24T11:00:34.773Z"
     }
   ],
   "used": [
@@ -5294,6 +5289,10 @@
     {
       "fingerprint": "051cbead9f53395cae42bed28600bef27bef2c49184eb07acdef90e7a3c35577",
       "at": "2026-12-24T10:00:36.191Z"
+    },
+    {
+      "fingerprint": "7a48b831cbb7d4a11424f74fa0718856d59ea05a33fc61e412de4a19cd983856",
+      "at": "2026-12-24T11:00:34.773Z"
     }
   ]
 }
