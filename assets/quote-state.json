@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T12:00:35.666Z",
+  "updatedAt": "2026-12-24T13:00:34.789Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Great mentorship is mostly offering calm perspective when someone feels lost in details.",
-    "fingerprint": "fe572179daf1dd3d27cb87086246f44a6d4ee71fb1d31e1be7481849edb04acc",
+    "text": "When overwhelmed by an expansive project, isolate the smallest transaction that can actually succeed.",
+    "fingerprint": "e1bb19f2e0f4ae7218b52677446499a53ab906c48e8be7c29cdb583efec53107",
     "source": "ai",
-    "slot": 499476,
-    "at": "2026-12-24T12:00:35.666Z"
+    "slot": 499477,
+    "at": "2026-12-24T13:00:34.789Z"
   },
   "pending": [
-    {
-      "text": "When overwhelmed by an expansive project, isolate the smallest transaction that can actually succeed.",
-      "fingerprint": "e1bb19f2e0f4ae7218b52677446499a53ab906c48e8be7c29cdb583efec53107",
-      "source": "ai"
-    },
     {
       "text": "Mistakes made in production sting, but they also highlight where your monitoring and safeguards were thin.",
       "fingerprint": "c86b15deba2f18154d89ec45074f5028c95bb5963f4e714cd1b6abd4ff8501e5",
@@ -523,13 +518,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Discipline means choosing what matters most even when the novelty wears off.",
-      "fingerprint": "99b67cb9a073a82a3fc4b7ce658cb65d6a8f91fc96f6a0b6e50b858c81ffdd0b",
-      "source": "ai",
-      "slot": 499309,
-      "at": "2026-12-17T13:00:30.510Z"
-    },
     {
       "text": "Saying no to a low-value request creates room for the work you truly care about.",
       "fingerprint": "6b9637cbc5f89d9fae5d3e83c685b70b5a314bf21cc35e165899d590b47d8146",
@@ -1698,6 +1686,13 @@
       "source": "ai",
       "slot": 499476,
       "at": "2026-12-24T12:00:35.666Z"
+    },
+    {
+      "text": "When overwhelmed by an expansive project, isolate the smallest transaction that can actually succeed.",
+      "fingerprint": "e1bb19f2e0f4ae7218b52677446499a53ab906c48e8be7c29cdb583efec53107",
+      "source": "ai",
+      "slot": 499477,
+      "at": "2026-12-24T13:00:34.789Z"
     }
   ],
   "used": [
@@ -5292,6 +5287,10 @@
     {
       "fingerprint": "fe572179daf1dd3d27cb87086246f44a6d4ee71fb1d31e1be7481849edb04acc",
       "at": "2026-12-24T12:00:35.666Z"
+    },
+    {
+      "fingerprint": "e1bb19f2e0f4ae7218b52677446499a53ab906c48e8be7c29cdb583efec53107",
+      "at": "2026-12-24T13:00:34.789Z"
     }
   ]
 }
