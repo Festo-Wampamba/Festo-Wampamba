@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T19:00:34.181Z",
+  "updatedAt": "2026-12-24T20:00:34.243Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Quiet observation of a system in production teaches subtleties that fast-paced feature work can easily obscure.",
-    "fingerprint": "74baddcff96ab777de072433779fad81a2e02bf1fe04d724986b12142fe7d22f",
+    "text": "Every expert you admire was once baffled by the exact concepts you are currently working hard to understand.",
+    "fingerprint": "d2b5e16f82ab9398160456b20c24666cb14f25e49ae41ffbafa865e7cbb8f345",
     "source": "ai",
-    "slot": 499483,
-    "at": "2026-12-24T19:00:34.181Z"
+    "slot": 499484,
+    "at": "2026-12-24T20:00:34.243Z"
   },
   "pending": [
-    {
-      "text": "Every expert you admire was once baffled by the exact concepts you are currently working hard to understand.",
-      "fingerprint": "d2b5e16f82ab9398160456b20c24666cb14f25e49ae41ffbafa865e7cbb8f345",
-      "source": "ai"
-    },
     {
       "text": "When a problem resists your effort, zoom out and question the premise you were most certain about.",
       "fingerprint": "7e8a0938506d6036989134e3c05823a2e32e8cddcef39633e41cacfc12c2e264",
@@ -488,13 +483,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Honest reflection turns a rough sprint into better judgment for the next one.",
-      "fingerprint": "3f6fba4119a05c1dc7f5c79fbbf549fcc3bfb001be175b434633b26ece52d34a",
-      "source": "ai",
-      "slot": 499316,
-      "at": "2026-12-17T20:00:34.229Z"
-    },
     {
       "text": "A quiet routine anchors your day when external priorities keep shifting.",
       "fingerprint": "3571f6931cbc59a186faea80320211a5aadacd009de95861a1b5543e09d7f622",
@@ -1663,6 +1651,13 @@
       "source": "ai",
       "slot": 499483,
       "at": "2026-12-24T19:00:34.181Z"
+    },
+    {
+      "text": "Every expert you admire was once baffled by the exact concepts you are currently working hard to understand.",
+      "fingerprint": "d2b5e16f82ab9398160456b20c24666cb14f25e49ae41ffbafa865e7cbb8f345",
+      "source": "ai",
+      "slot": 499484,
+      "at": "2026-12-24T20:00:34.243Z"
     }
   ],
   "used": [
@@ -5285,6 +5280,10 @@
     {
       "fingerprint": "74baddcff96ab777de072433779fad81a2e02bf1fe04d724986b12142fe7d22f",
       "at": "2026-12-24T19:00:34.181Z"
+    },
+    {
+      "fingerprint": "d2b5e16f82ab9398160456b20c24666cb14f25e49ae41ffbafa865e7cbb8f345",
+      "at": "2026-12-24T20:00:34.243Z"
     }
   ]
 }
