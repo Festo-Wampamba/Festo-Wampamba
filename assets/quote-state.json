@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T17:00:36.731Z",
+  "updatedAt": "2026-12-25T18:00:49.952Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Learn to appreciate the ordinary hours of practice; that is where actual capability resides.",
-    "fingerprint": "6d06d03df146d21d6237cdab2d05e2f48648d88b0f516e346d56894c4a55592e",
+    "text": "Debugging is mostly the discipline of ruling out plausible theories one by one without growing bitter.",
+    "fingerprint": "b224f2c34f6225f26af8c12e3b952cd16f882956e09d633d3ffd5793af051003",
     "source": "ai",
-    "slot": 499505,
-    "at": "2026-12-25T17:00:36.731Z"
+    "slot": 499506,
+    "at": "2026-12-25T18:00:49.952Z"
   },
   "pending": [
-    {
-      "text": "Debugging is mostly the discipline of ruling out plausible theories one by one without growing bitter.",
-      "fingerprint": "b224f2c34f6225f26af8c12e3b952cd16f882956e09d633d3ffd5793af051003",
-      "source": "ai"
-    },
     {
       "text": "Read the raw error output carefully instead of guessing what went wrong based on surface symptoms.",
       "fingerprint": "3a7273d70a26e9e04b2c157c2dcb914aa82c4113ba41fc679ca9d931f569a43c",
@@ -1459,13 +1454,6 @@
   ],
   "recent": [
     {
-      "text": "When a problem resists you, narrow the scope until you find something you can test today.",
-      "fingerprint": "f7be1f684daece3df955d2735857f53aa203ac5bfb72a0900dcf906fba2b569f",
-      "source": "ai",
-      "slot": 499338,
-      "at": "2026-12-18T18:00:34.108Z"
-    },
-    {
       "text": "A healthy pace lets you care about your craft without burning through your life.",
       "fingerprint": "e7eb049c62275ab78250d4310190d8421e93ac114748b73eaec8846bea70a2f0",
       "source": "ai",
@@ -2633,6 +2621,13 @@
       "source": "ai",
       "slot": 499505,
       "at": "2026-12-25T17:00:36.731Z"
+    },
+    {
+      "text": "Debugging is mostly the discipline of ruling out plausible theories one by one without growing bitter.",
+      "fingerprint": "b224f2c34f6225f26af8c12e3b952cd16f882956e09d633d3ffd5793af051003",
+      "source": "ai",
+      "slot": 499506,
+      "at": "2026-12-25T18:00:49.952Z"
     }
   ],
   "used": [
@@ -6343,6 +6338,10 @@
     {
       "fingerprint": "6d06d03df146d21d6237cdab2d05e2f48648d88b0f516e346d56894c4a55592e",
       "at": "2026-12-25T17:00:36.731Z"
+    },
+    {
+      "fingerprint": "b224f2c34f6225f26af8c12e3b952cd16f882956e09d633d3ffd5793af051003",
+      "at": "2026-12-25T18:00:49.952Z"
     }
   ]
 }
