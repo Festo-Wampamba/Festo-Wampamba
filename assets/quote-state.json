@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T07:00:40.642Z",
+  "updatedAt": "2026-12-25T08:00:26.075Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "The courage to ask what a basic acronym means in a room full of experts often helps everyone present.",
-    "fingerprint": "87f70633ef530a98105cfd356827ed363a705d793e6469ec71d478b123cc1dae",
+    "text": "Quiet persistence through confusing documentation often unlocks the hardest technical answers.",
+    "fingerprint": "5fa124a1f700c7f5221fd268fb36df4fbb19f2490ff531c2f8a49ad49d6ead13",
     "source": "ai",
-    "slot": 499495,
-    "at": "2026-12-25T07:00:40.642Z"
+    "slot": 499496,
+    "at": "2026-12-25T08:00:26.075Z"
   },
   "pending": [
-    {
-      "text": "Quiet persistence through confusing documentation often unlocks the hardest technical answers.",
-      "fingerprint": "5fa124a1f700c7f5221fd268fb36df4fbb19f2490ff531c2f8a49ad49d6ead13",
-      "source": "ai"
-    },
     {
       "text": "Treat your attention like a fragile precision instrument that deserves protection from constant interruption.",
       "fingerprint": "1a640d0f73885863801b50bc42e3e87d3fbbc90422f262201383751988731c4c",
@@ -428,13 +423,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Make time for hobbies that have nothing to do with screens or productivity.",
-      "fingerprint": "4bbf948b9fdd80f0bb7d22b92cb7aa0fa87799ba6dab6c67bc18263c237ee263",
-      "source": "ai",
-      "slot": 499328,
-      "at": "2026-12-18T08:00:35.341Z"
-    },
     {
       "text": "Leaving clear notes for your future self is a quiet form of professional kindness.",
       "fingerprint": "d9fdf56fd91a3bb5cccabf088e046b7483ba08ef56e1fa5546359c18de9d146a",
@@ -1603,6 +1591,13 @@
       "source": "ai",
       "slot": 499495,
       "at": "2026-12-25T07:00:40.642Z"
+    },
+    {
+      "text": "Quiet persistence through confusing documentation often unlocks the hardest technical answers.",
+      "fingerprint": "5fa124a1f700c7f5221fd268fb36df4fbb19f2490ff531c2f8a49ad49d6ead13",
+      "source": "ai",
+      "slot": 499496,
+      "at": "2026-12-25T08:00:26.075Z"
     }
   ],
   "used": [
@@ -5273,6 +5268,10 @@
     {
       "fingerprint": "87f70633ef530a98105cfd356827ed363a705d793e6469ec71d478b123cc1dae",
       "at": "2026-12-25T07:00:40.642Z"
+    },
+    {
+      "fingerprint": "5fa124a1f700c7f5221fd268fb36df4fbb19f2490ff531c2f8a49ad49d6ead13",
+      "at": "2026-12-25T08:00:26.075Z"
     }
   ]
 }
