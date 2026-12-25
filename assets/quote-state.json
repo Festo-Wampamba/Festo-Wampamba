@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T01:00:33.364Z",
+  "updatedAt": "2026-12-25T02:00:45.240Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Do not mistake movement for progress; take time each morning to confirm you are solving the right problem.",
-    "fingerprint": "4f167c49c0d31b0ed39c969eecf3b3efa658c622a15f1621e6c054cbc88841e3",
+    "text": "Celebrate the quiet days where nothing broke because your preventive care did its invisible job.",
+    "fingerprint": "063753b2c7f677cef2eb76da05e539b7a25cba0e2f08beae33ec521d3b06e843",
     "source": "ai",
-    "slot": 499489,
-    "at": "2026-12-25T01:00:33.364Z"
+    "slot": 499490,
+    "at": "2026-12-25T02:00:45.240Z"
   },
   "pending": [
-    {
-      "text": "Celebrate the quiet days where nothing broke because your preventive care did its invisible job.",
-      "fingerprint": "063753b2c7f677cef2eb76da05e539b7a25cba0e2f08beae33ec521d3b06e843",
-      "source": "ai"
-    },
     {
       "text": "Patience during a prolonged incident review turns collective anxiety into systemic reliability.",
       "fingerprint": "58f7750693d33838b6a525138a36c09a1a68199e86704dd144205e638a9d603a",
@@ -458,13 +453,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A willingness to look foolish for five minutes is often the price of learning something new.",
-      "fingerprint": "d6162ae640e88e9d476648b285304988dc9d3a47a333ed3b23a424f9375a1d16",
-      "source": "ai",
-      "slot": 499322,
-      "at": "2026-12-18T02:00:26.986Z"
-    },
     {
       "text": "Choose depth over speed whenever you are building something meant to last.",
       "fingerprint": "12451f56535540cdeac88bd32d3676825809d89140810ab047cf6c7b59a1844b",
@@ -1633,6 +1621,13 @@
       "source": "ai",
       "slot": 499489,
       "at": "2026-12-25T01:00:33.364Z"
+    },
+    {
+      "text": "Celebrate the quiet days where nothing broke because your preventive care did its invisible job.",
+      "fingerprint": "063753b2c7f677cef2eb76da05e539b7a25cba0e2f08beae33ec521d3b06e843",
+      "source": "ai",
+      "slot": 499490,
+      "at": "2026-12-25T02:00:45.240Z"
     }
   ],
   "used": [
@@ -5279,6 +5274,10 @@
     {
       "fingerprint": "4f167c49c0d31b0ed39c969eecf3b3efa658c622a15f1621e6c054cbc88841e3",
       "at": "2026-12-25T01:00:33.364Z"
+    },
+    {
+      "fingerprint": "063753b2c7f677cef2eb76da05e539b7a25cba0e2f08beae33ec521d3b06e843",
+      "at": "2026-12-25T02:00:45.240Z"
     }
   ]
 }
