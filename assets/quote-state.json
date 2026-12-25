@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T08:00:26.075Z",
+  "updatedAt": "2026-12-25T09:00:27.112Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Quiet persistence through confusing documentation often unlocks the hardest technical answers.",
-    "fingerprint": "5fa124a1f700c7f5221fd268fb36df4fbb19f2490ff531c2f8a49ad49d6ead13",
+    "text": "Treat your attention like a fragile precision instrument that deserves protection from constant interruption.",
+    "fingerprint": "1a640d0f73885863801b50bc42e3e87d3fbbc90422f262201383751988731c4c",
     "source": "ai",
-    "slot": 499496,
-    "at": "2026-12-25T08:00:26.075Z"
+    "slot": 499497,
+    "at": "2026-12-25T09:00:27.112Z"
   },
   "pending": [
-    {
-      "text": "Treat your attention like a fragile precision instrument that deserves protection from constant interruption.",
-      "fingerprint": "1a640d0f73885863801b50bc42e3e87d3fbbc90422f262201383751988731c4c",
-      "source": "ai"
-    },
     {
       "text": "When frustration mounts, physically step away from the monitor to let your analytical faculties cool down.",
       "fingerprint": "a33d45746cdbbd136beec273df1f6fdb3a6b46051ad7a15ac898e57d5d2b9dfb",
@@ -423,13 +418,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Leaving clear notes for your future self is a quiet form of professional kindness.",
-      "fingerprint": "d9fdf56fd91a3bb5cccabf088e046b7483ba08ef56e1fa5546359c18de9d146a",
-      "source": "ai",
-      "slot": 499329,
-      "at": "2026-12-18T09:00:35.423Z"
-    },
     {
       "text": "When motivation fades, rely on a gentle routine that lowers the barrier to starting.",
       "fingerprint": "88ef309b2406c6e7f28d02827f9995a3b8d6eb65e5df66d9db831b05c18de2aa",
@@ -1598,6 +1586,13 @@
       "source": "ai",
       "slot": 499496,
       "at": "2026-12-25T08:00:26.075Z"
+    },
+    {
+      "text": "Treat your attention like a fragile precision instrument that deserves protection from constant interruption.",
+      "fingerprint": "1a640d0f73885863801b50bc42e3e87d3fbbc90422f262201383751988731c4c",
+      "source": "ai",
+      "slot": 499497,
+      "at": "2026-12-25T09:00:27.112Z"
     }
   ],
   "used": [
@@ -5272,6 +5267,10 @@
     {
       "fingerprint": "5fa124a1f700c7f5221fd268fb36df4fbb19f2490ff531c2f8a49ad49d6ead13",
       "at": "2026-12-25T08:00:26.075Z"
+    },
+    {
+      "fingerprint": "1a640d0f73885863801b50bc42e3e87d3fbbc90422f262201383751988731c4c",
+      "at": "2026-12-25T09:00:27.112Z"
     }
   ]
 }
