@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T00:00:30.912Z",
+  "updatedAt": "2026-12-25T01:00:33.364Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "When fatigue sets in, the kindest thing you can do for your codebase is to close the editor for the night.",
-    "fingerprint": "4412ed98197b00d4692a9c4588b1c8717e239135db9562a6b2f01d46b17eb0b8",
+    "text": "Do not mistake movement for progress; take time each morning to confirm you are solving the right problem.",
+    "fingerprint": "4f167c49c0d31b0ed39c969eecf3b3efa658c622a15f1621e6c054cbc88841e3",
     "source": "ai",
-    "slot": 499488,
-    "at": "2026-12-25T00:00:30.912Z"
+    "slot": 499489,
+    "at": "2026-12-25T01:00:33.364Z"
   },
   "pending": [
-    {
-      "text": "Do not mistake movement for progress; take time each morning to confirm you are solving the right problem.",
-      "fingerprint": "4f167c49c0d31b0ed39c969eecf3b3efa658c622a15f1621e6c054cbc88841e3",
-      "source": "ai"
-    },
     {
       "text": "Celebrate the quiet days where nothing broke because your preventive care did its invisible job.",
       "fingerprint": "063753b2c7f677cef2eb76da05e539b7a25cba0e2f08beae33ec521d3b06e843",
@@ -463,13 +458,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Curiosity turns a frustrating bug into a puzzle worth understanding.",
-      "fingerprint": "35baa7c8f5d8752740ebe27f254db9c5a71c5e34d0ba1a38bfe9b08a0f09b817",
-      "source": "ai",
-      "slot": 499321,
-      "at": "2026-12-18T01:00:23.744Z"
-    },
     {
       "text": "A willingness to look foolish for five minutes is often the price of learning something new.",
       "fingerprint": "d6162ae640e88e9d476648b285304988dc9d3a47a333ed3b23a424f9375a1d16",
@@ -1638,6 +1626,13 @@
       "source": "ai",
       "slot": 499488,
       "at": "2026-12-25T00:00:30.912Z"
+    },
+    {
+      "text": "Do not mistake movement for progress; take time each morning to confirm you are solving the right problem.",
+      "fingerprint": "4f167c49c0d31b0ed39c969eecf3b3efa658c622a15f1621e6c054cbc88841e3",
+      "source": "ai",
+      "slot": 499489,
+      "at": "2026-12-25T01:00:33.364Z"
     }
   ],
   "used": [
@@ -5280,6 +5275,10 @@
     {
       "fingerprint": "4412ed98197b00d4692a9c4588b1c8717e239135db9562a6b2f01d46b17eb0b8",
       "at": "2026-12-25T00:00:30.912Z"
+    },
+    {
+      "fingerprint": "4f167c49c0d31b0ed39c969eecf3b3efa658c622a15f1621e6c054cbc88841e3",
+      "at": "2026-12-25T01:00:33.364Z"
     }
   ]
 }
