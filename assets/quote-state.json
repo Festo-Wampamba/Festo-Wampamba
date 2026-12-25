@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T06:00:30.172Z",
+  "updatedAt": "2026-12-25T07:00:40.642Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Finish the current feature cleanly before you let your attention wander to the next shiny problem.",
-    "fingerprint": "46de75ba851429d1b7afe1cfaf7ce1766b7d79bb4834e30c15753f2560e1e9f8",
+    "text": "The courage to ask what a basic acronym means in a room full of experts often helps everyone present.",
+    "fingerprint": "87f70633ef530a98105cfd356827ed363a705d793e6469ec71d478b123cc1dae",
     "source": "ai",
-    "slot": 499494,
-    "at": "2026-12-25T06:00:30.172Z"
+    "slot": 499495,
+    "at": "2026-12-25T07:00:40.642Z"
   },
   "pending": [
-    {
-      "text": "The courage to ask what a basic acronym means in a room full of experts often helps everyone present.",
-      "fingerprint": "87f70633ef530a98105cfd356827ed363a705d793e6469ec71d478b123cc1dae",
-      "source": "ai"
-    },
     {
       "text": "Quiet persistence through confusing documentation often unlocks the hardest technical answers.",
       "fingerprint": "5fa124a1f700c7f5221fd268fb36df4fbb19f2490ff531c2f8a49ad49d6ead13",
@@ -433,13 +428,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Discipline feels sustainable when it serves your values instead of your inner critic.",
-      "fingerprint": "de5378df85f8bf098c7d79fa3728bba3b91ea9b018767d49fed309bb66b03f02",
-      "source": "ai",
-      "slot": 499327,
-      "at": "2026-12-18T07:00:46.843Z"
-    },
     {
       "text": "Make time for hobbies that have nothing to do with screens or productivity.",
       "fingerprint": "4bbf948b9fdd80f0bb7d22b92cb7aa0fa87799ba6dab6c67bc18263c237ee263",
@@ -1608,6 +1596,13 @@
       "source": "ai",
       "slot": 499494,
       "at": "2026-12-25T06:00:30.172Z"
+    },
+    {
+      "text": "The courage to ask what a basic acronym means in a room full of experts often helps everyone present.",
+      "fingerprint": "87f70633ef530a98105cfd356827ed363a705d793e6469ec71d478b123cc1dae",
+      "source": "ai",
+      "slot": 499495,
+      "at": "2026-12-25T07:00:40.642Z"
     }
   ],
   "used": [
@@ -5274,6 +5269,10 @@
     {
       "fingerprint": "46de75ba851429d1b7afe1cfaf7ce1766b7d79bb4834e30c15753f2560e1e9f8",
       "at": "2026-12-25T06:00:30.172Z"
+    },
+    {
+      "fingerprint": "87f70633ef530a98105cfd356827ed363a705d793e6469ec71d478b123cc1dae",
+      "at": "2026-12-25T07:00:40.642Z"
     }
   ]
 }
