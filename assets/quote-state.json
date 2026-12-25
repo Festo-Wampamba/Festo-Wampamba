@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-24T23:00:26.766Z",
+  "updatedAt": "2026-12-25T00:00:30.912Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Resist the urge to optimize early; clear structure must always precede speed tuning.",
-    "fingerprint": "b4d7afdb82bf6db8a86f311107fc153d679baa43f7fffbfa3bbbceb01b78cea9",
+    "text": "When fatigue sets in, the kindest thing you can do for your codebase is to close the editor for the night.",
+    "fingerprint": "4412ed98197b00d4692a9c4588b1c8717e239135db9562a6b2f01d46b17eb0b8",
     "source": "ai",
-    "slot": 499487,
-    "at": "2026-12-24T23:00:26.766Z"
+    "slot": 499488,
+    "at": "2026-12-25T00:00:30.912Z"
   },
   "pending": [
-    {
-      "text": "When fatigue sets in, the kindest thing you can do for your codebase is to close the editor for the night.",
-      "fingerprint": "4412ed98197b00d4692a9c4588b1c8717e239135db9562a6b2f01d46b17eb0b8",
-      "source": "ai"
-    },
     {
       "text": "Do not mistake movement for progress; take time each morning to confirm you are solving the right problem.",
       "fingerprint": "4f167c49c0d31b0ed39c969eecf3b3efa658c622a15f1621e6c054cbc88841e3",
@@ -468,13 +463,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Small, steady improvements to your daily habits compound quietly into remarkable craft over time.",
-      "fingerprint": "59fb0a983d91ce8bb8bae4558d215641329223355a6c8053fa7c88f4573ee899",
-      "source": "ai",
-      "slot": 499320,
-      "at": "2026-12-18T00:00:35.029Z"
-    },
     {
       "text": "Curiosity turns a frustrating bug into a puzzle worth understanding.",
       "fingerprint": "35baa7c8f5d8752740ebe27f254db9c5a71c5e34d0ba1a38bfe9b08a0f09b817",
@@ -1643,6 +1631,13 @@
       "source": "ai",
       "slot": 499487,
       "at": "2026-12-24T23:00:26.766Z"
+    },
+    {
+      "text": "When fatigue sets in, the kindest thing you can do for your codebase is to close the editor for the night.",
+      "fingerprint": "4412ed98197b00d4692a9c4588b1c8717e239135db9562a6b2f01d46b17eb0b8",
+      "source": "ai",
+      "slot": 499488,
+      "at": "2026-12-25T00:00:30.912Z"
     }
   ],
   "used": [
@@ -5281,6 +5276,10 @@
     {
       "fingerprint": "b4d7afdb82bf6db8a86f311107fc153d679baa43f7fffbfa3bbbceb01b78cea9",
       "at": "2026-12-24T23:00:26.766Z"
+    },
+    {
+      "fingerprint": "4412ed98197b00d4692a9c4588b1c8717e239135db9562a6b2f01d46b17eb0b8",
+      "at": "2026-12-25T00:00:30.912Z"
     }
   ]
 }
