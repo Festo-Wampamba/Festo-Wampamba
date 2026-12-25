@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T22:00:29.154Z",
+  "updatedAt": "2026-12-25T23:00:52.386Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "When motivation dips, let your existing systems carry the weight until inspiration catches up.",
-    "fingerprint": "08af788d763fd696bccf588b04a14fd03f085db70fe7d3f28e9d01d9bca29d1f",
+    "text": "Consistent, gentle effort sustained over several months outperforms frantic all-nighters every single time.",
+    "fingerprint": "4f64e068c4c64e7825b6ad107c235e90ba3e375974941e28dc2ba3c8d0a7d11f",
     "source": "ai",
-    "slot": 499510,
-    "at": "2026-12-25T22:00:29.154Z"
+    "slot": 499511,
+    "at": "2026-12-25T23:00:52.386Z"
   },
   "pending": [
-    {
-      "text": "Consistent, gentle effort sustained over several months outperforms frantic all-nighters every single time.",
-      "fingerprint": "4f64e068c4c64e7825b6ad107c235e90ba3e375974941e28dc2ba3c8d0a7d11f",
-      "source": "ai"
-    },
     {
       "text": "Closing extra browser tabs is an act of self-respect that gives your working memory room to breathe.",
       "fingerprint": "106c10d12c4a6809f526fdc2f8107fd79a013b94aeed018fed0f4f77273c3ccd",
@@ -1434,13 +1429,6 @@
   ],
   "recent": [
     {
-      "text": "A notebook beside your desk can catch fleeting ideas before they derail your focus.",
-      "fingerprint": "630f984ab0d3d1eecc73afa34396d2a358d1ce151d530a701845cd2a54f83ab2",
-      "source": "ai",
-      "slot": 499343,
-      "at": "2026-12-18T23:00:33.511Z"
-    },
-    {
       "text": "Purpose does not have to be loud; it just needs to keep you showing up.",
       "fingerprint": "b29f317388e0fb68c1ad6e52025e5ac333b83ebc71325f173bd0b487b8cc4ddb",
       "source": "ai",
@@ -2608,6 +2596,13 @@
       "source": "ai",
       "slot": 499510,
       "at": "2026-12-25T22:00:29.154Z"
+    },
+    {
+      "text": "Consistent, gentle effort sustained over several months outperforms frantic all-nighters every single time.",
+      "fingerprint": "4f64e068c4c64e7825b6ad107c235e90ba3e375974941e28dc2ba3c8d0a7d11f",
+      "source": "ai",
+      "slot": 499511,
+      "at": "2026-12-25T23:00:52.386Z"
     }
   ],
   "used": [
@@ -6338,6 +6333,10 @@
     {
       "fingerprint": "08af788d763fd696bccf588b04a14fd03f085db70fe7d3f28e9d01d9bca29d1f",
       "at": "2026-12-25T22:00:29.154Z"
+    },
+    {
+      "fingerprint": "4f64e068c4c64e7825b6ad107c235e90ba3e375974941e28dc2ba3c8d0a7d11f",
+      "at": "2026-12-25T23:00:52.386Z"
     }
   ]
 }
