@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T10:00:31.019Z",
+  "updatedAt": "2026-12-25T11:00:33.647Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "When frustration mounts, physically step away from the monitor to let your analytical faculties cool down.",
-    "fingerprint": "a33d45746cdbbd136beec273df1f6fdb3a6b46051ad7a15ac898e57d5d2b9dfb",
+    "text": "Accept constructive criticism with curiosity rather than defensiveness; it accelerates your growth.",
+    "fingerprint": "dc216e73a1d4f0c9c390a2f5c83b125c4791460998f6da756d4deb7a9f16fb8b",
     "source": "ai",
-    "slot": 499498,
-    "at": "2026-12-25T10:00:31.019Z"
+    "slot": 499499,
+    "at": "2026-12-25T11:00:33.647Z"
   },
   "pending": [
-    {
-      "text": "Accept constructive criticism with curiosity rather than defensiveness; it accelerates your growth.",
-      "fingerprint": "dc216e73a1d4f0c9c390a2f5c83b125c4791460998f6da756d4deb7a9f16fb8b",
-      "source": "ai"
-    },
     {
       "text": "Patience with complex problems is an active discipline, not a passive character trait.",
       "fingerprint": "419a678877e56252ccc718219379bbc4c0106be4f0e2df8fe1ed13117def1a55",
@@ -1494,13 +1489,6 @@
   ],
   "recent": [
     {
-      "text": "Purpose often emerges after you commit to doing useful work, not before you start.",
-      "fingerprint": "fd6eb824038f7dfe4c36e82ab7dca59eb8cdf9fb0a10fd2f9dd5945a3cabdb02",
-      "source": "ai",
-      "slot": 499331,
-      "at": "2026-12-18T11:00:43.853Z"
-    },
-    {
       "text": "Clarity arrives faster when you write down what you know and what you do not.",
       "fingerprint": "b6723eacc1b87f254862d1a2b99e08856db5f8f1cd0f7947730bf108bdb909da",
       "source": "ai",
@@ -2668,6 +2656,13 @@
       "source": "ai",
       "slot": 499498,
       "at": "2026-12-25T10:00:31.019Z"
+    },
+    {
+      "text": "Accept constructive criticism with curiosity rather than defensiveness; it accelerates your growth.",
+      "fingerprint": "dc216e73a1d4f0c9c390a2f5c83b125c4791460998f6da756d4deb7a9f16fb8b",
+      "source": "ai",
+      "slot": 499499,
+      "at": "2026-12-25T11:00:33.647Z"
     }
   ],
   "used": [
@@ -6350,6 +6345,10 @@
     {
       "fingerprint": "a33d45746cdbbd136beec273df1f6fdb3a6b46051ad7a15ac898e57d5d2b9dfb",
       "at": "2026-12-25T10:00:31.019Z"
+    },
+    {
+      "fingerprint": "dc216e73a1d4f0c9c390a2f5c83b125c4791460998f6da756d4deb7a9f16fb8b",
+      "at": "2026-12-25T11:00:33.647Z"
     }
   ]
 }
