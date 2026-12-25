@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T13:00:34.644Z",
+  "updatedAt": "2026-12-25T14:00:29.304Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Notice how your tools shape your thinking, and do not hesitate to change them when they restrict you.",
-    "fingerprint": "11847f413d0b6a621c1d8e31f86a4bc027778800d28cc15d84c69662d73fc909",
+    "text": "Treat your personal capacity as an inelastic resource that requires regular replenishment and care.",
+    "fingerprint": "9985f9d631d0f517dd3a5cb8fc849ad34172c5f26c3a4418495e55d79691813d",
     "source": "ai",
-    "slot": 499501,
-    "at": "2026-12-25T13:00:34.644Z"
+    "slot": 499502,
+    "at": "2026-12-25T14:00:29.304Z"
   },
   "pending": [
-    {
-      "text": "Treat your personal capacity as an inelastic resource that requires regular replenishment and care.",
-      "fingerprint": "9985f9d631d0f517dd3a5cb8fc849ad34172c5f26c3a4418495e55d79691813d",
-      "source": "ai"
-    },
     {
       "text": "Share what you learn openly; teaching solidifies your grasp and invites better conversations.",
       "fingerprint": "5db8c4b21e4009eeabac4f885e24c65c354aff76d28ec892efab65cada295821",
@@ -1479,13 +1474,6 @@
   ],
   "recent": [
     {
-      "text": "Clear communication saves more time than any shortcut in code or planning.",
-      "fingerprint": "7c5859b8cc02f094d4269906c21f1f44008f4eb9e7713cee75ac97be0ce415d2",
-      "source": "ai",
-      "slot": 499334,
-      "at": "2026-12-18T14:00:50.412Z"
-    },
-    {
       "text": "Every time you refactor messy work, you are practicing care for your craft.",
       "fingerprint": "579823e77cdddeea00fdb1ab48062e05c8ffb9b689ed13562b859b22cc103fbd",
       "source": "ai",
@@ -2653,6 +2641,13 @@
       "source": "ai",
       "slot": 499501,
       "at": "2026-12-25T13:00:34.644Z"
+    },
+    {
+      "text": "Treat your personal capacity as an inelastic resource that requires regular replenishment and care.",
+      "fingerprint": "9985f9d631d0f517dd3a5cb8fc849ad34172c5f26c3a4418495e55d79691813d",
+      "source": "ai",
+      "slot": 499502,
+      "at": "2026-12-25T14:00:29.304Z"
     }
   ],
   "used": [
@@ -6347,6 +6342,10 @@
     {
       "fingerprint": "11847f413d0b6a621c1d8e31f86a4bc027778800d28cc15d84c69662d73fc909",
       "at": "2026-12-25T13:00:34.644Z"
+    },
+    {
+      "fingerprint": "9985f9d631d0f517dd3a5cb8fc849ad34172c5f26c3a4418495e55d79691813d",
+      "at": "2026-12-25T14:00:29.304Z"
     }
   ]
 }
