@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T04:00:52.468Z",
+  "updatedAt": "2026-12-25T05:00:33.401Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "A calm mind identifies root causes while a rushed mind merely applies temporary patches.",
-    "fingerprint": "9842973a46ef774d3b4dfc636d8b13181487d49bc3300b8d63a7cc8f707c55fb",
+    "text": "Treat unexpected bugs as puzzles to be investigated rather than personal indictments.",
+    "fingerprint": "a04ffb6be0adbee366e115968643fd71855b86d784871962bac9ae8d4bac91fa",
     "source": "ai",
-    "slot": 499492,
-    "at": "2026-12-25T04:00:52.468Z"
+    "slot": 499493,
+    "at": "2026-12-25T05:00:33.401Z"
   },
   "pending": [
-    {
-      "text": "Treat unexpected bugs as puzzles to be investigated rather than personal indictments.",
-      "fingerprint": "a04ffb6be0adbee366e115968643fd71855b86d784871962bac9ae8d4bac91fa",
-      "source": "ai"
-    },
     {
       "text": "Finish the current feature cleanly before you let your attention wander to the next shiny problem.",
       "fingerprint": "46de75ba851429d1b7afe1cfaf7ce1766b7d79bb4834e30c15753f2560e1e9f8",
@@ -443,13 +438,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A calm mind notices details that panic walks right past.",
-      "fingerprint": "6865f14f994d134adad04dde4af0b025bc8983512ab9f78b985b7a607d3831fa",
-      "source": "ai",
-      "slot": 499325,
-      "at": "2026-12-18T05:00:34.652Z"
-    },
     {
       "text": "Courage often looks like hitting send on a draft you know is not quite perfect yet.",
       "fingerprint": "d7aab8c1c94f0b688b2e819b2b713e68ebd4e86c1cdc8eee0bdcdfb97fb5bf39",
@@ -1618,6 +1606,13 @@
       "source": "ai",
       "slot": 499492,
       "at": "2026-12-25T04:00:52.468Z"
+    },
+    {
+      "text": "Treat unexpected bugs as puzzles to be investigated rather than personal indictments.",
+      "fingerprint": "a04ffb6be0adbee366e115968643fd71855b86d784871962bac9ae8d4bac91fa",
+      "source": "ai",
+      "slot": 499493,
+      "at": "2026-12-25T05:00:33.401Z"
     }
   ],
   "used": [
@@ -5276,6 +5271,10 @@
     {
       "fingerprint": "9842973a46ef774d3b4dfc636d8b13181487d49bc3300b8d63a7cc8f707c55fb",
       "at": "2026-12-25T04:00:52.468Z"
+    },
+    {
+      "fingerprint": "a04ffb6be0adbee366e115968643fd71855b86d784871962bac9ae8d4bac91fa",
+      "at": "2026-12-25T05:00:33.401Z"
     }
   ]
 }
