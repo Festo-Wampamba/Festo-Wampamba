@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T15:00:29.893Z",
+  "updatedAt": "2026-12-25T16:00:29.521Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Share what you learn openly; teaching solidifies your grasp and invites better conversations.",
-    "fingerprint": "5db8c4b21e4009eeabac4f885e24c65c354aff76d28ec892efab65cada295821",
+    "text": "The easiest way to learn a new tool is to build something practical that you personally care about.",
+    "fingerprint": "ed753425628c5bfe66171a50f8040385d42155e181fdc832451703d31cae0b66",
     "source": "ai",
-    "slot": 499503,
-    "at": "2026-12-25T15:00:29.893Z"
+    "slot": 499504,
+    "at": "2026-12-25T16:00:29.521Z"
   },
   "pending": [
-    {
-      "text": "The easiest way to learn a new tool is to build something practical that you personally care about.",
-      "fingerprint": "ed753425628c5bfe66171a50f8040385d42155e181fdc832451703d31cae0b66",
-      "source": "ai"
-    },
     {
       "text": "Learn to appreciate the ordinary hours of practice; that is where actual capability resides.",
       "fingerprint": "6d06d03df146d21d6237cdab2d05e2f48648d88b0f516e346d56894c4a55592e",
@@ -1469,13 +1464,6 @@
   ],
   "recent": [
     {
-      "text": "Deep understanding takes time, and rushing past the fundamentals always charges interest.",
-      "fingerprint": "1a4ac2a11393ad114a7bf25ac6ffbdee1795901b88bdb511e85736a6eba5f32a",
-      "source": "ai",
-      "slot": 499336,
-      "at": "2026-12-18T16:00:36.653Z"
-    },
-    {
       "text": "Resilience grows each time you recover your footing without harsh self-criticism.",
       "fingerprint": "a859848e9001af55660c9fba34243e24f55ac4238f873405442132e304bb5532",
       "source": "ai",
@@ -2643,6 +2631,13 @@
       "source": "ai",
       "slot": 499503,
       "at": "2026-12-25T15:00:29.893Z"
+    },
+    {
+      "text": "The easiest way to learn a new tool is to build something practical that you personally care about.",
+      "fingerprint": "ed753425628c5bfe66171a50f8040385d42155e181fdc832451703d31cae0b66",
+      "source": "ai",
+      "slot": 499504,
+      "at": "2026-12-25T16:00:29.521Z"
     }
   ],
   "used": [
@@ -6345,6 +6340,10 @@
     {
       "fingerprint": "5db8c4b21e4009eeabac4f885e24c65c354aff76d28ec892efab65cada295821",
       "at": "2026-12-25T15:00:29.893Z"
+    },
+    {
+      "fingerprint": "ed753425628c5bfe66171a50f8040385d42155e181fdc832451703d31cae0b66",
+      "at": "2026-12-25T16:00:29.521Z"
     }
   ]
 }
