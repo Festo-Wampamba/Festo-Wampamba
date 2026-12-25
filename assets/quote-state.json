@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T20:00:32.536Z",
+  "updatedAt": "2026-12-25T21:00:28.001Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Explaining a concept to someone else exposes the quiet gaps in your own comprehension.",
-    "fingerprint": "a19bf8e09373f457858d090509d8134f62bf6e0f613877881a9f83da7a61ad57",
+    "text": "Give yourself permission to write clumsy first drafts so that better ideas have something to polish.",
+    "fingerprint": "50cdb36749614d8eae3cc60ea5b0a3654d6f4ce8b2bb8dc207f7bf14464a95b4",
     "source": "ai",
-    "slot": 499508,
-    "at": "2026-12-25T20:00:32.536Z"
+    "slot": 499509,
+    "at": "2026-12-25T21:00:28.001Z"
   },
   "pending": [
-    {
-      "text": "Give yourself permission to write clumsy first drafts so that better ideas have something to polish.",
-      "fingerprint": "50cdb36749614d8eae3cc60ea5b0a3654d6f4ce8b2bb8dc207f7bf14464a95b4",
-      "source": "ai"
-    },
     {
       "text": "When motivation dips, let your existing systems carry the weight until inspiration catches up.",
       "fingerprint": "08af788d763fd696bccf588b04a14fd03f085db70fe7d3f28e9d01d9bca29d1f",
@@ -1444,13 +1439,6 @@
   ],
   "recent": [
     {
-      "text": "Build the habit of finishing what you start, even if the final version is modest.",
-      "fingerprint": "8de6121239c2ef382848282bb601a30992ecdb67f924ecb25d0b5dfc8fdc1d3f",
-      "source": "ai",
-      "slot": 499341,
-      "at": "2026-12-18T21:00:52.145Z"
-    },
-    {
       "text": "You learn faster by shipping a modest project than by reading five more tutorials.",
       "fingerprint": "d78ccadd264a1d1d79960687d90c3a76d2d9f977a88acf4f60febea6f3717101",
       "source": "ai",
@@ -2618,6 +2606,13 @@
       "source": "ai",
       "slot": 499508,
       "at": "2026-12-25T20:00:32.536Z"
+    },
+    {
+      "text": "Give yourself permission to write clumsy first drafts so that better ideas have something to polish.",
+      "fingerprint": "50cdb36749614d8eae3cc60ea5b0a3654d6f4ce8b2bb8dc207f7bf14464a95b4",
+      "source": "ai",
+      "slot": 499509,
+      "at": "2026-12-25T21:00:28.001Z"
     }
   ],
   "used": [
@@ -6340,6 +6335,10 @@
     {
       "fingerprint": "a19bf8e09373f457858d090509d8134f62bf6e0f613877881a9f83da7a61ad57",
       "at": "2026-12-25T20:00:32.536Z"
+    },
+    {
+      "fingerprint": "50cdb36749614d8eae3cc60ea5b0a3654d6f4ce8b2bb8dc207f7bf14464a95b4",
+      "at": "2026-12-25T21:00:28.001Z"
     }
   ]
 }
