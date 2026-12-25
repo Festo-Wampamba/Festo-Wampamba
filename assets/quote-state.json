@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T12:00:35.725Z",
+  "updatedAt": "2026-12-25T13:00:34.644Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Patience with complex problems is an active discipline, not a passive character trait.",
-    "fingerprint": "419a678877e56252ccc718219379bbc4c0106be4f0e2df8fe1ed13117def1a55",
+    "text": "Notice how your tools shape your thinking, and do not hesitate to change them when they restrict you.",
+    "fingerprint": "11847f413d0b6a621c1d8e31f86a4bc027778800d28cc15d84c69662d73fc909",
     "source": "ai",
-    "slot": 499500,
-    "at": "2026-12-25T12:00:35.725Z"
+    "slot": 499501,
+    "at": "2026-12-25T13:00:34.644Z"
   },
   "pending": [
-    {
-      "text": "Notice how your tools shape your thinking, and do not hesitate to change them when they restrict you.",
-      "fingerprint": "11847f413d0b6a621c1d8e31f86a4bc027778800d28cc15d84c69662d73fc909",
-      "source": "ai"
-    },
     {
       "text": "Treat your personal capacity as an inelastic resource that requires regular replenishment and care.",
       "fingerprint": "9985f9d631d0f517dd3a5cb8fc849ad34172c5f26c3a4418495e55d79691813d",
@@ -1484,13 +1479,6 @@
   ],
   "recent": [
     {
-      "text": "Purpose grows clearer when you pay attention to which problems you enjoy solving.",
-      "fingerprint": "c530aa181072ccaba307b475fcaf1c89cd09e44d16cc9f93732353f7d3d4b0d6",
-      "source": "ai",
-      "slot": 499333,
-      "at": "2026-12-18T13:00:35.341Z"
-    },
-    {
       "text": "Clear communication saves more time than any shortcut in code or planning.",
       "fingerprint": "7c5859b8cc02f094d4269906c21f1f44008f4eb9e7713cee75ac97be0ce415d2",
       "source": "ai",
@@ -2658,6 +2646,13 @@
       "source": "ai",
       "slot": 499500,
       "at": "2026-12-25T12:00:35.725Z"
+    },
+    {
+      "text": "Notice how your tools shape your thinking, and do not hesitate to change them when they restrict you.",
+      "fingerprint": "11847f413d0b6a621c1d8e31f86a4bc027778800d28cc15d84c69662d73fc909",
+      "source": "ai",
+      "slot": 499501,
+      "at": "2026-12-25T13:00:34.644Z"
     }
   ],
   "used": [
@@ -6348,6 +6343,10 @@
     {
       "fingerprint": "419a678877e56252ccc718219379bbc4c0106be4f0e2df8fe1ed13117def1a55",
       "at": "2026-12-25T12:00:35.725Z"
+    },
+    {
+      "fingerprint": "11847f413d0b6a621c1d8e31f86a4bc027778800d28cc15d84c69662d73fc909",
+      "at": "2026-12-25T13:00:34.644Z"
     }
   ]
 }
