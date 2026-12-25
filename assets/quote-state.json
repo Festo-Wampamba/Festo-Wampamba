@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T09:00:27.112Z",
+  "updatedAt": "2026-12-25T10:00:31.019Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Treat your attention like a fragile precision instrument that deserves protection from constant interruption.",
-    "fingerprint": "1a640d0f73885863801b50bc42e3e87d3fbbc90422f262201383751988731c4c",
+    "text": "When frustration mounts, physically step away from the monitor to let your analytical faculties cool down.",
+    "fingerprint": "a33d45746cdbbd136beec273df1f6fdb3a6b46051ad7a15ac898e57d5d2b9dfb",
     "source": "ai",
-    "slot": 499497,
-    "at": "2026-12-25T09:00:27.112Z"
+    "slot": 499498,
+    "at": "2026-12-25T10:00:31.019Z"
   },
   "pending": [
-    {
-      "text": "When frustration mounts, physically step away from the monitor to let your analytical faculties cool down.",
-      "fingerprint": "a33d45746cdbbd136beec273df1f6fdb3a6b46051ad7a15ac898e57d5d2b9dfb",
-      "source": "ai"
-    },
     {
       "text": "Accept constructive criticism with curiosity rather than defensiveness; it accelerates your growth.",
       "fingerprint": "dc216e73a1d4f0c9c390a2f5c83b125c4791460998f6da756d4deb7a9f16fb8b",
@@ -418,13 +413,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When motivation fades, rely on a gentle routine that lowers the barrier to starting.",
-      "fingerprint": "88ef309b2406c6e7f28d02827f9995a3b8d6eb65e5df66d9db831b05c18de2aa",
-      "source": "ai",
-      "slot": 499330,
-      "at": "2026-12-18T10:00:34.674Z"
-    },
     {
       "text": "Purpose often emerges after you commit to doing useful work, not before you start.",
       "fingerprint": "fd6eb824038f7dfe4c36e82ab7dca59eb8cdf9fb0a10fd2f9dd5945a3cabdb02",
@@ -1593,6 +1581,13 @@
       "source": "ai",
       "slot": 499497,
       "at": "2026-12-25T09:00:27.112Z"
+    },
+    {
+      "text": "When frustration mounts, physically step away from the monitor to let your analytical faculties cool down.",
+      "fingerprint": "a33d45746cdbbd136beec273df1f6fdb3a6b46051ad7a15ac898e57d5d2b9dfb",
+      "source": "ai",
+      "slot": 499498,
+      "at": "2026-12-25T10:00:31.019Z"
     }
   ],
   "used": [
@@ -5271,6 +5266,10 @@
     {
       "fingerprint": "1a640d0f73885863801b50bc42e3e87d3fbbc90422f262201383751988731c4c",
       "at": "2026-12-25T09:00:27.112Z"
+    },
+    {
+      "fingerprint": "a33d45746cdbbd136beec273df1f6fdb3a6b46051ad7a15ac898e57d5d2b9dfb",
+      "at": "2026-12-25T10:00:31.019Z"
     }
   ]
 }
