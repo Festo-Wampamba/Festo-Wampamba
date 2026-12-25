@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T16:00:29.521Z",
+  "updatedAt": "2026-12-25T17:00:36.731Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "The easiest way to learn a new tool is to build something practical that you personally care about.",
-    "fingerprint": "ed753425628c5bfe66171a50f8040385d42155e181fdc832451703d31cae0b66",
+    "text": "Learn to appreciate the ordinary hours of practice; that is where actual capability resides.",
+    "fingerprint": "6d06d03df146d21d6237cdab2d05e2f48648d88b0f516e346d56894c4a55592e",
     "source": "ai",
-    "slot": 499504,
-    "at": "2026-12-25T16:00:29.521Z"
+    "slot": 499505,
+    "at": "2026-12-25T17:00:36.731Z"
   },
   "pending": [
-    {
-      "text": "Learn to appreciate the ordinary hours of practice; that is where actual capability resides.",
-      "fingerprint": "6d06d03df146d21d6237cdab2d05e2f48648d88b0f516e346d56894c4a55592e",
-      "source": "ai"
-    },
     {
       "text": "Debugging is mostly the discipline of ruling out plausible theories one by one without growing bitter.",
       "fingerprint": "b224f2c34f6225f26af8c12e3b952cd16f882956e09d633d3ffd5793af051003",
@@ -1464,13 +1459,6 @@
   ],
   "recent": [
     {
-      "text": "Resilience grows each time you recover your footing without harsh self-criticism.",
-      "fingerprint": "a859848e9001af55660c9fba34243e24f55ac4238f873405442132e304bb5532",
-      "source": "ai",
-      "slot": 499337,
-      "at": "2026-12-18T17:00:55.307Z"
-    },
-    {
       "text": "When a problem resists you, narrow the scope until you find something you can test today.",
       "fingerprint": "f7be1f684daece3df955d2735857f53aa203ac5bfb72a0900dcf906fba2b569f",
       "source": "ai",
@@ -2638,6 +2626,13 @@
       "source": "ai",
       "slot": 499504,
       "at": "2026-12-25T16:00:29.521Z"
+    },
+    {
+      "text": "Learn to appreciate the ordinary hours of practice; that is where actual capability resides.",
+      "fingerprint": "6d06d03df146d21d6237cdab2d05e2f48648d88b0f516e346d56894c4a55592e",
+      "source": "ai",
+      "slot": 499505,
+      "at": "2026-12-25T17:00:36.731Z"
     }
   ],
   "used": [
@@ -6344,6 +6339,10 @@
     {
       "fingerprint": "ed753425628c5bfe66171a50f8040385d42155e181fdc832451703d31cae0b66",
       "at": "2026-12-25T16:00:29.521Z"
+    },
+    {
+      "fingerprint": "6d06d03df146d21d6237cdab2d05e2f48648d88b0f516e346d56894c4a55592e",
+      "at": "2026-12-25T17:00:36.731Z"
     }
   ]
 }
