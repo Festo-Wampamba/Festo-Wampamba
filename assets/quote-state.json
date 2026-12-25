@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T21:00:28.001Z",
+  "updatedAt": "2026-12-25T22:00:29.154Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Give yourself permission to write clumsy first drafts so that better ideas have something to polish.",
-    "fingerprint": "50cdb36749614d8eae3cc60ea5b0a3654d6f4ce8b2bb8dc207f7bf14464a95b4",
+    "text": "When motivation dips, let your existing systems carry the weight until inspiration catches up.",
+    "fingerprint": "08af788d763fd696bccf588b04a14fd03f085db70fe7d3f28e9d01d9bca29d1f",
     "source": "ai",
-    "slot": 499509,
-    "at": "2026-12-25T21:00:28.001Z"
+    "slot": 499510,
+    "at": "2026-12-25T22:00:29.154Z"
   },
   "pending": [
-    {
-      "text": "When motivation dips, let your existing systems carry the weight until inspiration catches up.",
-      "fingerprint": "08af788d763fd696bccf588b04a14fd03f085db70fe7d3f28e9d01d9bca29d1f",
-      "source": "ai"
-    },
     {
       "text": "Consistent, gentle effort sustained over several months outperforms frantic all-nighters every single time.",
       "fingerprint": "4f64e068c4c64e7825b6ad107c235e90ba3e375974941e28dc2ba3c8d0a7d11f",
@@ -1439,13 +1434,6 @@
   ],
   "recent": [
     {
-      "text": "You learn faster by shipping a modest project than by reading five more tutorials.",
-      "fingerprint": "d78ccadd264a1d1d79960687d90c3a76d2d9f977a88acf4f60febea6f3717101",
-      "source": "ai",
-      "slot": 499342,
-      "at": "2026-12-18T22:00:42.902Z"
-    },
-    {
       "text": "A notebook beside your desk can catch fleeting ideas before they derail your focus.",
       "fingerprint": "630f984ab0d3d1eecc73afa34396d2a358d1ce151d530a701845cd2a54f83ab2",
       "source": "ai",
@@ -2613,6 +2601,13 @@
       "source": "ai",
       "slot": 499509,
       "at": "2026-12-25T21:00:28.001Z"
+    },
+    {
+      "text": "When motivation dips, let your existing systems carry the weight until inspiration catches up.",
+      "fingerprint": "08af788d763fd696bccf588b04a14fd03f085db70fe7d3f28e9d01d9bca29d1f",
+      "source": "ai",
+      "slot": 499510,
+      "at": "2026-12-25T22:00:29.154Z"
     }
   ],
   "used": [
@@ -6339,6 +6334,10 @@
     {
       "fingerprint": "50cdb36749614d8eae3cc60ea5b0a3654d6f4ce8b2bb8dc207f7bf14464a95b4",
       "at": "2026-12-25T21:00:28.001Z"
+    },
+    {
+      "fingerprint": "08af788d763fd696bccf588b04a14fd03f085db70fe7d3f28e9d01d9bca29d1f",
+      "at": "2026-12-25T22:00:29.154Z"
     }
   ]
 }
