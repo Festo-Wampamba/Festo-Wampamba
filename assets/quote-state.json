@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T03:00:32.441Z",
+  "updatedAt": "2026-12-25T04:00:52.468Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Patience during a prolonged incident review turns collective anxiety into systemic reliability.",
-    "fingerprint": "58f7750693d33838b6a525138a36c09a1a68199e86704dd144205e638a9d603a",
+    "text": "A calm mind identifies root causes while a rushed mind merely applies temporary patches.",
+    "fingerprint": "9842973a46ef774d3b4dfc636d8b13181487d49bc3300b8d63a7cc8f707c55fb",
     "source": "ai",
-    "slot": 499491,
-    "at": "2026-12-25T03:00:32.441Z"
+    "slot": 499492,
+    "at": "2026-12-25T04:00:52.468Z"
   },
   "pending": [
-    {
-      "text": "A calm mind identifies root causes while a rushed mind merely applies temporary patches.",
-      "fingerprint": "9842973a46ef774d3b4dfc636d8b13181487d49bc3300b8d63a7cc8f707c55fb",
-      "source": "ai"
-    },
     {
       "text": "Treat unexpected bugs as puzzles to be investigated rather than personal indictments.",
       "fingerprint": "a04ffb6be0adbee366e115968643fd71855b86d784871962bac9ae8d4bac91fa",
@@ -448,13 +443,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Listening well is an underrated technical skill that saves weeks of building the wrong thing.",
-      "fingerprint": "b41c8a1b77b202ffc880daefe76205e82fcb1bd8f463a258c871794960c66dbe",
-      "source": "ai",
-      "slot": 499324,
-      "at": "2026-12-18T04:00:31.263Z"
-    },
     {
       "text": "A calm mind notices details that panic walks right past.",
       "fingerprint": "6865f14f994d134adad04dde4af0b025bc8983512ab9f78b985b7a607d3831fa",
@@ -1623,6 +1611,13 @@
       "source": "ai",
       "slot": 499491,
       "at": "2026-12-25T03:00:32.441Z"
+    },
+    {
+      "text": "A calm mind identifies root causes while a rushed mind merely applies temporary patches.",
+      "fingerprint": "9842973a46ef774d3b4dfc636d8b13181487d49bc3300b8d63a7cc8f707c55fb",
+      "source": "ai",
+      "slot": 499492,
+      "at": "2026-12-25T04:00:52.468Z"
     }
   ],
   "used": [
@@ -5277,6 +5272,10 @@
     {
       "fingerprint": "58f7750693d33838b6a525138a36c09a1a68199e86704dd144205e638a9d603a",
       "at": "2026-12-25T03:00:32.441Z"
+    },
+    {
+      "fingerprint": "9842973a46ef774d3b4dfc636d8b13181487d49bc3300b8d63a7cc8f707c55fb",
+      "at": "2026-12-25T04:00:52.468Z"
     }
   ]
 }
