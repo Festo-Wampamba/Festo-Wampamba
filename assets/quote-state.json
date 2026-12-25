@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T05:00:33.401Z",
+  "updatedAt": "2026-12-25T06:00:30.172Z",
   "lastRefillAt": "2026-12-14T19:02:28.466Z",
   "current": {
-    "text": "Treat unexpected bugs as puzzles to be investigated rather than personal indictments.",
-    "fingerprint": "a04ffb6be0adbee366e115968643fd71855b86d784871962bac9ae8d4bac91fa",
+    "text": "Finish the current feature cleanly before you let your attention wander to the next shiny problem.",
+    "fingerprint": "46de75ba851429d1b7afe1cfaf7ce1766b7d79bb4834e30c15753f2560e1e9f8",
     "source": "ai",
-    "slot": 499493,
-    "at": "2026-12-25T05:00:33.401Z"
+    "slot": 499494,
+    "at": "2026-12-25T06:00:30.172Z"
   },
   "pending": [
-    {
-      "text": "Finish the current feature cleanly before you let your attention wander to the next shiny problem.",
-      "fingerprint": "46de75ba851429d1b7afe1cfaf7ce1766b7d79bb4834e30c15753f2560e1e9f8",
-      "source": "ai"
-    },
     {
       "text": "The courage to ask what a basic acronym means in a room full of experts often helps everyone present.",
       "fingerprint": "87f70633ef530a98105cfd356827ed363a705d793e6469ec71d478b123cc1dae",
@@ -438,13 +433,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Courage often looks like hitting send on a draft you know is not quite perfect yet.",
-      "fingerprint": "d7aab8c1c94f0b688b2e819b2b713e68ebd4e86c1cdc8eee0bdcdfb97fb5bf39",
-      "source": "ai",
-      "slot": 499326,
-      "at": "2026-12-18T06:00:31.186Z"
-    },
     {
       "text": "Discipline feels sustainable when it serves your values instead of your inner critic.",
       "fingerprint": "de5378df85f8bf098c7d79fa3728bba3b91ea9b018767d49fed309bb66b03f02",
@@ -1613,6 +1601,13 @@
       "source": "ai",
       "slot": 499493,
       "at": "2026-12-25T05:00:33.401Z"
+    },
+    {
+      "text": "Finish the current feature cleanly before you let your attention wander to the next shiny problem.",
+      "fingerprint": "46de75ba851429d1b7afe1cfaf7ce1766b7d79bb4834e30c15753f2560e1e9f8",
+      "source": "ai",
+      "slot": 499494,
+      "at": "2026-12-25T06:00:30.172Z"
     }
   ],
   "used": [
@@ -5275,6 +5270,10 @@
     {
       "fingerprint": "a04ffb6be0adbee366e115968643fd71855b86d784871962bac9ae8d4bac91fa",
       "at": "2026-12-25T05:00:33.401Z"
+    },
+    {
+      "fingerprint": "46de75ba851429d1b7afe1cfaf7ce1766b7d79bb4834e30c15753f2560e1e9f8",
+      "at": "2026-12-25T06:00:30.172Z"
     }
   ]
 }
