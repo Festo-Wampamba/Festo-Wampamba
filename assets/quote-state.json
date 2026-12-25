@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T19:00:31.780Z",
+  "updatedAt": "2026-12-25T20:00:32.536Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Read the raw error output carefully instead of guessing what went wrong based on surface symptoms.",
-    "fingerprint": "3a7273d70a26e9e04b2c157c2dcb914aa82c4113ba41fc679ca9d931f569a43c",
+    "text": "Explaining a concept to someone else exposes the quiet gaps in your own comprehension.",
+    "fingerprint": "a19bf8e09373f457858d090509d8134f62bf6e0f613877881a9f83da7a61ad57",
     "source": "ai",
-    "slot": 499507,
-    "at": "2026-12-25T19:00:31.780Z"
+    "slot": 499508,
+    "at": "2026-12-25T20:00:32.536Z"
   },
   "pending": [
-    {
-      "text": "Explaining a concept to someone else exposes the quiet gaps in your own comprehension.",
-      "fingerprint": "a19bf8e09373f457858d090509d8134f62bf6e0f613877881a9f83da7a61ad57",
-      "source": "ai"
-    },
     {
       "text": "Give yourself permission to write clumsy first drafts so that better ideas have something to polish.",
       "fingerprint": "50cdb36749614d8eae3cc60ea5b0a3654d6f4ce8b2bb8dc207f7bf14464a95b4",
@@ -1449,13 +1444,6 @@
   ],
   "recent": [
     {
-      "text": "Slow down enough to read the full error message before guessing at a fix.",
-      "fingerprint": "c7ffc25ce5d0e8b7c0c6fa479f83c8f788a460079a9411b017720a07aa55cd30",
-      "source": "ai",
-      "slot": 499340,
-      "at": "2026-12-18T20:30:35.441Z"
-    },
-    {
       "text": "Build the habit of finishing what you start, even if the final version is modest.",
       "fingerprint": "8de6121239c2ef382848282bb601a30992ecdb67f924ecb25d0b5dfc8fdc1d3f",
       "source": "ai",
@@ -2623,6 +2611,13 @@
       "source": "ai",
       "slot": 499507,
       "at": "2026-12-25T19:00:31.780Z"
+    },
+    {
+      "text": "Explaining a concept to someone else exposes the quiet gaps in your own comprehension.",
+      "fingerprint": "a19bf8e09373f457858d090509d8134f62bf6e0f613877881a9f83da7a61ad57",
+      "source": "ai",
+      "slot": 499508,
+      "at": "2026-12-25T20:00:32.536Z"
     }
   ],
   "used": [
@@ -6341,6 +6336,10 @@
     {
       "fingerprint": "3a7273d70a26e9e04b2c157c2dcb914aa82c4113ba41fc679ca9d931f569a43c",
       "at": "2026-12-25T19:00:31.780Z"
+    },
+    {
+      "fingerprint": "a19bf8e09373f457858d090509d8134f62bf6e0f613877881a9f83da7a61ad57",
+      "at": "2026-12-25T20:00:32.536Z"
     }
   ]
 }
