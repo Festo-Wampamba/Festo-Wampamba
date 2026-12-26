@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T14:00:33.091Z",
+  "updatedAt": "2026-12-26T15:01:01.042Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "When you feel imposter thoughts creeping in, look at the concrete issues you diagnosed this past month.",
-    "fingerprint": "0d7d3f4941fb9f8f406f37767b2cf43829d87025347c1973c51c16dc64e2b971",
+    "text": "Notice what drains your focus and guard your mornings against small distractions that masquerade as work.",
+    "fingerprint": "65dd7ba510c52e544ebeb9791129f70ca8fe9a916199f77cdbdf39ff33f95a92",
     "source": "ai",
-    "slot": 499526,
-    "at": "2026-12-26T14:00:33.091Z"
+    "slot": 499527,
+    "at": "2026-12-26T15:01:01.042Z"
   },
   "pending": [
-    {
-      "text": "Notice what drains your focus and guard your mornings against small distractions that masquerade as work.",
-      "fingerprint": "65dd7ba510c52e544ebeb9791129f70ca8fe9a916199f77cdbdf39ff33f95a92",
-      "source": "ai"
-    },
     {
       "text": "A quiet notebook and pen can bring order to chaotic thoughts faster than any digital board.",
       "fingerprint": "d0f0656f692931b951e4a854308cc9d800c820b30eb8806bdedadd5d2d5f943b",
@@ -1354,13 +1349,6 @@
   ],
   "recent": [
     {
-      "text": "Recovery is active work: hydrate, step outside, and let your attention settle.",
-      "fingerprint": "19a1b9b2df1cf3cc738c475884750346ca521c3393f20fb7df9a6a9eeb40c3e0",
-      "source": "ai",
-      "slot": 499359,
-      "at": "2026-12-19T15:00:31.697Z"
-    },
-    {
       "text": "A short walk without headphones can untangle a problem that hours at the keyboard could not.",
       "fingerprint": "59df974cebb295e5dc92c936011ee87526c6211828001cb3f419e3c1b65db93c",
       "source": "ai",
@@ -2528,6 +2516,13 @@
       "source": "ai",
       "slot": 499526,
       "at": "2026-12-26T14:00:33.091Z"
+    },
+    {
+      "text": "Notice what drains your focus and guard your mornings against small distractions that masquerade as work.",
+      "fingerprint": "65dd7ba510c52e544ebeb9791129f70ca8fe9a916199f77cdbdf39ff33f95a92",
+      "source": "ai",
+      "slot": 499527,
+      "at": "2026-12-26T15:01:01.042Z"
     }
   ],
   "used": [
@@ -6322,6 +6317,10 @@
     {
       "fingerprint": "0d7d3f4941fb9f8f406f37767b2cf43829d87025347c1973c51c16dc64e2b971",
       "at": "2026-12-26T14:00:33.091Z"
+    },
+    {
+      "fingerprint": "65dd7ba510c52e544ebeb9791129f70ca8fe9a916199f77cdbdf39ff33f95a92",
+      "at": "2026-12-26T15:01:01.042Z"
     }
   ]
 }
