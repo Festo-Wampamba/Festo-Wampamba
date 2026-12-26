@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T06:00:31.427Z",
+  "updatedAt": "2026-12-26T07:00:34.327Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Real progress often feels unremarkable while it happens because it consists of basic tasks executed well.",
-    "fingerprint": "1c1e89220e4ad4937210f6247c58b2656fae0b8201ea61a2f512105c444b8997",
+    "text": "Let your curiosity guide your side explorations, even when they do not immediately tie into your day job.",
+    "fingerprint": "582fb9ac5ee2b5490755e56e0e0f0f790e2032efd00c18ef32668d07a6bbbc0b",
     "source": "ai",
-    "slot": 499518,
-    "at": "2026-12-26T06:00:31.427Z"
+    "slot": 499519,
+    "at": "2026-12-26T07:00:34.327Z"
   },
   "pending": [
-    {
-      "text": "Let your curiosity guide your side explorations, even when they do not immediately tie into your day job.",
-      "fingerprint": "582fb9ac5ee2b5490755e56e0e0f0f790e2032efd00c18ef32668d07a6bbbc0b",
-      "source": "ai"
-    },
     {
       "text": "The courage to say you do not understand yet opens doors that false confidence keeps shut.",
       "fingerprint": "a081a81c64f300920df84e18777181a6fd88b80626c7e00f62fba8500d915c75",
@@ -1394,13 +1389,6 @@
   ],
   "recent": [
     {
-      "text": "Welcome constructive critique early, while changes are still cheap and easy to make.",
-      "fingerprint": "3f8d1cca0e086386e35242d65e888cda3cf9e523c0d19969e5cf96c706ebe57a",
-      "source": "ai",
-      "slot": 499351,
-      "at": "2026-12-19T07:00:33.869Z"
-    },
-    {
       "text": "Celebrate finishing the unglamorous maintenance work that keeps everything else running.",
       "fingerprint": "7d74dee79916663889a11b7fc574486402934eca19e2edb27a8a98a417302fdb",
       "source": "ai",
@@ -2568,6 +2556,13 @@
       "source": "ai",
       "slot": 499518,
       "at": "2026-12-26T06:00:31.427Z"
+    },
+    {
+      "text": "Let your curiosity guide your side explorations, even when they do not immediately tie into your day job.",
+      "fingerprint": "582fb9ac5ee2b5490755e56e0e0f0f790e2032efd00c18ef32668d07a6bbbc0b",
+      "source": "ai",
+      "slot": 499519,
+      "at": "2026-12-26T07:00:34.327Z"
     }
   ],
   "used": [
@@ -6330,6 +6325,10 @@
     {
       "fingerprint": "1c1e89220e4ad4937210f6247c58b2656fae0b8201ea61a2f512105c444b8997",
       "at": "2026-12-26T06:00:31.427Z"
+    },
+    {
+      "fingerprint": "582fb9ac5ee2b5490755e56e0e0f0f790e2032efd00c18ef32668d07a6bbbc0b",
+      "at": "2026-12-26T07:00:34.327Z"
     }
   ]
 }
