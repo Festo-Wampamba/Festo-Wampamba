@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T00:00:47.660Z",
+  "updatedAt": "2026-12-26T01:00:32.923Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Closing extra browser tabs is an act of self-respect that gives your working memory room to breathe.",
-    "fingerprint": "106c10d12c4a6809f526fdc2f8107fd79a013b94aeed018fed0f4f77273c3ccd",
+    "text": "When you feel stuck, write down what you know for sure versus what you are merely guessing.",
+    "fingerprint": "3b43d6ae3c316cbe5912e2e35a061f5be510584f2d53cc524fa0806a42351819",
     "source": "ai",
-    "slot": 499512,
-    "at": "2026-12-26T00:00:47.660Z"
+    "slot": 499513,
+    "at": "2026-12-26T01:00:32.923Z"
   },
   "pending": [
-    {
-      "text": "When you feel stuck, write down what you know for sure versus what you are merely guessing.",
-      "fingerprint": "3b43d6ae3c316cbe5912e2e35a061f5be510584f2d53cc524fa0806a42351819",
-      "source": "ai"
-    },
     {
       "text": "Step away from the screen when your frustration starts compounding errors instead of fixing them.",
       "fingerprint": "6a823eca327b69cbd4eb5a14461815ddfafba5d49bdf5d17f851283b88b72945",
@@ -1424,13 +1419,6 @@
   ],
   "recent": [
     {
-      "text": "When energy is low, choose a maintenance task that still moves the project forward.",
-      "fingerprint": "563c4df3c25360ac22fafc1e3e964f67c403d80279c41d37d09db2280926ebbf",
-      "source": "ai",
-      "slot": 499345,
-      "at": "2026-12-19T01:00:30.695Z"
-    },
-    {
       "text": "Progress often hides in the unglamorous work of cleaning up and simplifying.",
       "fingerprint": "e91c13f434bb3a92e326482e5921f9e7d979877d28ebd555f126c4d0fe539d15",
       "source": "ai",
@@ -2598,6 +2586,13 @@
       "source": "ai",
       "slot": 499512,
       "at": "2026-12-26T00:00:47.660Z"
+    },
+    {
+      "text": "When you feel stuck, write down what you know for sure versus what you are merely guessing.",
+      "fingerprint": "3b43d6ae3c316cbe5912e2e35a061f5be510584f2d53cc524fa0806a42351819",
+      "source": "ai",
+      "slot": 499513,
+      "at": "2026-12-26T01:00:32.923Z"
     }
   ],
   "used": [
@@ -6336,6 +6331,10 @@
     {
       "fingerprint": "106c10d12c4a6809f526fdc2f8107fd79a013b94aeed018fed0f4f77273c3ccd",
       "at": "2026-12-26T00:00:47.660Z"
+    },
+    {
+      "fingerprint": "3b43d6ae3c316cbe5912e2e35a061f5be510584f2d53cc524fa0806a42351819",
+      "at": "2026-12-26T01:00:32.923Z"
     }
   ]
 }
