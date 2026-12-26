@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T02:00:32.320Z",
+  "updatedAt": "2026-12-26T03:00:30.638Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Step away from the screen when your frustration starts compounding errors instead of fixing them.",
-    "fingerprint": "6a823eca327b69cbd4eb5a14461815ddfafba5d49bdf5d17f851283b88b72945",
+    "text": "Resting without guilt is an essential skill if you want your creative energy to remain dependable.",
+    "fingerprint": "24d996421ead4655d0f3f5a4fdd602ed403f40b767378b825afa02e8b97d5180",
     "source": "ai",
-    "slot": 499514,
-    "at": "2026-12-26T02:00:32.320Z"
+    "slot": 499515,
+    "at": "2026-12-26T03:00:30.638Z"
   },
   "pending": [
-    {
-      "text": "Resting without guilt is an essential skill if you want your creative energy to remain dependable.",
-      "fingerprint": "24d996421ead4655d0f3f5a4fdd602ed403f40b767378b825afa02e8b97d5180",
-      "source": "ai"
-    },
     {
       "text": "Make your work reproducible so your team can build upon it without needing your constant presence.",
       "fingerprint": "00c665695691f668d01743068da631e652bc0b1bd6a79d451f17b7535c5c78dd",
@@ -1414,13 +1409,6 @@
   ],
   "recent": [
     {
-      "text": "Rest is not a reward for finishing everything; it is how you stay sharp enough to solve hard problems.",
-      "fingerprint": "d777c67cd148340814cac00029ef0bb9e89067e943296ab92b9d87dc3c1cd8f7",
-      "source": "ai",
-      "slot": 499347,
-      "at": "2026-12-19T03:00:34.607Z"
-    },
-    {
       "text": "Growth feels awkward because you are practicing something before it feels natural.",
       "fingerprint": "4dd9bf2fe4706c6c9fb9451d7cf41cd2f680175db1851fea9c416729dfd22bbf",
       "source": "ai",
@@ -2588,6 +2576,13 @@
       "source": "ai",
       "slot": 499514,
       "at": "2026-12-26T02:00:32.320Z"
+    },
+    {
+      "text": "Resting without guilt is an essential skill if you want your creative energy to remain dependable.",
+      "fingerprint": "24d996421ead4655d0f3f5a4fdd602ed403f40b767378b825afa02e8b97d5180",
+      "source": "ai",
+      "slot": 499515,
+      "at": "2026-12-26T03:00:30.638Z"
     }
   ],
   "used": [
@@ -6334,6 +6329,10 @@
     {
       "fingerprint": "6a823eca327b69cbd4eb5a14461815ddfafba5d49bdf5d17f851283b88b72945",
       "at": "2026-12-26T02:00:32.320Z"
+    },
+    {
+      "fingerprint": "24d996421ead4655d0f3f5a4fdd602ed403f40b767378b825afa02e8b97d5180",
+      "at": "2026-12-26T03:00:30.638Z"
     }
   ]
 }
