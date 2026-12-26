@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-25T23:00:52.386Z",
+  "updatedAt": "2026-12-26T00:00:47.660Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Consistent, gentle effort sustained over several months outperforms frantic all-nighters every single time.",
-    "fingerprint": "4f64e068c4c64e7825b6ad107c235e90ba3e375974941e28dc2ba3c8d0a7d11f",
+    "text": "Closing extra browser tabs is an act of self-respect that gives your working memory room to breathe.",
+    "fingerprint": "106c10d12c4a6809f526fdc2f8107fd79a013b94aeed018fed0f4f77273c3ccd",
     "source": "ai",
-    "slot": 499511,
-    "at": "2026-12-25T23:00:52.386Z"
+    "slot": 499512,
+    "at": "2026-12-26T00:00:47.660Z"
   },
   "pending": [
-    {
-      "text": "Closing extra browser tabs is an act of self-respect that gives your working memory room to breathe.",
-      "fingerprint": "106c10d12c4a6809f526fdc2f8107fd79a013b94aeed018fed0f4f77273c3ccd",
-      "source": "ai"
-    },
     {
       "text": "When you feel stuck, write down what you know for sure versus what you are merely guessing.",
       "fingerprint": "3b43d6ae3c316cbe5912e2e35a061f5be510584f2d53cc524fa0806a42351819",
@@ -1429,13 +1424,6 @@
   ],
   "recent": [
     {
-      "text": "Purpose does not have to be loud; it just needs to keep you showing up.",
-      "fingerprint": "b29f317388e0fb68c1ad6e52025e5ac333b83ebc71325f173bd0b487b8cc4ddb",
-      "source": "ai",
-      "slot": 499344,
-      "at": "2026-12-19T00:00:31.608Z"
-    },
-    {
       "text": "When energy is low, choose a maintenance task that still moves the project forward.",
       "fingerprint": "563c4df3c25360ac22fafc1e3e964f67c403d80279c41d37d09db2280926ebbf",
       "source": "ai",
@@ -2603,6 +2591,13 @@
       "source": "ai",
       "slot": 499511,
       "at": "2026-12-25T23:00:52.386Z"
+    },
+    {
+      "text": "Closing extra browser tabs is an act of self-respect that gives your working memory room to breathe.",
+      "fingerprint": "106c10d12c4a6809f526fdc2f8107fd79a013b94aeed018fed0f4f77273c3ccd",
+      "source": "ai",
+      "slot": 499512,
+      "at": "2026-12-26T00:00:47.660Z"
     }
   ],
   "used": [
@@ -6337,6 +6332,10 @@
     {
       "fingerprint": "4f64e068c4c64e7825b6ad107c235e90ba3e375974941e28dc2ba3c8d0a7d11f",
       "at": "2026-12-25T23:00:52.386Z"
+    },
+    {
+      "fingerprint": "106c10d12c4a6809f526fdc2f8107fd79a013b94aeed018fed0f4f77273c3ccd",
+      "at": "2026-12-26T00:00:47.660Z"
     }
   ]
 }
