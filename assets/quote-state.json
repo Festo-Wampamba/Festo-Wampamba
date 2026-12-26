@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T16:00:28.788Z",
+  "updatedAt": "2026-12-26T17:00:32.065Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "A quiet notebook and pen can bring order to chaotic thoughts faster than any digital board.",
-    "fingerprint": "d0f0656f692931b951e4a854308cc9d800c820b30eb8806bdedadd5d2d5f943b",
+    "text": "When overwhelmed by complexity, isolate one variable and see how the surrounding system responds.",
+    "fingerprint": "3cd9c0eea33521ef7918157e4b9926d25eb4ae922144bb4a0a8e1c483131fcaf",
     "source": "ai",
-    "slot": 499528,
-    "at": "2026-12-26T16:00:28.788Z"
+    "slot": 499529,
+    "at": "2026-12-26T17:00:32.065Z"
   },
   "pending": [
-    {
-      "text": "When overwhelmed by complexity, isolate one variable and see how the surrounding system responds.",
-      "fingerprint": "3cd9c0eea33521ef7918157e4b9926d25eb4ae922144bb4a0a8e1c483131fcaf",
-      "source": "ai"
-    },
     {
       "text": "You do not need to master the whole stack today; understanding one layer deeply changes how you view the rest.",
       "fingerprint": "0530abcae25f64982c40ddfc4c36dece77ce23dba34c7f0e7c80b2e59587f1a3",
@@ -1344,13 +1339,6 @@
   ],
   "recent": [
     {
-      "text": "Purpose becomes clearer when you pay attention to which problems you enjoy solving.",
-      "fingerprint": "d63346037dad5939967cf0af6a548f0faeb77c449fc619c258b3a90495d75012",
-      "source": "ai",
-      "slot": 499361,
-      "at": "2026-12-19T17:00:32.573Z"
-    },
-    {
       "text": "You do not need to feel inspired to sit down and make ten minutes of genuine progress.",
       "fingerprint": "4b1fab92c0714ad181691a233d5b4c5df74b638a6e371d77127436dee74ad2c1",
       "source": "ai",
@@ -2518,6 +2506,13 @@
       "source": "ai",
       "slot": 499528,
       "at": "2026-12-26T16:00:28.788Z"
+    },
+    {
+      "text": "When overwhelmed by complexity, isolate one variable and see how the surrounding system responds.",
+      "fingerprint": "3cd9c0eea33521ef7918157e4b9926d25eb4ae922144bb4a0a8e1c483131fcaf",
+      "source": "ai",
+      "slot": 499529,
+      "at": "2026-12-26T17:00:32.065Z"
     }
   ],
   "used": [
@@ -6320,6 +6315,10 @@
     {
       "fingerprint": "d0f0656f692931b951e4a854308cc9d800c820b30eb8806bdedadd5d2d5f943b",
       "at": "2026-12-26T16:00:28.788Z"
+    },
+    {
+      "fingerprint": "3cd9c0eea33521ef7918157e4b9926d25eb4ae922144bb4a0a8e1c483131fcaf",
+      "at": "2026-12-26T17:00:32.065Z"
     }
   ]
 }
