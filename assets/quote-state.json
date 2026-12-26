@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T15:01:01.042Z",
+  "updatedAt": "2026-12-26T16:00:28.788Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Notice what drains your focus and guard your mornings against small distractions that masquerade as work.",
-    "fingerprint": "65dd7ba510c52e544ebeb9791129f70ca8fe9a916199f77cdbdf39ff33f95a92",
+    "text": "A quiet notebook and pen can bring order to chaotic thoughts faster than any digital board.",
+    "fingerprint": "d0f0656f692931b951e4a854308cc9d800c820b30eb8806bdedadd5d2d5f943b",
     "source": "ai",
-    "slot": 499527,
-    "at": "2026-12-26T15:01:01.042Z"
+    "slot": 499528,
+    "at": "2026-12-26T16:00:28.788Z"
   },
   "pending": [
-    {
-      "text": "A quiet notebook and pen can bring order to chaotic thoughts faster than any digital board.",
-      "fingerprint": "d0f0656f692931b951e4a854308cc9d800c820b30eb8806bdedadd5d2d5f943b",
-      "source": "ai"
-    },
     {
       "text": "When overwhelmed by complexity, isolate one variable and see how the surrounding system responds.",
       "fingerprint": "3cd9c0eea33521ef7918157e4b9926d25eb4ae922144bb4a0a8e1c483131fcaf",
@@ -1349,13 +1344,6 @@
   ],
   "recent": [
     {
-      "text": "A short walk without headphones can untangle a problem that hours at the keyboard could not.",
-      "fingerprint": "59df974cebb295e5dc92c936011ee87526c6211828001cb3f419e3c1b65db93c",
-      "source": "ai",
-      "slot": 499360,
-      "at": "2026-12-19T16:00:25.802Z"
-    },
-    {
       "text": "Purpose becomes clearer when you pay attention to which problems you enjoy solving.",
       "fingerprint": "d63346037dad5939967cf0af6a548f0faeb77c449fc619c258b3a90495d75012",
       "source": "ai",
@@ -2523,6 +2511,13 @@
       "source": "ai",
       "slot": 499527,
       "at": "2026-12-26T15:01:01.042Z"
+    },
+    {
+      "text": "A quiet notebook and pen can bring order to chaotic thoughts faster than any digital board.",
+      "fingerprint": "d0f0656f692931b951e4a854308cc9d800c820b30eb8806bdedadd5d2d5f943b",
+      "source": "ai",
+      "slot": 499528,
+      "at": "2026-12-26T16:00:28.788Z"
     }
   ],
   "used": [
@@ -6321,6 +6316,10 @@
     {
       "fingerprint": "65dd7ba510c52e544ebeb9791129f70ca8fe9a916199f77cdbdf39ff33f95a92",
       "at": "2026-12-26T15:01:01.042Z"
+    },
+    {
+      "fingerprint": "d0f0656f692931b951e4a854308cc9d800c820b30eb8806bdedadd5d2d5f943b",
+      "at": "2026-12-26T16:00:28.788Z"
     }
   ]
 }
