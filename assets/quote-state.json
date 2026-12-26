@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T07:00:34.327Z",
+  "updatedAt": "2026-12-26T08:00:36.048Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Let your curiosity guide your side explorations, even when they do not immediately tie into your day job.",
-    "fingerprint": "582fb9ac5ee2b5490755e56e0e0f0f790e2032efd00c18ef32668d07a6bbbc0b",
+    "text": "The courage to say you do not understand yet opens doors that false confidence keeps shut.",
+    "fingerprint": "a081a81c64f300920df84e18777181a6fd88b80626c7e00f62fba8500d915c75",
     "source": "ai",
-    "slot": 499519,
-    "at": "2026-12-26T07:00:34.327Z"
+    "slot": 499520,
+    "at": "2026-12-26T08:00:36.048Z"
   },
   "pending": [
-    {
-      "text": "The courage to say you do not understand yet opens doors that false confidence keeps shut.",
-      "fingerprint": "a081a81c64f300920df84e18777181a6fd88b80626c7e00f62fba8500d915c75",
-      "source": "ai"
-    },
     {
       "text": "Measure your growth against your past capability, not against someone else's highlight reel.",
       "fingerprint": "3e9956f665456fe291126e501e080cd31a64739ab136233ca4b8d2a3f5f9ce93",
@@ -1389,13 +1384,6 @@
   ],
   "recent": [
     {
-      "text": "Celebrate finishing the unglamorous maintenance work that keeps everything else running.",
-      "fingerprint": "7d74dee79916663889a11b7fc574486402934eca19e2edb27a8a98a417302fdb",
-      "source": "ai",
-      "slot": 499352,
-      "at": "2026-12-19T08:00:46.361Z"
-    },
-    {
       "text": "Every complex skill is built from small, unglamorous repetitions that nobody else sees.",
       "fingerprint": "558482dd319513b7d120bda046e1a91ceb9494263457eb76ef7882cf7cf043c6",
       "source": "ai",
@@ -2563,6 +2551,13 @@
       "source": "ai",
       "slot": 499519,
       "at": "2026-12-26T07:00:34.327Z"
+    },
+    {
+      "text": "The courage to say you do not understand yet opens doors that false confidence keeps shut.",
+      "fingerprint": "a081a81c64f300920df84e18777181a6fd88b80626c7e00f62fba8500d915c75",
+      "source": "ai",
+      "slot": 499520,
+      "at": "2026-12-26T08:00:36.048Z"
     }
   ],
   "used": [
@@ -6329,6 +6324,10 @@
     {
       "fingerprint": "582fb9ac5ee2b5490755e56e0e0f0f790e2032efd00c18ef32668d07a6bbbc0b",
       "at": "2026-12-26T07:00:34.327Z"
+    },
+    {
+      "fingerprint": "a081a81c64f300920df84e18777181a6fd88b80626c7e00f62fba8500d915c75",
+      "at": "2026-12-26T08:00:36.048Z"
     }
   ]
 }
