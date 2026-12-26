@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T04:00:34.728Z",
+  "updatedAt": "2026-12-26T05:00:29.232Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Make your work reproducible so your team can build upon it without needing your constant presence.",
-    "fingerprint": "00c665695691f668d01743068da631e652bc0b1bd6a79d451f17b7535c5c78dd",
+    "text": "Give yourself permission to learn slowly when diving into a completely different technical domain.",
+    "fingerprint": "00496bdf38a05daf88dd4539065fc3fc13f0b4a4b4f8b94cb5f231404ebc8007",
     "source": "ai",
-    "slot": 499516,
-    "at": "2026-12-26T04:00:34.728Z"
+    "slot": 499517,
+    "at": "2026-12-26T05:00:29.232Z"
   },
   "pending": [
-    {
-      "text": "Give yourself permission to learn slowly when diving into a completely different technical domain.",
-      "fingerprint": "00496bdf38a05daf88dd4539065fc3fc13f0b4a4b4f8b94cb5f231404ebc8007",
-      "source": "ai"
-    },
     {
       "text": "Real progress often feels unremarkable while it happens because it consists of basic tasks executed well.",
       "fingerprint": "1c1e89220e4ad4937210f6247c58b2656fae0b8201ea61a2f512105c444b8997",
@@ -1404,13 +1399,6 @@
   ],
   "recent": [
     {
-      "text": "Treat every bug report as a free lesson in how someone else experiences what you built.",
-      "fingerprint": "cdc4b2defdaab0fc94d077f908a05c0aee52ae5f04320008addfe581b9cb66b5",
-      "source": "ai",
-      "slot": 499349,
-      "at": "2026-12-19T05:00:38.000Z"
-    },
-    {
       "text": "Test your assumptions early while the cost of changing direction is still low.",
       "fingerprint": "8da9c33d477260463424ebf49b5f54c869a783d9beef038b431df23e7fd40c80",
       "source": "ai",
@@ -2578,6 +2566,13 @@
       "source": "ai",
       "slot": 499516,
       "at": "2026-12-26T04:00:34.728Z"
+    },
+    {
+      "text": "Give yourself permission to learn slowly when diving into a completely different technical domain.",
+      "fingerprint": "00496bdf38a05daf88dd4539065fc3fc13f0b4a4b4f8b94cb5f231404ebc8007",
+      "source": "ai",
+      "slot": 499517,
+      "at": "2026-12-26T05:00:29.232Z"
     }
   ],
   "used": [
@@ -6332,6 +6327,10 @@
     {
       "fingerprint": "00c665695691f668d01743068da631e652bc0b1bd6a79d451f17b7535c5c78dd",
       "at": "2026-12-26T04:00:34.728Z"
+    },
+    {
+      "fingerprint": "00496bdf38a05daf88dd4539065fc3fc13f0b4a4b4f8b94cb5f231404ebc8007",
+      "at": "2026-12-26T05:00:29.232Z"
     }
   ]
 }
