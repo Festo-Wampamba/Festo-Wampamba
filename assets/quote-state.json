@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T09:00:26.853Z",
+  "updatedAt": "2026-12-26T10:00:28.691Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Measure your growth against your past capability, not against someone else's highlight reel.",
-    "fingerprint": "3e9956f665456fe291126e501e080cd31a64739ab136233ca4b8d2a3f5f9ce93",
+    "text": "Resilience is returning to a broken build the next morning with fresh eyes and a calmer posture.",
+    "fingerprint": "3b73a0fb97ebd3f6e6cc1332535be92f248e931859860fda6ee8fcd4f41d4481",
     "source": "ai",
-    "slot": 499521,
-    "at": "2026-12-26T09:00:26.853Z"
+    "slot": 499522,
+    "at": "2026-12-26T10:00:28.691Z"
   },
   "pending": [
-    {
-      "text": "Resilience is returning to a broken build the next morning with fresh eyes and a calmer posture.",
-      "fingerprint": "3b73a0fb97ebd3f6e6cc1332535be92f248e931859860fda6ee8fcd4f41d4481",
-      "source": "ai"
-    },
     {
       "text": "True mastery means explaining difficult concepts so clearly that the mystery dissolves completely.",
       "fingerprint": "c435fe347f250585999321c3a78e8758e55507a85df517601465a9e2db7d7b58",
@@ -1379,13 +1374,6 @@
   ],
   "recent": [
     {
-      "text": "Do not let the fear of an imperfect start keep you from gathering real-world feedback.",
-      "fingerprint": "3db84ddeceb02920b4eebfcd438e0929faa89f3c31b2c66500503fc7516d0a14",
-      "source": "ai",
-      "slot": 499354,
-      "at": "2026-12-19T10:00:24.789Z"
-    },
-    {
       "text": "Organize your workspace tonight so tomorrow morning starts with less mental clutter.",
       "fingerprint": "3f07496f33aada9b6e080f6bd20c69d17ea2555d4328b994beb79de763d857e4",
       "source": "ai",
@@ -2553,6 +2541,13 @@
       "source": "ai",
       "slot": 499521,
       "at": "2026-12-26T09:00:26.853Z"
+    },
+    {
+      "text": "Resilience is returning to a broken build the next morning with fresh eyes and a calmer posture.",
+      "fingerprint": "3b73a0fb97ebd3f6e6cc1332535be92f248e931859860fda6ee8fcd4f41d4481",
+      "source": "ai",
+      "slot": 499522,
+      "at": "2026-12-26T10:00:28.691Z"
     }
   ],
   "used": [
@@ -6327,6 +6322,10 @@
     {
       "fingerprint": "3e9956f665456fe291126e501e080cd31a64739ab136233ca4b8d2a3f5f9ce93",
       "at": "2026-12-26T09:00:26.853Z"
+    },
+    {
+      "fingerprint": "3b73a0fb97ebd3f6e6cc1332535be92f248e931859860fda6ee8fcd4f41d4481",
+      "at": "2026-12-26T10:00:28.691Z"
     }
   ]
 }
