@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T10:00:28.691Z",
+  "updatedAt": "2026-12-26T11:00:30.608Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Resilience is returning to a broken build the next morning with fresh eyes and a calmer posture.",
-    "fingerprint": "3b73a0fb97ebd3f6e6cc1332535be92f248e931859860fda6ee8fcd4f41d4481",
+    "text": "True mastery means explaining difficult concepts so clearly that the mystery dissolves completely.",
+    "fingerprint": "c435fe347f250585999321c3a78e8758e55507a85df517601465a9e2db7d7b58",
     "source": "ai",
-    "slot": 499522,
-    "at": "2026-12-26T10:00:28.691Z"
+    "slot": 499523,
+    "at": "2026-12-26T11:00:30.608Z"
   },
   "pending": [
-    {
-      "text": "True mastery means explaining difficult concepts so clearly that the mystery dissolves completely.",
-      "fingerprint": "c435fe347f250585999321c3a78e8758e55507a85df517601465a9e2db7d7b58",
-      "source": "ai"
-    },
     {
       "text": "You build durable skills by staying with an ambiguous problem five minutes longer than feels comfortable.",
       "fingerprint": "59e3fdb24b1cd1ec45e0d1386fdedf1708ac9972dd4a7e236fef2ff35336cebf",
@@ -1374,13 +1369,6 @@
   ],
   "recent": [
     {
-      "text": "Organize your workspace tonight so tomorrow morning starts with less mental clutter.",
-      "fingerprint": "3f07496f33aada9b6e080f6bd20c69d17ea2555d4328b994beb79de763d857e4",
-      "source": "ai",
-      "slot": 499355,
-      "at": "2026-12-19T11:00:33.016Z"
-    },
-    {
       "text": "Your worth is not measured by how quickly you reply to messages or how full your calendar looks.",
       "fingerprint": "bc15260b29077634442468e65cb40c006d571e9c89cb627210bb943faa37295b",
       "source": "ai",
@@ -2548,6 +2536,13 @@
       "source": "ai",
       "slot": 499522,
       "at": "2026-12-26T10:00:28.691Z"
+    },
+    {
+      "text": "True mastery means explaining difficult concepts so clearly that the mystery dissolves completely.",
+      "fingerprint": "c435fe347f250585999321c3a78e8758e55507a85df517601465a9e2db7d7b58",
+      "source": "ai",
+      "slot": 499523,
+      "at": "2026-12-26T11:00:30.608Z"
     }
   ],
   "used": [
@@ -6326,6 +6321,10 @@
     {
       "fingerprint": "3b73a0fb97ebd3f6e6cc1332535be92f248e931859860fda6ee8fcd4f41d4481",
       "at": "2026-12-26T10:00:28.691Z"
+    },
+    {
+      "fingerprint": "c435fe347f250585999321c3a78e8758e55507a85df517601465a9e2db7d7b58",
+      "at": "2026-12-26T11:00:30.608Z"
     }
   ]
 }
