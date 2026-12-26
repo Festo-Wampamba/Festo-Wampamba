@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T21:00:35.448Z",
+  "updatedAt": "2026-12-26T22:00:33.080Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Every expert you admire once sat baffled by the very concepts that currently feel out of reach to you.",
-    "fingerprint": "1ef6564bcd812d12a960c7a83c3acbdad5a76043e6dc2606a8a96f381cc63643",
+    "text": "Identify the single constraint holding the project back and solve that before touching anything else.",
+    "fingerprint": "8512aad0fe809f9f1902bf70fb7ef860816bd8cf7527c60c5569726899fb3f46",
     "source": "ai",
-    "slot": 499533,
-    "at": "2026-12-26T21:00:35.448Z"
+    "slot": 499534,
+    "at": "2026-12-26T22:00:33.080Z"
   },
   "pending": [
-    {
-      "text": "Identify the single constraint holding the project back and solve that before touching anything else.",
-      "fingerprint": "8512aad0fe809f9f1902bf70fb7ef860816bd8cf7527c60c5569726899fb3f46",
-      "source": "ai"
-    },
     {
       "text": "Step away from the screen when frustration peaks; insight rarely visits an agitated nervous system.",
       "fingerprint": "822062674a0e486f4677014443d8d3d561b3e993418762f1e7b064dc902f0564",
@@ -1319,13 +1314,6 @@
   ],
   "recent": [
     {
-      "text": "Keep your workspace quiet enough to hear your own thoughts form completely before acting on them.",
-      "fingerprint": "fb7f9c8f1cedb6e6d3886befff2293bfd4f6559f52e2db781b20af5336fd495b",
-      "source": "ai",
-      "slot": 499366,
-      "at": "2026-12-19T22:00:30.296Z"
-    },
-    {
       "text": "Give yourself permission to write a messy first draft; editing working code is always easier than facing a blank file.",
       "fingerprint": "224299d8a4a43345aeb3a07c3c95d5c97f371b3d79c058a10dee81d9a44b5cb7",
       "source": "ai",
@@ -2493,6 +2481,13 @@
       "source": "ai",
       "slot": 499533,
       "at": "2026-12-26T21:00:35.448Z"
+    },
+    {
+      "text": "Identify the single constraint holding the project back and solve that before touching anything else.",
+      "fingerprint": "8512aad0fe809f9f1902bf70fb7ef860816bd8cf7527c60c5569726899fb3f46",
+      "source": "ai",
+      "slot": 499534,
+      "at": "2026-12-26T22:00:33.080Z"
     }
   ],
   "used": [
@@ -6315,6 +6310,10 @@
     {
       "fingerprint": "1ef6564bcd812d12a960c7a83c3acbdad5a76043e6dc2606a8a96f381cc63643",
       "at": "2026-12-26T21:00:35.448Z"
+    },
+    {
+      "fingerprint": "8512aad0fe809f9f1902bf70fb7ef860816bd8cf7527c60c5569726899fb3f46",
+      "at": "2026-12-26T22:00:33.080Z"
     }
   ]
 }
