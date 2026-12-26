@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T22:00:33.080Z",
+  "updatedAt": "2026-12-26T23:00:27.796Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Identify the single constraint holding the project back and solve that before touching anything else.",
-    "fingerprint": "8512aad0fe809f9f1902bf70fb7ef860816bd8cf7527c60c5569726899fb3f46",
+    "text": "Step away from the screen when frustration peaks; insight rarely visits an agitated nervous system.",
+    "fingerprint": "822062674a0e486f4677014443d8d3d561b3e993418762f1e7b064dc902f0564",
     "source": "ai",
-    "slot": 499534,
-    "at": "2026-12-26T22:00:33.080Z"
+    "slot": 499535,
+    "at": "2026-12-26T23:00:27.796Z"
   },
   "pending": [
-    {
-      "text": "Step away from the screen when frustration peaks; insight rarely visits an agitated nervous system.",
-      "fingerprint": "822062674a0e486f4677014443d8d3d561b3e993418762f1e7b064dc902f0564",
-      "source": "ai"
-    },
     {
       "text": "Steady momentum feels quiet and unglamorous, yet it outlasts every temporary wave of hype.",
       "fingerprint": "5e1a639c2c4aa603dd2b4963a6a3dc9f2a19971ceea2ee0d45a2e86e163cbc59",
@@ -1314,13 +1309,6 @@
   ],
   "recent": [
     {
-      "text": "Give yourself permission to write a messy first draft; editing working code is always easier than facing a blank file.",
-      "fingerprint": "224299d8a4a43345aeb3a07c3c95d5c97f371b3d79c058a10dee81d9a44b5cb7",
-      "source": "ai",
-      "slot": 499367,
-      "at": "2026-12-19T23:00:31.876Z"
-    },
-    {
       "text": "Building one durable habit creates a sturdier foundation than relying on unpredictable bursts of inspiration.",
       "fingerprint": "ca574c9f238771fe338cb79cf3d9c5ab101e006e95322a05db3084d0a94825e8",
       "source": "ai",
@@ -2488,6 +2476,13 @@
       "source": "ai",
       "slot": 499534,
       "at": "2026-12-26T22:00:33.080Z"
+    },
+    {
+      "text": "Step away from the screen when frustration peaks; insight rarely visits an agitated nervous system.",
+      "fingerprint": "822062674a0e486f4677014443d8d3d561b3e993418762f1e7b064dc902f0564",
+      "source": "ai",
+      "slot": 499535,
+      "at": "2026-12-26T23:00:27.796Z"
     }
   ],
   "used": [
@@ -6314,6 +6309,10 @@
     {
       "fingerprint": "8512aad0fe809f9f1902bf70fb7ef860816bd8cf7527c60c5569726899fb3f46",
       "at": "2026-12-26T22:00:33.080Z"
+    },
+    {
+      "fingerprint": "822062674a0e486f4677014443d8d3d561b3e993418762f1e7b064dc902f0564",
+      "at": "2026-12-26T23:00:27.796Z"
     }
   ]
 }
