@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T08:00:36.048Z",
+  "updatedAt": "2026-12-26T09:00:26.853Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "The courage to say you do not understand yet opens doors that false confidence keeps shut.",
-    "fingerprint": "a081a81c64f300920df84e18777181a6fd88b80626c7e00f62fba8500d915c75",
+    "text": "Measure your growth against your past capability, not against someone else's highlight reel.",
+    "fingerprint": "3e9956f665456fe291126e501e080cd31a64739ab136233ca4b8d2a3f5f9ce93",
     "source": "ai",
-    "slot": 499520,
-    "at": "2026-12-26T08:00:36.048Z"
+    "slot": 499521,
+    "at": "2026-12-26T09:00:26.853Z"
   },
   "pending": [
-    {
-      "text": "Measure your growth against your past capability, not against someone else's highlight reel.",
-      "fingerprint": "3e9956f665456fe291126e501e080cd31a64739ab136233ca4b8d2a3f5f9ce93",
-      "source": "ai"
-    },
     {
       "text": "Resilience is returning to a broken build the next morning with fresh eyes and a calmer posture.",
       "fingerprint": "3b73a0fb97ebd3f6e6cc1332535be92f248e931859860fda6ee8fcd4f41d4481",
@@ -1384,13 +1379,6 @@
   ],
   "recent": [
     {
-      "text": "Every complex skill is built from small, unglamorous repetitions that nobody else sees.",
-      "fingerprint": "558482dd319513b7d120bda046e1a91ceb9494263457eb76ef7882cf7cf043c6",
-      "source": "ai",
-      "slot": 499353,
-      "at": "2026-12-19T09:00:30.732Z"
-    },
-    {
       "text": "Do not let the fear of an imperfect start keep you from gathering real-world feedback.",
       "fingerprint": "3db84ddeceb02920b4eebfcd438e0929faa89f3c31b2c66500503fc7516d0a14",
       "source": "ai",
@@ -2558,6 +2546,13 @@
       "source": "ai",
       "slot": 499520,
       "at": "2026-12-26T08:00:36.048Z"
+    },
+    {
+      "text": "Measure your growth against your past capability, not against someone else's highlight reel.",
+      "fingerprint": "3e9956f665456fe291126e501e080cd31a64739ab136233ca4b8d2a3f5f9ce93",
+      "source": "ai",
+      "slot": 499521,
+      "at": "2026-12-26T09:00:26.853Z"
     }
   ],
   "used": [
@@ -6328,6 +6323,10 @@
     {
       "fingerprint": "a081a81c64f300920df84e18777181a6fd88b80626c7e00f62fba8500d915c75",
       "at": "2026-12-26T08:00:36.048Z"
+    },
+    {
+      "fingerprint": "3e9956f665456fe291126e501e080cd31a64739ab136233ca4b8d2a3f5f9ce93",
+      "at": "2026-12-26T09:00:26.853Z"
     }
   ]
 }
