@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T05:00:29.232Z",
+  "updatedAt": "2026-12-26T06:00:31.427Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Give yourself permission to learn slowly when diving into a completely different technical domain.",
-    "fingerprint": "00496bdf38a05daf88dd4539065fc3fc13f0b4a4b4f8b94cb5f231404ebc8007",
+    "text": "Real progress often feels unremarkable while it happens because it consists of basic tasks executed well.",
+    "fingerprint": "1c1e89220e4ad4937210f6247c58b2656fae0b8201ea61a2f512105c444b8997",
     "source": "ai",
-    "slot": 499517,
-    "at": "2026-12-26T05:00:29.232Z"
+    "slot": 499518,
+    "at": "2026-12-26T06:00:31.427Z"
   },
   "pending": [
-    {
-      "text": "Real progress often feels unremarkable while it happens because it consists of basic tasks executed well.",
-      "fingerprint": "1c1e89220e4ad4937210f6247c58b2656fae0b8201ea61a2f512105c444b8997",
-      "source": "ai"
-    },
     {
       "text": "Let your curiosity guide your side explorations, even when they do not immediately tie into your day job.",
       "fingerprint": "582fb9ac5ee2b5490755e56e0e0f0f790e2032efd00c18ef32668d07a6bbbc0b",
@@ -1399,13 +1394,6 @@
   ],
   "recent": [
     {
-      "text": "Test your assumptions early while the cost of changing direction is still low.",
-      "fingerprint": "8da9c33d477260463424ebf49b5f54c869a783d9beef038b431df23e7fd40c80",
-      "source": "ai",
-      "slot": 499350,
-      "at": "2026-12-19T06:00:32.728Z"
-    },
-    {
       "text": "Welcome constructive critique early, while changes are still cheap and easy to make.",
       "fingerprint": "3f8d1cca0e086386e35242d65e888cda3cf9e523c0d19969e5cf96c706ebe57a",
       "source": "ai",
@@ -2573,6 +2561,13 @@
       "source": "ai",
       "slot": 499517,
       "at": "2026-12-26T05:00:29.232Z"
+    },
+    {
+      "text": "Real progress often feels unremarkable while it happens because it consists of basic tasks executed well.",
+      "fingerprint": "1c1e89220e4ad4937210f6247c58b2656fae0b8201ea61a2f512105c444b8997",
+      "source": "ai",
+      "slot": 499518,
+      "at": "2026-12-26T06:00:31.427Z"
     }
   ],
   "used": [
@@ -6331,6 +6326,10 @@
     {
       "fingerprint": "00496bdf38a05daf88dd4539065fc3fc13f0b4a4b4f8b94cb5f231404ebc8007",
       "at": "2026-12-26T05:00:29.232Z"
+    },
+    {
+      "fingerprint": "1c1e89220e4ad4937210f6247c58b2656fae0b8201ea61a2f512105c444b8997",
+      "at": "2026-12-26T06:00:31.427Z"
     }
   ]
 }
