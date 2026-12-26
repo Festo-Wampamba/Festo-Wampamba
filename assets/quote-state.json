@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T11:00:30.608Z",
+  "updatedAt": "2026-12-26T12:00:35.860Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "True mastery means explaining difficult concepts so clearly that the mystery dissolves completely.",
-    "fingerprint": "c435fe347f250585999321c3a78e8758e55507a85df517601465a9e2db7d7b58",
+    "text": "You build durable skills by staying with an ambiguous problem five minutes longer than feels comfortable.",
+    "fingerprint": "59e3fdb24b1cd1ec45e0d1386fdedf1708ac9972dd4a7e236fef2ff35336cebf",
     "source": "ai",
-    "slot": 499523,
-    "at": "2026-12-26T11:00:30.608Z"
+    "slot": 499524,
+    "at": "2026-12-26T12:00:35.860Z"
   },
   "pending": [
-    {
-      "text": "You build durable skills by staying with an ambiguous problem five minutes longer than feels comfortable.",
-      "fingerprint": "59e3fdb24b1cd1ec45e0d1386fdedf1708ac9972dd4a7e236fef2ff35336cebf",
-      "source": "ai"
-    },
     {
       "text": "Deep understanding rarely comes from speed; it arrives when you stay with confusion a little longer.",
       "fingerprint": "5b6d0d45a035b580a8999c7e2331860c664b8346e0b6479aa97da461ca2edfb7",
@@ -1369,13 +1364,6 @@
   ],
   "recent": [
     {
-      "text": "Your worth is not measured by how quickly you reply to messages or how full your calendar looks.",
-      "fingerprint": "bc15260b29077634442468e65cb40c006d571e9c89cb627210bb943faa37295b",
-      "source": "ai",
-      "slot": 499356,
-      "at": "2026-12-19T12:00:33.926Z"
-    },
-    {
       "text": "Steady habits reduce the friction between wanting to improve and actually doing the work.",
       "fingerprint": "70938a6872cf93bcdd0785752e2ea900e823bd65ff3f0773413057eb73095148",
       "source": "ai",
@@ -2543,6 +2531,13 @@
       "source": "ai",
       "slot": 499523,
       "at": "2026-12-26T11:00:30.608Z"
+    },
+    {
+      "text": "You build durable skills by staying with an ambiguous problem five minutes longer than feels comfortable.",
+      "fingerprint": "59e3fdb24b1cd1ec45e0d1386fdedf1708ac9972dd4a7e236fef2ff35336cebf",
+      "source": "ai",
+      "slot": 499524,
+      "at": "2026-12-26T12:00:35.860Z"
     }
   ],
   "used": [
@@ -6325,6 +6320,10 @@
     {
       "fingerprint": "c435fe347f250585999321c3a78e8758e55507a85df517601465a9e2db7d7b58",
       "at": "2026-12-26T11:00:30.608Z"
+    },
+    {
+      "fingerprint": "59e3fdb24b1cd1ec45e0d1386fdedf1708ac9972dd4a7e236fef2ff35336cebf",
+      "at": "2026-12-26T12:00:35.860Z"
     }
   ]
 }
