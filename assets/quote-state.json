@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T01:00:32.923Z",
+  "updatedAt": "2026-12-26T02:00:32.320Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "When you feel stuck, write down what you know for sure versus what you are merely guessing.",
-    "fingerprint": "3b43d6ae3c316cbe5912e2e35a061f5be510584f2d53cc524fa0806a42351819",
+    "text": "Step away from the screen when your frustration starts compounding errors instead of fixing them.",
+    "fingerprint": "6a823eca327b69cbd4eb5a14461815ddfafba5d49bdf5d17f851283b88b72945",
     "source": "ai",
-    "slot": 499513,
-    "at": "2026-12-26T01:00:32.923Z"
+    "slot": 499514,
+    "at": "2026-12-26T02:00:32.320Z"
   },
   "pending": [
-    {
-      "text": "Step away from the screen when your frustration starts compounding errors instead of fixing them.",
-      "fingerprint": "6a823eca327b69cbd4eb5a14461815ddfafba5d49bdf5d17f851283b88b72945",
-      "source": "ai"
-    },
     {
       "text": "Resting without guilt is an essential skill if you want your creative energy to remain dependable.",
       "fingerprint": "24d996421ead4655d0f3f5a4fdd602ed403f40b767378b825afa02e8b97d5180",
@@ -1419,13 +1414,6 @@
   ],
   "recent": [
     {
-      "text": "Progress often hides in the unglamorous work of cleaning up and simplifying.",
-      "fingerprint": "e91c13f434bb3a92e326482e5921f9e7d979877d28ebd555f126c4d0fe539d15",
-      "source": "ai",
-      "slot": 499346,
-      "at": "2026-12-19T02:00:33.497Z"
-    },
-    {
       "text": "Rest is not a reward for finishing everything; it is how you stay sharp enough to solve hard problems.",
       "fingerprint": "d777c67cd148340814cac00029ef0bb9e89067e943296ab92b9d87dc3c1cd8f7",
       "source": "ai",
@@ -2593,6 +2581,13 @@
       "source": "ai",
       "slot": 499513,
       "at": "2026-12-26T01:00:32.923Z"
+    },
+    {
+      "text": "Step away from the screen when your frustration starts compounding errors instead of fixing them.",
+      "fingerprint": "6a823eca327b69cbd4eb5a14461815ddfafba5d49bdf5d17f851283b88b72945",
+      "source": "ai",
+      "slot": 499514,
+      "at": "2026-12-26T02:00:32.320Z"
     }
   ],
   "used": [
@@ -6335,6 +6330,10 @@
     {
       "fingerprint": "3b43d6ae3c316cbe5912e2e35a061f5be510584f2d53cc524fa0806a42351819",
       "at": "2026-12-26T01:00:32.923Z"
+    },
+    {
+      "fingerprint": "6a823eca327b69cbd4eb5a14461815ddfafba5d49bdf5d17f851283b88b72945",
+      "at": "2026-12-26T02:00:32.320Z"
     }
   ]
 }
