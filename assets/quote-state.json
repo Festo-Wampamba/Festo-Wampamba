@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T03:00:30.638Z",
+  "updatedAt": "2026-12-26T04:00:34.728Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Resting without guilt is an essential skill if you want your creative energy to remain dependable.",
-    "fingerprint": "24d996421ead4655d0f3f5a4fdd602ed403f40b767378b825afa02e8b97d5180",
+    "text": "Make your work reproducible so your team can build upon it without needing your constant presence.",
+    "fingerprint": "00c665695691f668d01743068da631e652bc0b1bd6a79d451f17b7535c5c78dd",
     "source": "ai",
-    "slot": 499515,
-    "at": "2026-12-26T03:00:30.638Z"
+    "slot": 499516,
+    "at": "2026-12-26T04:00:34.728Z"
   },
   "pending": [
-    {
-      "text": "Make your work reproducible so your team can build upon it without needing your constant presence.",
-      "fingerprint": "00c665695691f668d01743068da631e652bc0b1bd6a79d451f17b7535c5c78dd",
-      "source": "ai"
-    },
     {
       "text": "Give yourself permission to learn slowly when diving into a completely different technical domain.",
       "fingerprint": "00496bdf38a05daf88dd4539065fc3fc13f0b4a4b4f8b94cb5f231404ebc8007",
@@ -1409,13 +1404,6 @@
   ],
   "recent": [
     {
-      "text": "Growth feels awkward because you are practicing something before it feels natural.",
-      "fingerprint": "4dd9bf2fe4706c6c9fb9451d7cf41cd2f680175db1851fea9c416729dfd22bbf",
-      "source": "ai",
-      "slot": 499348,
-      "at": "2026-12-19T04:00:25.860Z"
-    },
-    {
       "text": "Treat every bug report as a free lesson in how someone else experiences what you built.",
       "fingerprint": "cdc4b2defdaab0fc94d077f908a05c0aee52ae5f04320008addfe581b9cb66b5",
       "source": "ai",
@@ -2583,6 +2571,13 @@
       "source": "ai",
       "slot": 499515,
       "at": "2026-12-26T03:00:30.638Z"
+    },
+    {
+      "text": "Make your work reproducible so your team can build upon it without needing your constant presence.",
+      "fingerprint": "00c665695691f668d01743068da631e652bc0b1bd6a79d451f17b7535c5c78dd",
+      "source": "ai",
+      "slot": 499516,
+      "at": "2026-12-26T04:00:34.728Z"
     }
   ],
   "used": [
@@ -6333,6 +6328,10 @@
     {
       "fingerprint": "24d996421ead4655d0f3f5a4fdd602ed403f40b767378b825afa02e8b97d5180",
       "at": "2026-12-26T03:00:30.638Z"
+    },
+    {
+      "fingerprint": "00c665695691f668d01743068da631e652bc0b1bd6a79d451f17b7535c5c78dd",
+      "at": "2026-12-26T04:00:34.728Z"
     }
   ]
 }
