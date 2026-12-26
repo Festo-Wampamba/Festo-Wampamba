@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T19:00:27.592Z",
+  "updatedAt": "2026-12-26T20:00:35.210Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "A failing test is just a clean statement of what needs attention next, not a verdict on your intellect.",
-    "fingerprint": "96e0a4d2ff3d52a98f4b8561ae3f154cd18890297f1a70d4973fd0a18c9f23cc",
+    "text": "Resilience is not enduring endless strain; it is knowing when to step back and recalibrate.",
+    "fingerprint": "8ebc92d49083ad2af11cad1db26293f029df3408cfb5a21489a6316ba66835a6",
     "source": "ai",
-    "slot": 499531,
-    "at": "2026-12-26T19:00:27.592Z"
+    "slot": 499532,
+    "at": "2026-12-26T20:00:35.210Z"
   },
   "pending": [
-    {
-      "text": "Resilience is not enduring endless strain; it is knowing when to step back and recalibrate.",
-      "fingerprint": "8ebc92d49083ad2af11cad1db26293f029df3408cfb5a21489a6316ba66835a6",
-      "source": "ai"
-    },
     {
       "text": "Every expert you admire once sat baffled by the very concepts that currently feel out of reach to you.",
       "fingerprint": "1ef6564bcd812d12a960c7a83c3acbdad5a76043e6dc2606a8a96f381cc63643",
@@ -1329,13 +1324,6 @@
   ],
   "recent": [
     {
-      "text": "Building space for recovery directly into your calendar protects your long-term passion for technology.",
-      "fingerprint": "76b40fb1b2564ef17f2917451a31436b055055be045b31099a3c06f550b7b924",
-      "source": "ai",
-      "slot": 499364,
-      "at": "2026-12-19T20:00:33.568Z"
-    },
-    {
       "text": "Consistent small commits build more momentum than sporadic marathons fueled by panic.",
       "fingerprint": "3162706173475798eed58296a3f9e973c2ce788bb550bf185fc7a06ce9389c86",
       "source": "ai",
@@ -2503,6 +2491,13 @@
       "source": "ai",
       "slot": 499531,
       "at": "2026-12-26T19:00:27.592Z"
+    },
+    {
+      "text": "Resilience is not enduring endless strain; it is knowing when to step back and recalibrate.",
+      "fingerprint": "8ebc92d49083ad2af11cad1db26293f029df3408cfb5a21489a6316ba66835a6",
+      "source": "ai",
+      "slot": 499532,
+      "at": "2026-12-26T20:00:35.210Z"
     }
   ],
   "used": [
@@ -6317,6 +6312,10 @@
     {
       "fingerprint": "96e0a4d2ff3d52a98f4b8561ae3f154cd18890297f1a70d4973fd0a18c9f23cc",
       "at": "2026-12-26T19:00:27.592Z"
+    },
+    {
+      "fingerprint": "8ebc92d49083ad2af11cad1db26293f029df3408cfb5a21489a6316ba66835a6",
+      "at": "2026-12-26T20:00:35.210Z"
     }
   ]
 }
