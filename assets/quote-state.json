@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T17:00:32.065Z",
+  "updatedAt": "2026-12-26T18:00:33.177Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "When overwhelmed by complexity, isolate one variable and see how the surrounding system responds.",
-    "fingerprint": "3cd9c0eea33521ef7918157e4b9926d25eb4ae922144bb4a0a8e1c483131fcaf",
+    "text": "You do not need to master the whole stack today; understanding one layer deeply changes how you view the rest.",
+    "fingerprint": "0530abcae25f64982c40ddfc4c36dece77ce23dba34c7f0e7c80b2e59587f1a3",
     "source": "ai",
-    "slot": 499529,
-    "at": "2026-12-26T17:00:32.065Z"
+    "slot": 499530,
+    "at": "2026-12-26T18:00:33.177Z"
   },
   "pending": [
-    {
-      "text": "You do not need to master the whole stack today; understanding one layer deeply changes how you view the rest.",
-      "fingerprint": "0530abcae25f64982c40ddfc4c36dece77ce23dba34c7f0e7c80b2e59587f1a3",
-      "source": "ai"
-    },
     {
       "text": "A failing test is just a clean statement of what needs attention next, not a verdict on your intellect.",
       "fingerprint": "96e0a4d2ff3d52a98f4b8561ae3f154cd18890297f1a70d4973fd0a18c9f23cc",
@@ -1339,13 +1334,6 @@
   ],
   "recent": [
     {
-      "text": "You do not need to feel inspired to sit down and make ten minutes of genuine progress.",
-      "fingerprint": "4b1fab92c0714ad181691a233d5b4c5df74b638a6e371d77127436dee74ad2c1",
-      "source": "ai",
-      "slot": 499362,
-      "at": "2026-12-19T18:00:38.052Z"
-    },
-    {
       "text": "Allow yourself an afternoon to explore unfamiliar tools without demanding an immediate deliverable.",
       "fingerprint": "b3033b82284cebd46a6667522ec4fa187bb0cfe2f781844975fb7099e43ce38d",
       "source": "ai",
@@ -2513,6 +2501,13 @@
       "source": "ai",
       "slot": 499529,
       "at": "2026-12-26T17:00:32.065Z"
+    },
+    {
+      "text": "You do not need to master the whole stack today; understanding one layer deeply changes how you view the rest.",
+      "fingerprint": "0530abcae25f64982c40ddfc4c36dece77ce23dba34c7f0e7c80b2e59587f1a3",
+      "source": "ai",
+      "slot": 499530,
+      "at": "2026-12-26T18:00:33.177Z"
     }
   ],
   "used": [
@@ -6319,6 +6314,10 @@
     {
       "fingerprint": "3cd9c0eea33521ef7918157e4b9926d25eb4ae922144bb4a0a8e1c483131fcaf",
       "at": "2026-12-26T17:00:32.065Z"
+    },
+    {
+      "fingerprint": "0530abcae25f64982c40ddfc4c36dece77ce23dba34c7f0e7c80b2e59587f1a3",
+      "at": "2026-12-26T18:00:33.177Z"
     }
   ]
 }
