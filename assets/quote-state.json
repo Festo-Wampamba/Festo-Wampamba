@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T18:00:33.177Z",
+  "updatedAt": "2026-12-26T19:00:27.592Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "You do not need to master the whole stack today; understanding one layer deeply changes how you view the rest.",
-    "fingerprint": "0530abcae25f64982c40ddfc4c36dece77ce23dba34c7f0e7c80b2e59587f1a3",
+    "text": "A failing test is just a clean statement of what needs attention next, not a verdict on your intellect.",
+    "fingerprint": "96e0a4d2ff3d52a98f4b8561ae3f154cd18890297f1a70d4973fd0a18c9f23cc",
     "source": "ai",
-    "slot": 499530,
-    "at": "2026-12-26T18:00:33.177Z"
+    "slot": 499531,
+    "at": "2026-12-26T19:00:27.592Z"
   },
   "pending": [
-    {
-      "text": "A failing test is just a clean statement of what needs attention next, not a verdict on your intellect.",
-      "fingerprint": "96e0a4d2ff3d52a98f4b8561ae3f154cd18890297f1a70d4973fd0a18c9f23cc",
-      "source": "ai"
-    },
     {
       "text": "Resilience is not enduring endless strain; it is knowing when to step back and recalibrate.",
       "fingerprint": "8ebc92d49083ad2af11cad1db26293f029df3408cfb5a21489a6316ba66835a6",
@@ -1334,13 +1329,6 @@
   ],
   "recent": [
     {
-      "text": "Allow yourself an afternoon to explore unfamiliar tools without demanding an immediate deliverable.",
-      "fingerprint": "b3033b82284cebd46a6667522ec4fa187bb0cfe2f781844975fb7099e43ce38d",
-      "source": "ai",
-      "slot": 499363,
-      "at": "2026-12-19T19:00:31.552Z"
-    },
-    {
       "text": "Building space for recovery directly into your calendar protects your long-term passion for technology.",
       "fingerprint": "76b40fb1b2564ef17f2917451a31436b055055be045b31099a3c06f550b7b924",
       "source": "ai",
@@ -2508,6 +2496,13 @@
       "source": "ai",
       "slot": 499530,
       "at": "2026-12-26T18:00:33.177Z"
+    },
+    {
+      "text": "A failing test is just a clean statement of what needs attention next, not a verdict on your intellect.",
+      "fingerprint": "96e0a4d2ff3d52a98f4b8561ae3f154cd18890297f1a70d4973fd0a18c9f23cc",
+      "source": "ai",
+      "slot": 499531,
+      "at": "2026-12-26T19:00:27.592Z"
     }
   ],
   "used": [
@@ -6318,6 +6313,10 @@
     {
       "fingerprint": "0530abcae25f64982c40ddfc4c36dece77ce23dba34c7f0e7c80b2e59587f1a3",
       "at": "2026-12-26T18:00:33.177Z"
+    },
+    {
+      "fingerprint": "96e0a4d2ff3d52a98f4b8561ae3f154cd18890297f1a70d4973fd0a18c9f23cc",
+      "at": "2026-12-26T19:00:27.592Z"
     }
   ]
 }
