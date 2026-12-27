@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-27T17:00:26.608Z",
+  "updatedAt": "2026-12-27T18:00:29.520Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Write the test before you think you need it; clear constraints reveal the path forward before clutter enters.",
-    "fingerprint": "1ba89df4b77b592a5d1a3ed2a04d885d25748e1eb091c6fe1c632451cdf0610e",
+    "text": "Set aside time to read source code; seeing how others solve puzzles broadens your vocabulary.",
+    "fingerprint": "e79041692becf1fa4088c0c111d952c22a6f88eba0f8d76f877b4d1009698232",
     "source": "ai",
-    "slot": 499553,
-    "at": "2026-12-27T17:00:26.608Z"
+    "slot": 499554,
+    "at": "2026-12-27T18:00:29.520Z"
   },
   "pending": [
-    {
-      "text": "Set aside time to read source code; seeing how others solve puzzles broadens your vocabulary.",
-      "fingerprint": "e79041692becf1fa4088c0c111d952c22a6f88eba0f8d76f877b4d1009698232",
-      "source": "ai"
-    },
     {
       "text": "Listen closely when junior colleagues struggle; their confusion often reveals hidden design flaws.",
       "fingerprint": "ef565a02af65b4021c05498771ebaf9d640d310c7826b3014751dc3a42775d0e",
@@ -1219,13 +1214,6 @@
   ],
   "recent": [
     {
-      "text": "True confidence is knowing you can sit with an unfamiliar error and patiently work it out.",
-      "fingerprint": "3199f8867fcfb47f1adba68c8806b578c5c1bd6eb111f47480fe27a6f11071a7",
-      "source": "ai",
-      "slot": 499386,
-      "at": "2026-12-20T18:00:28.285Z"
-    },
-    {
       "text": "Stay curious about fundamentals; fashion shifts rapidly while core principles remain anchor points.",
       "fingerprint": "3d826cedbd768ee3abbcf6cff131f2be42bba32d7f7aadda9ae5ac76152bde2e",
       "source": "ai",
@@ -2393,6 +2381,13 @@
       "source": "ai",
       "slot": 499553,
       "at": "2026-12-27T17:00:26.608Z"
+    },
+    {
+      "text": "Set aside time to read source code; seeing how others solve puzzles broadens your vocabulary.",
+      "fingerprint": "e79041692becf1fa4088c0c111d952c22a6f88eba0f8d76f877b4d1009698232",
+      "source": "ai",
+      "slot": 499554,
+      "at": "2026-12-27T18:00:29.520Z"
     }
   ],
   "used": [
@@ -6295,6 +6290,10 @@
     {
       "fingerprint": "1ba89df4b77b592a5d1a3ed2a04d885d25748e1eb091c6fe1c632451cdf0610e",
       "at": "2026-12-27T17:00:26.608Z"
+    },
+    {
+      "fingerprint": "e79041692becf1fa4088c0c111d952c22a6f88eba0f8d76f877b4d1009698232",
+      "at": "2026-12-27T18:00:29.520Z"
     }
   ]
 }
