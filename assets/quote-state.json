@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-27T12:00:34.369Z",
+  "updatedAt": "2026-12-27T13:00:40.194Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "When you feel scattered, clear your physical desk and write down the single next action you can take right now.",
-    "fingerprint": "d060ac9c0add8e1da0d2e73b2d366bdb1cdcd6726a5055902e571b0d0a9de052",
+    "text": "A thoughtful refactor is not wasted time if it allows your future self to move with confidence.",
+    "fingerprint": "b6502a1afbd4fb2485f61c58d6a705b1bdbde9f864b9829891f5630063b93a39",
     "source": "ai",
-    "slot": 499548,
-    "at": "2026-12-27T12:00:34.369Z"
+    "slot": 499549,
+    "at": "2026-12-27T13:00:40.194Z"
   },
   "pending": [
-    {
-      "text": "A thoughtful refactor is not wasted time if it allows your future self to move with confidence.",
-      "fingerprint": "b6502a1afbd4fb2485f61c58d6a705b1bdbde9f864b9829891f5630063b93a39",
-      "source": "ai"
-    },
     {
       "text": "Write the test that fails today so tomorrow morning has an immediate place to begin.",
       "fingerprint": "ca8c51503a7c767766e5fa59e59e093908bd6d055397bd36001b0c6fed41c738",
@@ -1244,13 +1239,6 @@
   ],
   "recent": [
     {
-      "text": "Technical depth grows when you refuse to copy answers you cannot yet explain to a peer.",
-      "fingerprint": "eb294ff35dc9f692960812328982f83678460c78242c20b9e23de3becc2565e5",
-      "source": "ai",
-      "slot": 499381,
-      "at": "2026-12-20T13:00:33.201Z"
-    },
-    {
       "text": "Grace under pressure is simply remembering that systems are fixable and panicking helps nobody.",
       "fingerprint": "f12e77fe18dea738453913af8c027b11811364764d5ae0652a1b9f1e68a3104d",
       "source": "ai",
@@ -2418,6 +2406,13 @@
       "source": "ai",
       "slot": 499548,
       "at": "2026-12-27T12:00:34.369Z"
+    },
+    {
+      "text": "A thoughtful refactor is not wasted time if it allows your future self to move with confidence.",
+      "fingerprint": "b6502a1afbd4fb2485f61c58d6a705b1bdbde9f864b9829891f5630063b93a39",
+      "source": "ai",
+      "slot": 499549,
+      "at": "2026-12-27T13:00:40.194Z"
     }
   ],
   "used": [
@@ -6300,6 +6295,10 @@
     {
       "fingerprint": "d060ac9c0add8e1da0d2e73b2d366bdb1cdcd6726a5055902e571b0d0a9de052",
       "at": "2026-12-27T12:00:34.369Z"
+    },
+    {
+      "fingerprint": "b6502a1afbd4fb2485f61c58d6a705b1bdbde9f864b9829891f5630063b93a39",
+      "at": "2026-12-27T13:00:40.194Z"
     }
   ]
 }
