@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-27T05:00:49.074Z",
+  "updatedAt": "2026-12-27T06:00:28.506Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Take time to untangle why an unexpected workaround functioned instead of blindly shipping it onward.",
-    "fingerprint": "e05e75c1dc4597158a3f37b0c736818ac0239ae9d8c1bef30693427b30b2240d",
+    "text": "Clear naming inside your projects reflects clear thinking about how the world actually behaves.",
+    "fingerprint": "521348789da7780fa36f156e2bcd0642eb9b34de356a560c25373039185924a3",
     "source": "ai",
-    "slot": 499541,
-    "at": "2026-12-27T05:00:49.074Z"
+    "slot": 499542,
+    "at": "2026-12-27T06:00:28.506Z"
   },
   "pending": [
-    {
-      "text": "Clear naming inside your projects reflects clear thinking about how the world actually behaves.",
-      "fingerprint": "521348789da7780fa36f156e2bcd0642eb9b34de356a560c25373039185924a3",
-      "source": "ai"
-    },
     {
       "text": "True technical confidence comes from surviving confusion enough times to know clarity always follows eventually.",
       "fingerprint": "22bfe8d5a3dcf7ee77b1dc596ed90ecc6eb6e870da19770d0422756b87997270",
@@ -1279,13 +1274,6 @@
   ],
   "recent": [
     {
-      "text": "Energy management matters more than time tracking when the work requires sustained creative focus.",
-      "fingerprint": "6500db5816ed8dea172e5c0f8cedbbda58e4455966091111e8d15b9209dc2dbd",
-      "source": "ai",
-      "slot": 499374,
-      "at": "2026-12-20T06:00:26.298Z"
-    },
-    {
       "text": "Protect thirty quiet minutes each morning before incoming requests decide your priorities.",
       "fingerprint": "c774ac0ebe267407338487b10935baf52238e2985e139731204ce09121356205",
       "source": "ai",
@@ -2453,6 +2441,13 @@
       "source": "ai",
       "slot": 499541,
       "at": "2026-12-27T05:00:49.074Z"
+    },
+    {
+      "text": "Clear naming inside your projects reflects clear thinking about how the world actually behaves.",
+      "fingerprint": "521348789da7780fa36f156e2bcd0642eb9b34de356a560c25373039185924a3",
+      "source": "ai",
+      "slot": 499542,
+      "at": "2026-12-27T06:00:28.506Z"
     }
   ],
   "used": [
@@ -6307,6 +6302,10 @@
     {
       "fingerprint": "e05e75c1dc4597158a3f37b0c736818ac0239ae9d8c1bef30693427b30b2240d",
       "at": "2026-12-27T05:00:49.074Z"
+    },
+    {
+      "fingerprint": "521348789da7780fa36f156e2bcd0642eb9b34de356a560c25373039185924a3",
+      "at": "2026-12-27T06:00:28.506Z"
     }
   ]
 }
