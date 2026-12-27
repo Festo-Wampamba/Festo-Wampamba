@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-27T15:00:27.178Z",
+  "updatedAt": "2026-12-27T16:00:34.057Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Resilience is not enduring endless strain; it is knowing when to pause so you can return with genuine energy.",
-    "fingerprint": "dbcf82688d0ae9df4e9b9e262c12b606353c8a84202e3b31216d914439306d58",
+    "text": "Every expert you admire once sat staring blankly at a screen, wondering how to begin.",
+    "fingerprint": "1a623065a130ada77e239062c3eab9199b27e484ce1aa35ebfc8ee3cb0ce2788",
     "source": "ai",
-    "slot": 499551,
-    "at": "2026-12-27T15:00:27.178Z"
+    "slot": 499552,
+    "at": "2026-12-27T16:00:34.057Z"
   },
   "pending": [
-    {
-      "text": "Every expert you admire once sat staring blankly at a screen, wondering how to begin.",
-      "fingerprint": "1a623065a130ada77e239062c3eab9199b27e484ce1aa35ebfc8ee3cb0ce2788",
-      "source": "ai"
-    },
     {
       "text": "Write the test before you think you need it; clear constraints reveal the path forward before clutter enters.",
       "fingerprint": "1ba89df4b77b592a5d1a3ed2a04d885d25748e1eb091c6fe1c632451cdf0610e",
@@ -1229,13 +1224,6 @@
   ],
   "recent": [
     {
-      "text": "Curiosity about why a legacy system was designed that way saves you from repeating historical missteps.",
-      "fingerprint": "f2061a725545a8a58e1396d3155c911e0712ed280791874cc19c35d1c90d6ce6",
-      "source": "ai",
-      "slot": 499384,
-      "at": "2026-12-20T16:00:26.918Z"
-    },
-    {
       "text": "Refactoring old assumptions creates space for simpler, more durable architectures to emerge.",
       "fingerprint": "fe1472b3c47ed61253efb147781307aef7c170ebc1507e0606fd05a88b8618a5",
       "source": "ai",
@@ -2403,6 +2391,13 @@
       "source": "ai",
       "slot": 499551,
       "at": "2026-12-27T15:00:27.178Z"
+    },
+    {
+      "text": "Every expert you admire once sat staring blankly at a screen, wondering how to begin.",
+      "fingerprint": "1a623065a130ada77e239062c3eab9199b27e484ce1aa35ebfc8ee3cb0ce2788",
+      "source": "ai",
+      "slot": 499552,
+      "at": "2026-12-27T16:00:34.057Z"
     }
   ],
   "used": [
@@ -6297,6 +6292,10 @@
     {
       "fingerprint": "dbcf82688d0ae9df4e9b9e262c12b606353c8a84202e3b31216d914439306d58",
       "at": "2026-12-27T15:00:27.178Z"
+    },
+    {
+      "fingerprint": "1a623065a130ada77e239062c3eab9199b27e484ce1aa35ebfc8ee3cb0ce2788",
+      "at": "2026-12-27T16:00:34.057Z"
     }
   ]
 }
