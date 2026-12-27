@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-27T16:00:34.057Z",
+  "updatedAt": "2026-12-27T17:00:26.608Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Every expert you admire once sat staring blankly at a screen, wondering how to begin.",
-    "fingerprint": "1a623065a130ada77e239062c3eab9199b27e484ce1aa35ebfc8ee3cb0ce2788",
+    "text": "Write the test before you think you need it; clear constraints reveal the path forward before clutter enters.",
+    "fingerprint": "1ba89df4b77b592a5d1a3ed2a04d885d25748e1eb091c6fe1c632451cdf0610e",
     "source": "ai",
-    "slot": 499552,
-    "at": "2026-12-27T16:00:34.057Z"
+    "slot": 499553,
+    "at": "2026-12-27T17:00:26.608Z"
   },
   "pending": [
-    {
-      "text": "Write the test before you think you need it; clear constraints reveal the path forward before clutter enters.",
-      "fingerprint": "1ba89df4b77b592a5d1a3ed2a04d885d25748e1eb091c6fe1c632451cdf0610e",
-      "source": "ai"
-    },
     {
       "text": "Set aside time to read source code; seeing how others solve puzzles broadens your vocabulary.",
       "fingerprint": "e79041692becf1fa4088c0c111d952c22a6f88eba0f8d76f877b4d1009698232",
@@ -1224,13 +1219,6 @@
   ],
   "recent": [
     {
-      "text": "Refactoring old assumptions creates space for simpler, more durable architectures to emerge.",
-      "fingerprint": "fe1472b3c47ed61253efb147781307aef7c170ebc1507e0606fd05a88b8618a5",
-      "source": "ai",
-      "slot": 499385,
-      "at": "2026-12-20T17:17:41.713Z"
-    },
-    {
       "text": "True confidence is knowing you can sit with an unfamiliar error and patiently work it out.",
       "fingerprint": "3199f8867fcfb47f1adba68c8806b578c5c1bd6eb111f47480fe27a6f11071a7",
       "source": "ai",
@@ -2398,6 +2386,13 @@
       "source": "ai",
       "slot": 499552,
       "at": "2026-12-27T16:00:34.057Z"
+    },
+    {
+      "text": "Write the test before you think you need it; clear constraints reveal the path forward before clutter enters.",
+      "fingerprint": "1ba89df4b77b592a5d1a3ed2a04d885d25748e1eb091c6fe1c632451cdf0610e",
+      "source": "ai",
+      "slot": 499553,
+      "at": "2026-12-27T17:00:26.608Z"
     }
   ],
   "used": [
@@ -6296,6 +6291,10 @@
     {
       "fingerprint": "1a623065a130ada77e239062c3eab9199b27e484ce1aa35ebfc8ee3cb0ce2788",
       "at": "2026-12-27T16:00:34.057Z"
+    },
+    {
+      "fingerprint": "1ba89df4b77b592a5d1a3ed2a04d885d25748e1eb091c6fe1c632451cdf0610e",
+      "at": "2026-12-27T17:00:26.608Z"
     }
   ]
 }
