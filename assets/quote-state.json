@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-27T09:00:41.685Z",
+  "updatedAt": "2026-12-27T10:00:31.203Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Leave a clear trail of breadcrumbs in your commit history so future teammates can follow your intent.",
-    "fingerprint": "d399f35c4b96b36585433741759fa89d1fd5c82313fccded843c6e2e2ec375dc",
+    "text": "Patience with your learning curve pays compounding dividends across every project you will touch in the future.",
+    "fingerprint": "89fd10dc5069f3c60a4fde339bb9d5a6e9db605a8124422796f4d78570e2f105",
     "source": "ai",
-    "slot": 499545,
-    "at": "2026-12-27T09:00:41.685Z"
+    "slot": 499546,
+    "at": "2026-12-27T10:00:31.203Z"
   },
   "pending": [
-    {
-      "text": "Patience with your learning curve pays compounding dividends across every project you will touch in the future.",
-      "fingerprint": "89fd10dc5069f3c60a4fde339bb9d5a6e9db605a8124422796f4d78570e2f105",
-      "source": "ai"
-    },
     {
       "text": "Small routines beat intense bursts because your nervous system actually trusts them over time.",
       "fingerprint": "750808285fc7d4fa7e8e046bb74a0e80f42054582027078cf754f4b85d8cc17d",
@@ -1259,13 +1254,6 @@
   ],
   "recent": [
     {
-      "text": "An afternoon spent understanding why an approach failed is just as valuable as one spent shipping features.",
-      "fingerprint": "6ab515da493b5f17830333627cdac6a657848785868f9eace94271f1a20563a8",
-      "source": "ai",
-      "slot": 499378,
-      "at": "2026-12-20T10:00:40.595Z"
-    },
-    {
       "text": "Celebrate how much faster you recover from mistakes now compared to when you first started writing code.",
       "fingerprint": "200cca33f5624814f99b542aac8674d3f1049f204c20d6853f356f1a71fc3d85",
       "source": "ai",
@@ -2433,6 +2421,13 @@
       "source": "ai",
       "slot": 499545,
       "at": "2026-12-27T09:00:41.685Z"
+    },
+    {
+      "text": "Patience with your learning curve pays compounding dividends across every project you will touch in the future.",
+      "fingerprint": "89fd10dc5069f3c60a4fde339bb9d5a6e9db605a8124422796f4d78570e2f105",
+      "source": "ai",
+      "slot": 499546,
+      "at": "2026-12-27T10:00:31.203Z"
     }
   ],
   "used": [
@@ -6303,6 +6298,10 @@
     {
       "fingerprint": "d399f35c4b96b36585433741759fa89d1fd5c82313fccded843c6e2e2ec375dc",
       "at": "2026-12-27T09:00:41.685Z"
+    },
+    {
+      "fingerprint": "89fd10dc5069f3c60a4fde339bb9d5a6e9db605a8124422796f4d78570e2f105",
+      "at": "2026-12-27T10:00:31.203Z"
     }
   ]
 }
