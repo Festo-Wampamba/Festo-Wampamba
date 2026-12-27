@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-27T21:00:29.440Z",
+  "updatedAt": "2026-12-27T22:00:33.178Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "When overwhelmed by a new framework, remind yourself that every complex tool is built on familiar principles.",
-    "fingerprint": "c5acef3c851c65aa6f671a171737bcb2c89a961b9172b073b3bf932e4ad7006c",
+    "text": "The courage to ask a basic question in a room full of senior peers often uncovers hidden alignment gaps.",
+    "fingerprint": "7eb508a30bcbec65d074ad0fb8932d2a095e3d7931534c3eff95c862b13bb1fb",
     "source": "ai",
-    "slot": 499557,
-    "at": "2026-12-27T21:00:29.440Z"
+    "slot": 499558,
+    "at": "2026-12-27T22:00:33.178Z"
   },
   "pending": [
-    {
-      "text": "The courage to ask a basic question in a room full of senior peers often uncovers hidden alignment gaps.",
-      "fingerprint": "7eb508a30bcbec65d074ad0fb8932d2a095e3d7931534c3eff95c862b13bb1fb",
-      "source": "ai"
-    },
     {
       "text": "Write down the exact steps that reproduced the bug before changing random lines of code in a panic.",
       "fingerprint": "0056e03ff9ec3035047af252a997d81a9a8212b408a78bb90fec2f9caeb16b47",
@@ -1199,13 +1194,6 @@
   ],
   "recent": [
     {
-      "text": "When communication breaks down, assume positive intent and seek shared language first.",
-      "fingerprint": "18c08f3e97ccc75448f4f3c13a9758a84bde03e71971a2efab28aee0b4810095",
-      "source": "ai",
-      "slot": 499390,
-      "at": "2026-12-20T22:00:33.329Z"
-    },
-    {
       "text": "Focus on craft over speed; velocity is a natural byproduct of clarity and careful practice.",
       "fingerprint": "a82688a0a6a79e5ee04ed76b607f70161d2f735a027ec775c2e9b8e81a7a8cf9",
       "source": "ai",
@@ -2373,6 +2361,13 @@
       "source": "ai",
       "slot": 499557,
       "at": "2026-12-27T21:00:29.440Z"
+    },
+    {
+      "text": "The courage to ask a basic question in a room full of senior peers often uncovers hidden alignment gaps.",
+      "fingerprint": "7eb508a30bcbec65d074ad0fb8932d2a095e3d7931534c3eff95c862b13bb1fb",
+      "source": "ai",
+      "slot": 499558,
+      "at": "2026-12-27T22:00:33.178Z"
     }
   ],
   "used": [
@@ -6291,6 +6286,10 @@
     {
       "fingerprint": "c5acef3c851c65aa6f671a171737bcb2c89a961b9172b073b3bf932e4ad7006c",
       "at": "2026-12-27T21:00:29.440Z"
+    },
+    {
+      "fingerprint": "7eb508a30bcbec65d074ad0fb8932d2a095e3d7931534c3eff95c862b13bb1fb",
+      "at": "2026-12-27T22:00:33.178Z"
     }
   ]
 }
