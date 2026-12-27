@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-27T19:00:32.598Z",
+  "updatedAt": "2026-12-27T20:00:51.646Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Listen closely when junior colleagues struggle; their confusion often reveals hidden design flaws.",
-    "fingerprint": "ef565a02af65b4021c05498771ebaf9d640d310c7826b3014751dc3a42775d0e",
+    "text": "Build small disposable prototypes to test risky ideas before committing your pride to the architecture.",
+    "fingerprint": "f881cd94536568e2f61009ee15af41d00607ca755eb8268cbdd02cc0ee4b2a81",
     "source": "ai",
-    "slot": 499555,
-    "at": "2026-12-27T19:00:32.598Z"
+    "slot": 499556,
+    "at": "2026-12-27T20:00:51.646Z"
   },
   "pending": [
-    {
-      "text": "Build small disposable prototypes to test risky ideas before committing your pride to the architecture.",
-      "fingerprint": "f881cd94536568e2f61009ee15af41d00607ca755eb8268cbdd02cc0ee4b2a81",
-      "source": "ai"
-    },
     {
       "text": "When overwhelmed by a new framework, remind yourself that every complex tool is built on familiar principles.",
       "fingerprint": "c5acef3c851c65aa6f671a171737bcb2c89a961b9172b073b3bf932e4ad7006c",
@@ -1209,13 +1204,6 @@
   ],
   "recent": [
     {
-      "text": "Remember that today is just one deployment in a lifelong journey of building things that matter.",
-      "fingerprint": "85feed2c352475d8778ae46fb7bf7f25579e1b55e0fa7e0651bbfe273c796a77",
-      "source": "ai",
-      "slot": 499388,
-      "at": "2026-12-20T20:00:31.399Z"
-    },
-    {
       "text": "Steady emotional recovery after a stressful deployment is what keeps a long engineering career viable.",
       "fingerprint": "77d65e8c6ff6fbaed4fc647509f636658484b9e613e3a2f619ff3370017d071a",
       "source": "ai",
@@ -2383,6 +2371,13 @@
       "source": "ai",
       "slot": 499555,
       "at": "2026-12-27T19:00:32.598Z"
+    },
+    {
+      "text": "Build small disposable prototypes to test risky ideas before committing your pride to the architecture.",
+      "fingerprint": "f881cd94536568e2f61009ee15af41d00607ca755eb8268cbdd02cc0ee4b2a81",
+      "source": "ai",
+      "slot": 499556,
+      "at": "2026-12-27T20:00:51.646Z"
     }
   ],
   "used": [
@@ -6293,6 +6288,10 @@
     {
       "fingerprint": "ef565a02af65b4021c05498771ebaf9d640d310c7826b3014751dc3a42775d0e",
       "at": "2026-12-27T19:00:32.598Z"
+    },
+    {
+      "fingerprint": "f881cd94536568e2f61009ee15af41d00607ca755eb8268cbdd02cc0ee4b2a81",
+      "at": "2026-12-27T20:00:51.646Z"
     }
   ]
 }
