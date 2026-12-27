@@ -5,11 +5,11 @@
 <!-- QUOTE:START -->
 <div align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499556&amp;layout=compact" />
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=light&amp;style=quiet&amp;v=499556&amp;layout=compact" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499556" />
-    <source media="(prefers-color-scheme: light)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=light&amp;style=quiet&amp;v=499556" />
-    <img src="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499556" alt="Build small disposable prototypes to test risky ideas before committing your pride to the architecture." width="100%" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499557&amp;layout=compact" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=light&amp;style=quiet&amp;v=499557&amp;layout=compact" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499557" />
+    <source media="(prefers-color-scheme: light)" srcset="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=light&amp;style=quiet&amp;v=499557" />
+    <img src="https://festo-contribution-journal.vercel.app/api/quote?format=svg&amp;theme=dark&amp;style=quiet&amp;v=499557" alt="When overwhelmed by a new framework, remind yourself that every complex tool is built on familiar principles." width="100%" />
   </picture>
   <p><a href="https://festo-contribution-journal.vercel.app/quotes/">Explore more inspiration ↗</a></p>
 </div>
@@ -158,7 +158,7 @@
 ---
 
 <!-- CALENDAR-HEADING:START -->
-## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/calendar-icon-dark.svg?v=2026-12-27" /><source media="(prefers-color-scheme: light)" srcset="./assets/calendar-icon-light.svg?v=2026-12-27" /><img src="./assets/calendar-icon-dark.svg?v=2026-12-27" alt="Calendar showing Dec 27" width="32" height="32" /></picture> Contribution Calendar
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/calendar-icon-dark.svg?v=2026-12-28" /><source media="(prefers-color-scheme: light)" srcset="./assets/calendar-icon-light.svg?v=2026-12-28" /><img src="./assets/calendar-icon-dark.svg?v=2026-12-28" alt="Calendar showing Dec 28" width="32" height="32" /></picture> Contribution Calendar
 <!-- CALENDAR-HEADING:END -->
 
 <div align="center">

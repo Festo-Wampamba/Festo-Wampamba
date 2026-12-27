@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-27T20:00:51.646Z",
+  "updatedAt": "2026-12-27T21:00:29.440Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Build small disposable prototypes to test risky ideas before committing your pride to the architecture.",
-    "fingerprint": "f881cd94536568e2f61009ee15af41d00607ca755eb8268cbdd02cc0ee4b2a81",
+    "text": "When overwhelmed by a new framework, remind yourself that every complex tool is built on familiar principles.",
+    "fingerprint": "c5acef3c851c65aa6f671a171737bcb2c89a961b9172b073b3bf932e4ad7006c",
     "source": "ai",
-    "slot": 499556,
-    "at": "2026-12-27T20:00:51.646Z"
+    "slot": 499557,
+    "at": "2026-12-27T21:00:29.440Z"
   },
   "pending": [
-    {
-      "text": "When overwhelmed by a new framework, remind yourself that every complex tool is built on familiar principles.",
-      "fingerprint": "c5acef3c851c65aa6f671a171737bcb2c89a961b9172b073b3bf932e4ad7006c",
-      "source": "ai"
-    },
     {
       "text": "The courage to ask a basic question in a room full of senior peers often uncovers hidden alignment gaps.",
       "fingerprint": "7eb508a30bcbec65d074ad0fb8932d2a095e3d7931534c3eff95c862b13bb1fb",
@@ -1204,13 +1199,6 @@
   ],
   "recent": [
     {
-      "text": "Steady emotional recovery after a stressful deployment is what keeps a long engineering career viable.",
-      "fingerprint": "77d65e8c6ff6fbaed4fc647509f636658484b9e613e3a2f619ff3370017d071a",
-      "source": "ai",
-      "slot": 499389,
-      "at": "2026-12-20T21:00:36.364Z"
-    },
-    {
       "text": "When communication breaks down, assume positive intent and seek shared language first.",
       "fingerprint": "18c08f3e97ccc75448f4f3c13a9758a84bde03e71971a2efab28aee0b4810095",
       "source": "ai",
@@ -2378,6 +2366,13 @@
       "source": "ai",
       "slot": 499556,
       "at": "2026-12-27T20:00:51.646Z"
+    },
+    {
+      "text": "When overwhelmed by a new framework, remind yourself that every complex tool is built on familiar principles.",
+      "fingerprint": "c5acef3c851c65aa6f671a171737bcb2c89a961b9172b073b3bf932e4ad7006c",
+      "source": "ai",
+      "slot": 499557,
+      "at": "2026-12-27T21:00:29.440Z"
     }
   ],
   "used": [
@@ -6292,6 +6287,10 @@
     {
       "fingerprint": "f881cd94536568e2f61009ee15af41d00607ca755eb8268cbdd02cc0ee4b2a81",
       "at": "2026-12-27T20:00:51.646Z"
+    },
+    {
+      "fingerprint": "c5acef3c851c65aa6f671a171737bcb2c89a961b9172b073b3bf932e4ad7006c",
+      "at": "2026-12-27T21:00:29.440Z"
     }
   ]
 }
