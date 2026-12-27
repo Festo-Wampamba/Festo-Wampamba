@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-27T07:00:29.072Z",
+  "updatedAt": "2026-12-27T08:00:29.995Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "True technical confidence comes from surviving confusion enough times to know clarity always follows eventually.",
-    "fingerprint": "22bfe8d5a3dcf7ee77b1dc596ed90ecc6eb6e870da19770d0422756b87997270",
+    "text": "Curiosity thrives when you stop worrying about looking smart and start asking basic questions.",
+    "fingerprint": "79c8a38eb3dc6dbdac25a6439a2f0ed77450faea285fc02246c3e6042a03cbb6",
     "source": "ai",
-    "slot": 499543,
-    "at": "2026-12-27T07:00:29.072Z"
+    "slot": 499544,
+    "at": "2026-12-27T08:00:29.995Z"
   },
   "pending": [
-    {
-      "text": "Curiosity thrives when you stop worrying about looking smart and start asking basic questions.",
-      "fingerprint": "79c8a38eb3dc6dbdac25a6439a2f0ed77450faea285fc02246c3e6042a03cbb6",
-      "source": "ai"
-    },
     {
       "text": "Leave a clear trail of breadcrumbs in your commit history so future teammates can follow your intent.",
       "fingerprint": "d399f35c4b96b36585433741759fa89d1fd5c82313fccded843c6e2e2ec375dc",
@@ -1269,13 +1264,6 @@
   ],
   "recent": [
     {
-      "text": "A small refactor completed with care builds momentum that carries through the rest of your daily workload.",
-      "fingerprint": "38ca6fb25eb1f5bb49164c163f7f12aeeac3437da1b86f76bb2efa8fedb0f4c5",
-      "source": "ai",
-      "slot": 499376,
-      "at": "2026-12-20T08:00:41.485Z"
-    },
-    {
       "text": "A prototype in hand teaches you more about the real requirements than a dozen speculative meetings.",
       "fingerprint": "fbbb93725e743d59556d745075d6c1df15e74f4f8f7ed94b45fc79dcaa784df5",
       "source": "ai",
@@ -2443,6 +2431,13 @@
       "source": "ai",
       "slot": 499543,
       "at": "2026-12-27T07:00:29.072Z"
+    },
+    {
+      "text": "Curiosity thrives when you stop worrying about looking smart and start asking basic questions.",
+      "fingerprint": "79c8a38eb3dc6dbdac25a6439a2f0ed77450faea285fc02246c3e6042a03cbb6",
+      "source": "ai",
+      "slot": 499544,
+      "at": "2026-12-27T08:00:29.995Z"
     }
   ],
   "used": [
@@ -6305,6 +6300,10 @@
     {
       "fingerprint": "22bfe8d5a3dcf7ee77b1dc596ed90ecc6eb6e870da19770d0422756b87997270",
       "at": "2026-12-27T07:00:29.072Z"
+    },
+    {
+      "fingerprint": "79c8a38eb3dc6dbdac25a6439a2f0ed77450faea285fc02246c3e6042a03cbb6",
+      "at": "2026-12-27T08:00:29.995Z"
     }
   ]
 }
