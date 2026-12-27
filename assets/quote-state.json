@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-26T23:00:27.796Z",
+  "updatedAt": "2026-12-27T00:00:26.494Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Step away from the screen when frustration peaks; insight rarely visits an agitated nervous system.",
-    "fingerprint": "822062674a0e486f4677014443d8d3d561b3e993418762f1e7b064dc902f0564",
+    "text": "Steady momentum feels quiet and unglamorous, yet it outlasts every temporary wave of hype.",
+    "fingerprint": "5e1a639c2c4aa603dd2b4963a6a3dc9f2a19971ceea2ee0d45a2e86e163cbc59",
     "source": "ai",
-    "slot": 499535,
-    "at": "2026-12-26T23:00:27.796Z"
+    "slot": 499536,
+    "at": "2026-12-27T00:00:26.494Z"
   },
   "pending": [
-    {
-      "text": "Steady momentum feels quiet and unglamorous, yet it outlasts every temporary wave of hype.",
-      "fingerprint": "5e1a639c2c4aa603dd2b4963a6a3dc9f2a19971ceea2ee0d45a2e86e163cbc59",
-      "source": "ai"
-    },
     {
       "text": "Mistakes made in good faith are data points that narrow the search space for the right design.",
       "fingerprint": "3311da97c612d1df5d37a43573734c525a533465a02540e291fce4d1aad27d6f",
@@ -1309,13 +1304,6 @@
   ],
   "recent": [
     {
-      "text": "Building one durable habit creates a sturdier foundation than relying on unpredictable bursts of inspiration.",
-      "fingerprint": "ca574c9f238771fe338cb79cf3d9c5ab101e006e95322a05db3084d0a94825e8",
-      "source": "ai",
-      "slot": 499368,
-      "at": "2026-12-20T00:00:27.008Z"
-    },
-    {
       "text": "When a problem feels impossibly complex, isolate the smallest working slice and build outward from there.",
       "fingerprint": "ff770f9657bc9578c49cd517b8f0d73eb6e110a857044e7f1637cf071bc1d5df",
       "source": "ai",
@@ -2483,6 +2471,13 @@
       "source": "ai",
       "slot": 499535,
       "at": "2026-12-26T23:00:27.796Z"
+    },
+    {
+      "text": "Steady momentum feels quiet and unglamorous, yet it outlasts every temporary wave of hype.",
+      "fingerprint": "5e1a639c2c4aa603dd2b4963a6a3dc9f2a19971ceea2ee0d45a2e86e163cbc59",
+      "source": "ai",
+      "slot": 499536,
+      "at": "2026-12-27T00:00:26.494Z"
     }
   ],
   "used": [
@@ -6313,6 +6308,10 @@
     {
       "fingerprint": "822062674a0e486f4677014443d8d3d561b3e993418762f1e7b064dc902f0564",
       "at": "2026-12-26T23:00:27.796Z"
+    },
+    {
+      "fingerprint": "5e1a639c2c4aa603dd2b4963a6a3dc9f2a19971ceea2ee0d45a2e86e163cbc59",
+      "at": "2026-12-27T00:00:26.494Z"
     }
   ]
 }
