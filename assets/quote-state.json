@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-27T08:00:29.995Z",
+  "updatedAt": "2026-12-27T09:00:41.685Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Curiosity thrives when you stop worrying about looking smart and start asking basic questions.",
-    "fingerprint": "79c8a38eb3dc6dbdac25a6439a2f0ed77450faea285fc02246c3e6042a03cbb6",
+    "text": "Leave a clear trail of breadcrumbs in your commit history so future teammates can follow your intent.",
+    "fingerprint": "d399f35c4b96b36585433741759fa89d1fd5c82313fccded843c6e2e2ec375dc",
     "source": "ai",
-    "slot": 499544,
-    "at": "2026-12-27T08:00:29.995Z"
+    "slot": 499545,
+    "at": "2026-12-27T09:00:41.685Z"
   },
   "pending": [
-    {
-      "text": "Leave a clear trail of breadcrumbs in your commit history so future teammates can follow your intent.",
-      "fingerprint": "d399f35c4b96b36585433741759fa89d1fd5c82313fccded843c6e2e2ec375dc",
-      "source": "ai"
-    },
     {
       "text": "Patience with your learning curve pays compounding dividends across every project you will touch in the future.",
       "fingerprint": "89fd10dc5069f3c60a4fde339bb9d5a6e9db605a8124422796f4d78570e2f105",
@@ -1264,13 +1259,6 @@
   ],
   "recent": [
     {
-      "text": "A prototype in hand teaches you more about the real requirements than a dozen speculative meetings.",
-      "fingerprint": "fbbb93725e743d59556d745075d6c1df15e74f4f8f7ed94b45fc79dcaa784df5",
-      "source": "ai",
-      "slot": 499377,
-      "at": "2026-12-20T09:00:33.431Z"
-    },
-    {
       "text": "An afternoon spent understanding why an approach failed is just as valuable as one spent shipping features.",
       "fingerprint": "6ab515da493b5f17830333627cdac6a657848785868f9eace94271f1a20563a8",
       "source": "ai",
@@ -2438,6 +2426,13 @@
       "source": "ai",
       "slot": 499544,
       "at": "2026-12-27T08:00:29.995Z"
+    },
+    {
+      "text": "Leave a clear trail of breadcrumbs in your commit history so future teammates can follow your intent.",
+      "fingerprint": "d399f35c4b96b36585433741759fa89d1fd5c82313fccded843c6e2e2ec375dc",
+      "source": "ai",
+      "slot": 499545,
+      "at": "2026-12-27T09:00:41.685Z"
     }
   ],
   "used": [
@@ -6304,6 +6299,10 @@
     {
       "fingerprint": "79c8a38eb3dc6dbdac25a6439a2f0ed77450faea285fc02246c3e6042a03cbb6",
       "at": "2026-12-27T08:00:29.995Z"
+    },
+    {
+      "fingerprint": "d399f35c4b96b36585433741759fa89d1fd5c82313fccded843c6e2e2ec375dc",
+      "at": "2026-12-27T09:00:41.685Z"
     }
   ]
 }
