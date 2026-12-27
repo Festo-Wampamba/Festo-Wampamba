@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-27T22:00:33.178Z",
+  "updatedAt": "2026-12-27T23:00:25.370Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "The courage to ask a basic question in a room full of senior peers often uncovers hidden alignment gaps.",
-    "fingerprint": "7eb508a30bcbec65d074ad0fb8932d2a095e3d7931534c3eff95c862b13bb1fb",
+    "text": "Write down the exact steps that reproduced the bug before changing random lines of code in a panic.",
+    "fingerprint": "0056e03ff9ec3035047af252a997d81a9a8212b408a78bb90fec2f9caeb16b47",
     "source": "ai",
-    "slot": 499558,
-    "at": "2026-12-27T22:00:33.178Z"
+    "slot": 499559,
+    "at": "2026-12-27T23:00:25.370Z"
   },
   "pending": [
-    {
-      "text": "Write down the exact steps that reproduced the bug before changing random lines of code in a panic.",
-      "fingerprint": "0056e03ff9ec3035047af252a997d81a9a8212b408a78bb90fec2f9caeb16b47",
-      "source": "ai"
-    },
     {
       "text": "Good software architecture leaves room for real humans to make mistakes without taking down the cluster.",
       "fingerprint": "a8edb4976fc778d9ba707284e30e1ad96e33b96782737c978f40a1f6d9d34f90",
@@ -1194,13 +1189,6 @@
   ],
   "recent": [
     {
-      "text": "Focus on craft over speed; velocity is a natural byproduct of clarity and careful practice.",
-      "fingerprint": "a82688a0a6a79e5ee04ed76b607f70161d2f735a027ec775c2e9b8e81a7a8cf9",
-      "source": "ai",
-      "slot": 499391,
-      "at": "2026-12-20T23:00:38.403Z"
-    },
-    {
       "text": "Break intimidating tasks into units so modest that beginning them requires almost no emotional friction.",
       "fingerprint": "cd70c0d16ad01974060415271c5fece11650e63cd4234cac83579eb2051db4e3",
       "source": "ai",
@@ -2368,6 +2356,13 @@
       "source": "ai",
       "slot": 499558,
       "at": "2026-12-27T22:00:33.178Z"
+    },
+    {
+      "text": "Write down the exact steps that reproduced the bug before changing random lines of code in a panic.",
+      "fingerprint": "0056e03ff9ec3035047af252a997d81a9a8212b408a78bb90fec2f9caeb16b47",
+      "source": "ai",
+      "slot": 499559,
+      "at": "2026-12-27T23:00:25.370Z"
     }
   ],
   "used": [
@@ -6290,6 +6285,10 @@
     {
       "fingerprint": "7eb508a30bcbec65d074ad0fb8932d2a095e3d7931534c3eff95c862b13bb1fb",
       "at": "2026-12-27T22:00:33.178Z"
+    },
+    {
+      "fingerprint": "0056e03ff9ec3035047af252a997d81a9a8212b408a78bb90fec2f9caeb16b47",
+      "at": "2026-12-27T23:00:25.370Z"
     }
   ]
 }
