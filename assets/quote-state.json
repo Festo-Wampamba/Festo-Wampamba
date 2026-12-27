@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-27T00:00:26.494Z",
+  "updatedAt": "2026-12-27T01:00:26.946Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Steady momentum feels quiet and unglamorous, yet it outlasts every temporary wave of hype.",
-    "fingerprint": "5e1a639c2c4aa603dd2b4963a6a3dc9f2a19971ceea2ee0d45a2e86e163cbc59",
+    "text": "Mistakes made in good faith are data points that narrow the search space for the right design.",
+    "fingerprint": "3311da97c612d1df5d37a43573734c525a533465a02540e291fce4d1aad27d6f",
     "source": "ai",
-    "slot": 499536,
-    "at": "2026-12-27T00:00:26.494Z"
+    "slot": 499537,
+    "at": "2026-12-27T01:00:26.946Z"
   },
   "pending": [
-    {
-      "text": "Mistakes made in good faith are data points that narrow the search space for the right design.",
-      "fingerprint": "3311da97c612d1df5d37a43573734c525a533465a02540e291fce4d1aad27d6f",
-      "source": "ai"
-    },
     {
       "text": "Track what actually worked this week rather than cataloging every tiny thing left undone.",
       "fingerprint": "6563dab08b5719e1964104267e1d3778d45a08ec264d008dada7c4a491a1bd89",
@@ -1304,13 +1299,6 @@
   ],
   "recent": [
     {
-      "text": "When a problem feels impossibly complex, isolate the smallest working slice and build outward from there.",
-      "fingerprint": "ff770f9657bc9578c49cd517b8f0d73eb6e110a857044e7f1637cf071bc1d5df",
-      "source": "ai",
-      "slot": 499369,
-      "at": "2026-12-20T01:00:33.271Z"
-    },
-    {
       "text": "A clear workspace signals to your brain that it is safe to settle in and do meaningful work.",
       "fingerprint": "e3d54a55fd81adefe3584989fc9c565d52a46490aa797de4a55b4de4daf17998",
       "source": "ai",
@@ -2478,6 +2466,13 @@
       "source": "ai",
       "slot": 499536,
       "at": "2026-12-27T00:00:26.494Z"
+    },
+    {
+      "text": "Mistakes made in good faith are data points that narrow the search space for the right design.",
+      "fingerprint": "3311da97c612d1df5d37a43573734c525a533465a02540e291fce4d1aad27d6f",
+      "source": "ai",
+      "slot": 499537,
+      "at": "2026-12-27T01:00:26.946Z"
     }
   ],
   "used": [
@@ -6312,6 +6307,10 @@
     {
       "fingerprint": "5e1a639c2c4aa603dd2b4963a6a3dc9f2a19971ceea2ee0d45a2e86e163cbc59",
       "at": "2026-12-27T00:00:26.494Z"
+    },
+    {
+      "fingerprint": "3311da97c612d1df5d37a43573734c525a533465a02540e291fce4d1aad27d6f",
+      "at": "2026-12-27T01:00:26.946Z"
     }
   ]
 }
