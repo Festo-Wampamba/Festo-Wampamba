@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-28T05:00:37.541Z",
+  "updatedAt": "2026-12-28T06:00:41.077Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Build software that respects the attention span and cognitive limits of the next maintainer in line.",
-    "fingerprint": "de838644a241abaf611a3cab9f554d2de5ee0366f034d088523d61c6e3444094",
+    "text": "You do not need to rebuild everything from scratch to make meaningful headway on an old project.",
+    "fingerprint": "4421301e9f38c6081183abf554d0b3208db90a761b552fc02e62c34ede5b2480",
     "source": "ai",
-    "slot": 499565,
-    "at": "2026-12-28T05:00:37.541Z"
+    "slot": 499566,
+    "at": "2026-12-28T06:00:41.077Z"
   },
   "pending": [
-    {
-      "text": "You do not need to rebuild everything from scratch to make meaningful headway on an old project.",
-      "fingerprint": "4421301e9f38c6081183abf554d0b3208db90a761b552fc02e62c34ede5b2480",
-      "source": "ai"
-    },
     {
       "text": "When facing unfamiliar code, read it with gratitude for the person who kept things running.",
       "fingerprint": "fd6ae16f9b6a5162c4d3596fcf8b6c1b191db0406129a13ee935cab4b26547be",
@@ -1158,13 +1153,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Learning to say no to unnecessary complexity is what separates sustainable architectures from fragile ones.",
-      "fingerprint": "4a7df801fe64bf53f20117d33288486628d25d3d06d723a863bd30de4b73807b",
-      "source": "ai",
-      "slot": 499398,
-      "at": "2026-12-21T06:00:29.813Z"
-    },
     {
       "text": "A disciplined engineer is simply someone who learned to respect constraints instead of fighting them.",
       "fingerprint": "95fa64c2bcd895c8cf5ce242cc2b07b44c02491014a33ae0a93c62b469444d8e",
@@ -2333,6 +2321,13 @@
       "source": "ai",
       "slot": 499565,
       "at": "2026-12-28T05:00:37.541Z"
+    },
+    {
+      "text": "You do not need to rebuild everything from scratch to make meaningful headway on an old project.",
+      "fingerprint": "4421301e9f38c6081183abf554d0b3208db90a761b552fc02e62c34ede5b2480",
+      "source": "ai",
+      "slot": 499566,
+      "at": "2026-12-28T06:00:41.077Z"
     }
   ],
   "used": [
@@ -6283,6 +6278,10 @@
     {
       "fingerprint": "de838644a241abaf611a3cab9f554d2de5ee0366f034d088523d61c6e3444094",
       "at": "2026-12-28T05:00:37.541Z"
+    },
+    {
+      "fingerprint": "4421301e9f38c6081183abf554d0b3208db90a761b552fc02e62c34ede5b2480",
+      "at": "2026-12-28T06:00:41.077Z"
     }
   ]
 }
