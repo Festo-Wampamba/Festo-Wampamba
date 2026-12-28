@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-28T00:00:32.502Z",
+  "updatedAt": "2026-12-28T01:00:39.702Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Good software architecture leaves room for real humans to make mistakes without taking down the cluster.",
-    "fingerprint": "a8edb4976fc778d9ba707284e30e1ad96e33b96782737c978f40a1f6d9d34f90",
+    "text": "Treat code reviews as collaborative editing rather than a defense of your personal intelligence.",
+    "fingerprint": "34a54298b72bf72a04018c3f9ebf3dca13496eb2eb58321642fc34d13bf3c16a",
     "source": "ai",
-    "slot": 499560,
-    "at": "2026-12-28T00:00:32.502Z"
+    "slot": 499561,
+    "at": "2026-12-28T01:00:39.702Z"
   },
   "pending": [
-    {
-      "text": "Treat code reviews as collaborative editing rather than a defense of your personal intelligence.",
-      "fingerprint": "34a54298b72bf72a04018c3f9ebf3dca13496eb2eb58321642fc34d13bf3c16a",
-      "source": "ai"
-    },
     {
       "text": "Do not let fear of making mistakes turn into the far worse habit of never shipping at all.",
       "fingerprint": "2aaae87b3c6b7051b819ffa3a48abe7383f53ec025c9946b010f0a5121148530",
@@ -1184,13 +1179,6 @@
   ],
   "recent": [
     {
-      "text": "Balance ambition with daily maintenance; strong foundations let you build much higher.",
-      "fingerprint": "640c904110aa5cb750374a690badb25a60a1828c49c927b5eab1065841023c5a",
-      "source": "ai",
-      "slot": 499393,
-      "at": "2026-12-21T01:00:29.911Z"
-    },
-    {
       "text": "A healthy boundary around your evening keeps tomorrow morning fresh and ready for creation.",
       "fingerprint": "d542e6b372d6f409a9051e6e8a479d7a6fae3c19d303f75e60e11971eaa66477",
       "source": "ai",
@@ -2358,6 +2346,13 @@
       "source": "ai",
       "slot": 499560,
       "at": "2026-12-28T00:00:32.502Z"
+    },
+    {
+      "text": "Treat code reviews as collaborative editing rather than a defense of your personal intelligence.",
+      "fingerprint": "34a54298b72bf72a04018c3f9ebf3dca13496eb2eb58321642fc34d13bf3c16a",
+      "source": "ai",
+      "slot": 499561,
+      "at": "2026-12-28T01:00:39.702Z"
     }
   ],
   "used": [
@@ -6288,6 +6283,10 @@
     {
       "fingerprint": "a8edb4976fc778d9ba707284e30e1ad96e33b96782737c978f40a1f6d9d34f90",
       "at": "2026-12-28T00:00:32.502Z"
+    },
+    {
+      "fingerprint": "34a54298b72bf72a04018c3f9ebf3dca13496eb2eb58321642fc34d13bf3c16a",
+      "at": "2026-12-28T01:00:39.702Z"
     }
   ]
 }
