@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-28T11:00:33.719Z",
+  "updatedAt": "2026-12-28T12:00:31.471Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "An imperfect prototype running locally provides infinitely more feedback than a pristine mental model.",
-    "fingerprint": "76cf6975e161170f9c5fa606fc9e20e0cc32005eabf11e777c972c19e84924e3",
+    "text": "Protect your evenings so your subconscious has quiet time to sort through tricky engineering puzzles.",
+    "fingerprint": "cfe5f94fbf139aaf9e6bfae07acdc2ae33a4041e238b6bd51a92424cf2e1a0fa",
     "source": "ai",
-    "slot": 499571,
-    "at": "2026-12-28T11:00:33.719Z"
+    "slot": 499572,
+    "at": "2026-12-28T12:00:31.471Z"
   },
   "pending": [
-    {
-      "text": "Protect your evenings so your subconscious has quiet time to sort through tricky engineering puzzles.",
-      "fingerprint": "cfe5f94fbf139aaf9e6bfae07acdc2ae33a4041e238b6bd51a92424cf2e1a0fa",
-      "source": "ai"
-    },
     {
       "text": "Teaching a beginner how an algorithm works reveals all the tiny assumptions you forgot you held.",
       "fingerprint": "e900467d5027193d5b3f0db7b66246da4acc1fe84c238b5767fc366addfa0c85",
@@ -1128,13 +1123,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Protecting your evenings from work messages ensures you return with fresh insight and emotional resilience.",
-      "fingerprint": "849d317320c7743c601acd599995f47a029677092a43d7ea201770eb497433a4",
-      "source": "ai",
-      "slot": 499404,
-      "at": "2026-12-21T12:00:27.800Z"
-    },
     {
       "text": "Learning deeply requires you to sit with confusion longer than feels emotionally comfortable.",
       "fingerprint": "f5d33138197b25796f2d1afd8dc6399c75f3997287388fb6f34b1d457c119ee0",
@@ -2303,6 +2291,13 @@
       "source": "ai",
       "slot": 499571,
       "at": "2026-12-28T11:00:33.719Z"
+    },
+    {
+      "text": "Protect your evenings so your subconscious has quiet time to sort through tricky engineering puzzles.",
+      "fingerprint": "cfe5f94fbf139aaf9e6bfae07acdc2ae33a4041e238b6bd51a92424cf2e1a0fa",
+      "source": "ai",
+      "slot": 499572,
+      "at": "2026-12-28T12:00:31.471Z"
     }
   ],
   "used": [
@@ -6277,6 +6272,10 @@
     {
       "fingerprint": "76cf6975e161170f9c5fa606fc9e20e0cc32005eabf11e777c972c19e84924e3",
       "at": "2026-12-28T11:00:33.719Z"
+    },
+    {
+      "fingerprint": "cfe5f94fbf139aaf9e6bfae07acdc2ae33a4041e238b6bd51a92424cf2e1a0fa",
+      "at": "2026-12-28T12:00:31.471Z"
     }
   ]
 }
