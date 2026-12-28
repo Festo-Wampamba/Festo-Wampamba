@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-28T08:00:27.869Z",
+  "updatedAt": "2026-12-28T09:00:48.571Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "A messy first draft of a design doc is the only path toward the clarity your team needs to ship.",
-    "fingerprint": "42098569682cebd75d630894e1eca706f322273cdf4ddcf9e9107e363f1bfb47",
+    "text": "Do not mistake motion for progress; sometimes the most productive choice is closing the laptop.",
+    "fingerprint": "ee56f6b18492ef4e06e56b36667b3b84e39f8d3d62f9526e33bf605146562150",
     "source": "ai",
-    "slot": 499568,
-    "at": "2026-12-28T08:00:27.869Z"
+    "slot": 499569,
+    "at": "2026-12-28T09:00:48.571Z"
   },
   "pending": [
-    {
-      "text": "Do not mistake motion for progress; sometimes the most productive choice is closing the laptop.",
-      "fingerprint": "ee56f6b18492ef4e06e56b36667b3b84e39f8d3d62f9526e33bf605146562150",
-      "source": "ai"
-    },
     {
       "text": "Taking ten deep breaths before responding to critical pull request feedback preserves collaboration.",
       "fingerprint": "a0acaba7a3958086f6ead8739bc47d8eb9ff5d9cd193f22487ba9e8147b442a1",
@@ -1143,13 +1138,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Direct feedback stings for a moment, but running the wrong direction for months costs far more energy.",
-      "fingerprint": "4b7a276617fd9c3b804f19f28a54a85362df70edf812f26f96be82d266c3f371",
-      "source": "ai",
-      "slot": 499401,
-      "at": "2026-12-21T09:00:28.534Z"
-    },
     {
       "text": "Curiosity transforms an intimidating error log from a roadblock into an interesting puzzle waiting to be unraveled.",
       "fingerprint": "2d0012d003d85ee9ceec307b2ceb4bd2388298ef73c1b9896aa792208ef0261d",
@@ -2318,6 +2306,13 @@
       "source": "ai",
       "slot": 499568,
       "at": "2026-12-28T08:00:27.869Z"
+    },
+    {
+      "text": "Do not mistake motion for progress; sometimes the most productive choice is closing the laptop.",
+      "fingerprint": "ee56f6b18492ef4e06e56b36667b3b84e39f8d3d62f9526e33bf605146562150",
+      "source": "ai",
+      "slot": 499569,
+      "at": "2026-12-28T09:00:48.571Z"
     }
   ],
   "used": [
@@ -6280,6 +6275,10 @@
     {
       "fingerprint": "42098569682cebd75d630894e1eca706f322273cdf4ddcf9e9107e363f1bfb47",
       "at": "2026-12-28T08:00:27.869Z"
+    },
+    {
+      "fingerprint": "ee56f6b18492ef4e06e56b36667b3b84e39f8d3d62f9526e33bf605146562150",
+      "at": "2026-12-28T09:00:48.571Z"
     }
   ]
 }
