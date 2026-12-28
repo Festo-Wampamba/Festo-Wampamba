@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-28T07:00:35.457Z",
+  "updatedAt": "2026-12-28T08:00:27.869Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "When facing unfamiliar code, read it with gratitude for the person who kept things running.",
-    "fingerprint": "fd6ae16f9b6a5162c4d3596fcf8b6c1b191db0406129a13ee935cab4b26547be",
+    "text": "A messy first draft of a design doc is the only path toward the clarity your team needs to ship.",
+    "fingerprint": "42098569682cebd75d630894e1eca706f322273cdf4ddcf9e9107e363f1bfb47",
     "source": "ai",
-    "slot": 499567,
-    "at": "2026-12-28T07:00:35.457Z"
+    "slot": 499568,
+    "at": "2026-12-28T08:00:27.869Z"
   },
   "pending": [
-    {
-      "text": "A messy first draft of a design doc is the only path toward the clarity your team needs to ship.",
-      "fingerprint": "42098569682cebd75d630894e1eca706f322273cdf4ddcf9e9107e363f1bfb47",
-      "source": "ai"
-    },
     {
       "text": "Do not mistake motion for progress; sometimes the most productive choice is closing the laptop.",
       "fingerprint": "ee56f6b18492ef4e06e56b36667b3b84e39f8d3d62f9526e33bf605146562150",
@@ -1148,13 +1143,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Sharing your early struggles helps newer engineers realize that confusion is an ordinary part of the craft.",
-      "fingerprint": "7accf06ecfc96165c8ab7040fa7bcf7f7a05b44fb3fd406335271fe782a1a24a",
-      "source": "ai",
-      "slot": 499400,
-      "at": "2026-12-21T08:00:34.836Z"
-    },
     {
       "text": "Direct feedback stings for a moment, but running the wrong direction for months costs far more energy.",
       "fingerprint": "4b7a276617fd9c3b804f19f28a54a85362df70edf812f26f96be82d266c3f371",
@@ -2323,6 +2311,13 @@
       "source": "ai",
       "slot": 499567,
       "at": "2026-12-28T07:00:35.457Z"
+    },
+    {
+      "text": "A messy first draft of a design doc is the only path toward the clarity your team needs to ship.",
+      "fingerprint": "42098569682cebd75d630894e1eca706f322273cdf4ddcf9e9107e363f1bfb47",
+      "source": "ai",
+      "slot": 499568,
+      "at": "2026-12-28T08:00:27.869Z"
     }
   ],
   "used": [
@@ -6281,6 +6276,10 @@
     {
       "fingerprint": "fd6ae16f9b6a5162c4d3596fcf8b6c1b191db0406129a13ee935cab4b26547be",
       "at": "2026-12-28T07:00:35.457Z"
+    },
+    {
+      "fingerprint": "42098569682cebd75d630894e1eca706f322273cdf4ddcf9e9107e363f1bfb47",
+      "at": "2026-12-28T08:00:27.869Z"
     }
   ]
 }
