@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-27T23:00:25.370Z",
+  "updatedAt": "2026-12-28T00:00:32.502Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Write down the exact steps that reproduced the bug before changing random lines of code in a panic.",
-    "fingerprint": "0056e03ff9ec3035047af252a997d81a9a8212b408a78bb90fec2f9caeb16b47",
+    "text": "Good software architecture leaves room for real humans to make mistakes without taking down the cluster.",
+    "fingerprint": "a8edb4976fc778d9ba707284e30e1ad96e33b96782737c978f40a1f6d9d34f90",
     "source": "ai",
-    "slot": 499559,
-    "at": "2026-12-27T23:00:25.370Z"
+    "slot": 499560,
+    "at": "2026-12-28T00:00:32.502Z"
   },
   "pending": [
-    {
-      "text": "Good software architecture leaves room for real humans to make mistakes without taking down the cluster.",
-      "fingerprint": "a8edb4976fc778d9ba707284e30e1ad96e33b96782737c978f40a1f6d9d34f90",
-      "source": "ai"
-    },
     {
       "text": "Treat code reviews as collaborative editing rather than a defense of your personal intelligence.",
       "fingerprint": "34a54298b72bf72a04018c3f9ebf3dca13496eb2eb58321642fc34d13bf3c16a",
@@ -1189,13 +1184,6 @@
   ],
   "recent": [
     {
-      "text": "Break intimidating tasks into units so modest that beginning them requires almost no emotional friction.",
-      "fingerprint": "cd70c0d16ad01974060415271c5fece11650e63cd4234cac83579eb2051db4e3",
-      "source": "ai",
-      "slot": 499392,
-      "at": "2026-12-21T00:00:36.892Z"
-    },
-    {
       "text": "Balance ambition with daily maintenance; strong foundations let you build much higher.",
       "fingerprint": "640c904110aa5cb750374a690badb25a60a1828c49c927b5eab1065841023c5a",
       "source": "ai",
@@ -2363,6 +2351,13 @@
       "source": "ai",
       "slot": 499559,
       "at": "2026-12-27T23:00:25.370Z"
+    },
+    {
+      "text": "Good software architecture leaves room for real humans to make mistakes without taking down the cluster.",
+      "fingerprint": "a8edb4976fc778d9ba707284e30e1ad96e33b96782737c978f40a1f6d9d34f90",
+      "source": "ai",
+      "slot": 499560,
+      "at": "2026-12-28T00:00:32.502Z"
     }
   ],
   "used": [
@@ -6289,6 +6284,10 @@
     {
       "fingerprint": "0056e03ff9ec3035047af252a997d81a9a8212b408a78bb90fec2f9caeb16b47",
       "at": "2026-12-27T23:00:25.370Z"
+    },
+    {
+      "fingerprint": "a8edb4976fc778d9ba707284e30e1ad96e33b96782737c978f40a1f6d9d34f90",
+      "at": "2026-12-28T00:00:32.502Z"
     }
   ]
 }
