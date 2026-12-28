@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-28T21:00:58.128Z",
+  "updatedAt": "2026-12-28T22:00:36.636Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Sharing what you learned today, even if it feels basic, might be the exact lifeline another learner needs.",
-    "fingerprint": "64af9eadb00903c715caa8473e106a3a2af97a95948d2a10b7d40a85e57b72d9",
+    "text": "True confidence in software engineering comes from knowing how to recover gracefully when things break.",
+    "fingerprint": "71dbbc10619ccd6ef56ef7773e571eb0c87c8e37b7f9242d0feaf5f75766fc91",
     "source": "ai",
-    "slot": 499581,
-    "at": "2026-12-28T21:00:58.128Z"
+    "slot": 499582,
+    "at": "2026-12-28T22:00:36.636Z"
   },
   "pending": [
-    {
-      "text": "True confidence in software engineering comes from knowing how to recover gracefully when things break.",
-      "fingerprint": "71dbbc10619ccd6ef56ef7773e571eb0c87c8e37b7f9242d0feaf5f75766fc91",
-      "source": "ai"
-    },
     {
       "text": "Real mastery is quiet; it shows up in how calmly you handle the unexpected.",
       "fingerprint": "0cdee07e9f2e8240cbdcda80ae21330b7b0ab7cf8c3b767fafe66b01d1ff16fd",
@@ -1078,13 +1073,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Notice the urge to rush when things go sideways, then deliberately slow down your troubleshooting rhythm.",
-      "fingerprint": "7e947940e3732b897fb2e2370bca592a3f9d9891988e55bc4ca560ad8f029585",
-      "source": "ai",
-      "slot": 499414,
-      "at": "2026-12-21T22:00:25.516Z"
-    },
     {
       "text": "Protect your attention from constant context switching; fragmented hours yield fragmented thinking.",
       "fingerprint": "b072c6ec4cfe3dd758ae55bc39b79f1c4606f2749fbc5b695d9bbd6af5beeff1",
@@ -2253,6 +2241,13 @@
       "source": "ai",
       "slot": 499581,
       "at": "2026-12-28T21:00:58.128Z"
+    },
+    {
+      "text": "True confidence in software engineering comes from knowing how to recover gracefully when things break.",
+      "fingerprint": "71dbbc10619ccd6ef56ef7773e571eb0c87c8e37b7f9242d0feaf5f75766fc91",
+      "source": "ai",
+      "slot": 499582,
+      "at": "2026-12-28T22:00:36.636Z"
     }
   ],
   "used": [
@@ -6267,6 +6262,10 @@
     {
       "fingerprint": "64af9eadb00903c715caa8473e106a3a2af97a95948d2a10b7d40a85e57b72d9",
       "at": "2026-12-28T21:00:58.128Z"
+    },
+    {
+      "fingerprint": "71dbbc10619ccd6ef56ef7773e571eb0c87c8e37b7f9242d0feaf5f75766fc91",
+      "at": "2026-12-28T22:00:36.636Z"
     }
   ]
 }
