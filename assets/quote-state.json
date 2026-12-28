@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-28T15:00:36.133Z",
+  "updatedAt": "2026-12-28T16:00:35.710Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "True competence looks calm because it spends more time observing than reacting impulsively.",
-    "fingerprint": "d66d8cef31483f4b7eec6b6c0c866ca6ced5c7adb2772919e5010c0290983154",
+    "text": "A steady hour of focused reading will demystify tools that seemed completely intimidating last month.",
+    "fingerprint": "1ef571736cde9af7fbb5f60e877dbda3151dd75ce8550ff891320ac245e4e43d",
     "source": "ai",
-    "slot": 499575,
-    "at": "2026-12-28T15:00:36.133Z"
+    "slot": 499576,
+    "at": "2026-12-28T16:00:35.710Z"
   },
   "pending": [
-    {
-      "text": "A steady hour of focused reading will demystify tools that seemed completely intimidating last month.",
-      "fingerprint": "1ef571736cde9af7fbb5f60e877dbda3151dd75ce8550ff891320ac245e4e43d",
-      "source": "ai"
-    },
     {
       "text": "The quietest hours in the workshop often yield the deepest structural insights for the roadmap ahead.",
       "fingerprint": "738bc00283588498b8dc3f9200804ad070c0da3484abfa5d632448eaeb7fc4b7",
@@ -1108,13 +1103,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Clarity of thought rarely emerges from exhaustion; prioritize eight hours of sleep as your primary tool.",
-      "fingerprint": "c4d4c16b9534e9a2a4ac8960499b0378c3ff6001a015cdeb94915abc9f86ea9f",
-      "source": "ai",
-      "slot": 499408,
-      "at": "2026-12-21T16:00:26.386Z"
-    },
     {
       "text": "Meaningful collaboration begins with the willingness to listen without immediately preparing your rebuttal.",
       "fingerprint": "338f2355dca56987a52369bd49a1444e2257bb12414d82e180e6fbcfdd4fe422",
@@ -2283,6 +2271,13 @@
       "source": "ai",
       "slot": 499575,
       "at": "2026-12-28T15:00:36.133Z"
+    },
+    {
+      "text": "A steady hour of focused reading will demystify tools that seemed completely intimidating last month.",
+      "fingerprint": "1ef571736cde9af7fbb5f60e877dbda3151dd75ce8550ff891320ac245e4e43d",
+      "source": "ai",
+      "slot": 499576,
+      "at": "2026-12-28T16:00:35.710Z"
     }
   ],
   "used": [
@@ -6273,6 +6268,10 @@
     {
       "fingerprint": "d66d8cef31483f4b7eec6b6c0c866ca6ced5c7adb2772919e5010c0290983154",
       "at": "2026-12-28T15:00:36.133Z"
+    },
+    {
+      "fingerprint": "1ef571736cde9af7fbb5f60e877dbda3151dd75ce8550ff891320ac245e4e43d",
+      "at": "2026-12-28T16:00:35.710Z"
     }
   ]
 }
