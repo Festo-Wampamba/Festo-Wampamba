@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-28T14:00:50.207Z",
+  "updatedAt": "2026-12-28T15:00:36.133Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Focus on making this single component slightly more observable before tackling the entire pipeline.",
-    "fingerprint": "6ea4dfc43619c46ea0b4d620d62579c9c5dd29d964692f94fe8c8f6b6c9444a9",
+    "text": "True competence looks calm because it spends more time observing than reacting impulsively.",
+    "fingerprint": "d66d8cef31483f4b7eec6b6c0c866ca6ced5c7adb2772919e5010c0290983154",
     "source": "ai",
-    "slot": 499574,
-    "at": "2026-12-28T14:00:50.207Z"
+    "slot": 499575,
+    "at": "2026-12-28T15:00:36.133Z"
   },
   "pending": [
-    {
-      "text": "True competence looks calm because it spends more time observing than reacting impulsively.",
-      "fingerprint": "d66d8cef31483f4b7eec6b6c0c866ca6ced5c7adb2772919e5010c0290983154",
-      "source": "ai"
-    },
     {
       "text": "A steady hour of focused reading will demystify tools that seemed completely intimidating last month.",
       "fingerprint": "1ef571736cde9af7fbb5f60e877dbda3151dd75ce8550ff891320ac245e4e43d",
@@ -1113,13 +1108,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Learning to say no to marginal enhancements keeps your core architecture lean, robust, and legible.",
-      "fingerprint": "85aae7fbaba15ad4613522851e87d3703d4c2c68b0932642c9b7a19e82c02915",
-      "source": "ai",
-      "slot": 499407,
-      "at": "2026-12-21T15:00:29.182Z"
-    },
     {
       "text": "Clarity of thought rarely emerges from exhaustion; prioritize eight hours of sleep as your primary tool.",
       "fingerprint": "c4d4c16b9534e9a2a4ac8960499b0378c3ff6001a015cdeb94915abc9f86ea9f",
@@ -2288,6 +2276,13 @@
       "source": "ai",
       "slot": 499574,
       "at": "2026-12-28T14:00:50.207Z"
+    },
+    {
+      "text": "True competence looks calm because it spends more time observing than reacting impulsively.",
+      "fingerprint": "d66d8cef31483f4b7eec6b6c0c866ca6ced5c7adb2772919e5010c0290983154",
+      "source": "ai",
+      "slot": 499575,
+      "at": "2026-12-28T15:00:36.133Z"
     }
   ],
   "used": [
@@ -6274,6 +6269,10 @@
     {
       "fingerprint": "6ea4dfc43619c46ea0b4d620d62579c9c5dd29d964692f94fe8c8f6b6c9444a9",
       "at": "2026-12-28T14:00:50.207Z"
+    },
+    {
+      "fingerprint": "d66d8cef31483f4b7eec6b6c0c866ca6ced5c7adb2772919e5010c0290983154",
+      "at": "2026-12-28T15:00:36.133Z"
     }
   ]
 }
