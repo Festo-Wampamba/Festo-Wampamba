@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-28T03:00:25.940Z",
+  "updatedAt": "2026-12-28T04:00:24.499Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Treat debugging like listening closely to a system that is trying to tell you the truth.",
-    "fingerprint": "df61a2458305c8a3b4dd8fe121aaff824c42fd785077039c9675b0d62ba8f9f7",
+    "text": "Clear boundaries around your working hours ensure that the hours you do work are sharp and engaged.",
+    "fingerprint": "98b07b2da4eb63fe59f397c117ddb7b6357fd1f4b245c65110e1e2440ebf87df",
     "source": "ai",
-    "slot": 499563,
-    "at": "2026-12-28T03:00:25.940Z"
+    "slot": 499564,
+    "at": "2026-12-28T04:00:24.499Z"
   },
   "pending": [
-    {
-      "text": "Clear boundaries around your working hours ensure that the hours you do work are sharp and engaged.",
-      "fingerprint": "98b07b2da4eb63fe59f397c117ddb7b6357fd1f4b245c65110e1e2440ebf87df",
-      "source": "ai"
-    },
     {
       "text": "Build software that respects the attention span and cognitive limits of the next maintainer in line.",
       "fingerprint": "de838644a241abaf611a3cab9f554d2de5ee0366f034d088523d61c6e3444094",
@@ -1168,13 +1163,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Track your small breakthroughs; memory tends to erase how far you have traveled over the past year.",
-      "fingerprint": "a6bccf010351cf5769234c91843da910bb2fd25be6b871478c4231be34dc5a39",
-      "source": "ai",
-      "slot": 499396,
-      "at": "2026-12-21T04:00:32.647Z"
-    },
     {
       "text": "Deep concentration requires defending quiet hours before the urgent demands of the day start competing for them.",
       "fingerprint": "2b11f443882e01d320134dbd4d5b30e73fbef792721eaab2ac9f3d3cd5f0dd51",
@@ -2343,6 +2331,13 @@
       "source": "ai",
       "slot": 499563,
       "at": "2026-12-28T03:00:25.940Z"
+    },
+    {
+      "text": "Clear boundaries around your working hours ensure that the hours you do work are sharp and engaged.",
+      "fingerprint": "98b07b2da4eb63fe59f397c117ddb7b6357fd1f4b245c65110e1e2440ebf87df",
+      "source": "ai",
+      "slot": 499564,
+      "at": "2026-12-28T04:00:24.499Z"
     }
   ],
   "used": [
@@ -6285,6 +6280,10 @@
     {
       "fingerprint": "df61a2458305c8a3b4dd8fe121aaff824c42fd785077039c9675b0d62ba8f9f7",
       "at": "2026-12-28T03:00:25.940Z"
+    },
+    {
+      "fingerprint": "98b07b2da4eb63fe59f397c117ddb7b6357fd1f4b245c65110e1e2440ebf87df",
+      "at": "2026-12-28T04:00:24.499Z"
     }
   ]
 }
