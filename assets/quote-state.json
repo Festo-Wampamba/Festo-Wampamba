@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-28T12:00:31.471Z",
+  "updatedAt": "2026-12-28T13:00:27.687Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Protect your evenings so your subconscious has quiet time to sort through tricky engineering puzzles.",
-    "fingerprint": "cfe5f94fbf139aaf9e6bfae07acdc2ae33a4041e238b6bd51a92424cf2e1a0fa",
+    "text": "Teaching a beginner how an algorithm works reveals all the tiny assumptions you forgot you held.",
+    "fingerprint": "e900467d5027193d5b3f0db7b66246da4acc1fe84c238b5767fc366addfa0c85",
     "source": "ai",
-    "slot": 499572,
-    "at": "2026-12-28T12:00:31.471Z"
+    "slot": 499573,
+    "at": "2026-12-28T13:00:27.687Z"
   },
   "pending": [
-    {
-      "text": "Teaching a beginner how an algorithm works reveals all the tiny assumptions you forgot you held.",
-      "fingerprint": "e900467d5027193d5b3f0db7b66246da4acc1fe84c238b5767fc366addfa0c85",
-      "source": "ai"
-    },
     {
       "text": "Focus on making this single component slightly more observable before tackling the entire pipeline.",
       "fingerprint": "6ea4dfc43619c46ea0b4d620d62579c9c5dd29d964692f94fe8c8f6b6c9444a9",
@@ -1123,13 +1118,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Learning deeply requires you to sit with confusion longer than feels emotionally comfortable.",
-      "fingerprint": "f5d33138197b25796f2d1afd8dc6399c75f3997287388fb6f34b1d457c119ee0",
-      "source": "ai",
-      "slot": 499405,
-      "at": "2026-12-21T13:00:45.538Z"
-    },
     {
       "text": "Notice where your energy naturally flows during problem-solving; that pattern often points to your real strengths.",
       "fingerprint": "631f7a5ac06e270a86f192f0ca08fb15b627c34656b81bfdc9f0754664171656",
@@ -2298,6 +2286,13 @@
       "source": "ai",
       "slot": 499572,
       "at": "2026-12-28T12:00:31.471Z"
+    },
+    {
+      "text": "Teaching a beginner how an algorithm works reveals all the tiny assumptions you forgot you held.",
+      "fingerprint": "e900467d5027193d5b3f0db7b66246da4acc1fe84c238b5767fc366addfa0c85",
+      "source": "ai",
+      "slot": 499573,
+      "at": "2026-12-28T13:00:27.687Z"
     }
   ],
   "used": [
@@ -6276,6 +6271,10 @@
     {
       "fingerprint": "cfe5f94fbf139aaf9e6bfae07acdc2ae33a4041e238b6bd51a92424cf2e1a0fa",
       "at": "2026-12-28T12:00:31.471Z"
+    },
+    {
+      "fingerprint": "e900467d5027193d5b3f0db7b66246da4acc1fe84c238b5767fc366addfa0c85",
+      "at": "2026-12-28T13:00:27.687Z"
     }
   ]
 }
