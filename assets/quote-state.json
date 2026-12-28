@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-28T04:00:24.499Z",
+  "updatedAt": "2026-12-28T05:00:37.541Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Clear boundaries around your working hours ensure that the hours you do work are sharp and engaged.",
-    "fingerprint": "98b07b2da4eb63fe59f397c117ddb7b6357fd1f4b245c65110e1e2440ebf87df",
+    "text": "Build software that respects the attention span and cognitive limits of the next maintainer in line.",
+    "fingerprint": "de838644a241abaf611a3cab9f554d2de5ee0366f034d088523d61c6e3444094",
     "source": "ai",
-    "slot": 499564,
-    "at": "2026-12-28T04:00:24.499Z"
+    "slot": 499565,
+    "at": "2026-12-28T05:00:37.541Z"
   },
   "pending": [
-    {
-      "text": "Build software that respects the attention span and cognitive limits of the next maintainer in line.",
-      "fingerprint": "de838644a241abaf611a3cab9f554d2de5ee0366f034d088523d61c6e3444094",
-      "source": "ai"
-    },
     {
       "text": "You do not need to rebuild everything from scratch to make meaningful headway on an old project.",
       "fingerprint": "4421301e9f38c6081183abf554d0b3208db90a761b552fc02e62c34ede5b2480",
@@ -1163,13 +1158,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Deep concentration requires defending quiet hours before the urgent demands of the day start competing for them.",
-      "fingerprint": "2b11f443882e01d320134dbd4d5b30e73fbef792721eaab2ac9f3d3cd5f0dd51",
-      "source": "ai",
-      "slot": 499397,
-      "at": "2026-12-21T05:00:26.168Z"
-    },
     {
       "text": "Learning to say no to unnecessary complexity is what separates sustainable architectures from fragile ones.",
       "fingerprint": "4a7df801fe64bf53f20117d33288486628d25d3d06d723a863bd30de4b73807b",
@@ -2338,6 +2326,13 @@
       "source": "ai",
       "slot": 499564,
       "at": "2026-12-28T04:00:24.499Z"
+    },
+    {
+      "text": "Build software that respects the attention span and cognitive limits of the next maintainer in line.",
+      "fingerprint": "de838644a241abaf611a3cab9f554d2de5ee0366f034d088523d61c6e3444094",
+      "source": "ai",
+      "slot": 499565,
+      "at": "2026-12-28T05:00:37.541Z"
     }
   ],
   "used": [
@@ -6284,6 +6279,10 @@
     {
       "fingerprint": "98b07b2da4eb63fe59f397c117ddb7b6357fd1f4b245c65110e1e2440ebf87df",
       "at": "2026-12-28T04:00:24.499Z"
+    },
+    {
+      "fingerprint": "de838644a241abaf611a3cab9f554d2de5ee0366f034d088523d61c6e3444094",
+      "at": "2026-12-28T05:00:37.541Z"
     }
   ]
 }
