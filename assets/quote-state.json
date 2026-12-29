@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-29T13:00:28.670Z",
+  "updatedAt": "2026-12-29T14:00:35.347Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Good documentation is a kindness you leave for your future, tired self.",
-    "fingerprint": "03f96a4f03899a50ebd4a207695732322968c9d47ede6e85dbca544c2bec22d9",
+    "text": "Embrace the slow burn of deep technical reading over the quick sugar rush of endless social media feeds.",
+    "fingerprint": "7fa0f1d2af8022ca723d29b426f540635dc162cccc78ef13b61c6487709c5327",
     "source": "ai",
-    "slot": 499597,
-    "at": "2026-12-29T13:00:28.670Z"
+    "slot": 499598,
+    "at": "2026-12-29T14:00:35.347Z"
   },
   "pending": [
-    {
-      "text": "Embrace the slow burn of deep technical reading over the quick sugar rush of endless social media feeds.",
-      "fingerprint": "7fa0f1d2af8022ca723d29b426f540635dc162cccc78ef13b61c6487709c5327",
-      "source": "ai"
-    },
     {
       "text": "Measure your week by what you learned and stabilized, not just by how many tickets you closed.",
       "fingerprint": "f06264d2859a0dfeda0a7ebb085c4527ec8cb09c4ba58cf944b02e9af6d36411",
@@ -998,13 +993,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A boundary around your evenings preserves the enthusiasm required to remain an effective mentor and builder.",
-      "fingerprint": "50b9494879523efcb41a0c38eea48dceb42b378bd100342d855c2a5487004834",
-      "source": "ai",
-      "slot": 499430,
-      "at": "2026-12-22T14:00:51.002Z"
-    },
     {
       "text": "Restoring service calmly matters far more than assigning immediate responsibility for the disruption.",
       "fingerprint": "072f117e29ba920aaf4c25516d8bd6b35fb02dfb9a01366f8097d32fa2442719",
@@ -2173,6 +2161,13 @@
       "source": "ai",
       "slot": 499597,
       "at": "2026-12-29T13:00:28.670Z"
+    },
+    {
+      "text": "Embrace the slow burn of deep technical reading over the quick sugar rush of endless social media feeds.",
+      "fingerprint": "7fa0f1d2af8022ca723d29b426f540635dc162cccc78ef13b61c6487709c5327",
+      "source": "ai",
+      "slot": 499598,
+      "at": "2026-12-29T14:00:35.347Z"
     }
   ],
   "used": [
@@ -6251,6 +6246,10 @@
     {
       "fingerprint": "03f96a4f03899a50ebd4a207695732322968c9d47ede6e85dbca544c2bec22d9",
       "at": "2026-12-29T13:00:28.670Z"
+    },
+    {
+      "fingerprint": "7fa0f1d2af8022ca723d29b426f540635dc162cccc78ef13b61c6487709c5327",
+      "at": "2026-12-29T14:00:35.347Z"
     }
   ]
 }
