@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-29T10:00:34.806Z",
+  "updatedAt": "2026-12-29T11:00:33.847Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Deep technical intuition is built by studying dozens of failed deployments and reading their postmortems.",
-    "fingerprint": "94bf898dfd9ed55c347acdd3f4225197f3a336236402bf0366b1326781918c99",
+    "text": "Stepping away for a twenty-minute walk often solves the architecture problem that kept you stuck all morning.",
+    "fingerprint": "0d3af8a1c774d2c0e1b6c2c0e10a4afbcd6b4e81637987970382c2d24ad373b3",
     "source": "ai",
-    "slot": 499594,
-    "at": "2026-12-29T10:00:34.806Z"
+    "slot": 499595,
+    "at": "2026-12-29T11:00:33.847Z"
   },
   "pending": [
-    {
-      "text": "Stepping away for a twenty-minute walk often solves the architecture problem that kept you stuck all morning.",
-      "fingerprint": "0d3af8a1c774d2c0e1b6c2c0e10a4afbcd6b4e81637987970382c2d24ad373b3",
-      "source": "ai"
-    },
     {
       "text": "Every seasoned mentor started out staring at a blank terminal, wondering where to begin.",
       "fingerprint": "2af4f4adbfdb81d3db410b0bb6fdb2a51f06f4085c10a04f42c42d1a48400a5f",
@@ -1013,13 +1008,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Track your daily effort by the focus you brought to the task rather than the sheer volume of output generated.",
-      "fingerprint": "f19472f0c88da5dd61abc46a575de1b5a6c7172d97fef420ca8a6e08d1aebe48",
-      "source": "ai",
-      "slot": 499427,
-      "at": "2026-12-22T11:00:31.657Z"
-    },
     {
       "text": "Let go of perfectionism; robust systems tolerate imperfection and still deliver dependable value.",
       "fingerprint": "9a234176aaa3e6009426b97fe5f22d2fc557e5499245149fc3a3f6fa666dd730",
@@ -2188,6 +2176,13 @@
       "source": "ai",
       "slot": 499594,
       "at": "2026-12-29T10:00:34.806Z"
+    },
+    {
+      "text": "Stepping away for a twenty-minute walk often solves the architecture problem that kept you stuck all morning.",
+      "fingerprint": "0d3af8a1c774d2c0e1b6c2c0e10a4afbcd6b4e81637987970382c2d24ad373b3",
+      "source": "ai",
+      "slot": 499595,
+      "at": "2026-12-29T11:00:33.847Z"
     }
   ],
   "used": [
@@ -6254,6 +6249,10 @@
     {
       "fingerprint": "94bf898dfd9ed55c347acdd3f4225197f3a336236402bf0366b1326781918c99",
       "at": "2026-12-29T10:00:34.806Z"
+    },
+    {
+      "fingerprint": "0d3af8a1c774d2c0e1b6c2c0e10a4afbcd6b4e81637987970382c2d24ad373b3",
+      "at": "2026-12-29T11:00:33.847Z"
     }
   ]
 }
