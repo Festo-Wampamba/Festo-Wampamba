@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-29T01:11:58.394Z",
+  "updatedAt": "2026-12-29T02:00:28.206Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Progress rarely feels dramatic in the moment, yet a month of steady habits transforms your baseline.",
-    "fingerprint": "2e39d5dd02fc0a75fe7a9d0e968f213850c3e4c43ced468f72d048809b4a866d",
+    "text": "Embrace the discomfort of writing your first draft of documentation knowing it will improve with feedback.",
+    "fingerprint": "abf67b35b50f00c7620e666c2c0155d4e780330ae56fd5f500bb46157aa48289",
     "source": "ai",
-    "slot": 499585,
-    "at": "2026-12-29T01:11:58.394Z"
+    "slot": 499586,
+    "at": "2026-12-29T02:00:28.206Z"
   },
   "pending": [
-    {
-      "text": "Embrace the discomfort of writing your first draft of documentation knowing it will improve with feedback.",
-      "fingerprint": "abf67b35b50f00c7620e666c2c0155d4e780330ae56fd5f500bb46157aa48289",
-      "source": "ai"
-    },
     {
       "text": "A clean workspace and a clear head are worth more than an extra hour of fatigued typing.",
       "fingerprint": "5038578a9770760b15ff9afeaa2f049353152cfdbc78d9b38b11fab33e1bcc6e",
@@ -1058,13 +1053,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Embrace constraints as creative partners; they force you toward the cleanest possible solution.",
-      "fingerprint": "4bbbfcdb64cbecefbf06d918f312f15615ca003d7fa6b78b9a724b664d369ad5",
-      "source": "ai",
-      "slot": 499418,
-      "at": "2026-12-22T02:00:28.647Z"
-    },
     {
       "text": "Growth in technical leadership often looks like listening patiently while someone explains a messy outage.",
       "fingerprint": "8729492a64066045d1720a3e4c2df13faad6691c759ab49f33cfea9dcaf755cc",
@@ -2233,6 +2221,13 @@
       "source": "ai",
       "slot": 499585,
       "at": "2026-12-29T01:11:58.394Z"
+    },
+    {
+      "text": "Embrace the discomfort of writing your first draft of documentation knowing it will improve with feedback.",
+      "fingerprint": "abf67b35b50f00c7620e666c2c0155d4e780330ae56fd5f500bb46157aa48289",
+      "source": "ai",
+      "slot": 499586,
+      "at": "2026-12-29T02:00:28.206Z"
     }
   ],
   "used": [
@@ -6263,6 +6258,10 @@
     {
       "fingerprint": "2e39d5dd02fc0a75fe7a9d0e968f213850c3e4c43ced468f72d048809b4a866d",
       "at": "2026-12-29T01:11:58.394Z"
+    },
+    {
+      "fingerprint": "abf67b35b50f00c7620e666c2c0155d4e780330ae56fd5f500bb46157aa48289",
+      "at": "2026-12-29T02:00:28.206Z"
     }
   ]
 }
