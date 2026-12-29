@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-29T07:00:39.333Z",
+  "updatedAt": "2026-12-29T08:26:20.404Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "A tidy workspace and a clear task list lower the friction between sitting down and starting.",
-    "fingerprint": "9ae153bf6d5981a7007758decc392a4839f3ca0a656959ac58f7ef3bd251ab9c",
+    "text": "Refactoring messy code is like gardening; you pull the weeds of technical debt to let the logic breathe.",
+    "fingerprint": "eb875dc128275091ce3ffb3d96422a42fd0bd0ff60650f5d44ba349f1adc9114",
     "source": "ai",
-    "slot": 499591,
-    "at": "2026-12-29T07:00:39.333Z"
+    "slot": 499592,
+    "at": "2026-12-29T08:26:20.404Z"
   },
   "pending": [
-    {
-      "text": "Refactoring messy code is like gardening; you pull the weeds of technical debt to let the logic breathe.",
-      "fingerprint": "eb875dc128275091ce3ffb3d96422a42fd0bd0ff60650f5d44ba349f1adc9114",
-      "source": "ai"
-    },
     {
       "text": "Letting go of a clever solution that nobody else can maintain is a sign of real engineering maturity.",
       "fingerprint": "4bb163350f8b0f2a6378d50c4660d5b671ef40e31d017289603ee69facb61718",
@@ -1028,13 +1023,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Taking ten quiet breaths between back-to-back calls resets your nervous system for the next conversation.",
-      "fingerprint": "69dcb56192ab17327660987fcff91b65419e2cc835cd03fe48bdc34e4a26feb2",
-      "source": "ai",
-      "slot": 499424,
-      "at": "2026-12-22T08:00:45.452Z"
-    },
     {
       "text": "You do not need to rewrite everything; refining one fragile edge still moves the whole project.",
       "fingerprint": "ea4e4bcc74a417e7cdf30f28b03527010fee0d07688bb2eb7d632df920145da9",
@@ -2203,6 +2191,13 @@
       "source": "ai",
       "slot": 499591,
       "at": "2026-12-29T07:00:39.333Z"
+    },
+    {
+      "text": "Refactoring messy code is like gardening; you pull the weeds of technical debt to let the logic breathe.",
+      "fingerprint": "eb875dc128275091ce3ffb3d96422a42fd0bd0ff60650f5d44ba349f1adc9114",
+      "source": "ai",
+      "slot": 499592,
+      "at": "2026-12-29T08:26:20.404Z"
     }
   ],
   "used": [
@@ -6257,6 +6252,10 @@
     {
       "fingerprint": "9ae153bf6d5981a7007758decc392a4839f3ca0a656959ac58f7ef3bd251ab9c",
       "at": "2026-12-29T07:00:39.333Z"
+    },
+    {
+      "fingerprint": "eb875dc128275091ce3ffb3d96422a42fd0bd0ff60650f5d44ba349f1adc9114",
+      "at": "2026-12-29T08:26:20.404Z"
     }
   ]
 }
