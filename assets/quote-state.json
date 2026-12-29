@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-29T22:00:33.194Z",
+  "updatedAt": "2026-12-29T23:00:31.917Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Your value as a builder is not measured by how fast you type, but by how clearly you think.",
-    "fingerprint": "e54259fc1295ad2d58c9ede0f06dc96931851194106512cdbfb71f11f2103320",
+    "text": "Treat your daily work schedule with enough respect to protect your deep focus hours from constant pings.",
+    "fingerprint": "c224adcae733dfb2c27c7a2b8b8b5dc5db5ffaa7d1c61de8d6aac18d5433b6e3",
     "source": "ai",
-    "slot": 499606,
-    "at": "2026-12-29T22:00:33.194Z"
+    "slot": 499607,
+    "at": "2026-12-29T23:00:31.917Z"
   },
   "pending": [
-    {
-      "text": "Treat your daily work schedule with enough respect to protect your deep focus hours from constant pings.",
-      "fingerprint": "c224adcae733dfb2c27c7a2b8b8b5dc5db5ffaa7d1c61de8d6aac18d5433b6e3",
-      "source": "ai"
-    },
     {
       "text": "Saying no to a low-value meeting is often the kindest thing you can do for your team's delivery.",
       "fingerprint": "7be586e371515f51498876639e77d7a6fbf830b9a39e337484c263deac44a2b7",
@@ -953,13 +948,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Stepping away from a stubborn bug is often the exact intervention required to see the missing conditional.",
-      "fingerprint": "7b8f1d31091d6bb74fe8f365a17a6c9a3b89c90075eb1c806302fe411b4ebaf4",
-      "source": "ai",
-      "slot": 499439,
-      "at": "2026-12-22T23:00:32.365Z"
-    },
     {
       "text": "Choose tools for their reliability and ergonomics rather than their temporary popularity.",
       "fingerprint": "c9bcaad27a7512e3a1af3a6ddc6163eb4ea5262385cd2f794ff87ef2c1d192ca",
@@ -2128,6 +2116,13 @@
       "source": "ai",
       "slot": 499606,
       "at": "2026-12-29T22:00:33.194Z"
+    },
+    {
+      "text": "Treat your daily work schedule with enough respect to protect your deep focus hours from constant pings.",
+      "fingerprint": "c224adcae733dfb2c27c7a2b8b8b5dc5db5ffaa7d1c61de8d6aac18d5433b6e3",
+      "source": "ai",
+      "slot": 499607,
+      "at": "2026-12-29T23:00:31.917Z"
     }
   ],
   "used": [
@@ -6242,6 +6237,10 @@
     {
       "fingerprint": "e54259fc1295ad2d58c9ede0f06dc96931851194106512cdbfb71f11f2103320",
       "at": "2026-12-29T22:00:33.194Z"
+    },
+    {
+      "fingerprint": "c224adcae733dfb2c27c7a2b8b8b5dc5db5ffaa7d1c61de8d6aac18d5433b6e3",
+      "at": "2026-12-29T23:00:31.917Z"
     }
   ]
 }
