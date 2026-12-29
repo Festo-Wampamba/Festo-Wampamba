@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-29T00:00:35.695Z",
+  "updatedAt": "2026-12-29T01:11:58.394Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Your worth as a builder is not measured by how fast you reply to messages.",
-    "fingerprint": "537a030c15ed1de85fd54747889e4dd3d995234cde119e2a70450c6785e478cd",
+    "text": "Progress rarely feels dramatic in the moment, yet a month of steady habits transforms your baseline.",
+    "fingerprint": "2e39d5dd02fc0a75fe7a9d0e968f213850c3e4c43ced468f72d048809b4a866d",
     "source": "ai",
-    "slot": 499584,
-    "at": "2026-12-29T00:00:35.695Z"
+    "slot": 499585,
+    "at": "2026-12-29T01:11:58.394Z"
   },
   "pending": [
-    {
-      "text": "Progress rarely feels dramatic in the moment, yet a month of steady habits transforms your baseline.",
-      "fingerprint": "2e39d5dd02fc0a75fe7a9d0e968f213850c3e4c43ced468f72d048809b4a866d",
-      "source": "ai"
-    },
     {
       "text": "Embrace the discomfort of writing your first draft of documentation knowing it will improve with feedback.",
       "fingerprint": "abf67b35b50f00c7620e666c2c0155d4e780330ae56fd5f500bb46157aa48289",
@@ -1063,13 +1058,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Look for the bottleneck in your day and remove friction rather than trying to push harder.",
-      "fingerprint": "b5ce6d2146303ec37e7397ce1947450e6c8f8f48cdfd8d0a893ce37040192448",
-      "source": "ai",
-      "slot": 499417,
-      "at": "2026-12-22T01:00:24.686Z"
-    },
     {
       "text": "Embrace constraints as creative partners; they force you toward the cleanest possible solution.",
       "fingerprint": "4bbbfcdb64cbecefbf06d918f312f15615ca003d7fa6b78b9a724b664d369ad5",
@@ -2238,6 +2226,13 @@
       "source": "ai",
       "slot": 499584,
       "at": "2026-12-29T00:00:35.695Z"
+    },
+    {
+      "text": "Progress rarely feels dramatic in the moment, yet a month of steady habits transforms your baseline.",
+      "fingerprint": "2e39d5dd02fc0a75fe7a9d0e968f213850c3e4c43ced468f72d048809b4a866d",
+      "source": "ai",
+      "slot": 499585,
+      "at": "2026-12-29T01:11:58.394Z"
     }
   ],
   "used": [
@@ -6264,6 +6259,10 @@
     {
       "fingerprint": "537a030c15ed1de85fd54747889e4dd3d995234cde119e2a70450c6785e478cd",
       "at": "2026-12-29T00:00:35.695Z"
+    },
+    {
+      "fingerprint": "2e39d5dd02fc0a75fe7a9d0e968f213850c3e4c43ced468f72d048809b4a866d",
+      "at": "2026-12-29T01:11:58.394Z"
     }
   ]
 }
