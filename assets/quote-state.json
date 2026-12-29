@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-29T05:00:31.360Z",
+  "updatedAt": "2026-12-29T06:00:32.636Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Rest is not a reward for finishing everything; it is a prerequisite for thinking clearly tomorrow.",
-    "fingerprint": "00d24665f22fb19dd4af497d76b15f9ef3ab06e3be7aca4e2a99340ce474010d",
+    "text": "You can be proud of how you handled a stressful outage without wishing it had happened.",
+    "fingerprint": "6e7f07a850d2014e6a39e6a7c70e32fc40a267b6c172c7dc96e7e495cb7bed88",
     "source": "ai",
-    "slot": 499589,
-    "at": "2026-12-29T05:00:31.360Z"
+    "slot": 499590,
+    "at": "2026-12-29T06:00:32.636Z"
   },
   "pending": [
-    {
-      "text": "You can be proud of how you handled a stressful outage without wishing it had happened.",
-      "fingerprint": "6e7f07a850d2014e6a39e6a7c70e32fc40a267b6c172c7dc96e7e495cb7bed88",
-      "source": "ai"
-    },
     {
       "text": "A tidy workspace and a clear task list lower the friction between sitting down and starting.",
       "fingerprint": "9ae153bf6d5981a7007758decc392a4839f3ca0a656959ac58f7ef3bd251ab9c",
@@ -1038,13 +1033,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Resilience is not ignoring strain, but recognizing your limits and resetting before you snap.",
-      "fingerprint": "41e89bae3daad6452157576a8e859cce39dfaff0dbdbf694d39966902e6fe55f",
-      "source": "ai",
-      "slot": 499422,
-      "at": "2026-12-22T06:00:24.984Z"
-    },
     {
       "text": "A steady pace sustained across ordinary weeks will always outlast frantic bursts of overexertion.",
       "fingerprint": "933c2346bf0e53a1f1ad42fc837e09bc2ac7fd5836f58eaefa8aab795983707b",
@@ -2213,6 +2201,13 @@
       "source": "ai",
       "slot": 499589,
       "at": "2026-12-29T05:00:31.360Z"
+    },
+    {
+      "text": "You can be proud of how you handled a stressful outage without wishing it had happened.",
+      "fingerprint": "6e7f07a850d2014e6a39e6a7c70e32fc40a267b6c172c7dc96e7e495cb7bed88",
+      "source": "ai",
+      "slot": 499590,
+      "at": "2026-12-29T06:00:32.636Z"
     }
   ],
   "used": [
@@ -6259,6 +6254,10 @@
     {
       "fingerprint": "00d24665f22fb19dd4af497d76b15f9ef3ab06e3be7aca4e2a99340ce474010d",
       "at": "2026-12-29T05:00:31.360Z"
+    },
+    {
+      "fingerprint": "6e7f07a850d2014e6a39e6a7c70e32fc40a267b6c172c7dc96e7e495cb7bed88",
+      "at": "2026-12-29T06:00:32.636Z"
     }
   ]
 }
