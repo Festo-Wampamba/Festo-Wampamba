@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-29T19:00:51.098Z",
+  "updatedAt": "2026-12-29T20:00:33.159Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Every senior developer you admire has a long, invisible history of broken environments and silly typos.",
-    "fingerprint": "adab2dede0bb6f155688c632d39c9603de2c4e789cc720de183e1d51685ee18e",
+    "text": "Refactoring a messy function is a quiet way of respecting the next person who will read it.",
+    "fingerprint": "bf45895a38f97d212f032ab8b3455778469e3bb382cb33c9d4241d1fa506381e",
     "source": "ai",
-    "slot": 499603,
-    "at": "2026-12-29T19:00:51.098Z"
+    "slot": 499604,
+    "at": "2026-12-29T20:00:33.159Z"
   },
   "pending": [
-    {
-      "text": "Refactoring a messy function is a quiet way of respecting the next person who will read it.",
-      "fingerprint": "bf45895a38f97d212f032ab8b3455778469e3bb382cb33c9d4241d1fa506381e",
-      "source": "ai"
-    },
     {
       "text": "Slowing down to write a clear test now saves hours of frantic guesswork next month.",
       "fingerprint": "e4b44435fb9d0f5e896d03628de182a58eb716ed57766606f601a29f5da23d9f",
@@ -968,13 +963,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When your energy is running low, choose low-stakes administrative tidy tasks instead of complex logic.",
-      "fingerprint": "8abf16d8a3f499351d9f91d76edf4002d24ea1dd7a4835555e8cd2f2da1ee46c",
-      "source": "ai",
-      "slot": 499436,
-      "at": "2026-12-22T20:00:25.587Z"
-    },
     {
       "text": "Read source code with the same generous curiosity you bring to an engaging book on an open weekend.",
       "fingerprint": "3ebfc85c5ac489c3720770566b481a5a81f3b9ad43e90d91ecd6064ce42f47a8",
@@ -2143,6 +2131,13 @@
       "source": "ai",
       "slot": 499603,
       "at": "2026-12-29T19:00:51.098Z"
+    },
+    {
+      "text": "Refactoring a messy function is a quiet way of respecting the next person who will read it.",
+      "fingerprint": "bf45895a38f97d212f032ab8b3455778469e3bb382cb33c9d4241d1fa506381e",
+      "source": "ai",
+      "slot": 499604,
+      "at": "2026-12-29T20:00:33.159Z"
     }
   ],
   "used": [
@@ -6245,6 +6240,10 @@
     {
       "fingerprint": "adab2dede0bb6f155688c632d39c9603de2c4e789cc720de183e1d51685ee18e",
       "at": "2026-12-29T19:00:51.098Z"
+    },
+    {
+      "fingerprint": "bf45895a38f97d212f032ab8b3455778469e3bb382cb33c9d4241d1fa506381e",
+      "at": "2026-12-29T20:00:33.159Z"
     }
   ]
 }
