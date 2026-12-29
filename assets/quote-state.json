@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-29T02:00:28.206Z",
+  "updatedAt": "2026-12-29T03:00:30.980Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Embrace the discomfort of writing your first draft of documentation knowing it will improve with feedback.",
-    "fingerprint": "abf67b35b50f00c7620e666c2c0155d4e780330ae56fd5f500bb46157aa48289",
+    "text": "A clean workspace and a clear head are worth more than an extra hour of fatigued typing.",
+    "fingerprint": "5038578a9770760b15ff9afeaa2f049353152cfdbc78d9b38b11fab33e1bcc6e",
     "source": "ai",
-    "slot": 499586,
-    "at": "2026-12-29T02:00:28.206Z"
+    "slot": 499587,
+    "at": "2026-12-29T03:00:30.980Z"
   },
   "pending": [
-    {
-      "text": "A clean workspace and a clear head are worth more than an extra hour of fatigued typing.",
-      "fingerprint": "5038578a9770760b15ff9afeaa2f049353152cfdbc78d9b38b11fab33e1bcc6e",
-      "source": "ai"
-    },
     {
       "text": "The best way to learn a complex system is to break it safely in a local sandbox.",
       "fingerprint": "113f4e0a21bda84c9e72fe79c666e11e809105fea4eccb8ae4180f8d40a1a04f",
@@ -1053,13 +1048,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Growth in technical leadership often looks like listening patiently while someone explains a messy outage.",
-      "fingerprint": "8729492a64066045d1720a3e4c2df13faad6691c759ab49f33cfea9dcaf755cc",
-      "source": "ai",
-      "slot": 499419,
-      "at": "2026-12-22T03:00:35.131Z"
-    },
     {
       "text": "True focus is not just choosing what to work on; it is intentionally choosing what you are going to ignore.",
       "fingerprint": "292dd64d71d74c29963afc48e29a32b52b2a9c795a4f001d273debc3421d280d",
@@ -2228,6 +2216,13 @@
       "source": "ai",
       "slot": 499586,
       "at": "2026-12-29T02:00:28.206Z"
+    },
+    {
+      "text": "A clean workspace and a clear head are worth more than an extra hour of fatigued typing.",
+      "fingerprint": "5038578a9770760b15ff9afeaa2f049353152cfdbc78d9b38b11fab33e1bcc6e",
+      "source": "ai",
+      "slot": 499587,
+      "at": "2026-12-29T03:00:30.980Z"
     }
   ],
   "used": [
@@ -6262,6 +6257,10 @@
     {
       "fingerprint": "abf67b35b50f00c7620e666c2c0155d4e780330ae56fd5f500bb46157aa48289",
       "at": "2026-12-29T02:00:28.206Z"
+    },
+    {
+      "fingerprint": "5038578a9770760b15ff9afeaa2f049353152cfdbc78d9b38b11fab33e1bcc6e",
+      "at": "2026-12-29T03:00:30.980Z"
     }
   ]
 }
