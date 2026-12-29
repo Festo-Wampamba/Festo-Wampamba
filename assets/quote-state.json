@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-29T06:00:32.636Z",
+  "updatedAt": "2026-12-29T07:00:39.333Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "You can be proud of how you handled a stressful outage without wishing it had happened.",
-    "fingerprint": "6e7f07a850d2014e6a39e6a7c70e32fc40a267b6c172c7dc96e7e495cb7bed88",
+    "text": "A tidy workspace and a clear task list lower the friction between sitting down and starting.",
+    "fingerprint": "9ae153bf6d5981a7007758decc392a4839f3ca0a656959ac58f7ef3bd251ab9c",
     "source": "ai",
-    "slot": 499590,
-    "at": "2026-12-29T06:00:32.636Z"
+    "slot": 499591,
+    "at": "2026-12-29T07:00:39.333Z"
   },
   "pending": [
-    {
-      "text": "A tidy workspace and a clear task list lower the friction between sitting down and starting.",
-      "fingerprint": "9ae153bf6d5981a7007758decc392a4839f3ca0a656959ac58f7ef3bd251ab9c",
-      "source": "ai"
-    },
     {
       "text": "Refactoring messy code is like gardening; you pull the weeds of technical debt to let the logic breathe.",
       "fingerprint": "eb875dc128275091ce3ffb3d96422a42fd0bd0ff60650f5d44ba349f1adc9114",
@@ -1033,13 +1028,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A steady pace sustained across ordinary weeks will always outlast frantic bursts of overexertion.",
-      "fingerprint": "933c2346bf0e53a1f1ad42fc837e09bc2ac7fd5836f58eaefa8aab795983707b",
-      "source": "ai",
-      "slot": 499423,
-      "at": "2026-12-22T07:00:30.066Z"
-    },
     {
       "text": "Taking ten quiet breaths between back-to-back calls resets your nervous system for the next conversation.",
       "fingerprint": "69dcb56192ab17327660987fcff91b65419e2cc835cd03fe48bdc34e4a26feb2",
@@ -2208,6 +2196,13 @@
       "source": "ai",
       "slot": 499590,
       "at": "2026-12-29T06:00:32.636Z"
+    },
+    {
+      "text": "A tidy workspace and a clear task list lower the friction between sitting down and starting.",
+      "fingerprint": "9ae153bf6d5981a7007758decc392a4839f3ca0a656959ac58f7ef3bd251ab9c",
+      "source": "ai",
+      "slot": 499591,
+      "at": "2026-12-29T07:00:39.333Z"
     }
   ],
   "used": [
@@ -6258,6 +6253,10 @@
     {
       "fingerprint": "6e7f07a850d2014e6a39e6a7c70e32fc40a267b6c172c7dc96e7e495cb7bed88",
       "at": "2026-12-29T06:00:32.636Z"
+    },
+    {
+      "fingerprint": "9ae153bf6d5981a7007758decc392a4839f3ca0a656959ac58f7ef3bd251ab9c",
+      "at": "2026-12-29T07:00:39.333Z"
     }
   ]
 }
