@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-29T20:00:33.159Z",
+  "updatedAt": "2026-12-29T21:00:35.966Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Refactoring a messy function is a quiet way of respecting the next person who will read it.",
-    "fingerprint": "bf45895a38f97d212f032ab8b3455778469e3bb382cb33c9d4241d1fa506381e",
+    "text": "Slowing down to write a clear test now saves hours of frantic guesswork next month.",
+    "fingerprint": "e4b44435fb9d0f5e896d03628de182a58eb716ed57766606f601a29f5da23d9f",
     "source": "ai",
-    "slot": 499604,
-    "at": "2026-12-29T20:00:33.159Z"
+    "slot": 499605,
+    "at": "2026-12-29T21:00:35.966Z"
   },
   "pending": [
-    {
-      "text": "Slowing down to write a clear test now saves hours of frantic guesswork next month.",
-      "fingerprint": "e4b44435fb9d0f5e896d03628de182a58eb716ed57766606f601a29f5da23d9f",
-      "source": "ai"
-    },
     {
       "text": "Your value as a builder is not measured by how fast you type, but by how clearly you think.",
       "fingerprint": "e54259fc1295ad2d58c9ede0f06dc96931851194106512cdbfb71f11f2103320",
@@ -963,13 +958,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Read source code with the same generous curiosity you bring to an engaging book on an open weekend.",
-      "fingerprint": "3ebfc85c5ac489c3720770566b481a5a81f3b9ad43e90d91ecd6064ce42f47a8",
-      "source": "ai",
-      "slot": 499437,
-      "at": "2026-12-22T21:00:36.614Z"
-    },
     {
       "text": "True confidence in technical work is knowing you can handle confusion until understanding arrives.",
       "fingerprint": "a7369f30bbd982fdb2262bb67d8a770bffd5497545d7bc6eefce405515d0a550",
@@ -2138,6 +2126,13 @@
       "source": "ai",
       "slot": 499604,
       "at": "2026-12-29T20:00:33.159Z"
+    },
+    {
+      "text": "Slowing down to write a clear test now saves hours of frantic guesswork next month.",
+      "fingerprint": "e4b44435fb9d0f5e896d03628de182a58eb716ed57766606f601a29f5da23d9f",
+      "source": "ai",
+      "slot": 499605,
+      "at": "2026-12-29T21:00:35.966Z"
     }
   ],
   "used": [
@@ -6244,6 +6239,10 @@
     {
       "fingerprint": "bf45895a38f97d212f032ab8b3455778469e3bb382cb33c9d4241d1fa506381e",
       "at": "2026-12-29T20:00:33.159Z"
+    },
+    {
+      "fingerprint": "e4b44435fb9d0f5e896d03628de182a58eb716ed57766606f601a29f5da23d9f",
+      "at": "2026-12-29T21:00:35.966Z"
     }
   ]
 }
