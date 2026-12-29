@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-29T12:00:33.511Z",
+  "updatedAt": "2026-12-29T13:00:28.670Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Every seasoned mentor started out staring at a blank terminal, wondering where to begin.",
-    "fingerprint": "2af4f4adbfdb81d3db410b0bb6fdb2a51f06f4085c10a04f42c42d1a48400a5f",
+    "text": "Good documentation is a kindness you leave for your future, tired self.",
+    "fingerprint": "03f96a4f03899a50ebd4a207695732322968c9d47ede6e85dbca544c2bec22d9",
     "source": "ai",
-    "slot": 499596,
-    "at": "2026-12-29T12:00:33.511Z"
+    "slot": 499597,
+    "at": "2026-12-29T13:00:28.670Z"
   },
   "pending": [
-    {
-      "text": "Good documentation is a kindness you leave for your future, tired self.",
-      "fingerprint": "03f96a4f03899a50ebd4a207695732322968c9d47ede6e85dbca544c2bec22d9",
-      "source": "ai"
-    },
     {
       "text": "Embrace the slow burn of deep technical reading over the quick sugar rush of endless social media feeds.",
       "fingerprint": "7fa0f1d2af8022ca723d29b426f540635dc162cccc78ef13b61c6487709c5327",
@@ -1003,13 +998,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Trust the gradual accumulation of tiny insights; they quietly form the foundation of seasoned mastery.",
-      "fingerprint": "664b72650e5e814279d3a160a2503881a40acccebcf6675d1b1e295f8a435ada",
-      "source": "ai",
-      "slot": 499429,
-      "at": "2026-12-22T13:00:33.452Z"
-    },
     {
       "text": "A boundary around your evenings preserves the enthusiasm required to remain an effective mentor and builder.",
       "fingerprint": "50b9494879523efcb41a0c38eea48dceb42b378bd100342d855c2a5487004834",
@@ -2178,6 +2166,13 @@
       "source": "ai",
       "slot": 499596,
       "at": "2026-12-29T12:00:33.511Z"
+    },
+    {
+      "text": "Good documentation is a kindness you leave for your future, tired self.",
+      "fingerprint": "03f96a4f03899a50ebd4a207695732322968c9d47ede6e85dbca544c2bec22d9",
+      "source": "ai",
+      "slot": 499597,
+      "at": "2026-12-29T13:00:28.670Z"
     }
   ],
   "used": [
@@ -6252,6 +6247,10 @@
     {
       "fingerprint": "2af4f4adbfdb81d3db410b0bb6fdb2a51f06f4085c10a04f42c42d1a48400a5f",
       "at": "2026-12-29T12:00:33.511Z"
+    },
+    {
+      "fingerprint": "03f96a4f03899a50ebd4a207695732322968c9d47ede6e85dbca544c2bec22d9",
+      "at": "2026-12-29T13:00:28.670Z"
     }
   ]
 }
