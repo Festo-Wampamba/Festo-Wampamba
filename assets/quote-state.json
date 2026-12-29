@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-29T17:00:30.814Z",
+  "updatedAt": "2026-12-29T18:00:30.291Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "A structured plan on a blank whiteboard saves hours of frantic typing inside a complex codebase.",
-    "fingerprint": "73e673367bee48cf1e18eec7d6795d233e677d66e4c854147dd0cdc161ffcffb",
+    "text": "When everything feels urgent, pick one small, verifiable step and finish it completely.",
+    "fingerprint": "b12ef4b5ff0314262398dc36fcaea6342c7bb0da6261bf567a25613566d4d32f",
     "source": "ai",
-    "slot": 499601,
-    "at": "2026-12-29T17:00:30.814Z"
+    "slot": 499602,
+    "at": "2026-12-29T18:00:30.291Z"
   },
   "pending": [
-    {
-      "text": "When everything feels urgent, pick one small, verifiable step and finish it completely.",
-      "fingerprint": "b12ef4b5ff0314262398dc36fcaea6342c7bb0da6261bf567a25613566d4d32f",
-      "source": "ai"
-    },
     {
       "text": "Every senior developer you admire has a long, invisible history of broken environments and silly typos.",
       "fingerprint": "adab2dede0bb6f155688c632d39c9603de2c4e789cc720de183e1d51685ee18e",
@@ -978,13 +973,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Honor the boundary between your work and your personal peace so both can stay sustainable long term.",
-      "fingerprint": "c78b7954f157e1e600e9182de6803ab8450eee43fd6662bd3ef150b1d2c678a2",
-      "source": "ai",
-      "slot": 499434,
-      "at": "2026-12-22T18:00:51.552Z"
-    },
     {
       "text": "Solid technical depth is built from hundreds of afternoons spent carefully reading standard libraries.",
       "fingerprint": "ce1aa908e69680a02b5b5181db819bec9e504f7fc6ada1649f28c7c31161cae2",
@@ -2153,6 +2141,13 @@
       "source": "ai",
       "slot": 499601,
       "at": "2026-12-29T17:00:30.814Z"
+    },
+    {
+      "text": "When everything feels urgent, pick one small, verifiable step and finish it completely.",
+      "fingerprint": "b12ef4b5ff0314262398dc36fcaea6342c7bb0da6261bf567a25613566d4d32f",
+      "source": "ai",
+      "slot": 499602,
+      "at": "2026-12-29T18:00:30.291Z"
     }
   ],
   "used": [
@@ -6247,6 +6242,10 @@
     {
       "fingerprint": "73e673367bee48cf1e18eec7d6795d233e677d66e4c854147dd0cdc161ffcffb",
       "at": "2026-12-29T17:00:30.814Z"
+    },
+    {
+      "fingerprint": "b12ef4b5ff0314262398dc36fcaea6342c7bb0da6261bf567a25613566d4d32f",
+      "at": "2026-12-29T18:00:30.291Z"
     }
   ]
 }
