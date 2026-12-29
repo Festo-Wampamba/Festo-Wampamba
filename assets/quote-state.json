@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-29T03:00:30.980Z",
+  "updatedAt": "2026-12-29T04:00:34.076Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "A clean workspace and a clear head are worth more than an extra hour of fatigued typing.",
-    "fingerprint": "5038578a9770760b15ff9afeaa2f049353152cfdbc78d9b38b11fab33e1bcc6e",
+    "text": "The best way to learn a complex system is to break it safely in a local sandbox.",
+    "fingerprint": "113f4e0a21bda84c9e72fe79c666e11e809105fea4eccb8ae4180f8d40a1a04f",
     "source": "ai",
-    "slot": 499587,
-    "at": "2026-12-29T03:00:30.980Z"
+    "slot": 499588,
+    "at": "2026-12-29T04:00:34.076Z"
   },
   "pending": [
-    {
-      "text": "The best way to learn a complex system is to break it safely in a local sandbox.",
-      "fingerprint": "113f4e0a21bda84c9e72fe79c666e11e809105fea4eccb8ae4180f8d40a1a04f",
-      "source": "ai"
-    },
     {
       "text": "Rest is not a reward for finishing everything; it is a prerequisite for thinking clearly tomorrow.",
       "fingerprint": "00d24665f22fb19dd4af497d76b15f9ef3ab06e3be7aca4e2a99340ce474010d",
@@ -1048,13 +1043,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "True focus is not just choosing what to work on; it is intentionally choosing what you are going to ignore.",
-      "fingerprint": "292dd64d71d74c29963afc48e29a32b52b2a9c795a4f001d273debc3421d280d",
-      "source": "ai",
-      "slot": 499420,
-      "at": "2026-12-22T04:00:24.852Z"
-    },
     {
       "text": "Resting without guilt is an essential discipline that fuels your highest quality creative and analytical work.",
       "fingerprint": "3aa4c6baf9a1b1fa5ead058939a24a95c4a54cc111572d7763b1244f8b4caabd",
@@ -2223,6 +2211,13 @@
       "source": "ai",
       "slot": 499587,
       "at": "2026-12-29T03:00:30.980Z"
+    },
+    {
+      "text": "The best way to learn a complex system is to break it safely in a local sandbox.",
+      "fingerprint": "113f4e0a21bda84c9e72fe79c666e11e809105fea4eccb8ae4180f8d40a1a04f",
+      "source": "ai",
+      "slot": 499588,
+      "at": "2026-12-29T04:00:34.076Z"
     }
   ],
   "used": [
@@ -6261,6 +6256,10 @@
     {
       "fingerprint": "5038578a9770760b15ff9afeaa2f049353152cfdbc78d9b38b11fab33e1bcc6e",
       "at": "2026-12-29T03:00:30.980Z"
+    },
+    {
+      "fingerprint": "113f4e0a21bda84c9e72fe79c666e11e809105fea4eccb8ae4180f8d40a1a04f",
+      "at": "2026-12-29T04:00:34.076Z"
     }
   ]
 }
