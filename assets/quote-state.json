@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-29T18:00:30.291Z",
+  "updatedAt": "2026-12-29T19:00:51.098Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "When everything feels urgent, pick one small, verifiable step and finish it completely.",
-    "fingerprint": "b12ef4b5ff0314262398dc36fcaea6342c7bb0da6261bf567a25613566d4d32f",
+    "text": "Every senior developer you admire has a long, invisible history of broken environments and silly typos.",
+    "fingerprint": "adab2dede0bb6f155688c632d39c9603de2c4e789cc720de183e1d51685ee18e",
     "source": "ai",
-    "slot": 499602,
-    "at": "2026-12-29T18:00:30.291Z"
+    "slot": 499603,
+    "at": "2026-12-29T19:00:51.098Z"
   },
   "pending": [
-    {
-      "text": "Every senior developer you admire has a long, invisible history of broken environments and silly typos.",
-      "fingerprint": "adab2dede0bb6f155688c632d39c9603de2c4e789cc720de183e1d51685ee18e",
-      "source": "ai"
-    },
     {
       "text": "Refactoring a messy function is a quiet way of respecting the next person who will read it.",
       "fingerprint": "bf45895a38f97d212f032ab8b3455778469e3bb382cb33c9d4241d1fa506381e",
@@ -973,13 +968,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Solid technical depth is built from hundreds of afternoons spent carefully reading standard libraries.",
-      "fingerprint": "ce1aa908e69680a02b5b5181db819bec9e504f7fc6ada1649f28c7c31161cae2",
-      "source": "ai",
-      "slot": 499435,
-      "at": "2026-12-22T19:00:33.975Z"
-    },
     {
       "text": "When your energy is running low, choose low-stakes administrative tidy tasks instead of complex logic.",
       "fingerprint": "8abf16d8a3f499351d9f91d76edf4002d24ea1dd7a4835555e8cd2f2da1ee46c",
@@ -2148,6 +2136,13 @@
       "source": "ai",
       "slot": 499602,
       "at": "2026-12-29T18:00:30.291Z"
+    },
+    {
+      "text": "Every senior developer you admire has a long, invisible history of broken environments and silly typos.",
+      "fingerprint": "adab2dede0bb6f155688c632d39c9603de2c4e789cc720de183e1d51685ee18e",
+      "source": "ai",
+      "slot": 499603,
+      "at": "2026-12-29T19:00:51.098Z"
     }
   ],
   "used": [
@@ -6246,6 +6241,10 @@
     {
       "fingerprint": "b12ef4b5ff0314262398dc36fcaea6342c7bb0da6261bf567a25613566d4d32f",
       "at": "2026-12-29T18:00:30.291Z"
+    },
+    {
+      "fingerprint": "adab2dede0bb6f155688c632d39c9603de2c4e789cc720de183e1d51685ee18e",
+      "at": "2026-12-29T19:00:51.098Z"
     }
   ]
 }
