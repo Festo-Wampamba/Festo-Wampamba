@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T15:00:34.378Z",
+  "updatedAt": "2026-12-30T16:00:37.001Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Listening carefully to a user's frustration often reveals the exact flaw in your assumptions.",
-    "fingerprint": "f24c725813a21bdec42672cfdefe44f6269af8bec748d8b0b962424eb3e23cc2",
+    "text": "Spend less time arguing about coding styles and more time ensuring your business logic actually works.",
+    "fingerprint": "0beb584ec4faf585154174f89207e36ac1ff1e971d04c3df7f9d4c27d0c76050",
     "source": "ai",
-    "slot": 499623,
-    "at": "2026-12-30T15:00:34.378Z"
+    "slot": 499624,
+    "at": "2026-12-30T16:00:37.001Z"
   },
   "pending": [
-    {
-      "text": "Spend less time arguing about coding styles and more time ensuring your business logic actually works.",
-      "fingerprint": "0beb584ec4faf585154174f89207e36ac1ff1e971d04c3df7f9d4c27d0c76050",
-      "source": "ai"
-    },
     {
       "text": "Treat your mental health as the primary infrastructure supporting every project you ever hope to build.",
       "fingerprint": "c782c8c053f58277feff5fb12dd2f6361ef05618416d010ac7f2bb9d54e94dc7",
@@ -868,13 +863,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "An environment where questions are welcomed without judgment produces safer and sturdier results.",
-      "fingerprint": "bcdf27f705f938a3ec81e09360bc739edaac83b78e1d65b31bc9cebd7fae96f9",
-      "source": "ai",
-      "slot": 499456,
-      "at": "2026-12-23T16:00:40.294Z"
-    },
     {
       "text": "Your attention is your most precious asset; invest it deliberately rather than by default.",
       "fingerprint": "1f7256aac488ce1f6d541d58769a87413ddab72757fc7d4a00f48eccc40c9e6e",
@@ -2043,6 +2031,13 @@
       "source": "ai",
       "slot": 499623,
       "at": "2026-12-30T15:00:34.378Z"
+    },
+    {
+      "text": "Spend less time arguing about coding styles and more time ensuring your business logic actually works.",
+      "fingerprint": "0beb584ec4faf585154174f89207e36ac1ff1e971d04c3df7f9d4c27d0c76050",
+      "source": "ai",
+      "slot": 499624,
+      "at": "2026-12-30T16:00:37.001Z"
     }
   ],
   "used": [
@@ -6225,6 +6220,10 @@
     {
       "fingerprint": "f24c725813a21bdec42672cfdefe44f6269af8bec748d8b0b962424eb3e23cc2",
       "at": "2026-12-30T15:00:34.378Z"
+    },
+    {
+      "fingerprint": "0beb584ec4faf585154174f89207e36ac1ff1e971d04c3df7f9d4c27d0c76050",
+      "at": "2026-12-30T16:00:37.001Z"
     }
   ]
 }
