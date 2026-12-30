@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T13:00:34.111Z",
+  "updatedAt": "2026-12-30T14:00:33.885Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Practical progress means shipping the simple, working version today rather than perfecting the imaginary one.",
-    "fingerprint": "89badb11e0bea60468d189b03b558aa91f93d87f903a985a1e14b15953074e3a",
+    "text": "Discipline is simply making it easier to do the right thing tomorrow than it was yesterday.",
+    "fingerprint": "2f0fe9975c6a4beec9384a5352d8b9b6ac2d7869584eee477269b5a38c2bcb2c",
     "source": "ai",
-    "slot": 499621,
-    "at": "2026-12-30T13:00:34.111Z"
+    "slot": 499622,
+    "at": "2026-12-30T14:00:33.885Z"
   },
   "pending": [
-    {
-      "text": "Discipline is simply making it easier to do the right thing tomorrow than it was yesterday.",
-      "fingerprint": "2f0fe9975c6a4beec9384a5352d8b9b6ac2d7869584eee477269b5a38c2bcb2c",
-      "source": "ai"
-    },
     {
       "text": "Listening carefully to a user's frustration often reveals the exact flaw in your assumptions.",
       "fingerprint": "f24c725813a21bdec42672cfdefe44f6269af8bec748d8b0b962424eb3e23cc2",
@@ -878,13 +873,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Curiosity without structured follow-through creates drift, but structure without curiosity creates burnout.",
-      "fingerprint": "33362d20c52b5d80d8f74ace3976d074d191a16d2551c904f4224d9dee515848",
-      "source": "ai",
-      "slot": 499454,
-      "at": "2026-12-23T14:00:27.237Z"
-    },
     {
       "text": "Small refactors done consistently keep complex architectures manageable over years of steady change.",
       "fingerprint": "ebf1c40a92b67ffb31cf45ca1b86b881e522c17e74ce4bbb5037bfd2c2a03e42",
@@ -2053,6 +2041,13 @@
       "source": "ai",
       "slot": 499621,
       "at": "2026-12-30T13:00:34.111Z"
+    },
+    {
+      "text": "Discipline is simply making it easier to do the right thing tomorrow than it was yesterday.",
+      "fingerprint": "2f0fe9975c6a4beec9384a5352d8b9b6ac2d7869584eee477269b5a38c2bcb2c",
+      "source": "ai",
+      "slot": 499622,
+      "at": "2026-12-30T14:00:33.885Z"
     }
   ],
   "used": [
@@ -6227,6 +6222,10 @@
     {
       "fingerprint": "89badb11e0bea60468d189b03b558aa91f93d87f903a985a1e14b15953074e3a",
       "at": "2026-12-30T13:00:34.111Z"
+    },
+    {
+      "fingerprint": "2f0fe9975c6a4beec9384a5352d8b9b6ac2d7869584eee477269b5a38c2bcb2c",
+      "at": "2026-12-30T14:00:33.885Z"
     }
   ]
 }
