@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T14:00:33.885Z",
+  "updatedAt": "2026-12-30T15:00:34.378Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Discipline is simply making it easier to do the right thing tomorrow than it was yesterday.",
-    "fingerprint": "2f0fe9975c6a4beec9384a5352d8b9b6ac2d7869584eee477269b5a38c2bcb2c",
+    "text": "Listening carefully to a user's frustration often reveals the exact flaw in your assumptions.",
+    "fingerprint": "f24c725813a21bdec42672cfdefe44f6269af8bec748d8b0b962424eb3e23cc2",
     "source": "ai",
-    "slot": 499622,
-    "at": "2026-12-30T14:00:33.885Z"
+    "slot": 499623,
+    "at": "2026-12-30T15:00:34.378Z"
   },
   "pending": [
-    {
-      "text": "Listening carefully to a user's frustration often reveals the exact flaw in your assumptions.",
-      "fingerprint": "f24c725813a21bdec42672cfdefe44f6269af8bec748d8b0b962424eb3e23cc2",
-      "source": "ai"
-    },
     {
       "text": "Spend less time arguing about coding styles and more time ensuring your business logic actually works.",
       "fingerprint": "0beb584ec4faf585154174f89207e36ac1ff1e971d04c3df7f9d4c27d0c76050",
@@ -873,13 +868,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Small refactors done consistently keep complex architectures manageable over years of steady change.",
-      "fingerprint": "ebf1c40a92b67ffb31cf45ca1b86b881e522c17e74ce4bbb5037bfd2c2a03e42",
-      "source": "ai",
-      "slot": 499455,
-      "at": "2026-12-23T15:00:35.202Z"
-    },
     {
       "text": "An environment where questions are welcomed without judgment produces safer and sturdier results.",
       "fingerprint": "bcdf27f705f938a3ec81e09360bc739edaac83b78e1d65b31bc9cebd7fae96f9",
@@ -2048,6 +2036,13 @@
       "source": "ai",
       "slot": 499622,
       "at": "2026-12-30T14:00:33.885Z"
+    },
+    {
+      "text": "Listening carefully to a user's frustration often reveals the exact flaw in your assumptions.",
+      "fingerprint": "f24c725813a21bdec42672cfdefe44f6269af8bec748d8b0b962424eb3e23cc2",
+      "source": "ai",
+      "slot": 499623,
+      "at": "2026-12-30T15:00:34.378Z"
     }
   ],
   "used": [
@@ -6226,6 +6221,10 @@
     {
       "fingerprint": "2f0fe9975c6a4beec9384a5352d8b9b6ac2d7869584eee477269b5a38c2bcb2c",
       "at": "2026-12-30T14:00:33.885Z"
+    },
+    {
+      "fingerprint": "f24c725813a21bdec42672cfdefe44f6269af8bec748d8b0b962424eb3e23cc2",
+      "at": "2026-12-30T15:00:34.378Z"
     }
   ]
 }
