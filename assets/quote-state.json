@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T17:00:43.575Z",
+  "updatedAt": "2026-12-30T18:00:34.280Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Treat your mental health as the primary infrastructure supporting every project you ever hope to build.",
-    "fingerprint": "c782c8c053f58277feff5fb12dd2f6361ef05618416d010ac7f2bb9d54e94dc7",
+    "text": "Treat every pull request review as a mentoring opportunity rather than an adversarial code inspection.",
+    "fingerprint": "ebf66583c607266fccecbef77159837f5bb8744722f14920376f5850072d8c1b",
     "source": "ai",
-    "slot": 499625,
-    "at": "2026-12-30T17:00:43.575Z"
+    "slot": 499626,
+    "at": "2026-12-30T18:00:34.280Z"
   },
   "pending": [
-    {
-      "text": "Treat every pull request review as a mentoring opportunity rather than an adversarial code inspection.",
-      "fingerprint": "ebf66583c607266fccecbef77159837f5bb8744722f14920376f5850072d8c1b",
-      "source": "ai"
-    },
     {
       "text": "A well timed nap does more for your debugging stamina than three more hours of staring blankly at syntax.",
       "fingerprint": "2b85345460c465128cc58a78632f0355b2e232e040502ec65e4b4ff20929e6e2",
@@ -858,13 +853,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Focus on the inputs you direct daily; the long-term outcomes will take care of themselves.",
-      "fingerprint": "9c248a6656dc09b9c82b024d6f83f8d3d01122b3620c062df8e7f8b21bec2e3d",
-      "source": "ai",
-      "slot": 499458,
-      "at": "2026-12-23T18:00:41.259Z"
-    },
     {
       "text": "Share what you learned this month so others do not have to struggle through the same dark corners.",
       "fingerprint": "05b48d36353d2e37eeb51ffc3f8468a5a13159ca6f803521586877c8137be2ea",
@@ -2033,6 +2021,13 @@
       "source": "ai",
       "slot": 499625,
       "at": "2026-12-30T17:00:43.575Z"
+    },
+    {
+      "text": "Treat every pull request review as a mentoring opportunity rather than an adversarial code inspection.",
+      "fingerprint": "ebf66583c607266fccecbef77159837f5bb8744722f14920376f5850072d8c1b",
+      "source": "ai",
+      "slot": 499626,
+      "at": "2026-12-30T18:00:34.280Z"
     }
   ],
   "used": [
@@ -6223,6 +6218,10 @@
     {
       "fingerprint": "c782c8c053f58277feff5fb12dd2f6361ef05618416d010ac7f2bb9d54e94dc7",
       "at": "2026-12-30T17:00:43.575Z"
+    },
+    {
+      "fingerprint": "ebf66583c607266fccecbef77159837f5bb8744722f14920376f5850072d8c1b",
+      "at": "2026-12-30T18:00:34.280Z"
     }
   ]
 }
