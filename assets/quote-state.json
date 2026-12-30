@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T01:00:33.426Z",
+  "updatedAt": "2026-12-30T02:00:29.243Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "When a complex task feels overwhelming, shrink the scope until you have one concrete step to test.",
-    "fingerprint": "39608fccc823393865755bd9c99c35b8fcab1b09ca0bc3800a5b8f796bb74e14",
+    "text": "Courage in engineering often looks like admitting you do not understand a diagram before the meeting moves on.",
+    "fingerprint": "d8c638ed6baaf3123ee62515a87a1c2da93dd5492bfd6389ff5911b261035fde",
     "source": "ai",
-    "slot": 499609,
-    "at": "2026-12-30T01:00:33.426Z"
+    "slot": 499610,
+    "at": "2026-12-30T02:00:29.243Z"
   },
   "pending": [
-    {
-      "text": "Courage in engineering often looks like admitting you do not understand a diagram before the meeting moves on.",
-      "fingerprint": "d8c638ed6baaf3123ee62515a87a1c2da93dd5492bfd6389ff5911b261035fde",
-      "source": "ai"
-    },
     {
       "text": "A well-rested mind spots edge cases that an exhausted mind will stare right past.",
       "fingerprint": "3326354becf19e854913bb466ac4cf3152b7dd087c46efa57a8641e4f894ba82",
@@ -938,13 +933,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Meaningful progress rarely feels dramatic while it happens; it looks like steady focus on unremarkable details.",
-      "fingerprint": "c99cdc9a1882b4ecfcdb700b9a7221686d4b2d970554b0114abd723a0ef5b1e2",
-      "source": "ai",
-      "slot": 499442,
-      "at": "2026-12-23T02:00:34.557Z"
-    },
     {
       "text": "Solid engineering is less about heroics and more about the quiet discipline of doing basic things thoroughly.",
       "fingerprint": "d3fe286ce0071bf5ff6e0a88d5f6ae4a2df7d4cfb7c2470d8782c78ad27d7bd6",
@@ -2113,6 +2101,13 @@
       "source": "ai",
       "slot": 499609,
       "at": "2026-12-30T01:00:33.426Z"
+    },
+    {
+      "text": "Courage in engineering often looks like admitting you do not understand a diagram before the meeting moves on.",
+      "fingerprint": "d8c638ed6baaf3123ee62515a87a1c2da93dd5492bfd6389ff5911b261035fde",
+      "source": "ai",
+      "slot": 499610,
+      "at": "2026-12-30T02:00:29.243Z"
     }
   ],
   "used": [
@@ -6239,6 +6234,10 @@
     {
       "fingerprint": "39608fccc823393865755bd9c99c35b8fcab1b09ca0bc3800a5b8f796bb74e14",
       "at": "2026-12-30T01:00:33.426Z"
+    },
+    {
+      "fingerprint": "d8c638ed6baaf3123ee62515a87a1c2da93dd5492bfd6389ff5911b261035fde",
+      "at": "2026-12-30T02:00:29.243Z"
     }
   ]
 }
