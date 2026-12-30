@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-29T23:00:31.917Z",
+  "updatedAt": "2026-12-30T00:00:32.423Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Treat your daily work schedule with enough respect to protect your deep focus hours from constant pings.",
-    "fingerprint": "c224adcae733dfb2c27c7a2b8b8b5dc5db5ffaa7d1c61de8d6aac18d5433b6e3",
+    "text": "Saying no to a low-value meeting is often the kindest thing you can do for your team's delivery.",
+    "fingerprint": "7be586e371515f51498876639e77d7a6fbf830b9a39e337484c263deac44a2b7",
     "source": "ai",
-    "slot": 499607,
-    "at": "2026-12-29T23:00:31.917Z"
+    "slot": 499608,
+    "at": "2026-12-30T00:00:32.423Z"
   },
   "pending": [
-    {
-      "text": "Saying no to a low-value meeting is often the kindest thing you can do for your team's delivery.",
-      "fingerprint": "7be586e371515f51498876639e77d7a6fbf830b9a39e337484c263deac44a2b7",
-      "source": "ai"
-    },
     {
       "text": "When a complex task feels overwhelming, shrink the scope until you have one concrete step to test.",
       "fingerprint": "39608fccc823393865755bd9c99c35b8fcab1b09ca0bc3800a5b8f796bb74e14",
@@ -948,13 +943,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Choose tools for their reliability and ergonomics rather than their temporary popularity.",
-      "fingerprint": "c9bcaad27a7512e3a1af3a6ddc6163eb4ea5262385cd2f794ff87ef2c1d192ca",
-      "source": "ai",
-      "slot": 499440,
-      "at": "2026-12-23T00:00:52.758Z"
-    },
     {
       "text": "A humble attitude makes every teammate a potential teacher regardless of their formal title.",
       "fingerprint": "9bba387e79d965b953f5ee61bc0a823034e82bd63bc4c7de0fbb3ce8041487fe",
@@ -2123,6 +2111,13 @@
       "source": "ai",
       "slot": 499607,
       "at": "2026-12-29T23:00:31.917Z"
+    },
+    {
+      "text": "Saying no to a low-value meeting is often the kindest thing you can do for your team's delivery.",
+      "fingerprint": "7be586e371515f51498876639e77d7a6fbf830b9a39e337484c263deac44a2b7",
+      "source": "ai",
+      "slot": 499608,
+      "at": "2026-12-30T00:00:32.423Z"
     }
   ],
   "used": [
@@ -6241,6 +6236,10 @@
     {
       "fingerprint": "c224adcae733dfb2c27c7a2b8b8b5dc5db5ffaa7d1c61de8d6aac18d5433b6e3",
       "at": "2026-12-29T23:00:31.917Z"
+    },
+    {
+      "fingerprint": "7be586e371515f51498876639e77d7a6fbf830b9a39e337484c263deac44a2b7",
+      "at": "2026-12-30T00:00:32.423Z"
     }
   ]
 }
