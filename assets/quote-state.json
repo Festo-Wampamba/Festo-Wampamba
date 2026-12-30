@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T06:00:31.464Z",
+  "updatedAt": "2026-12-30T07:00:30.957Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Keep your notes messy and honest; they are for your understanding, not for a museum.",
-    "fingerprint": "ead6fa516145749324e645662f221c51022f26d65b223316e7e297f33c97ae7d",
+    "text": "Showing up every day with steady curiosity beats waiting for a sudden wave of inspiration.",
+    "fingerprint": "600c93c94b3fc8f9d622421f7ca46b9a4970409316d7d89dff26d9e71c0ba311",
     "source": "ai",
-    "slot": 499614,
-    "at": "2026-12-30T06:00:31.464Z"
+    "slot": 499615,
+    "at": "2026-12-30T07:00:30.957Z"
   },
   "pending": [
-    {
-      "text": "Showing up every day with steady curiosity beats waiting for a sudden wave of inspiration.",
-      "fingerprint": "600c93c94b3fc8f9d622421f7ca46b9a4970409316d7d89dff26d9e71c0ba311",
-      "source": "ai"
-    },
     {
       "text": "Strong fundamentals give you the freedom to adapt calmly when requirements inevitably shift.",
       "fingerprint": "4d0a9eeae56aa374bae42936b58e7f959e2a883704433f943f41c3b4991256b5",
@@ -913,13 +908,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A sturdy craft is built from hundreds of afternoons where nobody applauded your quiet effort.",
-      "fingerprint": "29383ef9f008f7b3174a3fdfc952c1d71742cadb467a8c08fbd31b5e66812d44",
-      "source": "ai",
-      "slot": 499447,
-      "at": "2026-12-23T07:00:27.337Z"
-    },
     {
       "text": "Trust the gradual accumulation of daily habits even when visible results take time to appear.",
       "fingerprint": "418f85636b9b02060f001aebcd2269279451cf643ac1aab54ca3333c99638389",
@@ -2088,6 +2076,13 @@
       "source": "ai",
       "slot": 499614,
       "at": "2026-12-30T06:00:31.464Z"
+    },
+    {
+      "text": "Showing up every day with steady curiosity beats waiting for a sudden wave of inspiration.",
+      "fingerprint": "600c93c94b3fc8f9d622421f7ca46b9a4970409316d7d89dff26d9e71c0ba311",
+      "source": "ai",
+      "slot": 499615,
+      "at": "2026-12-30T07:00:30.957Z"
     }
   ],
   "used": [
@@ -6234,6 +6229,10 @@
     {
       "fingerprint": "ead6fa516145749324e645662f221c51022f26d65b223316e7e297f33c97ae7d",
       "at": "2026-12-30T06:00:31.464Z"
+    },
+    {
+      "fingerprint": "600c93c94b3fc8f9d622421f7ca46b9a4970409316d7d89dff26d9e71c0ba311",
+      "at": "2026-12-30T07:00:30.957Z"
     }
   ]
 }
