@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T12:00:37.501Z",
+  "updatedAt": "2026-12-30T13:00:34.111Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Embrace the iterative loop of prototyping, failing, learning, and refining until the solution feels solid.",
-    "fingerprint": "3bba52e97f2ceb2d0baa2e674640281f6905d4be776e84413b5c06e3ec1af9a0",
+    "text": "Practical progress means shipping the simple, working version today rather than perfecting the imaginary one.",
+    "fingerprint": "89badb11e0bea60468d189b03b558aa91f93d87f903a985a1e14b15953074e3a",
     "source": "ai",
-    "slot": 499620,
-    "at": "2026-12-30T12:00:37.501Z"
+    "slot": 499621,
+    "at": "2026-12-30T13:00:34.111Z"
   },
   "pending": [
-    {
-      "text": "Practical progress means shipping the simple, working version today rather than perfecting the imaginary one.",
-      "fingerprint": "89badb11e0bea60468d189b03b558aa91f93d87f903a985a1e14b15953074e3a",
-      "source": "ai"
-    },
     {
       "text": "Discipline is simply making it easier to do the right thing tomorrow than it was yesterday.",
       "fingerprint": "2f0fe9975c6a4beec9384a5352d8b9b6ac2d7869584eee477269b5a38c2bcb2c",
@@ -883,13 +878,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Question the clever solution when a simpler, more readable alternative is readily available.",
-      "fingerprint": "e10a3ee0f937be2ab2a48e7dea314f6cc3a19771cbce3af97c6c03896ab2f8e2",
-      "source": "ai",
-      "slot": 499453,
-      "at": "2026-12-23T13:00:53.148Z"
-    },
     {
       "text": "Curiosity without structured follow-through creates drift, but structure without curiosity creates burnout.",
       "fingerprint": "33362d20c52b5d80d8f74ace3976d074d191a16d2551c904f4224d9dee515848",
@@ -2058,6 +2046,13 @@
       "source": "ai",
       "slot": 499620,
       "at": "2026-12-30T12:00:37.501Z"
+    },
+    {
+      "text": "Practical progress means shipping the simple, working version today rather than perfecting the imaginary one.",
+      "fingerprint": "89badb11e0bea60468d189b03b558aa91f93d87f903a985a1e14b15953074e3a",
+      "source": "ai",
+      "slot": 499621,
+      "at": "2026-12-30T13:00:34.111Z"
     }
   ],
   "used": [
@@ -6228,6 +6223,10 @@
     {
       "fingerprint": "3bba52e97f2ceb2d0baa2e674640281f6905d4be776e84413b5c06e3ec1af9a0",
       "at": "2026-12-30T12:00:37.501Z"
+    },
+    {
+      "fingerprint": "89badb11e0bea60468d189b03b558aa91f93d87f903a985a1e14b15953074e3a",
+      "at": "2026-12-30T13:00:34.111Z"
     }
   ]
 }
