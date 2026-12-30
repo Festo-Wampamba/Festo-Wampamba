@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T07:00:30.957Z",
+  "updatedAt": "2026-12-30T08:00:30.787Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Showing up every day with steady curiosity beats waiting for a sudden wave of inspiration.",
-    "fingerprint": "600c93c94b3fc8f9d622421f7ca46b9a4970409316d7d89dff26d9e71c0ba311",
+    "text": "Strong fundamentals give you the freedom to adapt calmly when requirements inevitably shift.",
+    "fingerprint": "4d0a9eeae56aa374bae42936b58e7f959e2a883704433f943f41c3b4991256b5",
     "source": "ai",
-    "slot": 499615,
-    "at": "2026-12-30T07:00:30.957Z"
+    "slot": 499616,
+    "at": "2026-12-30T08:00:30.787Z"
   },
   "pending": [
-    {
-      "text": "Strong fundamentals give you the freedom to adapt calmly when requirements inevitably shift.",
-      "fingerprint": "4d0a9eeae56aa374bae42936b58e7f959e2a883704433f943f41c3b4991256b5",
-      "source": "ai"
-    },
     {
       "text": "Focus is not about staring harder at the screen; it is about removing the things that pull you away.",
       "fingerprint": "199667b252752f601eff394fd81a68fdc700b399fe15a32ddabb83ecb3d311c5",
@@ -908,13 +903,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Trust the gradual accumulation of daily habits even when visible results take time to appear.",
-      "fingerprint": "418f85636b9b02060f001aebcd2269279451cf643ac1aab54ca3333c99638389",
-      "source": "ai",
-      "slot": 499448,
-      "at": "2026-12-23T08:00:30.137Z"
-    },
     {
       "text": "Consistent sleep is not a reward for finished work; it is the fuel required to begin well.",
       "fingerprint": "2cb459d9d2a108a27f892c606f4415dcd4b0ecbfed5a7c9a79950abf1a045435",
@@ -2083,6 +2071,13 @@
       "source": "ai",
       "slot": 499615,
       "at": "2026-12-30T07:00:30.957Z"
+    },
+    {
+      "text": "Strong fundamentals give you the freedom to adapt calmly when requirements inevitably shift.",
+      "fingerprint": "4d0a9eeae56aa374bae42936b58e7f959e2a883704433f943f41c3b4991256b5",
+      "source": "ai",
+      "slot": 499616,
+      "at": "2026-12-30T08:00:30.787Z"
     }
   ],
   "used": [
@@ -6233,6 +6228,10 @@
     {
       "fingerprint": "600c93c94b3fc8f9d622421f7ca46b9a4970409316d7d89dff26d9e71c0ba311",
       "at": "2026-12-30T07:00:30.957Z"
+    },
+    {
+      "fingerprint": "4d0a9eeae56aa374bae42936b58e7f959e2a883704433f943f41c3b4991256b5",
+      "at": "2026-12-30T08:00:30.787Z"
     }
   ]
 }
