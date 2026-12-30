@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T21:00:33.043Z",
+  "updatedAt": "2026-12-30T22:00:50.308Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "When your energy is low, switch to low-stakes maintenance tasks instead of forcing deep work.",
-    "fingerprint": "9c0671d85a45249f5d27e3de3d27ffca9428f4b2182c9873bf5650ba584825fd",
+    "text": "Protecting an hour of uninterrupted morning focus sets a calmer rhythm for the entire workday.",
+    "fingerprint": "e0d572620e52a32a76ae8a9ba88ec8a1839dc1f9b0e3719f89d62d45199f4447",
     "source": "ai",
-    "slot": 499629,
-    "at": "2026-12-30T21:00:33.043Z"
+    "slot": 499630,
+    "at": "2026-12-30T22:00:50.308Z"
   },
   "pending": [
-    {
-      "text": "Protecting an hour of uninterrupted morning focus sets a calmer rhythm for the entire workday.",
-      "fingerprint": "e0d572620e52a32a76ae8a9ba88ec8a1839dc1f9b0e3719f89d62d45199f4447",
-      "source": "ai"
-    },
     {
       "text": "Curiosity turns a frustrating legacy module from an obstacle into an archaeological dig.",
       "fingerprint": "504a6a42af04228f0d4394b319b1e55f20d2f38cd059ad6e42b3f7a2757bafe7",
@@ -838,13 +833,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Take pride in steady craftsmanship even when the final output looks deceptively simple to others.",
-      "fingerprint": "cefb14af565c3e458752a6149250d0796ee0d7ad4c5d690607295ee4d1236751",
-      "source": "ai",
-      "slot": 499462,
-      "at": "2026-12-23T22:00:27.650Z"
-    },
     {
       "text": "Mute notifications during your most demanding tasks to protect the quiet space your mind needs for deep analysis.",
       "fingerprint": "18df3c07a7d27cd37897b2af81604d7872c3136f82690011192bed04f28d3c6c",
@@ -2013,6 +2001,13 @@
       "source": "ai",
       "slot": 499629,
       "at": "2026-12-30T21:00:33.043Z"
+    },
+    {
+      "text": "Protecting an hour of uninterrupted morning focus sets a calmer rhythm for the entire workday.",
+      "fingerprint": "e0d572620e52a32a76ae8a9ba88ec8a1839dc1f9b0e3719f89d62d45199f4447",
+      "source": "ai",
+      "slot": 499630,
+      "at": "2026-12-30T22:00:50.308Z"
     }
   ],
   "used": [
@@ -6219,6 +6214,10 @@
     {
       "fingerprint": "9c0671d85a45249f5d27e3de3d27ffca9428f4b2182c9873bf5650ba584825fd",
       "at": "2026-12-30T21:00:33.043Z"
+    },
+    {
+      "fingerprint": "e0d572620e52a32a76ae8a9ba88ec8a1839dc1f9b0e3719f89d62d45199f4447",
+      "at": "2026-12-30T22:00:50.308Z"
     }
   ]
 }
