@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T00:00:32.423Z",
+  "updatedAt": "2026-12-30T01:00:33.426Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Saying no to a low-value meeting is often the kindest thing you can do for your team's delivery.",
-    "fingerprint": "7be586e371515f51498876639e77d7a6fbf830b9a39e337484c263deac44a2b7",
+    "text": "When a complex task feels overwhelming, shrink the scope until you have one concrete step to test.",
+    "fingerprint": "39608fccc823393865755bd9c99c35b8fcab1b09ca0bc3800a5b8f796bb74e14",
     "source": "ai",
-    "slot": 499608,
-    "at": "2026-12-30T00:00:32.423Z"
+    "slot": 499609,
+    "at": "2026-12-30T01:00:33.426Z"
   },
   "pending": [
-    {
-      "text": "When a complex task feels overwhelming, shrink the scope until you have one concrete step to test.",
-      "fingerprint": "39608fccc823393865755bd9c99c35b8fcab1b09ca0bc3800a5b8f796bb74e14",
-      "source": "ai"
-    },
     {
       "text": "Courage in engineering often looks like admitting you do not understand a diagram before the meeting moves on.",
       "fingerprint": "d8c638ed6baaf3123ee62515a87a1c2da93dd5492bfd6389ff5911b261035fde",
@@ -943,13 +938,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A humble attitude makes every teammate a potential teacher regardless of their formal title.",
-      "fingerprint": "9bba387e79d965b953f5ee61bc0a823034e82bd63bc4c7de0fbb3ce8041487fe",
-      "source": "ai",
-      "slot": 499441,
-      "at": "2026-12-23T01:00:49.447Z"
-    },
     {
       "text": "Meaningful progress rarely feels dramatic while it happens; it looks like steady focus on unremarkable details.",
       "fingerprint": "c99cdc9a1882b4ecfcdb700b9a7221686d4b2d970554b0114abd723a0ef5b1e2",
@@ -2118,6 +2106,13 @@
       "source": "ai",
       "slot": 499608,
       "at": "2026-12-30T00:00:32.423Z"
+    },
+    {
+      "text": "When a complex task feels overwhelming, shrink the scope until you have one concrete step to test.",
+      "fingerprint": "39608fccc823393865755bd9c99c35b8fcab1b09ca0bc3800a5b8f796bb74e14",
+      "source": "ai",
+      "slot": 499609,
+      "at": "2026-12-30T01:00:33.426Z"
     }
   ],
   "used": [
@@ -6240,6 +6235,10 @@
     {
       "fingerprint": "7be586e371515f51498876639e77d7a6fbf830b9a39e337484c263deac44a2b7",
       "at": "2026-12-30T00:00:32.423Z"
+    },
+    {
+      "fingerprint": "39608fccc823393865755bd9c99c35b8fcab1b09ca0bc3800a5b8f796bb74e14",
+      "at": "2026-12-30T01:00:33.426Z"
     }
   ]
 }
