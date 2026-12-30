@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T09:00:36.641Z",
+  "updatedAt": "2026-12-30T10:00:34.499Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Focus is not about staring harder at the screen; it is about removing the things that pull you away.",
-    "fingerprint": "199667b252752f601eff394fd81a68fdc700b399fe15a32ddabb83ecb3d311c5",
+    "text": "Rest is not a reward you earn after exhaustion; it is the fundamental maintenance required for good thinking.",
+    "fingerprint": "a2d01c049ff7f20510c347ff6d4c43abd86da1efeb497520e7ae51fdbbc38af6",
     "source": "ai",
-    "slot": 499617,
-    "at": "2026-12-30T09:00:36.641Z"
+    "slot": 499618,
+    "at": "2026-12-30T10:00:34.499Z"
   },
   "pending": [
-    {
-      "text": "Rest is not a reward you earn after exhaustion; it is the fundamental maintenance required for good thinking.",
-      "fingerprint": "a2d01c049ff7f20510c347ff6d4c43abd86da1efeb497520e7ae51fdbbc38af6",
-      "source": "ai"
-    },
     {
       "text": "You can respect a tight deadline while still refusing to cut corners on basic security.",
       "fingerprint": "b27e6e3f9193448c21ea2bf59c58ee08188bfa5c2e0da03118236a4037ce0ee4",
@@ -898,13 +893,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "It takes courage to admit a chosen technical path is not working and gracefully pivot to a simpler alternative.",
-      "fingerprint": "07a5e4adc7abf18dd0512ceabadbd8fc25ed6f8beebc8f81422b54e113700d4c",
-      "source": "ai",
-      "slot": 499450,
-      "at": "2026-12-23T10:00:27.639Z"
-    },
     {
       "text": "Leave clean notes for your future self; memory fades faster than any system you construct.",
       "fingerprint": "e6c98375e976d1e5707e299f73a157ab418869a9ec38e8274b591bc7bd4c2c1a",
@@ -2073,6 +2061,13 @@
       "source": "ai",
       "slot": 499617,
       "at": "2026-12-30T09:00:36.641Z"
+    },
+    {
+      "text": "Rest is not a reward you earn after exhaustion; it is the fundamental maintenance required for good thinking.",
+      "fingerprint": "a2d01c049ff7f20510c347ff6d4c43abd86da1efeb497520e7ae51fdbbc38af6",
+      "source": "ai",
+      "slot": 499618,
+      "at": "2026-12-30T10:00:34.499Z"
     }
   ],
   "used": [
@@ -6231,6 +6226,10 @@
     {
       "fingerprint": "199667b252752f601eff394fd81a68fdc700b399fe15a32ddabb83ecb3d311c5",
       "at": "2026-12-30T09:00:36.641Z"
+    },
+    {
+      "fingerprint": "a2d01c049ff7f20510c347ff6d4c43abd86da1efeb497520e7ae51fdbbc38af6",
+      "at": "2026-12-30T10:00:34.499Z"
     }
   ]
 }
