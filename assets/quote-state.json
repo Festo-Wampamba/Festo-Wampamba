@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T05:00:43.504Z",
+  "updatedAt": "2026-12-30T06:00:31.464Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "You do not need to learn every new tool this year; you only need to master the ones you actually use.",
-    "fingerprint": "79854a28266d6d5a388cdf76da8a528d595e0cb08d3d1ffc527e2ddd8d7ffd15",
+    "text": "Keep your notes messy and honest; they are for your understanding, not for a museum.",
+    "fingerprint": "ead6fa516145749324e645662f221c51022f26d65b223316e7e297f33c97ae7d",
     "source": "ai",
-    "slot": 499613,
-    "at": "2026-12-30T05:00:43.504Z"
+    "slot": 499614,
+    "at": "2026-12-30T06:00:31.464Z"
   },
   "pending": [
-    {
-      "text": "Keep your notes messy and honest; they are for your understanding, not for a museum.",
-      "fingerprint": "ead6fa516145749324e645662f221c51022f26d65b223316e7e297f33c97ae7d",
-      "source": "ai"
-    },
     {
       "text": "Showing up every day with steady curiosity beats waiting for a sudden wave of inspiration.",
       "fingerprint": "600c93c94b3fc8f9d622421f7ca46b9a4970409316d7d89dff26d9e71c0ba311",
@@ -918,13 +913,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Honest self-reflection without harsh judgment makes skill acquisition steady and enjoyable.",
-      "fingerprint": "6d0c2f445993d6e650bed51a9de2609adcb7bf5efa7c95b0eb2cac334a89dc18",
-      "source": "ai",
-      "slot": 499446,
-      "at": "2026-12-23T06:00:34.722Z"
-    },
     {
       "text": "A sturdy craft is built from hundreds of afternoons where nobody applauded your quiet effort.",
       "fingerprint": "29383ef9f008f7b3174a3fdfc952c1d71742cadb467a8c08fbd31b5e66812d44",
@@ -2093,6 +2081,13 @@
       "source": "ai",
       "slot": 499613,
       "at": "2026-12-30T05:00:43.504Z"
+    },
+    {
+      "text": "Keep your notes messy and honest; they are for your understanding, not for a museum.",
+      "fingerprint": "ead6fa516145749324e645662f221c51022f26d65b223316e7e297f33c97ae7d",
+      "source": "ai",
+      "slot": 499614,
+      "at": "2026-12-30T06:00:31.464Z"
     }
   ],
   "used": [
@@ -6235,6 +6230,10 @@
     {
       "fingerprint": "79854a28266d6d5a388cdf76da8a528d595e0cb08d3d1ffc527e2ddd8d7ffd15",
       "at": "2026-12-30T05:00:43.504Z"
+    },
+    {
+      "fingerprint": "ead6fa516145749324e645662f221c51022f26d65b223316e7e297f33c97ae7d",
+      "at": "2026-12-30T06:00:31.464Z"
     }
   ]
 }
