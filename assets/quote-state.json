@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T02:00:29.243Z",
+  "updatedAt": "2026-12-30T03:00:34.409Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Courage in engineering often looks like admitting you do not understand a diagram before the meeting moves on.",
-    "fingerprint": "d8c638ed6baaf3123ee62515a87a1c2da93dd5492bfd6389ff5911b261035fde",
+    "text": "A well-rested mind spots edge cases that an exhausted mind will stare right past.",
+    "fingerprint": "3326354becf19e854913bb466ac4cf3152b7dd087c46efa57a8641e4f894ba82",
     "source": "ai",
-    "slot": 499610,
-    "at": "2026-12-30T02:00:29.243Z"
+    "slot": 499611,
+    "at": "2026-12-30T03:00:34.409Z"
   },
   "pending": [
-    {
-      "text": "A well-rested mind spots edge cases that an exhausted mind will stare right past.",
-      "fingerprint": "3326354becf19e854913bb466ac4cf3152b7dd087c46efa57a8641e4f894ba82",
-      "source": "ai"
-    },
     {
       "text": "Clarity in your variable names often eliminates the need for lengthy comments explaining the obvious logic.",
       "fingerprint": "1c9b88925eb583e89cc6aa7421b3f8d3ed69b02b5eaf03940f6851ffbbcbfbe1",
@@ -933,13 +928,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Solid engineering is less about heroics and more about the quiet discipline of doing basic things thoroughly.",
-      "fingerprint": "d3fe286ce0071bf5ff6e0a88d5f6ae4a2df7d4cfb7c2470d8782c78ad27d7bd6",
-      "source": "ai",
-      "slot": 499443,
-      "at": "2026-12-23T03:00:30.293Z"
-    },
     {
       "text": "A calm engineer on an incident call lowers the collective heart rate of everyone trying to resolve it.",
       "fingerprint": "cabe027e3fb1b07da884c17872933150a42b54db8fdc60f93d6cf0fe84550074",
@@ -2108,6 +2096,13 @@
       "source": "ai",
       "slot": 499610,
       "at": "2026-12-30T02:00:29.243Z"
+    },
+    {
+      "text": "A well-rested mind spots edge cases that an exhausted mind will stare right past.",
+      "fingerprint": "3326354becf19e854913bb466ac4cf3152b7dd087c46efa57a8641e4f894ba82",
+      "source": "ai",
+      "slot": 499611,
+      "at": "2026-12-30T03:00:34.409Z"
     }
   ],
   "used": [
@@ -6238,6 +6233,10 @@
     {
       "fingerprint": "d8c638ed6baaf3123ee62515a87a1c2da93dd5492bfd6389ff5911b261035fde",
       "at": "2026-12-30T02:00:29.243Z"
+    },
+    {
+      "fingerprint": "3326354becf19e854913bb466ac4cf3152b7dd087c46efa57a8641e4f894ba82",
+      "at": "2026-12-30T03:00:34.409Z"
     }
   ]
 }
