@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T16:00:37.001Z",
+  "updatedAt": "2026-12-30T17:00:43.575Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Spend less time arguing about coding styles and more time ensuring your business logic actually works.",
-    "fingerprint": "0beb584ec4faf585154174f89207e36ac1ff1e971d04c3df7f9d4c27d0c76050",
+    "text": "Treat your mental health as the primary infrastructure supporting every project you ever hope to build.",
+    "fingerprint": "c782c8c053f58277feff5fb12dd2f6361ef05618416d010ac7f2bb9d54e94dc7",
     "source": "ai",
-    "slot": 499624,
-    "at": "2026-12-30T16:00:37.001Z"
+    "slot": 499625,
+    "at": "2026-12-30T17:00:43.575Z"
   },
   "pending": [
-    {
-      "text": "Treat your mental health as the primary infrastructure supporting every project you ever hope to build.",
-      "fingerprint": "c782c8c053f58277feff5fb12dd2f6361ef05618416d010ac7f2bb9d54e94dc7",
-      "source": "ai"
-    },
     {
       "text": "Treat every pull request review as a mentoring opportunity rather than an adversarial code inspection.",
       "fingerprint": "ebf66583c607266fccecbef77159837f5bb8744722f14920376f5850072d8c1b",
@@ -863,13 +858,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Your attention is your most precious asset; invest it deliberately rather than by default.",
-      "fingerprint": "1f7256aac488ce1f6d541d58769a87413ddab72757fc7d4a00f48eccc40c9e6e",
-      "source": "ai",
-      "slot": 499457,
-      "at": "2026-12-23T17:00:26.453Z"
-    },
     {
       "text": "Focus on the inputs you direct daily; the long-term outcomes will take care of themselves.",
       "fingerprint": "9c248a6656dc09b9c82b024d6f83f8d3d01122b3620c062df8e7f8b21bec2e3d",
@@ -2038,6 +2026,13 @@
       "source": "ai",
       "slot": 499624,
       "at": "2026-12-30T16:00:37.001Z"
+    },
+    {
+      "text": "Treat your mental health as the primary infrastructure supporting every project you ever hope to build.",
+      "fingerprint": "c782c8c053f58277feff5fb12dd2f6361ef05618416d010ac7f2bb9d54e94dc7",
+      "source": "ai",
+      "slot": 499625,
+      "at": "2026-12-30T17:00:43.575Z"
     }
   ],
   "used": [
@@ -6224,6 +6219,10 @@
     {
       "fingerprint": "0beb584ec4faf585154174f89207e36ac1ff1e971d04c3df7f9d4c27d0c76050",
       "at": "2026-12-30T16:00:37.001Z"
+    },
+    {
+      "fingerprint": "c782c8c053f58277feff5fb12dd2f6361ef05618416d010ac7f2bb9d54e94dc7",
+      "at": "2026-12-30T17:00:43.575Z"
     }
   ]
 }
