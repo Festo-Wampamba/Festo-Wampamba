@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T19:00:34.046Z",
+  "updatedAt": "2026-12-30T20:00:34.975Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "A well timed nap does more for your debugging stamina than three more hours of staring blankly at syntax.",
-    "fingerprint": "2b85345460c465128cc58a78632f0355b2e232e040502ec65e4b4ff20929e6e2",
+    "text": "Admitting you do not understand the architecture of a legacy service invites team collaboration and better design.",
+    "fingerprint": "3446a62f8c0deafc32262777b96f8e3f3be44c0a0bb1ece43510d98a28b97729",
     "source": "ai",
-    "slot": 499627,
-    "at": "2026-12-30T19:00:34.046Z"
+    "slot": 499628,
+    "at": "2026-12-30T20:00:34.975Z"
   },
   "pending": [
-    {
-      "text": "Admitting you do not understand the architecture of a legacy service invites team collaboration and better design.",
-      "fingerprint": "3446a62f8c0deafc32262777b96f8e3f3be44c0a0bb1ece43510d98a28b97729",
-      "source": "ai"
-    },
     {
       "text": "When your energy is low, switch to low-stakes maintenance tasks instead of forcing deep work.",
       "fingerprint": "9c0671d85a45249f5d27e3de3d27ffca9428f4b2182c9873bf5650ba584825fd",
@@ -848,13 +843,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A thoughtful bug report that saves a peer hours of toil is an act of quiet technical stewardship.",
-      "fingerprint": "0c7762160d8e160ee0e98ce24e2bd9ee59292b74af94e3df684ae1b81fa95bbd",
-      "source": "ai",
-      "slot": 499460,
-      "at": "2026-12-23T20:00:33.254Z"
-    },
     {
       "text": "Your attention is your most finite resource; invest it with the same deliberation you bring to system design.",
       "fingerprint": "23a825ce89d9ffd4a8448ea40e7f08a46ffcb51004bdddc41e9f61b84936c28d",
@@ -2023,6 +2011,13 @@
       "source": "ai",
       "slot": 499627,
       "at": "2026-12-30T19:00:34.046Z"
+    },
+    {
+      "text": "Admitting you do not understand the architecture of a legacy service invites team collaboration and better design.",
+      "fingerprint": "3446a62f8c0deafc32262777b96f8e3f3be44c0a0bb1ece43510d98a28b97729",
+      "source": "ai",
+      "slot": 499628,
+      "at": "2026-12-30T20:00:34.975Z"
     }
   ],
   "used": [
@@ -6221,6 +6216,10 @@
     {
       "fingerprint": "2b85345460c465128cc58a78632f0355b2e232e040502ec65e4b4ff20929e6e2",
       "at": "2026-12-30T19:00:34.046Z"
+    },
+    {
+      "fingerprint": "3446a62f8c0deafc32262777b96f8e3f3be44c0a0bb1ece43510d98a28b97729",
+      "at": "2026-12-30T20:00:34.975Z"
     }
   ]
 }
