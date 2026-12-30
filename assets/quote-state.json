@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T11:00:56.716Z",
+  "updatedAt": "2026-12-30T12:00:37.501Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "You can respect a tight deadline while still refusing to cut corners on basic security.",
-    "fingerprint": "b27e6e3f9193448c21ea2bf59c58ee08188bfa5c2e0da03118236a4037ce0ee4",
+    "text": "Embrace the iterative loop of prototyping, failing, learning, and refining until the solution feels solid.",
+    "fingerprint": "3bba52e97f2ceb2d0baa2e674640281f6905d4be776e84413b5c06e3ec1af9a0",
     "source": "ai",
-    "slot": 499619,
-    "at": "2026-12-30T11:00:56.716Z"
+    "slot": 499620,
+    "at": "2026-12-30T12:00:37.501Z"
   },
   "pending": [
-    {
-      "text": "Embrace the iterative loop of prototyping, failing, learning, and refining until the solution feels solid.",
-      "fingerprint": "3bba52e97f2ceb2d0baa2e674640281f6905d4be776e84413b5c06e3ec1af9a0",
-      "source": "ai"
-    },
     {
       "text": "Practical progress means shipping the simple, working version today rather than perfecting the imaginary one.",
       "fingerprint": "89badb11e0bea60468d189b03b558aa91f93d87f903a985a1e14b15953074e3a",
@@ -888,13 +883,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Your best work happens when your tools serve the problem instead of becoming the problem.",
-      "fingerprint": "ccd42055ce7074de5c556d57e31ab8f1e17ffe404323c4c58f837c6daa44bd15",
-      "source": "ai",
-      "slot": 499452,
-      "at": "2026-12-23T12:00:33.820Z"
-    },
     {
       "text": "Question the clever solution when a simpler, more readable alternative is readily available.",
       "fingerprint": "e10a3ee0f937be2ab2a48e7dea314f6cc3a19771cbce3af97c6c03896ab2f8e2",
@@ -2063,6 +2051,13 @@
       "source": "ai",
       "slot": 499619,
       "at": "2026-12-30T11:00:56.716Z"
+    },
+    {
+      "text": "Embrace the iterative loop of prototyping, failing, learning, and refining until the solution feels solid.",
+      "fingerprint": "3bba52e97f2ceb2d0baa2e674640281f6905d4be776e84413b5c06e3ec1af9a0",
+      "source": "ai",
+      "slot": 499620,
+      "at": "2026-12-30T12:00:37.501Z"
     }
   ],
   "used": [
@@ -6229,6 +6224,10 @@
     {
       "fingerprint": "b27e6e3f9193448c21ea2bf59c58ee08188bfa5c2e0da03118236a4037ce0ee4",
       "at": "2026-12-30T11:00:56.716Z"
+    },
+    {
+      "fingerprint": "3bba52e97f2ceb2d0baa2e674640281f6905d4be776e84413b5c06e3ec1af9a0",
+      "at": "2026-12-30T12:00:37.501Z"
     }
   ]
 }
