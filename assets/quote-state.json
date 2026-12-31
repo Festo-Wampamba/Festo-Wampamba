@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-30T23:00:36.730Z",
+  "updatedAt": "2026-12-31T00:00:52.545Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Curiosity turns a frustrating legacy module from an obstacle into an archaeological dig.",
-    "fingerprint": "504a6a42af04228f0d4394b319b1e55f20d2f38cd059ad6e42b3f7a2757bafe7",
+    "text": "An open mind during a difficult architectural debate helps the whole team reach a much stronger consensus.",
+    "fingerprint": "3a29c69ab8dbef9c6914421ed4c9dabfccb41ae25c271526e2a929ae8bde1b70",
     "source": "ai",
-    "slot": 499631,
-    "at": "2026-12-30T23:00:36.730Z"
+    "slot": 499632,
+    "at": "2026-12-31T00:00:52.545Z"
   },
   "pending": [
-    {
-      "text": "An open mind during a difficult architectural debate helps the whole team reach a much stronger consensus.",
-      "fingerprint": "3a29c69ab8dbef9c6914421ed4c9dabfccb41ae25c271526e2a929ae8bde1b70",
-      "source": "ai"
-    },
     {
       "text": "Your worth as an engineer is measured by your ability to collaborate, listen, and build reliably.",
       "fingerprint": "537ef741aa2fb5161c21d75b0a398f377de26b0f2fdf6135b9935df608fb8fc7",
@@ -828,13 +823,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Your value as a thinker does not diminish during seasons when you are simply absorbing instead of producing.",
-      "fingerprint": "b0e48933ad023d45fb3d841f7e90077bc64c7e838dca73d6124654c626e11b52",
-      "source": "ai",
-      "slot": 499464,
-      "at": "2026-12-24T00:00:30.570Z"
-    },
     {
       "text": "Guarding an uninterrupted hour each morning allows you to finish your core work before meetings fragment your day.",
       "fingerprint": "38dea4ce0719174ea064bcbde4daba830f206e80a157dbcac96dd7322e10139e",
@@ -2003,6 +1991,13 @@
       "source": "ai",
       "slot": 499631,
       "at": "2026-12-30T23:00:36.730Z"
+    },
+    {
+      "text": "An open mind during a difficult architectural debate helps the whole team reach a much stronger consensus.",
+      "fingerprint": "3a29c69ab8dbef9c6914421ed4c9dabfccb41ae25c271526e2a929ae8bde1b70",
+      "source": "ai",
+      "slot": 499632,
+      "at": "2026-12-31T00:00:52.545Z"
     }
   ],
   "used": [
@@ -6217,6 +6212,10 @@
     {
       "fingerprint": "504a6a42af04228f0d4394b319b1e55f20d2f38cd059ad6e42b3f7a2757bafe7",
       "at": "2026-12-30T23:00:36.730Z"
+    },
+    {
+      "fingerprint": "3a29c69ab8dbef9c6914421ed4c9dabfccb41ae25c271526e2a929ae8bde1b70",
+      "at": "2026-12-31T00:00:52.545Z"
     }
   ]
 }
