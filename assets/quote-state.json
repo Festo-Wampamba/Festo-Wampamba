@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-31T12:00:27.079Z",
+  "updatedAt": "2026-12-31T13:00:28.302Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "You do not need to learn every new framework; focus deeply on the principles that outlast trends.",
-    "fingerprint": "8c6c09b3f16230a84d4d468f40b451aff425fff4240a38fae4ac7d9ca0884b25",
+    "text": "Kindness in technical feedback builds teams that are brave enough to tackle hard problems together.",
+    "fingerprint": "2970fd185a54e651dba568e1248e81cf8bd53079823ace293aa7da0695861cb2",
     "source": "ai",
-    "slot": 499644,
-    "at": "2026-12-31T12:00:27.079Z"
+    "slot": 499645,
+    "at": "2026-12-31T13:00:28.302Z"
   },
   "pending": [
-    {
-      "text": "Kindness in technical feedback builds teams that are brave enough to tackle hard problems together.",
-      "fingerprint": "2970fd185a54e651dba568e1248e81cf8bd53079823ace293aa7da0695861cb2",
-      "source": "ai"
-    },
     {
       "text": "The habit of verifying your assumptions early saves you from building elegant solutions to the wrong problem.",
       "fingerprint": "ad9705de155488c6b33c20400d68ab1bde90aa98909a8e548c76f86fdf753430",
@@ -763,13 +758,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When overwhelmed by an expansive project, isolate the smallest transaction that can actually succeed.",
-      "fingerprint": "e1bb19f2e0f4ae7218b52677446499a53ab906c48e8be7c29cdb583efec53107",
-      "source": "ai",
-      "slot": 499477,
-      "at": "2026-12-24T13:00:34.789Z"
-    },
     {
       "text": "Mistakes made in production sting, but they also highlight where your monitoring and safeguards were thin.",
       "fingerprint": "c86b15deba2f18154d89ec45074f5028c95bb5963f4e714cd1b6abd4ff8501e5",
@@ -1938,6 +1926,13 @@
       "source": "ai",
       "slot": 499644,
       "at": "2026-12-31T12:00:27.079Z"
+    },
+    {
+      "text": "Kindness in technical feedback builds teams that are brave enough to tackle hard problems together.",
+      "fingerprint": "2970fd185a54e651dba568e1248e81cf8bd53079823ace293aa7da0695861cb2",
+      "source": "ai",
+      "slot": 499645,
+      "at": "2026-12-31T13:00:28.302Z"
     }
   ],
   "used": [
@@ -6204,6 +6199,10 @@
     {
       "fingerprint": "8c6c09b3f16230a84d4d468f40b451aff425fff4240a38fae4ac7d9ca0884b25",
       "at": "2026-12-31T12:00:27.079Z"
+    },
+    {
+      "fingerprint": "2970fd185a54e651dba568e1248e81cf8bd53079823ace293aa7da0695861cb2",
+      "at": "2026-12-31T13:00:28.302Z"
     }
   ]
 }
