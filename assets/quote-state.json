@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-31T01:00:34.881Z",
+  "updatedAt": "2026-12-31T02:00:23.406Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Your worth as an engineer is measured by your ability to collaborate, listen, and build reliably.",
-    "fingerprint": "537ef741aa2fb5161c21d75b0a398f377de26b0f2fdf6135b9935df608fb8fc7",
+    "text": "Clear writing is one of the highest-leverage habits an engineer can practice every single week.",
+    "fingerprint": "bf4d480f130bda89b6563b9f5a4646b69a24996351a8c8f557988485e6cf0b54",
     "source": "ai",
-    "slot": 499633,
-    "at": "2026-12-31T01:00:34.881Z"
+    "slot": 499634,
+    "at": "2026-12-31T02:00:23.406Z"
   },
   "pending": [
-    {
-      "text": "Clear writing is one of the highest-leverage habits an engineer can practice every single week.",
-      "fingerprint": "bf4d480f130bda89b6563b9f5a4646b69a24996351a8c8f557988485e6cf0b54",
-      "source": "ai"
-    },
     {
       "text": "A sustainable pace is not a lack of ambition; it is how you stay effective across years of building.",
       "fingerprint": "01971f54fad6ab36d68ef388d51e1795ce1d1135c9468bae89bf330d2422c3bb",
@@ -818,13 +813,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Good tools matter, but clear mental models matter substantially more when things break in production.",
-      "fingerprint": "36efea19741fd9662bd8aabd18955eff39c5b40bbcaf225522cd105647bf9cf9",
-      "source": "ai",
-      "slot": 499466,
-      "at": "2026-12-24T02:00:43.414Z"
-    },
     {
       "text": "Focus on shaping stable routines that hold up when unexpected operational fires inevitably emerge.",
       "fingerprint": "daee1f65153606a886ed23ab253a7b006a5325ca7dc097d96a4b33b644c20b1e",
@@ -1993,6 +1981,13 @@
       "source": "ai",
       "slot": 499633,
       "at": "2026-12-31T01:00:34.881Z"
+    },
+    {
+      "text": "Clear writing is one of the highest-leverage habits an engineer can practice every single week.",
+      "fingerprint": "bf4d480f130bda89b6563b9f5a4646b69a24996351a8c8f557988485e6cf0b54",
+      "source": "ai",
+      "slot": 499634,
+      "at": "2026-12-31T02:00:23.406Z"
     }
   ],
   "used": [
@@ -6215,6 +6210,10 @@
     {
       "fingerprint": "537ef741aa2fb5161c21d75b0a398f377de26b0f2fdf6135b9935df608fb8fc7",
       "at": "2026-12-31T01:00:34.881Z"
+    },
+    {
+      "fingerprint": "bf4d480f130bda89b6563b9f5a4646b69a24996351a8c8f557988485e6cf0b54",
+      "at": "2026-12-31T02:00:23.406Z"
     }
   ]
 }
