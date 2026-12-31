@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-31T15:00:37.020Z",
+  "updatedAt": "2026-12-31T16:00:33.424Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Listening carefully during a code review teaches you more about tradeoffs than defending your first draft.",
-    "fingerprint": "9cb91eca7d0003e63871e99680064e99a88a8efa04e212540207d6bba5716951",
+    "text": "Deep work requires the discipline to let minor notifications wait until your current thought is complete.",
+    "fingerprint": "d42ddfc4b5937bed01e5031b21f4dd3ab8945ea0ac3f0c4629390423cbfaad16",
     "source": "ai",
-    "slot": 499647,
-    "at": "2026-12-31T15:00:37.020Z"
+    "slot": 499648,
+    "at": "2026-12-31T16:00:33.424Z"
   },
   "pending": [
-    {
-      "text": "Deep work requires the discipline to let minor notifications wait until your current thought is complete.",
-      "fingerprint": "d42ddfc4b5937bed01e5031b21f4dd3ab8945ea0ac3f0c4629390423cbfaad16",
-      "source": "ai"
-    },
     {
       "text": "Good tools amplify your workflow, but clear thinking about the problem always comes first.",
       "fingerprint": "c07fb14b516b59570e2f1199b12c630c137e183febdf28074d36c85f51aa9a28",
@@ -748,13 +743,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Progress in programming is rarely dramatic; it gathers through steady, uncelebrated days at the terminal.",
-      "fingerprint": "d222545bbc0cbc6270bceac44f5f8bb3e2756d71e83a52597f722fd093df4df1",
-      "source": "ai",
-      "slot": 499480,
-      "at": "2026-12-24T16:00:46.337Z"
-    },
     {
       "text": "The courage to ask for clarification early prevents weeks of building the wrong foundation.",
       "fingerprint": "de7948658015bc105503ac046054520c7882bff0fe12efdf1d1720b29d11cb32",
@@ -1923,6 +1911,13 @@
       "source": "ai",
       "slot": 499647,
       "at": "2026-12-31T15:00:37.020Z"
+    },
+    {
+      "text": "Deep work requires the discipline to let minor notifications wait until your current thought is complete.",
+      "fingerprint": "d42ddfc4b5937bed01e5031b21f4dd3ab8945ea0ac3f0c4629390423cbfaad16",
+      "source": "ai",
+      "slot": 499648,
+      "at": "2026-12-31T16:00:33.424Z"
     }
   ],
   "used": [
@@ -6201,6 +6196,10 @@
     {
       "fingerprint": "9cb91eca7d0003e63871e99680064e99a88a8efa04e212540207d6bba5716951",
       "at": "2026-12-31T15:00:37.020Z"
+    },
+    {
+      "fingerprint": "d42ddfc4b5937bed01e5031b21f4dd3ab8945ea0ac3f0c4629390423cbfaad16",
+      "at": "2026-12-31T16:00:33.424Z"
     }
   ]
 }
