@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-31T02:00:23.406Z",
+  "updatedAt": "2026-12-31T03:00:31.445Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Clear writing is one of the highest-leverage habits an engineer can practice every single week.",
-    "fingerprint": "bf4d480f130bda89b6563b9f5a4646b69a24996351a8c8f557988485e6cf0b54",
+    "text": "A sustainable pace is not a lack of ambition; it is how you stay effective across years of building.",
+    "fingerprint": "01971f54fad6ab36d68ef388d51e1795ce1d1135c9468bae89bf330d2422c3bb",
     "source": "ai",
-    "slot": 499634,
-    "at": "2026-12-31T02:00:23.406Z"
+    "slot": 499635,
+    "at": "2026-12-31T03:00:31.445Z"
   },
   "pending": [
-    {
-      "text": "A sustainable pace is not a lack of ambition; it is how you stay effective across years of building.",
-      "fingerprint": "01971f54fad6ab36d68ef388d51e1795ce1d1135c9468bae89bf330d2422c3bb",
-      "source": "ai"
-    },
     {
       "text": "Steady daily practice builds the quiet confidence you need when production systems behave unexpectedly.",
       "fingerprint": "da76f63134c8abcd2f00face78907adf27910045b395fb9b8dbc7b1c115bddaa",
@@ -813,13 +808,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Focus on shaping stable routines that hold up when unexpected operational fires inevitably emerge.",
-      "fingerprint": "daee1f65153606a886ed23ab253a7b006a5325ca7dc097d96a4b33b644c20b1e",
-      "source": "ai",
-      "slot": 499467,
-      "at": "2026-12-24T03:00:26.833Z"
-    },
     {
       "text": "The quietest victories often involve deleting unnecessary complexity before it causes harm.",
       "fingerprint": "c7ce3075f4c132c6b2d69788088fd94a04938d5f1f2fa42f4af7f028f9590cca",
@@ -1988,6 +1976,13 @@
       "source": "ai",
       "slot": 499634,
       "at": "2026-12-31T02:00:23.406Z"
+    },
+    {
+      "text": "A sustainable pace is not a lack of ambition; it is how you stay effective across years of building.",
+      "fingerprint": "01971f54fad6ab36d68ef388d51e1795ce1d1135c9468bae89bf330d2422c3bb",
+      "source": "ai",
+      "slot": 499635,
+      "at": "2026-12-31T03:00:31.445Z"
     }
   ],
   "used": [
@@ -6214,6 +6209,10 @@
     {
       "fingerprint": "bf4d480f130bda89b6563b9f5a4646b69a24996351a8c8f557988485e6cf0b54",
       "at": "2026-12-31T02:00:23.406Z"
+    },
+    {
+      "fingerprint": "01971f54fad6ab36d68ef388d51e1795ce1d1135c9468bae89bf330d2422c3bb",
+      "at": "2026-12-31T03:00:31.445Z"
     }
   ]
 }
