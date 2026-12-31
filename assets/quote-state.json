@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-31T07:00:35.162Z",
+  "updatedAt": "2026-12-31T08:00:32.722Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Saying no to an unnecessary meeting is how you say yes to the craft that actually matters.",
-    "fingerprint": "1beddd447a7e6961f5bfb3e2ef4a49e3043d9f004369bd350e4e2ff4326fceb4",
+    "text": "Teaching a concept to a junior teammate reveals the subtle gaps in your own mental model.",
+    "fingerprint": "8d87061cd5fee9ad213a3ce1dde8ac625ed7ebe728640061f418d5b498512461",
     "source": "ai",
-    "slot": 499639,
-    "at": "2026-12-31T07:00:35.162Z"
+    "slot": 499640,
+    "at": "2026-12-31T08:00:32.722Z"
   },
   "pending": [
-    {
-      "text": "Teaching a concept to a junior teammate reveals the subtle gaps in your own mental model.",
-      "fingerprint": "8d87061cd5fee9ad213a3ce1dde8ac625ed7ebe728640061f418d5b498512461",
-      "source": "ai"
-    },
     {
       "text": "A good night of sleep solves more subtle logic errors than another two hours of tired debugging.",
       "fingerprint": "6aa5d6afd7b7233725c29917591f125d0e6c8fbd923a7b89f16980585d763ab5",
@@ -788,13 +783,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Real mastery shows up as the patience to read the entire error trace before attempting a hasty fix.",
-      "fingerprint": "064456a389dda5bfd3f6c01c50a1064176943b990d384549069788f9e61a63e4",
-      "source": "ai",
-      "slot": 499472,
-      "at": "2026-12-24T08:00:33.354Z"
-    },
     {
       "text": "Deep understanding is rarely fast; allow concepts the necessary weeks to settle into intuition.",
       "fingerprint": "40da24cd80300330d86388abb682deac787a776eae0484047d193aaf03fbcccf",
@@ -1963,6 +1951,13 @@
       "source": "ai",
       "slot": 499639,
       "at": "2026-12-31T07:00:35.162Z"
+    },
+    {
+      "text": "Teaching a concept to a junior teammate reveals the subtle gaps in your own mental model.",
+      "fingerprint": "8d87061cd5fee9ad213a3ce1dde8ac625ed7ebe728640061f418d5b498512461",
+      "source": "ai",
+      "slot": 499640,
+      "at": "2026-12-31T08:00:32.722Z"
     }
   ],
   "used": [
@@ -6209,6 +6204,10 @@
     {
       "fingerprint": "1beddd447a7e6961f5bfb3e2ef4a49e3043d9f004369bd350e4e2ff4326fceb4",
       "at": "2026-12-31T07:00:35.162Z"
+    },
+    {
+      "fingerprint": "8d87061cd5fee9ad213a3ce1dde8ac625ed7ebe728640061f418d5b498512461",
+      "at": "2026-12-31T08:00:32.722Z"
     }
   ]
 }
