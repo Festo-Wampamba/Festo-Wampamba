@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-31T13:00:28.302Z",
+  "updatedAt": "2026-12-31T14:00:30.141Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Kindness in technical feedback builds teams that are brave enough to tackle hard problems together.",
-    "fingerprint": "2970fd185a54e651dba568e1248e81cf8bd53079823ace293aa7da0695861cb2",
+    "text": "The habit of verifying your assumptions early saves you from building elegant solutions to the wrong problem.",
+    "fingerprint": "ad9705de155488c6b33c20400d68ab1bde90aa98909a8e548c76f86fdf753430",
     "source": "ai",
-    "slot": 499645,
-    "at": "2026-12-31T13:00:28.302Z"
+    "slot": 499646,
+    "at": "2026-12-31T14:00:30.141Z"
   },
   "pending": [
-    {
-      "text": "The habit of verifying your assumptions early saves you from building elegant solutions to the wrong problem.",
-      "fingerprint": "ad9705de155488c6b33c20400d68ab1bde90aa98909a8e548c76f86fdf753430",
-      "source": "ai"
-    },
     {
       "text": "Listening carefully during a code review teaches you more about tradeoffs than defending your first draft.",
       "fingerprint": "9cb91eca7d0003e63871e99680064e99a88a8efa04e212540207d6bba5716951",
@@ -758,13 +753,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Mistakes made in production sting, but they also highlight where your monitoring and safeguards were thin.",
-      "fingerprint": "c86b15deba2f18154d89ec45074f5028c95bb5963f4e714cd1b6abd4ff8501e5",
-      "source": "ai",
-      "slot": 499478,
-      "at": "2026-12-24T14:00:47.339Z"
-    },
     {
       "text": "Honest self-assessment is not self-criticism; it simply aligns your effort with actual reality.",
       "fingerprint": "9fa6f87125e4675c6fa8f371803f80d92c50949743ac960949def1892b89f02b",
@@ -1933,6 +1921,13 @@
       "source": "ai",
       "slot": 499645,
       "at": "2026-12-31T13:00:28.302Z"
+    },
+    {
+      "text": "The habit of verifying your assumptions early saves you from building elegant solutions to the wrong problem.",
+      "fingerprint": "ad9705de155488c6b33c20400d68ab1bde90aa98909a8e548c76f86fdf753430",
+      "source": "ai",
+      "slot": 499646,
+      "at": "2026-12-31T14:00:30.141Z"
     }
   ],
   "used": [
@@ -6203,6 +6198,10 @@
     {
       "fingerprint": "2970fd185a54e651dba568e1248e81cf8bd53079823ace293aa7da0695861cb2",
       "at": "2026-12-31T13:00:28.302Z"
+    },
+    {
+      "fingerprint": "ad9705de155488c6b33c20400d68ab1bde90aa98909a8e548c76f86fdf753430",
+      "at": "2026-12-31T14:00:30.141Z"
     }
   ]
 }
