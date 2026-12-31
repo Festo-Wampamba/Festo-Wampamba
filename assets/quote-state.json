@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-31T11:00:30.187Z",
+  "updatedAt": "2026-12-31T12:00:27.079Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Reliability is built in the quiet moments when you choose clarity over cleverness in your code.",
-    "fingerprint": "6298dfb12aeb17f16f9ab9d315cfc849676037e0b47f098d737131552ae71ad9",
+    "text": "You do not need to learn every new framework; focus deeply on the principles that outlast trends.",
+    "fingerprint": "8c6c09b3f16230a84d4d468f40b451aff425fff4240a38fae4ac7d9ca0884b25",
     "source": "ai",
-    "slot": 499643,
-    "at": "2026-12-31T11:00:30.187Z"
+    "slot": 499644,
+    "at": "2026-12-31T12:00:27.079Z"
   },
   "pending": [
-    {
-      "text": "You do not need to learn every new framework; focus deeply on the principles that outlast trends.",
-      "fingerprint": "8c6c09b3f16230a84d4d468f40b451aff425fff4240a38fae4ac7d9ca0884b25",
-      "source": "ai"
-    },
     {
       "text": "Kindness in technical feedback builds teams that are brave enough to tackle hard problems together.",
       "fingerprint": "2970fd185a54e651dba568e1248e81cf8bd53079823ace293aa7da0695861cb2",
@@ -768,13 +763,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Great mentorship is mostly offering calm perspective when someone feels lost in details.",
-      "fingerprint": "fe572179daf1dd3d27cb87086246f44a6d4ee71fb1d31e1be7481849edb04acc",
-      "source": "ai",
-      "slot": 499476,
-      "at": "2026-12-24T12:00:35.666Z"
-    },
     {
       "text": "When overwhelmed by an expansive project, isolate the smallest transaction that can actually succeed.",
       "fingerprint": "e1bb19f2e0f4ae7218b52677446499a53ab906c48e8be7c29cdb583efec53107",
@@ -1943,6 +1931,13 @@
       "source": "ai",
       "slot": 499643,
       "at": "2026-12-31T11:00:30.187Z"
+    },
+    {
+      "text": "You do not need to learn every new framework; focus deeply on the principles that outlast trends.",
+      "fingerprint": "8c6c09b3f16230a84d4d468f40b451aff425fff4240a38fae4ac7d9ca0884b25",
+      "source": "ai",
+      "slot": 499644,
+      "at": "2026-12-31T12:00:27.079Z"
     }
   ],
   "used": [
@@ -6205,6 +6200,10 @@
     {
       "fingerprint": "6298dfb12aeb17f16f9ab9d315cfc849676037e0b47f098d737131552ae71ad9",
       "at": "2026-12-31T11:00:30.187Z"
+    },
+    {
+      "fingerprint": "8c6c09b3f16230a84d4d468f40b451aff425fff4240a38fae4ac7d9ca0884b25",
+      "at": "2026-12-31T12:00:27.079Z"
     }
   ]
 }
