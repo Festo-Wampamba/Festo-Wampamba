@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-31T17:00:28.916Z",
+  "updatedAt": "2026-12-31T18:00:39.701Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Good tools amplify your workflow, but clear thinking about the problem always comes first.",
-    "fingerprint": "c07fb14b516b59570e2f1199b12c630c137e183febdf28074d36c85f51aa9a28",
+    "text": "Confidence grows quietly each time you recover from a mistake without blaming yourself.",
+    "fingerprint": "810c2a5198ec159b787c3c2c86e7f1668514d8e50c93e28e67631f3cd47298f7",
     "source": "ai",
-    "slot": 499649,
-    "at": "2026-12-31T17:00:28.916Z"
+    "slot": 499650,
+    "at": "2026-12-31T18:00:39.701Z"
   },
   "pending": [
-    {
-      "text": "Confidence grows quietly each time you recover from a mistake without blaming yourself.",
-      "fingerprint": "810c2a5198ec159b787c3c2c86e7f1668514d8e50c93e28e67631f3cd47298f7",
-      "source": "ai"
-    },
     {
       "text": "Taking a brisk walk without your phone is often the fastest way to untangle a stubborn architectural knot.",
       "fingerprint": "4df2b6192e24e2609f48fdf3020006575cf59ed7066b38f552038c6f183418a6",
@@ -738,13 +733,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Resisting the urge to rewrite functional code frees you to address real customer pain points today.",
-      "fingerprint": "71fe3c3bf9424aaefb2fb4ab693b5fdec475c4ddf9c90c7580ffa9592ed950ea",
-      "source": "ai",
-      "slot": 499482,
-      "at": "2026-12-24T18:00:25.514Z"
-    },
     {
       "text": "Quiet observation of a system in production teaches subtleties that fast-paced feature work can easily obscure.",
       "fingerprint": "74baddcff96ab777de072433779fad81a2e02bf1fe04d724986b12142fe7d22f",
@@ -1913,6 +1901,13 @@
       "source": "ai",
       "slot": 499649,
       "at": "2026-12-31T17:00:28.916Z"
+    },
+    {
+      "text": "Confidence grows quietly each time you recover from a mistake without blaming yourself.",
+      "fingerprint": "810c2a5198ec159b787c3c2c86e7f1668514d8e50c93e28e67631f3cd47298f7",
+      "source": "ai",
+      "slot": 499650,
+      "at": "2026-12-31T18:00:39.701Z"
     }
   ],
   "used": [
@@ -6199,6 +6194,10 @@
     {
       "fingerprint": "c07fb14b516b59570e2f1199b12c630c137e183febdf28074d36c85f51aa9a28",
       "at": "2026-12-31T17:00:28.916Z"
+    },
+    {
+      "fingerprint": "810c2a5198ec159b787c3c2c86e7f1668514d8e50c93e28e67631f3cd47298f7",
+      "at": "2026-12-31T18:00:39.701Z"
     }
   ]
 }
