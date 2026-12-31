@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-31T00:00:52.545Z",
+  "updatedAt": "2026-12-31T01:00:34.881Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "An open mind during a difficult architectural debate helps the whole team reach a much stronger consensus.",
-    "fingerprint": "3a29c69ab8dbef9c6914421ed4c9dabfccb41ae25c271526e2a929ae8bde1b70",
+    "text": "Your worth as an engineer is measured by your ability to collaborate, listen, and build reliably.",
+    "fingerprint": "537ef741aa2fb5161c21d75b0a398f377de26b0f2fdf6135b9935df608fb8fc7",
     "source": "ai",
-    "slot": 499632,
-    "at": "2026-12-31T00:00:52.545Z"
+    "slot": 499633,
+    "at": "2026-12-31T01:00:34.881Z"
   },
   "pending": [
-    {
-      "text": "Your worth as an engineer is measured by your ability to collaborate, listen, and build reliably.",
-      "fingerprint": "537ef741aa2fb5161c21d75b0a398f377de26b0f2fdf6135b9935df608fb8fc7",
-      "source": "ai"
-    },
     {
       "text": "Clear writing is one of the highest-leverage habits an engineer can practice every single week.",
       "fingerprint": "bf4d480f130bda89b6563b9f5a4646b69a24996351a8c8f557988485e6cf0b54",
@@ -823,13 +818,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Guarding an uninterrupted hour each morning allows you to finish your core work before meetings fragment your day.",
-      "fingerprint": "38dea4ce0719174ea064bcbde4daba830f206e80a157dbcac96dd7322e10139e",
-      "source": "ai",
-      "slot": 499465,
-      "at": "2026-12-24T01:00:24.343Z"
-    },
     {
       "text": "Good tools matter, but clear mental models matter substantially more when things break in production.",
       "fingerprint": "36efea19741fd9662bd8aabd18955eff39c5b40bbcaf225522cd105647bf9cf9",
@@ -1998,6 +1986,13 @@
       "source": "ai",
       "slot": 499632,
       "at": "2026-12-31T00:00:52.545Z"
+    },
+    {
+      "text": "Your worth as an engineer is measured by your ability to collaborate, listen, and build reliably.",
+      "fingerprint": "537ef741aa2fb5161c21d75b0a398f377de26b0f2fdf6135b9935df608fb8fc7",
+      "source": "ai",
+      "slot": 499633,
+      "at": "2026-12-31T01:00:34.881Z"
     }
   ],
   "used": [
@@ -6216,6 +6211,10 @@
     {
       "fingerprint": "3a29c69ab8dbef9c6914421ed4c9dabfccb41ae25c271526e2a929ae8bde1b70",
       "at": "2026-12-31T00:00:52.545Z"
+    },
+    {
+      "fingerprint": "537ef741aa2fb5161c21d75b0a398f377de26b0f2fdf6135b9935df608fb8fc7",
+      "at": "2026-12-31T01:00:34.881Z"
     }
   ]
 }
