@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-31T03:00:31.445Z",
+  "updatedAt": "2026-12-31T04:00:25.400Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "A sustainable pace is not a lack of ambition; it is how you stay effective across years of building.",
-    "fingerprint": "01971f54fad6ab36d68ef388d51e1795ce1d1135c9468bae89bf330d2422c3bb",
+    "text": "Steady daily practice builds the quiet confidence you need when production systems behave unexpectedly.",
+    "fingerprint": "da76f63134c8abcd2f00face78907adf27910045b395fb9b8dbc7b1c115bddaa",
     "source": "ai",
-    "slot": 499635,
-    "at": "2026-12-31T03:00:31.445Z"
+    "slot": 499636,
+    "at": "2026-12-31T04:00:25.400Z"
   },
   "pending": [
-    {
-      "text": "Steady daily practice builds the quiet confidence you need when production systems behave unexpectedly.",
-      "fingerprint": "da76f63134c8abcd2f00face78907adf27910045b395fb9b8dbc7b1c115bddaa",
-      "source": "ai"
-    },
     {
       "text": "Admitting you do not know something early saves hours of silent guessing and wasted effort.",
       "fingerprint": "27d2bbf551264c98f074383b3c19785c011ab940141db794d3faad4b1e108524",
@@ -808,13 +803,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "The quietest victories often involve deleting unnecessary complexity before it causes harm.",
-      "fingerprint": "c7ce3075f4c132c6b2d69788088fd94a04938d5f1f2fa42f4af7f028f9590cca",
-      "source": "ai",
-      "slot": 499468,
-      "at": "2026-12-24T04:00:27.428Z"
-    },
     {
       "text": "When a system breaks in unexpected ways, treat your investigation as detective work rather than personal defeat.",
       "fingerprint": "ca6241ce5127f07dc1d1dd375fbb5de38f45ad4f97a62e79df578ae28c12225b",
@@ -1983,6 +1971,13 @@
       "source": "ai",
       "slot": 499635,
       "at": "2026-12-31T03:00:31.445Z"
+    },
+    {
+      "text": "Steady daily practice builds the quiet confidence you need when production systems behave unexpectedly.",
+      "fingerprint": "da76f63134c8abcd2f00face78907adf27910045b395fb9b8dbc7b1c115bddaa",
+      "source": "ai",
+      "slot": 499636,
+      "at": "2026-12-31T04:00:25.400Z"
     }
   ],
   "used": [
@@ -6213,6 +6208,10 @@
     {
       "fingerprint": "01971f54fad6ab36d68ef388d51e1795ce1d1135c9468bae89bf330d2422c3bb",
       "at": "2026-12-31T03:00:31.445Z"
+    },
+    {
+      "fingerprint": "da76f63134c8abcd2f00face78907adf27910045b395fb9b8dbc7b1c115bddaa",
+      "at": "2026-12-31T04:00:25.400Z"
     }
   ]
 }
