@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-31T19:00:30.534Z",
+  "updatedAt": "2026-12-31T20:00:30.730Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Taking a brisk walk without your phone is often the fastest way to untangle a stubborn architectural knot.",
-    "fingerprint": "4df2b6192e24e2609f48fdf3020006575cf59ed7066b38f552038c6f183418a6",
+    "text": "Tracking your daily learning highlights helps you notice progress on days when everything feels stuck.",
+    "fingerprint": "717541851a894e1fdd27fb7528ac765385600d0229ed002037902447bace55d6",
     "source": "ai",
-    "slot": 499651,
-    "at": "2026-12-31T19:00:30.534Z"
+    "slot": 499652,
+    "at": "2026-12-31T20:00:30.730Z"
   },
   "pending": [
-    {
-      "text": "Tracking your daily learning highlights helps you notice progress on days when everything feels stuck.",
-      "fingerprint": "717541851a894e1fdd27fb7528ac765385600d0229ed002037902447bace55d6",
-      "source": "ai"
-    },
     {
       "text": "Stay curious about why something broke even after you have found a quick workaround.",
       "fingerprint": "afa3499f0f1b08fdd22b86cb618991760d279992969403cb9d092510971fddb0",
@@ -728,13 +723,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Every expert you admire was once baffled by the exact concepts you are currently working hard to understand.",
-      "fingerprint": "d2b5e16f82ab9398160456b20c24666cb14f25e49ae41ffbafa865e7cbb8f345",
-      "source": "ai",
-      "slot": 499484,
-      "at": "2026-12-24T20:00:34.243Z"
-    },
     {
       "text": "When a problem resists your effort, zoom out and question the premise you were most certain about.",
       "fingerprint": "7e8a0938506d6036989134e3c05823a2e32e8cddcef39633e41cacfc12c2e264",
@@ -1903,6 +1891,13 @@
       "source": "ai",
       "slot": 499651,
       "at": "2026-12-31T19:00:30.534Z"
+    },
+    {
+      "text": "Tracking your daily learning highlights helps you notice progress on days when everything feels stuck.",
+      "fingerprint": "717541851a894e1fdd27fb7528ac765385600d0229ed002037902447bace55d6",
+      "source": "ai",
+      "slot": 499652,
+      "at": "2026-12-31T20:00:30.730Z"
     }
   ],
   "used": [
@@ -6197,6 +6192,10 @@
     {
       "fingerprint": "4df2b6192e24e2609f48fdf3020006575cf59ed7066b38f552038c6f183418a6",
       "at": "2026-12-31T19:00:30.534Z"
+    },
+    {
+      "fingerprint": "717541851a894e1fdd27fb7528ac765385600d0229ed002037902447bace55d6",
+      "at": "2026-12-31T20:00:30.730Z"
     }
   ]
 }
