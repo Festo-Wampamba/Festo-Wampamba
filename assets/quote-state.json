@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-31T22:00:26.351Z",
+  "updatedAt": "2026-12-31T23:00:31.451Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "A well-rested mind spots edge cases that an exhausted mind will inevitably ship to production.",
-    "fingerprint": "85c1e579ee361d7dcf071c655cf8018021c407ee727425fb17acd92701ba536a",
+    "text": "Stay curious about how other teams work; some of your best ideas will come from outside your specialty.",
+    "fingerprint": "dd1db58199a95f13aa6adff66cba25c15967db51b6bfe37295813c3ee822587f",
     "source": "ai",
-    "slot": 499654,
-    "at": "2026-12-31T22:00:26.351Z"
+    "slot": 499655,
+    "at": "2026-12-31T23:00:31.451Z"
   },
   "pending": [
-    {
-      "text": "Stay curious about how other teams work; some of your best ideas will come from outside your specialty.",
-      "fingerprint": "dd1db58199a95f13aa6adff66cba25c15967db51b6bfe37295813c3ee822587f",
-      "source": "ai"
-    },
     {
       "text": "A thoughtful checklist removes guesswork and frees your mind for the parts of the job that need creativity.",
       "fingerprint": "90fbf784aef54985c5a4c8539a5b0942df1d1e06079905e86acea7c2300799c6",
@@ -713,13 +708,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Resist the urge to optimize early; clear structure must always precede speed tuning.",
-      "fingerprint": "b4d7afdb82bf6db8a86f311107fc153d679baa43f7fffbfa3bbbceb01b78cea9",
-      "source": "ai",
-      "slot": 499487,
-      "at": "2026-12-24T23:00:26.766Z"
-    },
     {
       "text": "When fatigue sets in, the kindest thing you can do for your codebase is to close the editor for the night.",
       "fingerprint": "4412ed98197b00d4692a9c4588b1c8717e239135db9562a6b2f01d46b17eb0b8",
@@ -1888,6 +1876,13 @@
       "source": "ai",
       "slot": 499654,
       "at": "2026-12-31T22:00:26.351Z"
+    },
+    {
+      "text": "Stay curious about how other teams work; some of your best ideas will come from outside your specialty.",
+      "fingerprint": "dd1db58199a95f13aa6adff66cba25c15967db51b6bfe37295813c3ee822587f",
+      "source": "ai",
+      "slot": 499655,
+      "at": "2026-12-31T23:00:31.451Z"
     }
   ],
   "used": [
@@ -6194,6 +6189,10 @@
     {
       "fingerprint": "85c1e579ee361d7dcf071c655cf8018021c407ee727425fb17acd92701ba536a",
       "at": "2026-12-31T22:00:26.351Z"
+    },
+    {
+      "fingerprint": "dd1db58199a95f13aa6adff66cba25c15967db51b6bfe37295813c3ee822587f",
+      "at": "2026-12-31T23:00:31.451Z"
     }
   ]
 }
