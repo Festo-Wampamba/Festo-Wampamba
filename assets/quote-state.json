@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-31T05:00:30.169Z",
+  "updatedAt": "2026-12-31T06:00:43.590Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Admitting you do not know something early saves hours of silent guessing and wasted effort.",
-    "fingerprint": "27d2bbf551264c98f074383b3c19785c011ab940141db794d3faad4b1e108524",
+    "text": "Write tests for the future version of yourself who will have forgotten every assumption you made today.",
+    "fingerprint": "436c3d4ead6a082ff18eae10b933b314aa745fb743d1b3960cdf66939606c54c",
     "source": "ai",
-    "slot": 499637,
-    "at": "2026-12-31T05:00:30.169Z"
+    "slot": 499638,
+    "at": "2026-12-31T06:00:43.590Z"
   },
   "pending": [
-    {
-      "text": "Write tests for the future version of yourself who will have forgotten every assumption you made today.",
-      "fingerprint": "436c3d4ead6a082ff18eae10b933b314aa745fb743d1b3960cdf66939606c54c",
-      "source": "ai"
-    },
     {
       "text": "Saying no to an unnecessary meeting is how you say yes to the craft that actually matters.",
       "fingerprint": "1beddd447a7e6961f5bfb3e2ef4a49e3043d9f004369bd350e4e2ff4326fceb4",
@@ -798,13 +793,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Taking a deliberate lunch away from screens restores the mental bandwidth needed for difficult afternoon decisions.",
-      "fingerprint": "35ac6b39daff0c4d1df163c6dbcf5d391aff8f4d85d4b495418e7e3f7184ffd2",
-      "source": "ai",
-      "slot": 499470,
-      "at": "2026-12-24T06:00:30.128Z"
-    },
     {
       "text": "Approach legacy systems with respect; they carry context and constraints that are not immediately obvious.",
       "fingerprint": "1a1532823d5242dd1d3d9e2f916a89d00bfffe996ad0dccbff109507479d75f6",
@@ -1973,6 +1961,13 @@
       "source": "ai",
       "slot": 499637,
       "at": "2026-12-31T05:00:30.169Z"
+    },
+    {
+      "text": "Write tests for the future version of yourself who will have forgotten every assumption you made today.",
+      "fingerprint": "436c3d4ead6a082ff18eae10b933b314aa745fb743d1b3960cdf66939606c54c",
+      "source": "ai",
+      "slot": 499638,
+      "at": "2026-12-31T06:00:43.590Z"
     }
   ],
   "used": [
@@ -6211,6 +6206,10 @@
     {
       "fingerprint": "27d2bbf551264c98f074383b3c19785c011ab940141db794d3faad4b1e108524",
       "at": "2026-12-31T05:00:30.169Z"
+    },
+    {
+      "fingerprint": "436c3d4ead6a082ff18eae10b933b314aa745fb743d1b3960cdf66939606c54c",
+      "at": "2026-12-31T06:00:43.590Z"
     }
   ]
 }
