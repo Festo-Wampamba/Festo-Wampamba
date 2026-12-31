@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-31T04:00:25.400Z",
+  "updatedAt": "2026-12-31T05:00:30.169Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Steady daily practice builds the quiet confidence you need when production systems behave unexpectedly.",
-    "fingerprint": "da76f63134c8abcd2f00face78907adf27910045b395fb9b8dbc7b1c115bddaa",
+    "text": "Admitting you do not know something early saves hours of silent guessing and wasted effort.",
+    "fingerprint": "27d2bbf551264c98f074383b3c19785c011ab940141db794d3faad4b1e108524",
     "source": "ai",
-    "slot": 499636,
-    "at": "2026-12-31T04:00:25.400Z"
+    "slot": 499637,
+    "at": "2026-12-31T05:00:30.169Z"
   },
   "pending": [
-    {
-      "text": "Admitting you do not know something early saves hours of silent guessing and wasted effort.",
-      "fingerprint": "27d2bbf551264c98f074383b3c19785c011ab940141db794d3faad4b1e108524",
-      "source": "ai"
-    },
     {
       "text": "Write tests for the future version of yourself who will have forgotten every assumption you made today.",
       "fingerprint": "436c3d4ead6a082ff18eae10b933b314aa745fb743d1b3960cdf66939606c54c",
@@ -803,13 +798,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When a system breaks in unexpected ways, treat your investigation as detective work rather than personal defeat.",
-      "fingerprint": "ca6241ce5127f07dc1d1dd375fbb5de38f45ad4f97a62e79df578ae28c12225b",
-      "source": "ai",
-      "slot": 499469,
-      "at": "2026-12-24T05:00:33.730Z"
-    },
     {
       "text": "Taking a deliberate lunch away from screens restores the mental bandwidth needed for difficult afternoon decisions.",
       "fingerprint": "35ac6b39daff0c4d1df163c6dbcf5d391aff8f4d85d4b495418e7e3f7184ffd2",
@@ -1978,6 +1966,13 @@
       "source": "ai",
       "slot": 499636,
       "at": "2026-12-31T04:00:25.400Z"
+    },
+    {
+      "text": "Admitting you do not know something early saves hours of silent guessing and wasted effort.",
+      "fingerprint": "27d2bbf551264c98f074383b3c19785c011ab940141db794d3faad4b1e108524",
+      "source": "ai",
+      "slot": 499637,
+      "at": "2026-12-31T05:00:30.169Z"
     }
   ],
   "used": [
@@ -6212,6 +6207,10 @@
     {
       "fingerprint": "da76f63134c8abcd2f00face78907adf27910045b395fb9b8dbc7b1c115bddaa",
       "at": "2026-12-31T04:00:25.400Z"
+    },
+    {
+      "fingerprint": "27d2bbf551264c98f074383b3c19785c011ab940141db794d3faad4b1e108524",
+      "at": "2026-12-31T05:00:30.169Z"
     }
   ]
 }
