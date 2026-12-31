@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-31T20:00:30.730Z",
+  "updatedAt": "2026-12-31T21:00:30.684Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Tracking your daily learning highlights helps you notice progress on days when everything feels stuck.",
-    "fingerprint": "717541851a894e1fdd27fb7528ac765385600d0229ed002037902447bace55d6",
+    "text": "Stay curious about why something broke even after you have found a quick workaround.",
+    "fingerprint": "afa3499f0f1b08fdd22b86cb618991760d279992969403cb9d092510971fddb0",
     "source": "ai",
-    "slot": 499652,
-    "at": "2026-12-31T20:00:30.730Z"
+    "slot": 499653,
+    "at": "2026-12-31T21:00:30.684Z"
   },
   "pending": [
-    {
-      "text": "Stay curious about why something broke even after you have found a quick workaround.",
-      "fingerprint": "afa3499f0f1b08fdd22b86cb618991760d279992969403cb9d092510971fddb0",
-      "source": "ai"
-    },
     {
       "text": "A well-rested mind spots edge cases that an exhausted mind will inevitably ship to production.",
       "fingerprint": "85c1e579ee361d7dcf071c655cf8018021c407ee727425fb17acd92701ba536a",
@@ -723,13 +718,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When a problem resists your effort, zoom out and question the premise you were most certain about.",
-      "fingerprint": "7e8a0938506d6036989134e3c05823a2e32e8cddcef39633e41cacfc12c2e264",
-      "source": "ai",
-      "slot": 499485,
-      "at": "2026-12-24T21:00:32.592Z"
-    },
     {
       "text": "Leaving the desk while still curious makes opening your workspace tomorrow feel inviting instead of overwhelming.",
       "fingerprint": "b0f8b7c745a5d29a3bf7b3197f9dd686576fc7d24465fc9f80a6511ef1cdae8d",
@@ -1898,6 +1886,13 @@
       "source": "ai",
       "slot": 499652,
       "at": "2026-12-31T20:00:30.730Z"
+    },
+    {
+      "text": "Stay curious about why something broke even after you have found a quick workaround.",
+      "fingerprint": "afa3499f0f1b08fdd22b86cb618991760d279992969403cb9d092510971fddb0",
+      "source": "ai",
+      "slot": 499653,
+      "at": "2026-12-31T21:00:30.684Z"
     }
   ],
   "used": [
@@ -6196,6 +6191,10 @@
     {
       "fingerprint": "717541851a894e1fdd27fb7528ac765385600d0229ed002037902447bace55d6",
       "at": "2026-12-31T20:00:30.730Z"
+    },
+    {
+      "fingerprint": "afa3499f0f1b08fdd22b86cb618991760d279992969403cb9d092510971fddb0",
+      "at": "2026-12-31T21:00:30.684Z"
     }
   ]
 }
