@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2026-12-31T16:00:33.424Z",
+  "updatedAt": "2026-12-31T17:00:28.916Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Deep work requires the discipline to let minor notifications wait until your current thought is complete.",
-    "fingerprint": "d42ddfc4b5937bed01e5031b21f4dd3ab8945ea0ac3f0c4629390423cbfaad16",
+    "text": "Good tools amplify your workflow, but clear thinking about the problem always comes first.",
+    "fingerprint": "c07fb14b516b59570e2f1199b12c630c137e183febdf28074d36c85f51aa9a28",
     "source": "ai",
-    "slot": 499648,
-    "at": "2026-12-31T16:00:33.424Z"
+    "slot": 499649,
+    "at": "2026-12-31T17:00:28.916Z"
   },
   "pending": [
-    {
-      "text": "Good tools amplify your workflow, but clear thinking about the problem always comes first.",
-      "fingerprint": "c07fb14b516b59570e2f1199b12c630c137e183febdf28074d36c85f51aa9a28",
-      "source": "ai"
-    },
     {
       "text": "Confidence grows quietly each time you recover from a mistake without blaming yourself.",
       "fingerprint": "810c2a5198ec159b787c3c2c86e7f1668514d8e50c93e28e67631f3cd47298f7",
@@ -743,13 +738,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "The courage to ask for clarification early prevents weeks of building the wrong foundation.",
-      "fingerprint": "de7948658015bc105503ac046054520c7882bff0fe12efdf1d1720b29d11cb32",
-      "source": "ai",
-      "slot": 499481,
-      "at": "2026-12-24T17:00:26.433Z"
-    },
     {
       "text": "Resisting the urge to rewrite functional code frees you to address real customer pain points today.",
       "fingerprint": "71fe3c3bf9424aaefb2fb4ab693b5fdec475c4ddf9c90c7580ffa9592ed950ea",
@@ -1918,6 +1906,13 @@
       "source": "ai",
       "slot": 499648,
       "at": "2026-12-31T16:00:33.424Z"
+    },
+    {
+      "text": "Good tools amplify your workflow, but clear thinking about the problem always comes first.",
+      "fingerprint": "c07fb14b516b59570e2f1199b12c630c137e183febdf28074d36c85f51aa9a28",
+      "source": "ai",
+      "slot": 499649,
+      "at": "2026-12-31T17:00:28.916Z"
     }
   ],
   "used": [
@@ -6200,6 +6195,10 @@
     {
       "fingerprint": "d42ddfc4b5937bed01e5031b21f4dd3ab8945ea0ac3f0c4629390423cbfaad16",
       "at": "2026-12-31T16:00:33.424Z"
+    },
+    {
+      "fingerprint": "c07fb14b516b59570e2f1199b12c630c137e183febdf28074d36c85f51aa9a28",
+      "at": "2026-12-31T17:00:28.916Z"
     }
   ]
 }
