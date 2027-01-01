@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-01T12:00:28.241Z",
+  "updatedAt": "2027-01-01T13:00:22.540Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Before optimizing a slow process, take ten minutes to ask whether that step needs to exist at all.",
-    "fingerprint": "0dbf31ba2c59292ec97053ed2e06ca896cba1fc2e4dc6801f19743c05e9abd63",
+    "text": "Keep your development environment clean so your tools never get in the way of your creative problem solving.",
+    "fingerprint": "f2113147578650f448363210fb2803947cf8d5210e15254e7b2c195abac42821",
     "source": "ai",
-    "slot": 499668,
-    "at": "2027-01-01T12:00:28.241Z"
+    "slot": 499669,
+    "at": "2027-01-01T13:00:22.540Z"
   },
   "pending": [
-    {
-      "text": "Keep your development environment clean so your tools never get in the way of your creative problem solving.",
-      "fingerprint": "f2113147578650f448363210fb2803947cf8d5210e15254e7b2c195abac42821",
-      "source": "ai"
-    },
     {
       "text": "Break down a terrifyingly large migration task into tiny, verifiable steps you can finish this morning.",
       "fingerprint": "220d61be942084496826a3c1dbe21df43225d129760bfc17c9c7b70ef9275688",
@@ -643,13 +638,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Notice how your tools shape your thinking, and do not hesitate to change them when they restrict you.",
-      "fingerprint": "11847f413d0b6a621c1d8e31f86a4bc027778800d28cc15d84c69662d73fc909",
-      "source": "ai",
-      "slot": 499501,
-      "at": "2026-12-25T13:00:34.644Z"
-    },
     {
       "text": "Treat your personal capacity as an inelastic resource that requires regular replenishment and care.",
       "fingerprint": "9985f9d631d0f517dd3a5cb8fc849ad34172c5f26c3a4418495e55d79691813d",
@@ -1818,6 +1806,13 @@
       "source": "ai",
       "slot": 499668,
       "at": "2027-01-01T12:00:28.241Z"
+    },
+    {
+      "text": "Keep your development environment clean so your tools never get in the way of your creative problem solving.",
+      "fingerprint": "f2113147578650f448363210fb2803947cf8d5210e15254e7b2c195abac42821",
+      "source": "ai",
+      "slot": 499669,
+      "at": "2027-01-01T13:00:22.540Z"
     }
   ],
   "used": [
@@ -6180,6 +6175,10 @@
     {
       "fingerprint": "0dbf31ba2c59292ec97053ed2e06ca896cba1fc2e4dc6801f19743c05e9abd63",
       "at": "2027-01-01T12:00:28.241Z"
+    },
+    {
+      "fingerprint": "f2113147578650f448363210fb2803947cf8d5210e15254e7b2c195abac42821",
+      "at": "2027-01-01T13:00:22.540Z"
     }
   ]
 }
