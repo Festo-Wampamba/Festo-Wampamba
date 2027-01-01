@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-01T08:00:28.339Z",
+  "updatedAt": "2027-01-01T09:00:44.626Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Grace under pressure is mostly the habit of pausing for three seconds before reacting.",
-    "fingerprint": "1d45526d9abec4b6f006fa99e7eed96ba509344452487587a2991793dabec607",
+    "text": "Teaching a junior teammate how a concept works is the quickest way to spot gaps in your own model.",
+    "fingerprint": "3028ef6b92a75ce606efa51bc73019d3b7fd73062012e3d850637590e8998d97",
     "source": "ai",
-    "slot": 499664,
-    "at": "2027-01-01T08:00:28.339Z"
+    "slot": 499665,
+    "at": "2027-01-01T09:00:44.626Z"
   },
   "pending": [
-    {
-      "text": "Teaching a junior teammate how a concept works is the quickest way to spot gaps in your own model.",
-      "fingerprint": "3028ef6b92a75ce606efa51bc73019d3b7fd73062012e3d850637590e8998d97",
-      "source": "ai"
-    },
     {
       "text": "Rest is where your brain quietly connects the dots you spent all day gathering.",
       "fingerprint": "4bad9c5b4e377a3fa3b62f55b4307ad9d311ccf8406d6c0c79e3aa4572c0cdf4",
@@ -663,13 +658,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Treat your attention like a fragile precision instrument that deserves protection from constant interruption.",
-      "fingerprint": "1a640d0f73885863801b50bc42e3e87d3fbbc90422f262201383751988731c4c",
-      "source": "ai",
-      "slot": 499497,
-      "at": "2026-12-25T09:00:27.112Z"
-    },
     {
       "text": "When frustration mounts, physically step away from the monitor to let your analytical faculties cool down.",
       "fingerprint": "a33d45746cdbbd136beec273df1f6fdb3a6b46051ad7a15ac898e57d5d2b9dfb",
@@ -1838,6 +1826,13 @@
       "source": "ai",
       "slot": 499664,
       "at": "2027-01-01T08:00:28.339Z"
+    },
+    {
+      "text": "Teaching a junior teammate how a concept works is the quickest way to spot gaps in your own model.",
+      "fingerprint": "3028ef6b92a75ce606efa51bc73019d3b7fd73062012e3d850637590e8998d97",
+      "source": "ai",
+      "slot": 499665,
+      "at": "2027-01-01T09:00:44.626Z"
     }
   ],
   "used": [
@@ -6184,6 +6179,10 @@
     {
       "fingerprint": "1d45526d9abec4b6f006fa99e7eed96ba509344452487587a2991793dabec607",
       "at": "2027-01-01T08:00:28.339Z"
+    },
+    {
+      "fingerprint": "3028ef6b92a75ce606efa51bc73019d3b7fd73062012e3d850637590e8998d97",
+      "at": "2027-01-01T09:00:44.626Z"
     }
   ]
 }
