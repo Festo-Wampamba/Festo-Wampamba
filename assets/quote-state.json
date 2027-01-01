@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-01T18:00:23.087Z",
+  "updatedAt": "2027-01-01T19:00:24.868Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Write your code for the human maintainer first and the machine compiler secondarily every single time.",
-    "fingerprint": "335857a59245c368fc0be3de9c4899d792c18be0ba269a2816a65a3e54c8aa62",
+    "text": "Your curiosity is a sharper diagnostic tool than any automated linter ever deployed in production.",
+    "fingerprint": "a5f1e22c6312d8d7b438d86ddf2f50d52d7b44cf353ace617da271dd377bc1d9",
     "source": "ai",
-    "slot": 499674,
-    "at": "2027-01-01T18:00:23.087Z"
+    "slot": 499675,
+    "at": "2027-01-01T19:00:24.868Z"
   },
   "pending": [
-    {
-      "text": "Your curiosity is a sharper diagnostic tool than any automated linter ever deployed in production.",
-      "fingerprint": "a5f1e22c6312d8d7b438d86ddf2f50d52d7b44cf353ace617da271dd377bc1d9",
-      "source": "ai"
-    },
     {
       "text": "When a deployment goes sideways, steady breathing is the fastest debugging tool you own.",
       "fingerprint": "124c7270a2bd30462f7686416256d5323892286985d3e9f0e3e2f052f3fff969",
@@ -613,13 +608,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Read the raw error output carefully instead of guessing what went wrong based on surface symptoms.",
-      "fingerprint": "3a7273d70a26e9e04b2c157c2dcb914aa82c4113ba41fc679ca9d931f569a43c",
-      "source": "ai",
-      "slot": 499507,
-      "at": "2026-12-25T19:00:31.780Z"
-    },
     {
       "text": "Explaining a concept to someone else exposes the quiet gaps in your own comprehension.",
       "fingerprint": "a19bf8e09373f457858d090509d8134f62bf6e0f613877881a9f83da7a61ad57",
@@ -1788,6 +1776,13 @@
       "source": "ai",
       "slot": 499674,
       "at": "2027-01-01T18:00:23.087Z"
+    },
+    {
+      "text": "Your curiosity is a sharper diagnostic tool than any automated linter ever deployed in production.",
+      "fingerprint": "a5f1e22c6312d8d7b438d86ddf2f50d52d7b44cf353ace617da271dd377bc1d9",
+      "source": "ai",
+      "slot": 499675,
+      "at": "2027-01-01T19:00:24.868Z"
     }
   ],
   "used": [
@@ -6174,6 +6169,10 @@
     {
       "fingerprint": "335857a59245c368fc0be3de9c4899d792c18be0ba269a2816a65a3e54c8aa62",
       "at": "2027-01-01T18:00:23.087Z"
+    },
+    {
+      "fingerprint": "a5f1e22c6312d8d7b438d86ddf2f50d52d7b44cf353ace617da271dd377bc1d9",
+      "at": "2027-01-01T19:00:24.868Z"
     }
   ]
 }
