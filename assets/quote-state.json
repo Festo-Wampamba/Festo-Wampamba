@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-01T20:00:31.453Z",
+  "updatedAt": "2027-01-01T21:00:29.441Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "When a deployment goes sideways, steady breathing is the fastest debugging tool you own.",
-    "fingerprint": "124c7270a2bd30462f7686416256d5323892286985d3e9f0e3e2f052f3fff969",
+    "text": "Your career grows wider every time you step outside your comfort zone to learn an entirely new stack.",
+    "fingerprint": "3d6b559f549bdea4509173192fd0d48913abe048381f996f7c35c628e2833ecc",
     "source": "ai",
-    "slot": 499676,
-    "at": "2027-01-01T20:00:31.453Z"
+    "slot": 499677,
+    "at": "2027-01-01T21:00:29.441Z"
   },
   "pending": [
-    {
-      "text": "Your career grows wider every time you step outside your comfort zone to learn an entirely new stack.",
-      "fingerprint": "3d6b559f549bdea4509173192fd0d48913abe048381f996f7c35c628e2833ecc",
-      "source": "ai"
-    },
     {
       "text": "Saying you do not know yet builds far more trust than guessing under pressure.",
       "fingerprint": "c872b0640500dcc2f105482854cd883b6d9cc0ed0aabb0c8464e8678e41bba49",
@@ -603,13 +598,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Give yourself permission to write clumsy first drafts so that better ideas have something to polish.",
-      "fingerprint": "50cdb36749614d8eae3cc60ea5b0a3654d6f4ce8b2bb8dc207f7bf14464a95b4",
-      "source": "ai",
-      "slot": 499509,
-      "at": "2026-12-25T21:00:28.001Z"
-    },
     {
       "text": "When motivation dips, let your existing systems carry the weight until inspiration catches up.",
       "fingerprint": "08af788d763fd696bccf588b04a14fd03f085db70fe7d3f28e9d01d9bca29d1f",
@@ -1778,6 +1766,13 @@
       "source": "ai",
       "slot": 499676,
       "at": "2027-01-01T20:00:31.453Z"
+    },
+    {
+      "text": "Your career grows wider every time you step outside your comfort zone to learn an entirely new stack.",
+      "fingerprint": "3d6b559f549bdea4509173192fd0d48913abe048381f996f7c35c628e2833ecc",
+      "source": "ai",
+      "slot": 499677,
+      "at": "2027-01-01T21:00:29.441Z"
     }
   ],
   "used": [
@@ -6172,6 +6167,10 @@
     {
       "fingerprint": "124c7270a2bd30462f7686416256d5323892286985d3e9f0e3e2f052f3fff969",
       "at": "2027-01-01T20:00:31.453Z"
+    },
+    {
+      "fingerprint": "3d6b559f549bdea4509173192fd0d48913abe048381f996f7c35c628e2833ecc",
+      "at": "2027-01-01T21:00:29.441Z"
     }
   ]
 }
