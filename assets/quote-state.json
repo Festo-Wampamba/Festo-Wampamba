@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-01T16:00:24.277Z",
+  "updatedAt": "2027-01-01T17:00:25.456Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Writing clear commit messages is an act of deep empathy for the tired developer who reads them next year.",
-    "fingerprint": "f253a25bd6daaba994fa8262e0841f1f83d6e6654b17af1f25ed34ca8fb8343d",
+    "text": "Stepping back from the details lets you see whether you are building the right thing at all.",
+    "fingerprint": "83e23d4abdc9d86bcc823a7ed223c9d9d3278caba94cd97ee058f243dd7b1513",
     "source": "ai",
-    "slot": 499672,
-    "at": "2027-01-01T16:00:24.277Z"
+    "slot": 499673,
+    "at": "2027-01-01T17:00:25.456Z"
   },
   "pending": [
-    {
-      "text": "Stepping back from the details lets you see whether you are building the right thing at all.",
-      "fingerprint": "83e23d4abdc9d86bcc823a7ed223c9d9d3278caba94cd97ee058f243dd7b1513",
-      "source": "ai"
-    },
     {
       "text": "Write your code for the human maintainer first and the machine compiler secondarily every single time.",
       "fingerprint": "335857a59245c368fc0be3de9c4899d792c18be0ba269a2816a65a3e54c8aa62",
@@ -623,13 +618,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Learn to appreciate the ordinary hours of practice; that is where actual capability resides.",
-      "fingerprint": "6d06d03df146d21d6237cdab2d05e2f48648d88b0f516e346d56894c4a55592e",
-      "source": "ai",
-      "slot": 499505,
-      "at": "2026-12-25T17:00:36.731Z"
-    },
     {
       "text": "Debugging is mostly the discipline of ruling out plausible theories one by one without growing bitter.",
       "fingerprint": "b224f2c34f6225f26af8c12e3b952cd16f882956e09d633d3ffd5793af051003",
@@ -1798,6 +1786,13 @@
       "source": "ai",
       "slot": 499672,
       "at": "2027-01-01T16:00:24.277Z"
+    },
+    {
+      "text": "Stepping back from the details lets you see whether you are building the right thing at all.",
+      "fingerprint": "83e23d4abdc9d86bcc823a7ed223c9d9d3278caba94cd97ee058f243dd7b1513",
+      "source": "ai",
+      "slot": 499673,
+      "at": "2027-01-01T17:00:25.456Z"
     }
   ],
   "used": [
@@ -6176,6 +6171,10 @@
     {
       "fingerprint": "f253a25bd6daaba994fa8262e0841f1f83d6e6654b17af1f25ed34ca8fb8343d",
       "at": "2027-01-01T16:00:24.277Z"
+    },
+    {
+      "fingerprint": "83e23d4abdc9d86bcc823a7ed223c9d9d3278caba94cd97ee058f243dd7b1513",
+      "at": "2027-01-01T17:00:25.456Z"
     }
   ]
 }
