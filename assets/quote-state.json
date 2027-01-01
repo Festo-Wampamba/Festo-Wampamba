@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-01T04:00:23.799Z",
+  "updatedAt": "2027-01-01T05:00:29.671Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Taking a real lunch break away from screens is a practical investment in afternoon clarity.",
-    "fingerprint": "156b071577b70e778c9f95c78592b1d1b8913c48c57e2b63a5b8ed11bcf10942",
+    "text": "Slowing down to write a clear test now prevents a frantic midnight rollback later.",
+    "fingerprint": "806ce8f14c5eb1c79ecfbadf9419d234886b901dcb82c7c25bde76d2ace7e94e",
     "source": "ai",
-    "slot": 499660,
-    "at": "2027-01-01T04:00:23.799Z"
+    "slot": 499661,
+    "at": "2027-01-01T05:00:29.671Z"
   },
   "pending": [
-    {
-      "text": "Slowing down to write a clear test now prevents a frantic midnight rollback later.",
-      "fingerprint": "806ce8f14c5eb1c79ecfbadf9419d234886b901dcb82c7c25bde76d2ace7e94e",
-      "source": "ai"
-    },
     {
       "text": "Curiosity keeps you adaptable long after your favorite tools have fallen out of fashion.",
       "fingerprint": "16c02f91de19e84fff33aee721cc8ed8d1088be522d75af00e9fb64e3521854f",
@@ -683,13 +678,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Treat unexpected bugs as puzzles to be investigated rather than personal indictments.",
-      "fingerprint": "a04ffb6be0adbee366e115968643fd71855b86d784871962bac9ae8d4bac91fa",
-      "source": "ai",
-      "slot": 499493,
-      "at": "2026-12-25T05:00:33.401Z"
-    },
     {
       "text": "Finish the current feature cleanly before you let your attention wander to the next shiny problem.",
       "fingerprint": "46de75ba851429d1b7afe1cfaf7ce1766b7d79bb4834e30c15753f2560e1e9f8",
@@ -1858,6 +1846,13 @@
       "source": "ai",
       "slot": 499660,
       "at": "2027-01-01T04:00:23.799Z"
+    },
+    {
+      "text": "Slowing down to write a clear test now prevents a frantic midnight rollback later.",
+      "fingerprint": "806ce8f14c5eb1c79ecfbadf9419d234886b901dcb82c7c25bde76d2ace7e94e",
+      "source": "ai",
+      "slot": 499661,
+      "at": "2027-01-01T05:00:29.671Z"
     }
   ],
   "used": [
@@ -6188,6 +6183,10 @@
     {
       "fingerprint": "156b071577b70e778c9f95c78592b1d1b8913c48c57e2b63a5b8ed11bcf10942",
       "at": "2027-01-01T04:00:23.799Z"
+    },
+    {
+      "fingerprint": "806ce8f14c5eb1c79ecfbadf9419d234886b901dcb82c7c25bde76d2ace7e94e",
+      "at": "2027-01-01T05:00:29.671Z"
     }
   ]
 }
