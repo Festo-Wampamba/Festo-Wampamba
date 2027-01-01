@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-01T09:00:44.626Z",
+  "updatedAt": "2027-01-01T10:00:45.019Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Teaching a junior teammate how a concept works is the quickest way to spot gaps in your own model.",
-    "fingerprint": "3028ef6b92a75ce606efa51bc73019d3b7fd73062012e3d850637590e8998d97",
+    "text": "Rest is where your brain quietly connects the dots you spent all day gathering.",
+    "fingerprint": "4bad9c5b4e377a3fa3b62f55b4307ad9d311ccf8406d6c0c79e3aa4572c0cdf4",
     "source": "ai",
-    "slot": 499665,
-    "at": "2027-01-01T09:00:44.626Z"
+    "slot": 499666,
+    "at": "2027-01-01T10:00:45.019Z"
   },
   "pending": [
-    {
-      "text": "Rest is where your brain quietly connects the dots you spent all day gathering.",
-      "fingerprint": "4bad9c5b4e377a3fa3b62f55b4307ad9d311ccf8406d6c0c79e3aa4572c0cdf4",
-      "source": "ai"
-    },
     {
       "text": "Keep a small notebook of daily wins so you can see how far your skills have actually traveled.",
       "fingerprint": "9ff4c096eea7a4102439060801c5a3f0433ec4fc6afe3f089f336c2f84f20d87",
@@ -658,13 +653,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When frustration mounts, physically step away from the monitor to let your analytical faculties cool down.",
-      "fingerprint": "a33d45746cdbbd136beec273df1f6fdb3a6b46051ad7a15ac898e57d5d2b9dfb",
-      "source": "ai",
-      "slot": 499498,
-      "at": "2026-12-25T10:00:31.019Z"
-    },
     {
       "text": "Accept constructive criticism with curiosity rather than defensiveness; it accelerates your growth.",
       "fingerprint": "dc216e73a1d4f0c9c390a2f5c83b125c4791460998f6da756d4deb7a9f16fb8b",
@@ -1833,6 +1821,13 @@
       "source": "ai",
       "slot": 499665,
       "at": "2027-01-01T09:00:44.626Z"
+    },
+    {
+      "text": "Rest is where your brain quietly connects the dots you spent all day gathering.",
+      "fingerprint": "4bad9c5b4e377a3fa3b62f55b4307ad9d311ccf8406d6c0c79e3aa4572c0cdf4",
+      "source": "ai",
+      "slot": 499666,
+      "at": "2027-01-01T10:00:45.019Z"
     }
   ],
   "used": [
@@ -6183,6 +6178,10 @@
     {
       "fingerprint": "3028ef6b92a75ce606efa51bc73019d3b7fd73062012e3d850637590e8998d97",
       "at": "2027-01-01T09:00:44.626Z"
+    },
+    {
+      "fingerprint": "4bad9c5b4e377a3fa3b62f55b4307ad9d311ccf8406d6c0c79e3aa4572c0cdf4",
+      "at": "2027-01-01T10:00:45.019Z"
     }
   ]
 }
