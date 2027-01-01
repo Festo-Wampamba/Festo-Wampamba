@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-01T11:00:26.912Z",
+  "updatedAt": "2027-01-01T12:00:28.241Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Keep a small notebook of daily wins so you can see how far your skills have actually traveled.",
-    "fingerprint": "9ff4c096eea7a4102439060801c5a3f0433ec4fc6afe3f089f336c2f84f20d87",
+    "text": "Before optimizing a slow process, take ten minutes to ask whether that step needs to exist at all.",
+    "fingerprint": "0dbf31ba2c59292ec97053ed2e06ca896cba1fc2e4dc6801f19743c05e9abd63",
     "source": "ai",
-    "slot": 499667,
-    "at": "2027-01-01T11:00:26.912Z"
+    "slot": 499668,
+    "at": "2027-01-01T12:00:28.241Z"
   },
   "pending": [
-    {
-      "text": "Before optimizing a slow process, take ten minutes to ask whether that step needs to exist at all.",
-      "fingerprint": "0dbf31ba2c59292ec97053ed2e06ca896cba1fc2e4dc6801f19743c05e9abd63",
-      "source": "ai"
-    },
     {
       "text": "Keep your development environment clean so your tools never get in the way of your creative problem solving.",
       "fingerprint": "f2113147578650f448363210fb2803947cf8d5210e15254e7b2c195abac42821",
@@ -648,13 +643,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Patience with complex problems is an active discipline, not a passive character trait.",
-      "fingerprint": "419a678877e56252ccc718219379bbc4c0106be4f0e2df8fe1ed13117def1a55",
-      "source": "ai",
-      "slot": 499500,
-      "at": "2026-12-25T12:00:35.725Z"
-    },
     {
       "text": "Notice how your tools shape your thinking, and do not hesitate to change them when they restrict you.",
       "fingerprint": "11847f413d0b6a621c1d8e31f86a4bc027778800d28cc15d84c69662d73fc909",
@@ -1823,6 +1811,13 @@
       "source": "ai",
       "slot": 499667,
       "at": "2027-01-01T11:00:26.912Z"
+    },
+    {
+      "text": "Before optimizing a slow process, take ten minutes to ask whether that step needs to exist at all.",
+      "fingerprint": "0dbf31ba2c59292ec97053ed2e06ca896cba1fc2e4dc6801f19743c05e9abd63",
+      "source": "ai",
+      "slot": 499668,
+      "at": "2027-01-01T12:00:28.241Z"
     }
   ],
   "used": [
@@ -6181,6 +6176,10 @@
     {
       "fingerprint": "9ff4c096eea7a4102439060801c5a3f0433ec4fc6afe3f089f336c2f84f20d87",
       "at": "2027-01-01T11:00:26.912Z"
+    },
+    {
+      "fingerprint": "0dbf31ba2c59292ec97053ed2e06ca896cba1fc2e4dc6801f19743c05e9abd63",
+      "at": "2027-01-01T12:00:28.241Z"
     }
   ]
 }
