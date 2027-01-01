@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-01T06:00:27.554Z",
+  "updatedAt": "2027-01-01T07:00:23.405Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Curiosity keeps you adaptable long after your favorite tools have fallen out of fashion.",
-    "fingerprint": "16c02f91de19e84fff33aee721cc8ed8d1088be522d75af00e9fb64e3521854f",
+    "text": "Resilience is built in the quiet moments when you choose to read the stack trace one more time.",
+    "fingerprint": "e607f7dd06ca0b752afa29b893cb6513b6080d63490edde56e321daa1b1443b2",
     "source": "ai",
-    "slot": 499662,
-    "at": "2027-01-01T06:00:27.554Z"
+    "slot": 499663,
+    "at": "2027-01-01T07:00:23.405Z"
   },
   "pending": [
-    {
-      "text": "Resilience is built in the quiet moments when you choose to read the stack trace one more time.",
-      "fingerprint": "e607f7dd06ca0b752afa29b893cb6513b6080d63490edde56e321daa1b1443b2",
-      "source": "ai"
-    },
     {
       "text": "Grace under pressure is mostly the habit of pausing for three seconds before reacting.",
       "fingerprint": "1d45526d9abec4b6f006fa99e7eed96ba509344452487587a2991793dabec607",
@@ -673,13 +668,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "The courage to ask what a basic acronym means in a room full of experts often helps everyone present.",
-      "fingerprint": "87f70633ef530a98105cfd356827ed363a705d793e6469ec71d478b123cc1dae",
-      "source": "ai",
-      "slot": 499495,
-      "at": "2026-12-25T07:00:40.642Z"
-    },
     {
       "text": "Quiet persistence through confusing documentation often unlocks the hardest technical answers.",
       "fingerprint": "5fa124a1f700c7f5221fd268fb36df4fbb19f2490ff531c2f8a49ad49d6ead13",
@@ -1848,6 +1836,13 @@
       "source": "ai",
       "slot": 499662,
       "at": "2027-01-01T06:00:27.554Z"
+    },
+    {
+      "text": "Resilience is built in the quiet moments when you choose to read the stack trace one more time.",
+      "fingerprint": "e607f7dd06ca0b752afa29b893cb6513b6080d63490edde56e321daa1b1443b2",
+      "source": "ai",
+      "slot": 499663,
+      "at": "2027-01-01T07:00:23.405Z"
     }
   ],
   "used": [
@@ -6186,6 +6181,10 @@
     {
       "fingerprint": "16c02f91de19e84fff33aee721cc8ed8d1088be522d75af00e9fb64e3521854f",
       "at": "2027-01-01T06:00:27.554Z"
+    },
+    {
+      "fingerprint": "e607f7dd06ca0b752afa29b893cb6513b6080d63490edde56e321daa1b1443b2",
+      "at": "2027-01-01T07:00:23.405Z"
     }
   ]
 }
