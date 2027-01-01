@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-01T14:00:27.668Z",
+  "updatedAt": "2027-01-01T15:00:35.563Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Break down a terrifyingly large migration task into tiny, verifiable steps you can finish this morning.",
-    "fingerprint": "220d61be942084496826a3c1dbe21df43225d129760bfc17c9c7b70ef9275688",
+    "text": "Deliberate practice on small synthetic problems builds the muscle memory needed for large production crises.",
+    "fingerprint": "e96e12f798d25a7db0b0b905766a0812a3312daa0602e46ce34f1fa88b7d4372",
     "source": "ai",
-    "slot": 499670,
-    "at": "2027-01-01T14:00:27.668Z"
+    "slot": 499671,
+    "at": "2027-01-01T15:00:35.563Z"
   },
   "pending": [
-    {
-      "text": "Deliberate practice on small synthetic problems builds the muscle memory needed for large production crises.",
-      "fingerprint": "e96e12f798d25a7db0b0b905766a0812a3312daa0602e46ce34f1fa88b7d4372",
-      "source": "ai"
-    },
     {
       "text": "Writing clear commit messages is an act of deep empathy for the tired developer who reads them next year.",
       "fingerprint": "f253a25bd6daaba994fa8262e0841f1f83d6e6654b17af1f25ed34ca8fb8343d",
@@ -633,13 +628,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Share what you learn openly; teaching solidifies your grasp and invites better conversations.",
-      "fingerprint": "5db8c4b21e4009eeabac4f885e24c65c354aff76d28ec892efab65cada295821",
-      "source": "ai",
-      "slot": 499503,
-      "at": "2026-12-25T15:00:29.893Z"
-    },
     {
       "text": "The easiest way to learn a new tool is to build something practical that you personally care about.",
       "fingerprint": "ed753425628c5bfe66171a50f8040385d42155e181fdc832451703d31cae0b66",
@@ -1808,6 +1796,13 @@
       "source": "ai",
       "slot": 499670,
       "at": "2027-01-01T14:00:27.668Z"
+    },
+    {
+      "text": "Deliberate practice on small synthetic problems builds the muscle memory needed for large production crises.",
+      "fingerprint": "e96e12f798d25a7db0b0b905766a0812a3312daa0602e46ce34f1fa88b7d4372",
+      "source": "ai",
+      "slot": 499671,
+      "at": "2027-01-01T15:00:35.563Z"
     }
   ],
   "used": [
@@ -6178,6 +6173,10 @@
     {
       "fingerprint": "220d61be942084496826a3c1dbe21df43225d129760bfc17c9c7b70ef9275688",
       "at": "2027-01-01T14:00:27.668Z"
+    },
+    {
+      "fingerprint": "e96e12f798d25a7db0b0b905766a0812a3312daa0602e46ce34f1fa88b7d4372",
+      "at": "2027-01-01T15:00:35.563Z"
     }
   ]
 }
