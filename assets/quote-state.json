@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-01T22:00:24.780Z",
+  "updatedAt": "2027-01-01T23:00:28.828Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Saying you do not know yet builds far more trust than guessing under pressure.",
-    "fingerprint": "c872b0640500dcc2f105482854cd883b6d9cc0ed0aabb0c8464e8678e41bba49",
+    "text": "Protect your weekends so you can return to the keyboard with genuine curiosity on Monday.",
+    "fingerprint": "4363b7cec793102b9e1e5375446a4aad16da010a419cb4c193084f5f9826fb09",
     "source": "ai",
-    "slot": 499678,
-    "at": "2027-01-01T22:00:24.780Z"
+    "slot": 499679,
+    "at": "2027-01-01T23:00:28.828Z"
   },
   "pending": [
-    {
-      "text": "Protect your weekends so you can return to the keyboard with genuine curiosity on Monday.",
-      "fingerprint": "4363b7cec793102b9e1e5375446a4aad16da010a419cb4c193084f5f9826fb09",
-      "source": "ai"
-    },
     {
       "text": "Listening carefully to a junior engineer's perspective often reveals blind spots in your own assumptions.",
       "fingerprint": "c4dea430727f2b3d1e5ad032f58cffa4f5b85521b45ae2b0c91e15c78f35c179",
@@ -593,13 +588,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Consistent, gentle effort sustained over several months outperforms frantic all-nighters every single time.",
-      "fingerprint": "4f64e068c4c64e7825b6ad107c235e90ba3e375974941e28dc2ba3c8d0a7d11f",
-      "source": "ai",
-      "slot": 499511,
-      "at": "2026-12-25T23:00:52.386Z"
-    },
     {
       "text": "Closing extra browser tabs is an act of self-respect that gives your working memory room to breathe.",
       "fingerprint": "106c10d12c4a6809f526fdc2f8107fd79a013b94aeed018fed0f4f77273c3ccd",
@@ -1768,6 +1756,13 @@
       "source": "ai",
       "slot": 499678,
       "at": "2027-01-01T22:00:24.780Z"
+    },
+    {
+      "text": "Protect your weekends so you can return to the keyboard with genuine curiosity on Monday.",
+      "fingerprint": "4363b7cec793102b9e1e5375446a4aad16da010a419cb4c193084f5f9826fb09",
+      "source": "ai",
+      "slot": 499679,
+      "at": "2027-01-01T23:00:28.828Z"
     }
   ],
   "used": [
@@ -6170,6 +6165,10 @@
     {
       "fingerprint": "c872b0640500dcc2f105482854cd883b6d9cc0ed0aabb0c8464e8678e41bba49",
       "at": "2027-01-01T22:00:24.780Z"
+    },
+    {
+      "fingerprint": "4363b7cec793102b9e1e5375446a4aad16da010a419cb4c193084f5f9826fb09",
+      "at": "2027-01-01T23:00:28.828Z"
     }
   ]
 }
