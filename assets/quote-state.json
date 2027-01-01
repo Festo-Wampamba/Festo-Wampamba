@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-01T17:00:25.456Z",
+  "updatedAt": "2027-01-01T18:00:23.087Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Stepping back from the details lets you see whether you are building the right thing at all.",
-    "fingerprint": "83e23d4abdc9d86bcc823a7ed223c9d9d3278caba94cd97ee058f243dd7b1513",
+    "text": "Write your code for the human maintainer first and the machine compiler secondarily every single time.",
+    "fingerprint": "335857a59245c368fc0be3de9c4899d792c18be0ba269a2816a65a3e54c8aa62",
     "source": "ai",
-    "slot": 499673,
-    "at": "2027-01-01T17:00:25.456Z"
+    "slot": 499674,
+    "at": "2027-01-01T18:00:23.087Z"
   },
   "pending": [
-    {
-      "text": "Write your code for the human maintainer first and the machine compiler secondarily every single time.",
-      "fingerprint": "335857a59245c368fc0be3de9c4899d792c18be0ba269a2816a65a3e54c8aa62",
-      "source": "ai"
-    },
     {
       "text": "Your curiosity is a sharper diagnostic tool than any automated linter ever deployed in production.",
       "fingerprint": "a5f1e22c6312d8d7b438d86ddf2f50d52d7b44cf353ace617da271dd377bc1d9",
@@ -618,13 +613,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Debugging is mostly the discipline of ruling out plausible theories one by one without growing bitter.",
-      "fingerprint": "b224f2c34f6225f26af8c12e3b952cd16f882956e09d633d3ffd5793af051003",
-      "source": "ai",
-      "slot": 499506,
-      "at": "2026-12-25T18:00:49.952Z"
-    },
     {
       "text": "Read the raw error output carefully instead of guessing what went wrong based on surface symptoms.",
       "fingerprint": "3a7273d70a26e9e04b2c157c2dcb914aa82c4113ba41fc679ca9d931f569a43c",
@@ -1793,6 +1781,13 @@
       "source": "ai",
       "slot": 499673,
       "at": "2027-01-01T17:00:25.456Z"
+    },
+    {
+      "text": "Write your code for the human maintainer first and the machine compiler secondarily every single time.",
+      "fingerprint": "335857a59245c368fc0be3de9c4899d792c18be0ba269a2816a65a3e54c8aa62",
+      "source": "ai",
+      "slot": 499674,
+      "at": "2027-01-01T18:00:23.087Z"
     }
   ],
   "used": [
@@ -6175,6 +6170,10 @@
     {
       "fingerprint": "83e23d4abdc9d86bcc823a7ed223c9d9d3278caba94cd97ee058f243dd7b1513",
       "at": "2027-01-01T17:00:25.456Z"
+    },
+    {
+      "fingerprint": "335857a59245c368fc0be3de9c4899d792c18be0ba269a2816a65a3e54c8aa62",
+      "at": "2027-01-01T18:00:23.087Z"
     }
   ]
 }
