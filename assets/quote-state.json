@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-01T21:00:29.441Z",
+  "updatedAt": "2027-01-01T22:00:24.780Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Your career grows wider every time you step outside your comfort zone to learn an entirely new stack.",
-    "fingerprint": "3d6b559f549bdea4509173192fd0d48913abe048381f996f7c35c628e2833ecc",
+    "text": "Saying you do not know yet builds far more trust than guessing under pressure.",
+    "fingerprint": "c872b0640500dcc2f105482854cd883b6d9cc0ed0aabb0c8464e8678e41bba49",
     "source": "ai",
-    "slot": 499677,
-    "at": "2027-01-01T21:00:29.441Z"
+    "slot": 499678,
+    "at": "2027-01-01T22:00:24.780Z"
   },
   "pending": [
-    {
-      "text": "Saying you do not know yet builds far more trust than guessing under pressure.",
-      "fingerprint": "c872b0640500dcc2f105482854cd883b6d9cc0ed0aabb0c8464e8678e41bba49",
-      "source": "ai"
-    },
     {
       "text": "Protect your weekends so you can return to the keyboard with genuine curiosity on Monday.",
       "fingerprint": "4363b7cec793102b9e1e5375446a4aad16da010a419cb4c193084f5f9826fb09",
@@ -598,13 +593,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When motivation dips, let your existing systems carry the weight until inspiration catches up.",
-      "fingerprint": "08af788d763fd696bccf588b04a14fd03f085db70fe7d3f28e9d01d9bca29d1f",
-      "source": "ai",
-      "slot": 499510,
-      "at": "2026-12-25T22:00:29.154Z"
-    },
     {
       "text": "Consistent, gentle effort sustained over several months outperforms frantic all-nighters every single time.",
       "fingerprint": "4f64e068c4c64e7825b6ad107c235e90ba3e375974941e28dc2ba3c8d0a7d11f",
@@ -1773,6 +1761,13 @@
       "source": "ai",
       "slot": 499677,
       "at": "2027-01-01T21:00:29.441Z"
+    },
+    {
+      "text": "Saying you do not know yet builds far more trust than guessing under pressure.",
+      "fingerprint": "c872b0640500dcc2f105482854cd883b6d9cc0ed0aabb0c8464e8678e41bba49",
+      "source": "ai",
+      "slot": 499678,
+      "at": "2027-01-01T22:00:24.780Z"
     }
   ],
   "used": [
@@ -6171,6 +6166,10 @@
     {
       "fingerprint": "3d6b559f549bdea4509173192fd0d48913abe048381f996f7c35c628e2833ecc",
       "at": "2027-01-01T21:00:29.441Z"
+    },
+    {
+      "fingerprint": "c872b0640500dcc2f105482854cd883b6d9cc0ed0aabb0c8464e8678e41bba49",
+      "at": "2027-01-01T22:00:24.780Z"
     }
   ]
 }
