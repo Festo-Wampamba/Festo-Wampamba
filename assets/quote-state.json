@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-01T00:00:32.908Z",
+  "updatedAt": "2027-01-01T01:00:47.752Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "A thoughtful checklist removes guesswork and frees your mind for the parts of the job that need creativity.",
-    "fingerprint": "90fbf784aef54985c5a4c8539a5b0942df1d1e06079905e86acea7c2300799c6",
+    "text": "Teaching a concept to a junior colleague reveals every gap in your own understanding with gentle clarity.",
+    "fingerprint": "a582c9b845c7080baf10d57852237f4ac34e317b9997208eb91e67573b501f9e",
     "source": "ai",
-    "slot": 499656,
-    "at": "2027-01-01T00:00:32.908Z"
+    "slot": 499657,
+    "at": "2027-01-01T01:00:47.752Z"
   },
   "pending": [
-    {
-      "text": "Teaching a concept to a junior colleague reveals every gap in your own understanding with gentle clarity.",
-      "fingerprint": "a582c9b845c7080baf10d57852237f4ac34e317b9997208eb91e67573b501f9e",
-      "source": "ai"
-    },
     {
       "text": "Writing modular functions is the best way to keep your codebase flexible when requirements inevitably shift.",
       "fingerprint": "e9129d020d405f678d2d04566b2640e4ed1fd076d9fdecd9723b44bdef88a042",
@@ -703,13 +698,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Do not mistake movement for progress; take time each morning to confirm you are solving the right problem.",
-      "fingerprint": "4f167c49c0d31b0ed39c969eecf3b3efa658c622a15f1621e6c054cbc88841e3",
-      "source": "ai",
-      "slot": 499489,
-      "at": "2026-12-25T01:00:33.364Z"
-    },
     {
       "text": "Celebrate the quiet days where nothing broke because your preventive care did its invisible job.",
       "fingerprint": "063753b2c7f677cef2eb76da05e539b7a25cba0e2f08beae33ec521d3b06e843",
@@ -1878,6 +1866,13 @@
       "source": "ai",
       "slot": 499656,
       "at": "2027-01-01T00:00:32.908Z"
+    },
+    {
+      "text": "Teaching a concept to a junior colleague reveals every gap in your own understanding with gentle clarity.",
+      "fingerprint": "a582c9b845c7080baf10d57852237f4ac34e317b9997208eb91e67573b501f9e",
+      "source": "ai",
+      "slot": 499657,
+      "at": "2027-01-01T01:00:47.752Z"
     }
   ],
   "used": [
@@ -6192,6 +6187,10 @@
     {
       "fingerprint": "90fbf784aef54985c5a4c8539a5b0942df1d1e06079905e86acea7c2300799c6",
       "at": "2027-01-01T00:00:32.908Z"
+    },
+    {
+      "fingerprint": "a582c9b845c7080baf10d57852237f4ac34e317b9997208eb91e67573b501f9e",
+      "at": "2027-01-01T01:00:47.752Z"
     }
   ]
 }
