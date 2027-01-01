@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-01T01:00:47.752Z",
+  "updatedAt": "2027-01-01T02:00:26.398Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Teaching a concept to a junior colleague reveals every gap in your own understanding with gentle clarity.",
-    "fingerprint": "a582c9b845c7080baf10d57852237f4ac34e317b9997208eb91e67573b501f9e",
+    "text": "Writing modular functions is the best way to keep your codebase flexible when requirements inevitably shift.",
+    "fingerprint": "e9129d020d405f678d2d04566b2640e4ed1fd076d9fdecd9723b44bdef88a042",
     "source": "ai",
-    "slot": 499657,
-    "at": "2027-01-01T01:00:47.752Z"
+    "slot": 499658,
+    "at": "2027-01-01T02:00:26.398Z"
   },
   "pending": [
-    {
-      "text": "Writing modular functions is the best way to keep your codebase flexible when requirements inevitably shift.",
-      "fingerprint": "e9129d020d405f678d2d04566b2640e4ed1fd076d9fdecd9723b44bdef88a042",
-      "source": "ai"
-    },
     {
       "text": "Give yourself permission to build an ugly first prototype just to see how the pieces fit together.",
       "fingerprint": "cdc23d859fad44ebc5cc0cd99af0f388476ca7afe73360383070ee768bdcd345",
@@ -698,13 +693,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Celebrate the quiet days where nothing broke because your preventive care did its invisible job.",
-      "fingerprint": "063753b2c7f677cef2eb76da05e539b7a25cba0e2f08beae33ec521d3b06e843",
-      "source": "ai",
-      "slot": 499490,
-      "at": "2026-12-25T02:00:45.240Z"
-    },
     {
       "text": "Patience during a prolonged incident review turns collective anxiety into systemic reliability.",
       "fingerprint": "58f7750693d33838b6a525138a36c09a1a68199e86704dd144205e638a9d603a",
@@ -1873,6 +1861,13 @@
       "source": "ai",
       "slot": 499657,
       "at": "2027-01-01T01:00:47.752Z"
+    },
+    {
+      "text": "Writing modular functions is the best way to keep your codebase flexible when requirements inevitably shift.",
+      "fingerprint": "e9129d020d405f678d2d04566b2640e4ed1fd076d9fdecd9723b44bdef88a042",
+      "source": "ai",
+      "slot": 499658,
+      "at": "2027-01-01T02:00:26.398Z"
     }
   ],
   "used": [
@@ -6191,6 +6186,10 @@
     {
       "fingerprint": "a582c9b845c7080baf10d57852237f4ac34e317b9997208eb91e67573b501f9e",
       "at": "2027-01-01T01:00:47.752Z"
+    },
+    {
+      "fingerprint": "e9129d020d405f678d2d04566b2640e4ed1fd076d9fdecd9723b44bdef88a042",
+      "at": "2027-01-01T02:00:26.398Z"
     }
   ]
 }
