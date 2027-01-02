@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T18:00:31.712Z",
+  "updatedAt": "2027-01-02T19:00:43.432Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Forgiving yourself for an honest mistake frees up the energy needed to fix it cleanly.",
-    "fingerprint": "1f109993b8c9950b10fe1495c069f9368a5ec1ee9b68756ee489c4d14bcaea83",
+    "text": "Ending your workday with a clear tomorrow-list lets your mind actually clock out.",
+    "fingerprint": "772b7999960efa4a618d76153452f31849022f19fb5cdfc6185fdf3f0d86827b",
     "source": "ai",
-    "slot": 499698,
-    "at": "2027-01-02T18:00:31.712Z"
+    "slot": 499699,
+    "at": "2027-01-02T19:00:43.432Z"
   },
   "pending": [
-    {
-      "text": "Ending your workday with a clear tomorrow-list lets your mind actually clock out.",
-      "fingerprint": "772b7999960efa4a618d76153452f31849022f19fb5cdfc6185fdf3f0d86827b",
-      "source": "ai"
-    },
     {
       "text": "Leaving a task at a clean stopping point makes tomorrow's start effortless and inviting.",
       "fingerprint": "b65f29d20ac7f88c3b03f7a34d36cbf89f0b60fa1347a816431169370ded7604",
@@ -493,13 +488,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A failing test is just a clean statement of what needs attention next, not a verdict on your intellect.",
-      "fingerprint": "96e0a4d2ff3d52a98f4b8561ae3f154cd18890297f1a70d4973fd0a18c9f23cc",
-      "source": "ai",
-      "slot": 499531,
-      "at": "2026-12-26T19:00:27.592Z"
-    },
     {
       "text": "Resilience is not enduring endless strain; it is knowing when to step back and recalibrate.",
       "fingerprint": "8ebc92d49083ad2af11cad1db26293f029df3408cfb5a21489a6316ba66835a6",
@@ -1668,6 +1656,13 @@
       "source": "ai",
       "slot": 499698,
       "at": "2027-01-02T18:00:31.712Z"
+    },
+    {
+      "text": "Ending your workday with a clear tomorrow-list lets your mind actually clock out.",
+      "fingerprint": "772b7999960efa4a618d76153452f31849022f19fb5cdfc6185fdf3f0d86827b",
+      "source": "ai",
+      "slot": 499699,
+      "at": "2027-01-02T19:00:43.432Z"
     }
   ],
   "used": [
@@ -6150,6 +6145,10 @@
     {
       "fingerprint": "1f109993b8c9950b10fe1495c069f9368a5ec1ee9b68756ee489c4d14bcaea83",
       "at": "2027-01-02T18:00:31.712Z"
+    },
+    {
+      "fingerprint": "772b7999960efa4a618d76153452f31849022f19fb5cdfc6185fdf3f0d86827b",
+      "at": "2027-01-02T19:00:43.432Z"
     }
   ]
 }
