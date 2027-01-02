@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T06:00:36.790Z",
+  "updatedAt": "2027-01-02T07:00:23.621Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Curiosity turns a frustrating legacy codebase into an archaeological dig full of lessons.",
-    "fingerprint": "69aea2615c693b0399689756bbd43a9e65b4d2e28553f6b5d8a5d9a12687b5a0",
+    "text": "The courage to delete unnecessary code is just as important as the skill to write it.",
+    "fingerprint": "ef8f3d611cc344b51f1fdd935154e442e3121ff4f7ca9dfa8bbc0de502b87774",
     "source": "ai",
-    "slot": 499686,
-    "at": "2027-01-02T06:00:36.790Z"
+    "slot": 499687,
+    "at": "2027-01-02T07:00:23.621Z"
   },
   "pending": [
-    {
-      "text": "The courage to delete unnecessary code is just as important as the skill to write it.",
-      "fingerprint": "ef8f3d611cc344b51f1fdd935154e442e3121ff4f7ca9dfa8bbc0de502b87774",
-      "source": "ai"
-    },
     {
       "text": "Every expert engineer you admire spent thousands of hours feeling completely lost in unfamiliar documentation.",
       "fingerprint": "3e2a2760d69996bbdf892fecbe4227313073718680ca7a7d45dea0b51745fd6f",
@@ -553,13 +548,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Let your curiosity guide your side explorations, even when they do not immediately tie into your day job.",
-      "fingerprint": "582fb9ac5ee2b5490755e56e0e0f0f790e2032efd00c18ef32668d07a6bbbc0b",
-      "source": "ai",
-      "slot": 499519,
-      "at": "2026-12-26T07:00:34.327Z"
-    },
     {
       "text": "The courage to say you do not understand yet opens doors that false confidence keeps shut.",
       "fingerprint": "a081a81c64f300920df84e18777181a6fd88b80626c7e00f62fba8500d915c75",
@@ -1728,6 +1716,13 @@
       "source": "ai",
       "slot": 499686,
       "at": "2027-01-02T06:00:36.790Z"
+    },
+    {
+      "text": "The courage to delete unnecessary code is just as important as the skill to write it.",
+      "fingerprint": "ef8f3d611cc344b51f1fdd935154e442e3121ff4f7ca9dfa8bbc0de502b87774",
+      "source": "ai",
+      "slot": 499687,
+      "at": "2027-01-02T07:00:23.621Z"
     }
   ],
   "used": [
@@ -6162,6 +6157,10 @@
     {
       "fingerprint": "69aea2615c693b0399689756bbd43a9e65b4d2e28553f6b5d8a5d9a12687b5a0",
       "at": "2027-01-02T06:00:36.790Z"
+    },
+    {
+      "fingerprint": "ef8f3d611cc344b51f1fdd935154e442e3121ff4f7ca9dfa8bbc0de502b87774",
+      "at": "2027-01-02T07:00:23.621Z"
     }
   ]
 }
