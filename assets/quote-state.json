@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T14:00:28.093Z",
+  "updatedAt": "2027-01-02T15:00:23.918Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "The best engineers are not the ones who never break things, but the ones who stay calm when they do.",
-    "fingerprint": "19d7ba7e2002dbff760abff3e2070bf4b8e68ac25ce342ad364b8c557cb6dd13",
+    "text": "When a problem resists brute force, try explaining it out loud to an empty room.",
+    "fingerprint": "9f5858f3a59ca268853a0cd09a6dac2cbc9d10c39e6d53c43cef735a12af67dd",
     "source": "ai",
-    "slot": 499694,
-    "at": "2027-01-02T14:00:28.093Z"
+    "slot": 499695,
+    "at": "2027-01-02T15:00:23.918Z"
   },
   "pending": [
-    {
-      "text": "When a problem resists brute force, try explaining it out loud to an empty room.",
-      "fingerprint": "9f5858f3a59ca268853a0cd09a6dac2cbc9d10c39e6d53c43cef735a12af67dd",
-      "source": "ai"
-    },
     {
       "text": "True progress happens when you sit with a confusing error message instead of immediately closing the tab.",
       "fingerprint": "76ff3e64ce0ff381f1522662e9410319f59052df2b35485de2a48a66f6125797",
@@ -513,13 +508,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Notice what drains your focus and guard your mornings against small distractions that masquerade as work.",
-      "fingerprint": "65dd7ba510c52e544ebeb9791129f70ca8fe9a916199f77cdbdf39ff33f95a92",
-      "source": "ai",
-      "slot": 499527,
-      "at": "2026-12-26T15:01:01.042Z"
-    },
     {
       "text": "A quiet notebook and pen can bring order to chaotic thoughts faster than any digital board.",
       "fingerprint": "d0f0656f692931b951e4a854308cc9d800c820b30eb8806bdedadd5d2d5f943b",
@@ -1688,6 +1676,13 @@
       "source": "ai",
       "slot": 499694,
       "at": "2027-01-02T14:00:28.093Z"
+    },
+    {
+      "text": "When a problem resists brute force, try explaining it out loud to an empty room.",
+      "fingerprint": "9f5858f3a59ca268853a0cd09a6dac2cbc9d10c39e6d53c43cef735a12af67dd",
+      "source": "ai",
+      "slot": 499695,
+      "at": "2027-01-02T15:00:23.918Z"
     }
   ],
   "used": [
@@ -6154,6 +6149,10 @@
     {
       "fingerprint": "19d7ba7e2002dbff760abff3e2070bf4b8e68ac25ce342ad364b8c557cb6dd13",
       "at": "2027-01-02T14:00:28.093Z"
+    },
+    {
+      "fingerprint": "9f5858f3a59ca268853a0cd09a6dac2cbc9d10c39e6d53c43cef735a12af67dd",
+      "at": "2027-01-02T15:00:23.918Z"
     }
   ]
 }
