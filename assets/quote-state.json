@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T04:00:26.204Z",
+  "updatedAt": "2027-01-02T05:00:27.810Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "When your code compiles on the first try, take a moment to double check if you actually tested it.",
-    "fingerprint": "541a216e2e53f77e767c599458ede338139fac844e33268c751f1f701b969051",
+    "text": "Intentional rest is not the opposite of productivity; it is the foundation that makes sustained focus possible.",
+    "fingerprint": "22cc4d4da07499ca15817ae5b09b8b032cda2dc75874e263152a9e8f6dad192a",
     "source": "ai",
-    "slot": 499684,
-    "at": "2027-01-02T04:00:26.204Z"
+    "slot": 499685,
+    "at": "2027-01-02T05:00:27.810Z"
   },
   "pending": [
-    {
-      "text": "Intentional rest is not the opposite of productivity; it is the foundation that makes sustained focus possible.",
-      "fingerprint": "22cc4d4da07499ca15817ae5b09b8b032cda2dc75874e263152a9e8f6dad192a",
-      "source": "ai"
-    },
     {
       "text": "Curiosity turns a frustrating legacy codebase into an archaeological dig full of lessons.",
       "fingerprint": "69aea2615c693b0399689756bbd43a9e65b4d2e28553f6b5d8a5d9a12687b5a0",
@@ -563,13 +558,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Give yourself permission to learn slowly when diving into a completely different technical domain.",
-      "fingerprint": "00496bdf38a05daf88dd4539065fc3fc13f0b4a4b4f8b94cb5f231404ebc8007",
-      "source": "ai",
-      "slot": 499517,
-      "at": "2026-12-26T05:00:29.232Z"
-    },
     {
       "text": "Real progress often feels unremarkable while it happens because it consists of basic tasks executed well.",
       "fingerprint": "1c1e89220e4ad4937210f6247c58b2656fae0b8201ea61a2f512105c444b8997",
@@ -1738,6 +1726,13 @@
       "source": "ai",
       "slot": 499684,
       "at": "2027-01-02T04:00:26.204Z"
+    },
+    {
+      "text": "Intentional rest is not the opposite of productivity; it is the foundation that makes sustained focus possible.",
+      "fingerprint": "22cc4d4da07499ca15817ae5b09b8b032cda2dc75874e263152a9e8f6dad192a",
+      "source": "ai",
+      "slot": 499685,
+      "at": "2027-01-02T05:00:27.810Z"
     }
   ],
   "used": [
@@ -6164,6 +6159,10 @@
     {
       "fingerprint": "541a216e2e53f77e767c599458ede338139fac844e33268c751f1f701b969051",
       "at": "2027-01-02T04:00:26.204Z"
+    },
+    {
+      "fingerprint": "22cc4d4da07499ca15817ae5b09b8b032cda2dc75874e263152a9e8f6dad192a",
+      "at": "2027-01-02T05:00:27.810Z"
     }
   ]
 }
