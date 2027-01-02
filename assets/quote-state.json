@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T01:00:29.656Z",
+  "updatedAt": "2027-01-02T02:00:30.147Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Healthy boundaries around your calendar are the strongest defense against quiet burnout.",
-    "fingerprint": "678217d9744dc6cc846f2ae92c25073003eb1b2ac79c51474a687c5933a57fe4",
+    "text": "Practical progress means shipping something small and solid rather than perfecting a draft forever.",
+    "fingerprint": "e59ada97c804cb2e02ad36dda4a29f733339c7ec10c3152dbd316cb8dfa05fb5",
     "source": "ai",
-    "slot": 499681,
-    "at": "2027-01-02T01:00:29.656Z"
+    "slot": 499682,
+    "at": "2027-01-02T02:00:30.147Z"
   },
   "pending": [
-    {
-      "text": "Practical progress means shipping something small and solid rather than perfecting a draft forever.",
-      "fingerprint": "e59ada97c804cb2e02ad36dda4a29f733339c7ec10c3152dbd316cb8dfa05fb5",
-      "source": "ai"
-    },
     {
       "text": "Clear naming conventions in your database schema prevent endless confusion as your application grows.",
       "fingerprint": "1e95062ed8e3ce19666032a80890a9a305403f6e9b5a2fafc2f7eee7b8d9ed03",
@@ -578,13 +573,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Step away from the screen when your frustration starts compounding errors instead of fixing them.",
-      "fingerprint": "6a823eca327b69cbd4eb5a14461815ddfafba5d49bdf5d17f851283b88b72945",
-      "source": "ai",
-      "slot": 499514,
-      "at": "2026-12-26T02:00:32.320Z"
-    },
     {
       "text": "Resting without guilt is an essential skill if you want your creative energy to remain dependable.",
       "fingerprint": "24d996421ead4655d0f3f5a4fdd602ed403f40b767378b825afa02e8b97d5180",
@@ -1753,6 +1741,13 @@
       "source": "ai",
       "slot": 499681,
       "at": "2027-01-02T01:00:29.656Z"
+    },
+    {
+      "text": "Practical progress means shipping something small and solid rather than perfecting a draft forever.",
+      "fingerprint": "e59ada97c804cb2e02ad36dda4a29f733339c7ec10c3152dbd316cb8dfa05fb5",
+      "source": "ai",
+      "slot": 499682,
+      "at": "2027-01-02T02:00:30.147Z"
     }
   ],
   "used": [
@@ -6167,6 +6162,10 @@
     {
       "fingerprint": "678217d9744dc6cc846f2ae92c25073003eb1b2ac79c51474a687c5933a57fe4",
       "at": "2027-01-02T01:00:29.656Z"
+    },
+    {
+      "fingerprint": "e59ada97c804cb2e02ad36dda4a29f733339c7ec10c3152dbd316cb8dfa05fb5",
+      "at": "2027-01-02T02:00:30.147Z"
     }
   ]
 }
