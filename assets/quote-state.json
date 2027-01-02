@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T03:00:25.529Z",
+  "updatedAt": "2027-01-02T04:00:26.204Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Clear naming conventions in your database schema prevent endless confusion as your application grows.",
-    "fingerprint": "1e95062ed8e3ce19666032a80890a9a305403f6e9b5a2fafc2f7eee7b8d9ed03",
+    "text": "When your code compiles on the first try, take a moment to double check if you actually tested it.",
+    "fingerprint": "541a216e2e53f77e767c599458ede338139fac844e33268c751f1f701b969051",
     "source": "ai",
-    "slot": 499683,
-    "at": "2027-01-02T03:00:25.529Z"
+    "slot": 499684,
+    "at": "2027-01-02T04:00:26.204Z"
   },
   "pending": [
-    {
-      "text": "When your code compiles on the first try, take a moment to double check if you actually tested it.",
-      "fingerprint": "541a216e2e53f77e767c599458ede338139fac844e33268c751f1f701b969051",
-      "source": "ai"
-    },
     {
       "text": "Intentional rest is not the opposite of productivity; it is the foundation that makes sustained focus possible.",
       "fingerprint": "22cc4d4da07499ca15817ae5b09b8b032cda2dc75874e263152a9e8f6dad192a",
@@ -568,13 +563,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Make your work reproducible so your team can build upon it without needing your constant presence.",
-      "fingerprint": "00c665695691f668d01743068da631e652bc0b1bd6a79d451f17b7535c5c78dd",
-      "source": "ai",
-      "slot": 499516,
-      "at": "2026-12-26T04:00:34.728Z"
-    },
     {
       "text": "Give yourself permission to learn slowly when diving into a completely different technical domain.",
       "fingerprint": "00496bdf38a05daf88dd4539065fc3fc13f0b4a4b4f8b94cb5f231404ebc8007",
@@ -1743,6 +1731,13 @@
       "source": "ai",
       "slot": 499683,
       "at": "2027-01-02T03:00:25.529Z"
+    },
+    {
+      "text": "When your code compiles on the first try, take a moment to double check if you actually tested it.",
+      "fingerprint": "541a216e2e53f77e767c599458ede338139fac844e33268c751f1f701b969051",
+      "source": "ai",
+      "slot": 499684,
+      "at": "2027-01-02T04:00:26.204Z"
     }
   ],
   "used": [
@@ -6165,6 +6160,10 @@
     {
       "fingerprint": "1e95062ed8e3ce19666032a80890a9a305403f6e9b5a2fafc2f7eee7b8d9ed03",
       "at": "2027-01-02T03:00:25.529Z"
+    },
+    {
+      "fingerprint": "541a216e2e53f77e767c599458ede338139fac844e33268c751f1f701b969051",
+      "at": "2027-01-02T04:00:26.204Z"
     }
   ]
 }
