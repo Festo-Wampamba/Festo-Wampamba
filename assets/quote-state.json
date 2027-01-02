@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T15:00:23.918Z",
+  "updatedAt": "2027-01-02T16:00:28.585Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "When a problem resists brute force, try explaining it out loud to an empty room.",
-    "fingerprint": "9f5858f3a59ca268853a0cd09a6dac2cbc9d10c39e6d53c43cef735a12af67dd",
+    "text": "True progress happens when you sit with a confusing error message instead of immediately closing the tab.",
+    "fingerprint": "76ff3e64ce0ff381f1522662e9410319f59052df2b35485de2a48a66f6125797",
     "source": "ai",
-    "slot": 499695,
-    "at": "2027-01-02T15:00:23.918Z"
+    "slot": 499696,
+    "at": "2027-01-02T16:00:28.585Z"
   },
   "pending": [
-    {
-      "text": "True progress happens when you sit with a confusing error message instead of immediately closing the tab.",
-      "fingerprint": "76ff3e64ce0ff381f1522662e9410319f59052df2b35485de2a48a66f6125797",
-      "source": "ai"
-    },
     {
       "text": "Resilience in engineering means recovering smoothly from mistakes and sharing what you learned openly.",
       "fingerprint": "ecb107006cd2db6e69755a615a5c6345ce85790b300b9d8ea60fff42bc941f4e",
@@ -508,13 +503,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "A quiet notebook and pen can bring order to chaotic thoughts faster than any digital board.",
-      "fingerprint": "d0f0656f692931b951e4a854308cc9d800c820b30eb8806bdedadd5d2d5f943b",
-      "source": "ai",
-      "slot": 499528,
-      "at": "2026-12-26T16:00:28.788Z"
-    },
     {
       "text": "When overwhelmed by complexity, isolate one variable and see how the surrounding system responds.",
       "fingerprint": "3cd9c0eea33521ef7918157e4b9926d25eb4ae922144bb4a0a8e1c483131fcaf",
@@ -1683,6 +1671,13 @@
       "source": "ai",
       "slot": 499695,
       "at": "2027-01-02T15:00:23.918Z"
+    },
+    {
+      "text": "True progress happens when you sit with a confusing error message instead of immediately closing the tab.",
+      "fingerprint": "76ff3e64ce0ff381f1522662e9410319f59052df2b35485de2a48a66f6125797",
+      "source": "ai",
+      "slot": 499696,
+      "at": "2027-01-02T16:00:28.585Z"
     }
   ],
   "used": [
@@ -6153,6 +6148,10 @@
     {
       "fingerprint": "9f5858f3a59ca268853a0cd09a6dac2cbc9d10c39e6d53c43cef735a12af67dd",
       "at": "2027-01-02T15:00:23.918Z"
+    },
+    {
+      "fingerprint": "76ff3e64ce0ff381f1522662e9410319f59052df2b35485de2a48a66f6125797",
+      "at": "2027-01-02T16:00:28.585Z"
     }
   ]
 }
