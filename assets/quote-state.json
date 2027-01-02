@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T11:00:32.906Z",
+  "updatedAt": "2027-01-02T12:00:26.654Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Treat your calendar like a budget, leaving real breathing room for unexpected debugging and deep work.",
-    "fingerprint": "060755aab22bb4e8f6030700208072779db9830c68e437086ec6f03e404cc2a3",
+    "text": "Reading well-written source code is one of the most grounded ways to sharpen your engineering taste.",
+    "fingerprint": "b0f8e4058ded5fe54ed84a9bc1e43f0ec0b68cb9596db3d68551cf5ee564d480",
     "source": "ai",
-    "slot": 499691,
-    "at": "2027-01-02T11:00:32.906Z"
+    "slot": 499692,
+    "at": "2027-01-02T12:00:26.654Z"
   },
   "pending": [
-    {
-      "text": "Reading well-written source code is one of the most grounded ways to sharpen your engineering taste.",
-      "fingerprint": "b0f8e4058ded5fe54ed84a9bc1e43f0ec0b68cb9596db3d68551cf5ee564d480",
-      "source": "ai"
-    },
     {
       "text": "Learning a new framework feels clumsy at first because your brain is building fresh mental models.",
       "fingerprint": "1a9b0201973964d2193a9ccdb9facb550b546a7a713a994b875c3da73013cb56",
@@ -528,13 +523,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You build durable skills by staying with an ambiguous problem five minutes longer than feels comfortable.",
-      "fingerprint": "59e3fdb24b1cd1ec45e0d1386fdedf1708ac9972dd4a7e236fef2ff35336cebf",
-      "source": "ai",
-      "slot": 499524,
-      "at": "2026-12-26T12:00:35.860Z"
-    },
     {
       "text": "Deep understanding rarely comes from speed; it arrives when you stay with confusion a little longer.",
       "fingerprint": "5b6d0d45a035b580a8999c7e2331860c664b8346e0b6479aa97da461ca2edfb7",
@@ -1703,6 +1691,13 @@
       "source": "ai",
       "slot": 499691,
       "at": "2027-01-02T11:00:32.906Z"
+    },
+    {
+      "text": "Reading well-written source code is one of the most grounded ways to sharpen your engineering taste.",
+      "fingerprint": "b0f8e4058ded5fe54ed84a9bc1e43f0ec0b68cb9596db3d68551cf5ee564d480",
+      "source": "ai",
+      "slot": 499692,
+      "at": "2027-01-02T12:00:26.654Z"
     }
   ],
   "used": [
@@ -6157,6 +6152,10 @@
     {
       "fingerprint": "060755aab22bb4e8f6030700208072779db9830c68e437086ec6f03e404cc2a3",
       "at": "2027-01-02T11:00:32.906Z"
+    },
+    {
+      "fingerprint": "b0f8e4058ded5fe54ed84a9bc1e43f0ec0b68cb9596db3d68551cf5ee564d480",
+      "at": "2027-01-02T12:00:26.654Z"
     }
   ]
 }
