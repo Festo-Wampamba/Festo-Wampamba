@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T08:00:24.998Z",
+  "updatedAt": "2027-01-02T09:00:21.119Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Every expert engineer you admire spent thousands of hours feeling completely lost in unfamiliar documentation.",
-    "fingerprint": "3e2a2760d69996bbdf892fecbe4227313073718680ca7a7d45dea0b51745fd6f",
+    "text": "Silence is a rare engineering tool that lets you hear the subtle flaws in your own assumptions.",
+    "fingerprint": "29a75a2dfcaaf883955d8d8155de80c01345d7fddbb0c1c446d5e3f469c269a3",
     "source": "ai",
-    "slot": 499688,
-    "at": "2027-01-02T08:00:24.998Z"
+    "slot": 499689,
+    "at": "2027-01-02T09:00:21.119Z"
   },
   "pending": [
-    {
-      "text": "Silence is a rare engineering tool that lets you hear the subtle flaws in your own assumptions.",
-      "fingerprint": "29a75a2dfcaaf883955d8d8155de80c01345d7fddbb0c1c446d5e3f469c269a3",
-      "source": "ai"
-    },
     {
       "text": "Let your code tell a clear story so the next person does not need a decoder ring to understand it.",
       "fingerprint": "632d7915bec4e9f0d4f60ca549dce3d2274f24d55afa951748abdfb7a3bdd267",
@@ -543,13 +538,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Measure your growth against your past capability, not against someone else's highlight reel.",
-      "fingerprint": "3e9956f665456fe291126e501e080cd31a64739ab136233ca4b8d2a3f5f9ce93",
-      "source": "ai",
-      "slot": 499521,
-      "at": "2026-12-26T09:00:26.853Z"
-    },
     {
       "text": "Resilience is returning to a broken build the next morning with fresh eyes and a calmer posture.",
       "fingerprint": "3b73a0fb97ebd3f6e6cc1332535be92f248e931859860fda6ee8fcd4f41d4481",
@@ -1718,6 +1706,13 @@
       "source": "ai",
       "slot": 499688,
       "at": "2027-01-02T08:00:24.998Z"
+    },
+    {
+      "text": "Silence is a rare engineering tool that lets you hear the subtle flaws in your own assumptions.",
+      "fingerprint": "29a75a2dfcaaf883955d8d8155de80c01345d7fddbb0c1c446d5e3f469c269a3",
+      "source": "ai",
+      "slot": 499689,
+      "at": "2027-01-02T09:00:21.119Z"
     }
   ],
   "used": [
@@ -6160,6 +6155,10 @@
     {
       "fingerprint": "3e2a2760d69996bbdf892fecbe4227313073718680ca7a7d45dea0b51745fd6f",
       "at": "2027-01-02T08:00:24.998Z"
+    },
+    {
+      "fingerprint": "29a75a2dfcaaf883955d8d8155de80c01345d7fddbb0c1c446d5e3f469c269a3",
+      "at": "2027-01-02T09:00:21.119Z"
     }
   ]
 }
