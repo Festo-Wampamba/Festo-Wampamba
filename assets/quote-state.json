@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T10:00:27.308Z",
+  "updatedAt": "2027-01-02T11:00:32.906Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Let your code tell a clear story so the next person does not need a decoder ring to understand it.",
-    "fingerprint": "632d7915bec4e9f0d4f60ca549dce3d2274f24d55afa951748abdfb7a3bdd267",
+    "text": "Treat your calendar like a budget, leaving real breathing room for unexpected debugging and deep work.",
+    "fingerprint": "060755aab22bb4e8f6030700208072779db9830c68e437086ec6f03e404cc2a3",
     "source": "ai",
-    "slot": 499690,
-    "at": "2027-01-02T10:00:27.308Z"
+    "slot": 499691,
+    "at": "2027-01-02T11:00:32.906Z"
   },
   "pending": [
-    {
-      "text": "Treat your calendar like a budget, leaving real breathing room for unexpected debugging and deep work.",
-      "fingerprint": "060755aab22bb4e8f6030700208072779db9830c68e437086ec6f03e404cc2a3",
-      "source": "ai"
-    },
     {
       "text": "Reading well-written source code is one of the most grounded ways to sharpen your engineering taste.",
       "fingerprint": "b0f8e4058ded5fe54ed84a9bc1e43f0ec0b68cb9596db3d68551cf5ee564d480",
@@ -533,13 +528,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "True mastery means explaining difficult concepts so clearly that the mystery dissolves completely.",
-      "fingerprint": "c435fe347f250585999321c3a78e8758e55507a85df517601465a9e2db7d7b58",
-      "source": "ai",
-      "slot": 499523,
-      "at": "2026-12-26T11:00:30.608Z"
-    },
     {
       "text": "You build durable skills by staying with an ambiguous problem five minutes longer than feels comfortable.",
       "fingerprint": "59e3fdb24b1cd1ec45e0d1386fdedf1708ac9972dd4a7e236fef2ff35336cebf",
@@ -1708,6 +1696,13 @@
       "source": "ai",
       "slot": 499690,
       "at": "2027-01-02T10:00:27.308Z"
+    },
+    {
+      "text": "Treat your calendar like a budget, leaving real breathing room for unexpected debugging and deep work.",
+      "fingerprint": "060755aab22bb4e8f6030700208072779db9830c68e437086ec6f03e404cc2a3",
+      "source": "ai",
+      "slot": 499691,
+      "at": "2027-01-02T11:00:32.906Z"
     }
   ],
   "used": [
@@ -6158,6 +6153,10 @@
     {
       "fingerprint": "632d7915bec4e9f0d4f60ca549dce3d2274f24d55afa951748abdfb7a3bdd267",
       "at": "2027-01-02T10:00:27.308Z"
+    },
+    {
+      "fingerprint": "060755aab22bb4e8f6030700208072779db9830c68e437086ec6f03e404cc2a3",
+      "at": "2027-01-02T11:00:32.906Z"
     }
   ]
 }
