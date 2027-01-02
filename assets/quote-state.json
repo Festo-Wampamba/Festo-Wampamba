@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T17:00:25.907Z",
+  "updatedAt": "2027-01-02T18:00:31.712Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Resilience in engineering means recovering smoothly from mistakes and sharing what you learned openly.",
-    "fingerprint": "ecb107006cd2db6e69755a615a5c6345ce85790b300b9d8ea60fff42bc941f4e",
+    "text": "Forgiving yourself for an honest mistake frees up the energy needed to fix it cleanly.",
+    "fingerprint": "1f109993b8c9950b10fe1495c069f9368a5ec1ee9b68756ee489c4d14bcaea83",
     "source": "ai",
-    "slot": 499697,
-    "at": "2027-01-02T17:00:25.907Z"
+    "slot": 499698,
+    "at": "2027-01-02T18:00:31.712Z"
   },
   "pending": [
-    {
-      "text": "Forgiving yourself for an honest mistake frees up the energy needed to fix it cleanly.",
-      "fingerprint": "1f109993b8c9950b10fe1495c069f9368a5ec1ee9b68756ee489c4d14bcaea83",
-      "source": "ai"
-    },
     {
       "text": "Ending your workday with a clear tomorrow-list lets your mind actually clock out.",
       "fingerprint": "772b7999960efa4a618d76153452f31849022f19fb5cdfc6185fdf3f0d86827b",
@@ -498,13 +493,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "You do not need to master the whole stack today; understanding one layer deeply changes how you view the rest.",
-      "fingerprint": "0530abcae25f64982c40ddfc4c36dece77ce23dba34c7f0e7c80b2e59587f1a3",
-      "source": "ai",
-      "slot": 499530,
-      "at": "2026-12-26T18:00:33.177Z"
-    },
     {
       "text": "A failing test is just a clean statement of what needs attention next, not a verdict on your intellect.",
       "fingerprint": "96e0a4d2ff3d52a98f4b8561ae3f154cd18890297f1a70d4973fd0a18c9f23cc",
@@ -1673,6 +1661,13 @@
       "source": "ai",
       "slot": 499697,
       "at": "2027-01-02T17:00:25.907Z"
+    },
+    {
+      "text": "Forgiving yourself for an honest mistake frees up the energy needed to fix it cleanly.",
+      "fingerprint": "1f109993b8c9950b10fe1495c069f9368a5ec1ee9b68756ee489c4d14bcaea83",
+      "source": "ai",
+      "slot": 499698,
+      "at": "2027-01-02T18:00:31.712Z"
     }
   ],
   "used": [
@@ -6151,6 +6146,10 @@
     {
       "fingerprint": "ecb107006cd2db6e69755a615a5c6345ce85790b300b9d8ea60fff42bc941f4e",
       "at": "2027-01-02T17:00:25.907Z"
+    },
+    {
+      "fingerprint": "1f109993b8c9950b10fe1495c069f9368a5ec1ee9b68756ee489c4d14bcaea83",
+      "at": "2027-01-02T18:00:31.712Z"
     }
   ]
 }
