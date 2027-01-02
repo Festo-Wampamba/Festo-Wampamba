@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T16:00:28.585Z",
+  "updatedAt": "2027-01-02T17:00:25.907Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "True progress happens when you sit with a confusing error message instead of immediately closing the tab.",
-    "fingerprint": "76ff3e64ce0ff381f1522662e9410319f59052df2b35485de2a48a66f6125797",
+    "text": "Resilience in engineering means recovering smoothly from mistakes and sharing what you learned openly.",
+    "fingerprint": "ecb107006cd2db6e69755a615a5c6345ce85790b300b9d8ea60fff42bc941f4e",
     "source": "ai",
-    "slot": 499696,
-    "at": "2027-01-02T16:00:28.585Z"
+    "slot": 499697,
+    "at": "2027-01-02T17:00:25.907Z"
   },
   "pending": [
-    {
-      "text": "Resilience in engineering means recovering smoothly from mistakes and sharing what you learned openly.",
-      "fingerprint": "ecb107006cd2db6e69755a615a5c6345ce85790b300b9d8ea60fff42bc941f4e",
-      "source": "ai"
-    },
     {
       "text": "Forgiving yourself for an honest mistake frees up the energy needed to fix it cleanly.",
       "fingerprint": "1f109993b8c9950b10fe1495c069f9368a5ec1ee9b68756ee489c4d14bcaea83",
@@ -503,13 +498,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When overwhelmed by complexity, isolate one variable and see how the surrounding system responds.",
-      "fingerprint": "3cd9c0eea33521ef7918157e4b9926d25eb4ae922144bb4a0a8e1c483131fcaf",
-      "source": "ai",
-      "slot": 499529,
-      "at": "2026-12-26T17:00:32.065Z"
-    },
     {
       "text": "You do not need to master the whole stack today; understanding one layer deeply changes how you view the rest.",
       "fingerprint": "0530abcae25f64982c40ddfc4c36dece77ce23dba34c7f0e7c80b2e59587f1a3",
@@ -1678,6 +1666,13 @@
       "source": "ai",
       "slot": 499696,
       "at": "2027-01-02T16:00:28.585Z"
+    },
+    {
+      "text": "Resilience in engineering means recovering smoothly from mistakes and sharing what you learned openly.",
+      "fingerprint": "ecb107006cd2db6e69755a615a5c6345ce85790b300b9d8ea60fff42bc941f4e",
+      "source": "ai",
+      "slot": 499697,
+      "at": "2027-01-02T17:00:25.907Z"
     }
   ],
   "used": [
@@ -6152,6 +6147,10 @@
     {
       "fingerprint": "76ff3e64ce0ff381f1522662e9410319f59052df2b35485de2a48a66f6125797",
       "at": "2027-01-02T16:00:28.585Z"
+    },
+    {
+      "fingerprint": "ecb107006cd2db6e69755a615a5c6345ce85790b300b9d8ea60fff42bc941f4e",
+      "at": "2027-01-02T17:00:25.907Z"
     }
   ]
 }
