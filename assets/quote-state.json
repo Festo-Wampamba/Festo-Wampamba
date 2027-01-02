@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T20:00:29.343Z",
+  "updatedAt": "2027-01-02T21:00:26.978Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Leaving a task at a clean stopping point makes tomorrow's start effortless and inviting.",
-    "fingerprint": "b65f29d20ac7f88c3b03f7a34d36cbf89f0b60fa1347a816431169370ded7604",
+    "text": "Documenting your mistakes today prevents your future teammates from falling into the exact same traps.",
+    "fingerprint": "2133e78d1103cc680c43636616fcca0e1d2844b8b66a82b154689b628b2d0ca3",
     "source": "ai",
-    "slot": 499700,
-    "at": "2027-01-02T20:00:29.343Z"
+    "slot": 499701,
+    "at": "2027-01-02T21:00:26.978Z"
   },
   "pending": [
-    {
-      "text": "Documenting your mistakes today prevents your future teammates from falling into the exact same traps.",
-      "fingerprint": "2133e78d1103cc680c43636616fcca0e1d2844b8b66a82b154689b628b2d0ca3",
-      "source": "ai"
-    },
     {
       "text": "Letting go of perfectionism on internal drafts helps you ship, learn, and iterate much faster.",
       "fingerprint": "df16eb56a110677d72e5f2d32fbad60b154e4f1a8824589bba083d30b7b0e1e9",
@@ -483,13 +478,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Every expert you admire once sat baffled by the very concepts that currently feel out of reach to you.",
-      "fingerprint": "1ef6564bcd812d12a960c7a83c3acbdad5a76043e6dc2606a8a96f381cc63643",
-      "source": "ai",
-      "slot": 499533,
-      "at": "2026-12-26T21:00:35.448Z"
-    },
     {
       "text": "Identify the single constraint holding the project back and solve that before touching anything else.",
       "fingerprint": "8512aad0fe809f9f1902bf70fb7ef860816bd8cf7527c60c5569726899fb3f46",
@@ -1658,6 +1646,13 @@
       "source": "ai",
       "slot": 499700,
       "at": "2027-01-02T20:00:29.343Z"
+    },
+    {
+      "text": "Documenting your mistakes today prevents your future teammates from falling into the exact same traps.",
+      "fingerprint": "2133e78d1103cc680c43636616fcca0e1d2844b8b66a82b154689b628b2d0ca3",
+      "source": "ai",
+      "slot": 499701,
+      "at": "2027-01-02T21:00:26.978Z"
     }
   ],
   "used": [
@@ -6148,6 +6143,10 @@
     {
       "fingerprint": "b65f29d20ac7f88c3b03f7a34d36cbf89f0b60fa1347a816431169370ded7604",
       "at": "2027-01-02T20:00:29.343Z"
+    },
+    {
+      "fingerprint": "2133e78d1103cc680c43636616fcca0e1d2844b8b66a82b154689b628b2d0ca3",
+      "at": "2027-01-02T21:00:26.978Z"
     }
   ]
 }
