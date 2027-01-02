@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T13:00:30.179Z",
+  "updatedAt": "2027-01-02T14:00:28.093Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Learning a new framework feels clumsy at first because your brain is building fresh mental models.",
-    "fingerprint": "1a9b0201973964d2193a9ccdb9facb550b546a7a713a994b875c3da73013cb56",
+    "text": "The best engineers are not the ones who never break things, but the ones who stay calm when they do.",
+    "fingerprint": "19d7ba7e2002dbff760abff3e2070bf4b8e68ac25ce342ad364b8c557cb6dd13",
     "source": "ai",
-    "slot": 499693,
-    "at": "2027-01-02T13:00:30.179Z"
+    "slot": 499694,
+    "at": "2027-01-02T14:00:28.093Z"
   },
   "pending": [
-    {
-      "text": "The best engineers are not the ones who never break things, but the ones who stay calm when they do.",
-      "fingerprint": "19d7ba7e2002dbff760abff3e2070bf4b8e68ac25ce342ad364b8c557cb6dd13",
-      "source": "ai"
-    },
     {
       "text": "When a problem resists brute force, try explaining it out loud to an empty room.",
       "fingerprint": "9f5858f3a59ca268853a0cd09a6dac2cbc9d10c39e6d53c43cef735a12af67dd",
@@ -518,13 +513,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "When you feel imposter thoughts creeping in, look at the concrete issues you diagnosed this past month.",
-      "fingerprint": "0d7d3f4941fb9f8f406f37767b2cf43829d87025347c1973c51c16dc64e2b971",
-      "source": "ai",
-      "slot": 499526,
-      "at": "2026-12-26T14:00:33.091Z"
-    },
     {
       "text": "Notice what drains your focus and guard your mornings against small distractions that masquerade as work.",
       "fingerprint": "65dd7ba510c52e544ebeb9791129f70ca8fe9a916199f77cdbdf39ff33f95a92",
@@ -1693,6 +1681,13 @@
       "source": "ai",
       "slot": 499693,
       "at": "2027-01-02T13:00:30.179Z"
+    },
+    {
+      "text": "The best engineers are not the ones who never break things, but the ones who stay calm when they do.",
+      "fingerprint": "19d7ba7e2002dbff760abff3e2070bf4b8e68ac25ce342ad364b8c557cb6dd13",
+      "source": "ai",
+      "slot": 499694,
+      "at": "2027-01-02T14:00:28.093Z"
     }
   ],
   "used": [
@@ -6155,6 +6150,10 @@
     {
       "fingerprint": "1a9b0201973964d2193a9ccdb9facb550b546a7a713a994b875c3da73013cb56",
       "at": "2027-01-02T13:00:30.179Z"
+    },
+    {
+      "fingerprint": "19d7ba7e2002dbff760abff3e2070bf4b8e68ac25ce342ad364b8c557cb6dd13",
+      "at": "2027-01-02T14:00:28.093Z"
     }
   ]
 }
