@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T12:00:26.654Z",
+  "updatedAt": "2027-01-02T13:00:30.179Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Reading well-written source code is one of the most grounded ways to sharpen your engineering taste.",
-    "fingerprint": "b0f8e4058ded5fe54ed84a9bc1e43f0ec0b68cb9596db3d68551cf5ee564d480",
+    "text": "Learning a new framework feels clumsy at first because your brain is building fresh mental models.",
+    "fingerprint": "1a9b0201973964d2193a9ccdb9facb550b546a7a713a994b875c3da73013cb56",
     "source": "ai",
-    "slot": 499692,
-    "at": "2027-01-02T12:00:26.654Z"
+    "slot": 499693,
+    "at": "2027-01-02T13:00:30.179Z"
   },
   "pending": [
-    {
-      "text": "Learning a new framework feels clumsy at first because your brain is building fresh mental models.",
-      "fingerprint": "1a9b0201973964d2193a9ccdb9facb550b546a7a713a994b875c3da73013cb56",
-      "source": "ai"
-    },
     {
       "text": "The best engineers are not the ones who never break things, but the ones who stay calm when they do.",
       "fingerprint": "19d7ba7e2002dbff760abff3e2070bf4b8e68ac25ce342ad364b8c557cb6dd13",
@@ -523,13 +518,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Deep understanding rarely comes from speed; it arrives when you stay with confusion a little longer.",
-      "fingerprint": "5b6d0d45a035b580a8999c7e2331860c664b8346e0b6479aa97da461ca2edfb7",
-      "source": "ai",
-      "slot": 499525,
-      "at": "2026-12-26T13:00:29.175Z"
-    },
     {
       "text": "When you feel imposter thoughts creeping in, look at the concrete issues you diagnosed this past month.",
       "fingerprint": "0d7d3f4941fb9f8f406f37767b2cf43829d87025347c1973c51c16dc64e2b971",
@@ -1698,6 +1686,13 @@
       "source": "ai",
       "slot": 499692,
       "at": "2027-01-02T12:00:26.654Z"
+    },
+    {
+      "text": "Learning a new framework feels clumsy at first because your brain is building fresh mental models.",
+      "fingerprint": "1a9b0201973964d2193a9ccdb9facb550b546a7a713a994b875c3da73013cb56",
+      "source": "ai",
+      "slot": 499693,
+      "at": "2027-01-02T13:00:30.179Z"
     }
   ],
   "used": [
@@ -6156,6 +6151,10 @@
     {
       "fingerprint": "b0f8e4058ded5fe54ed84a9bc1e43f0ec0b68cb9596db3d68551cf5ee564d480",
       "at": "2027-01-02T12:00:26.654Z"
+    },
+    {
+      "fingerprint": "1a9b0201973964d2193a9ccdb9facb550b546a7a713a994b875c3da73013cb56",
+      "at": "2027-01-02T13:00:30.179Z"
     }
   ]
 }
