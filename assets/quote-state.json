@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T07:00:23.621Z",
+  "updatedAt": "2027-01-02T08:00:24.998Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "The courage to delete unnecessary code is just as important as the skill to write it.",
-    "fingerprint": "ef8f3d611cc344b51f1fdd935154e442e3121ff4f7ca9dfa8bbc0de502b87774",
+    "text": "Every expert engineer you admire spent thousands of hours feeling completely lost in unfamiliar documentation.",
+    "fingerprint": "3e2a2760d69996bbdf892fecbe4227313073718680ca7a7d45dea0b51745fd6f",
     "source": "ai",
-    "slot": 499687,
-    "at": "2027-01-02T07:00:23.621Z"
+    "slot": 499688,
+    "at": "2027-01-02T08:00:24.998Z"
   },
   "pending": [
-    {
-      "text": "Every expert engineer you admire spent thousands of hours feeling completely lost in unfamiliar documentation.",
-      "fingerprint": "3e2a2760d69996bbdf892fecbe4227313073718680ca7a7d45dea0b51745fd6f",
-      "source": "ai"
-    },
     {
       "text": "Silence is a rare engineering tool that lets you hear the subtle flaws in your own assumptions.",
       "fingerprint": "29a75a2dfcaaf883955d8d8155de80c01345d7fddbb0c1c446d5e3f469c269a3",
@@ -548,13 +543,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "The courage to say you do not understand yet opens doors that false confidence keeps shut.",
-      "fingerprint": "a081a81c64f300920df84e18777181a6fd88b80626c7e00f62fba8500d915c75",
-      "source": "ai",
-      "slot": 499520,
-      "at": "2026-12-26T08:00:36.048Z"
-    },
     {
       "text": "Measure your growth against your past capability, not against someone else's highlight reel.",
       "fingerprint": "3e9956f665456fe291126e501e080cd31a64739ab136233ca4b8d2a3f5f9ce93",
@@ -1723,6 +1711,13 @@
       "source": "ai",
       "slot": 499687,
       "at": "2027-01-02T07:00:23.621Z"
+    },
+    {
+      "text": "Every expert engineer you admire spent thousands of hours feeling completely lost in unfamiliar documentation.",
+      "fingerprint": "3e2a2760d69996bbdf892fecbe4227313073718680ca7a7d45dea0b51745fd6f",
+      "source": "ai",
+      "slot": 499688,
+      "at": "2027-01-02T08:00:24.998Z"
     }
   ],
   "used": [
@@ -6161,6 +6156,10 @@
     {
       "fingerprint": "ef8f3d611cc344b51f1fdd935154e442e3121ff4f7ca9dfa8bbc0de502b87774",
       "at": "2027-01-02T07:00:23.621Z"
+    },
+    {
+      "fingerprint": "3e2a2760d69996bbdf892fecbe4227313073718680ca7a7d45dea0b51745fd6f",
+      "at": "2027-01-02T08:00:24.998Z"
     }
   ]
 }
