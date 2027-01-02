@@ -1,21 +1,16 @@
 {
   "version": 1,
   "intervalMs": 3600000,
-  "updatedAt": "2027-01-02T19:00:43.432Z",
+  "updatedAt": "2027-01-02T20:00:29.343Z",
   "lastRefillAt": "2026-12-25T10:23:27.438Z",
   "current": {
-    "text": "Ending your workday with a clear tomorrow-list lets your mind actually clock out.",
-    "fingerprint": "772b7999960efa4a618d76153452f31849022f19fb5cdfc6185fdf3f0d86827b",
+    "text": "Leaving a task at a clean stopping point makes tomorrow's start effortless and inviting.",
+    "fingerprint": "b65f29d20ac7f88c3b03f7a34d36cbf89f0b60fa1347a816431169370ded7604",
     "source": "ai",
-    "slot": 499699,
-    "at": "2027-01-02T19:00:43.432Z"
+    "slot": 499700,
+    "at": "2027-01-02T20:00:29.343Z"
   },
   "pending": [
-    {
-      "text": "Leaving a task at a clean stopping point makes tomorrow's start effortless and inviting.",
-      "fingerprint": "b65f29d20ac7f88c3b03f7a34d36cbf89f0b60fa1347a816431169370ded7604",
-      "source": "ai"
-    },
     {
       "text": "Documenting your mistakes today prevents your future teammates from falling into the exact same traps.",
       "fingerprint": "2133e78d1103cc680c43636616fcca0e1d2844b8b66a82b154689b628b2d0ca3",
@@ -488,13 +483,6 @@
     }
   ],
   "recent": [
-    {
-      "text": "Resilience is not enduring endless strain; it is knowing when to step back and recalibrate.",
-      "fingerprint": "8ebc92d49083ad2af11cad1db26293f029df3408cfb5a21489a6316ba66835a6",
-      "source": "ai",
-      "slot": 499532,
-      "at": "2026-12-26T20:00:35.210Z"
-    },
     {
       "text": "Every expert you admire once sat baffled by the very concepts that currently feel out of reach to you.",
       "fingerprint": "1ef6564bcd812d12a960c7a83c3acbdad5a76043e6dc2606a8a96f381cc63643",
@@ -1663,6 +1651,13 @@
       "source": "ai",
       "slot": 499699,
       "at": "2027-01-02T19:00:43.432Z"
+    },
+    {
+      "text": "Leaving a task at a clean stopping point makes tomorrow's start effortless and inviting.",
+      "fingerprint": "b65f29d20ac7f88c3b03f7a34d36cbf89f0b60fa1347a816431169370ded7604",
+      "source": "ai",
+      "slot": 499700,
+      "at": "2027-01-02T20:00:29.343Z"
     }
   ],
   "used": [
@@ -6149,6 +6144,10 @@
     {
       "fingerprint": "772b7999960efa4a618d76153452f31849022f19fb5cdfc6185fdf3f0d86827b",
       "at": "2027-01-02T19:00:43.432Z"
+    },
+    {
+      "fingerprint": "b65f29d20ac7f88c3b03f7a34d36cbf89f0b60fa1347a816431169370ded7604",
+      "at": "2027-01-02T20:00:29.343Z"
     }
   ]
 }
